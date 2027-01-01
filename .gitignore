@@ -1,0 +1,99 @@
+# PDF files (generated from .org/.tex sources)
+*.pdf
+# ...except per-lecture slide PDFs, which are committed source inputs to the
+# NotebookLM build (build/build_notebooklm.py reads them at CI/deploy time).
+!ai/notebooklm/published/*.pdf
+# ...but the annotated PDFs are GENERATED per-deck at build time (from the slides
+# PDF + merged transcript) — never commit them.
+ai/notebooklm/published/*_annotated.pdf
+
+# Emacs backup files
+*~
+\#*\#
+.#*
+
+# LaTeX auxiliary files
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.nav
+*.snm
+*.vrb
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+_site/
+docs/index.html
+build/__pycache__/
+
+# Generated book artifacts (rebuilt by build/export_to_html.sh)
+book/book-html.html
+book/style.css
+
+# Generated NotebookLM source files (rebuilt by build/build_notebooklm.py)
+build/notebooklm_out/
+
+# Machine-local Claude Code settings (permissions etc.) — never shared
+.claude/settings.local.json
+
+
+# Shared slide toolkit — fetched from github.com/hsigstad/teach-kit by
+# slides/fetch-kit.sh (CI runs it before building). Single source of truth is
+# teach-kit; keep these OUT of git here. IMPORTANT: these rules live in the repo
+# ROOT .gitignore on purpose — a .gitignore inside slides/reveal/ would be copied
+# into _site/decks/ and make the gh-pages publish step skip these very files.
+/slides/reveal/poll.js
+/slides/reveal/theme.css
+/slides/reveal/config.js
+/slides/reveal/transcript.js
+/slides/reveal/vote.html
+/slides/reveal/lib/
+
+# ==========================================================================
+# PUBLIC REPO — keep private material out (enforced by build/check_public_safe.py)
+# These live ONLY in the private satellite repo (Rettsøkonomi-private):
+#   - the live / upcoming exam and its drafts
+#   - past / real year-exams (institution policy: NOT shared publicly; only reskinned into the book)
+#   - any student / candidate data (GDPR)
+# ==========================================================================
+/exams/exam*_fall*
+/exams/exam*_spring*
+/exams/drafts/
+/exams/past_exams/
+/exams/2024/
+/exams/2025/exam*
+/exams/2025/inside.org
+/exams/2026/
+/source_questions/
+*student*.csv
+*candidate*.csv
+
+# Raw deck-authoring source layer — lives only in Rettsøkonomi-private (the archive)
+/lectures/
+
+# Unpublished backlog / working notes — live only in Rettsøkonomi-private.
+# (Also enforced by build/private_paths.txt. A docs/*.md "repo-only" note is not
+# enough: it only hides from the site/cockpit builds, not from this public repo.)
+/docs/exam_question_ideas.md
+/docs/oving8_anti_evasion_survey.md
+/docs/oving8_enablers_quotes.md
+
+# Fetch-annotations process logs — reports/scratch, not committed (see CLAUDE.md).
+/.claude/annotation_responses_*.md
+
+# Completed-task archive lives in Rettsøkonomi-private; public repo keeps TODO.md only.
+/done.md
+/TODO.md
+/build/branding.local.json
+
+# Stale org->LaTeX exam exports (the exam-PDF pipeline renders from .org via pandoc+xelatex)
+exams/**/*.tex

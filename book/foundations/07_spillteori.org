@@ -1,0 +1,198 @@
+** Spillteori
+:PROPERTIES:
+:CUSTOM_ID: spillteori
+:END:
+
+#+begin_foundationorientationbox
+
+*Introduserer:*
+- Spilltrær (utvidet form) og baklengs induksjon
+- Normalform og Nash-likevekt
+- Fangens dilemma og ineffektive likevekter
+- Blandede strategier
+
+*Brukes i:*
+- [[#hvorfor-kontrakter][Hvorfor kontrakter]]
+- [[#forretninger-uten-kontrakter][Forretninger uten kontrakter]]
+- [[#sivilprosess-insentiver][Sivilprosess og insentiver]]
+- [[#handheving][Strategisk håndheving]]
+
+#+end_foundationorientationbox
+
+Noen ganger avhenger den beste handlingen din av hva en annen aktør gjør – og hva
+den andre gjør, avhenger av hva du gjør. Da holder det ikke å regne på egen gevinst
+isolert; vi må analysere den strategiske samhandlingen. *Spillteori* er verktøyet for
+det. Vi trenger bare tre grep i dette kurset: å tegne spillet, å løse et spilltre med
+baklengs induksjon, og – i noen tilfeller – å innse at aktørene bør opptre uforutsigbart.
+
+*** Spilltrær og baklengs induksjon
+
+Når aktørene handler etter tur, tegner vi spillet som et *spilltre* (også kalt
+/utvidet form/). Slik leser du treet: hvert *punkt* er et sted der én aktør velger,
+hver *gren* er et valg, og ved *enden* av hver gren står utfallet for begge parter.
+Rekkefølgen er synlig – hvem velger først, og hvem svarer.
+
+Et spilltre løses bakfra. Vi ser først på det siste valget og finner hva den aktøren
+da vil gjøre; gitt det, går vi ett steg tilbake, og så videre fram til starten. Dette
+kalles *baklengs induksjon*.
+
+#+ATTR_HTML: :data-title Er trusselen troverdig? :id troverdig-trussel
+#+begin_examplebox
+En etablert bedrift tjener 10 som enerådende. En ny aktør vurderer å etablere seg. Skjer
+det, kan den etablerte svare med *priskrig* (begge taper 2) eller *dele* markedet (den
+etablerte får 4, den nye 3). Den etablerte truer med priskrig for å skremme den nye fra
+å etablere seg. Er trusselen troverdig?
+
+#+begin_export html
+<svg viewBox="0 0 760 340" role="img" aria-label="Spilltre for etableringsspillet"
+     style="width:100%;height:auto;font-family:inherit;font-size:16px">
+  <!-- branches -->
+  <line x1="70" y1="170" x2="360" y2="80"  stroke="#555"    stroke-width="2.4"/>
+  <line x1="70" y1="170" x2="360" y2="260" stroke="#0f9d78" stroke-width="3.4"/>
+  <line x1="360" y1="260" x2="660" y2="180" stroke="#555"    stroke-width="2.4"/>
+  <line x1="360" y1="260" x2="660" y2="300" stroke="#0f9d78" stroke-width="3.4"/>
+  <!-- branch labels (white background so they don't sit on the strokes) -->
+  <g text-anchor="middle" fill="#222">
+    <rect x="155" y="113" width="124" height="24" fill="#fff"/>
+    <text x="217" y="130">Holde seg unna</text>
+    <rect x="159" y="203" width="112" height="24" fill="#fff"/>
+    <text x="215" y="220" fill="#0b7a5e">Etablere seg</text>
+    <rect x="474" y="208" width="76"  height="24" fill="#fff"/>
+    <text x="512" y="225">Priskrig</text>
+    <rect x="452" y="268" width="120" height="24" fill="#fff"/>
+    <text x="512" y="285" fill="#0b7a5e">Dele markedet</text>
+  </g>
+  <!-- decision nodes + leaves -->
+  <circle cx="70"  cy="170" r="6"   fill="#222"/>
+  <circle cx="360" cy="260" r="6"   fill="#222"/>
+  <circle cx="360" cy="80"  r="4"   fill="#555"/>
+  <circle cx="660" cy="180" r="4"   fill="#555"/>
+  <circle cx="660" cy="300" r="4"   fill="#555"/>
+  <!-- node labels -->
+  <text x="70"  y="150" text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Ny aktør</text>
+  <text x="360" y="300" text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Etablert aktør</text>
+  <!-- payoffs -->
+  <text x="378" y="86"  fill="#222">(0, 10)</text>
+  <text x="678" y="186" fill="#222">(−2, −2)</text>
+  <text x="678" y="306" fill="#0b7a5e" font-weight="700">(3, 4)</text>
+</svg>
+#+end_export
+
+#+ATTR_HTML: :class caption
+Utfall oppgis som (Ny aktør, Etablert). Grønn sti = løsningen ved baklengs induksjon.
+
+Vi løser bakfra. Hvis den nye har etablert seg, velger den etablerte mellom priskrig
+(−2) og å dele (4) – og velger å dele. Priskrig-trusselen er altså ikke troverdig: den
+ville skadet den som truer. Den nye regner dette ut og etablerer seg (3 > 0). Poenget er
+generelt: en trussel virker bare hvis den som truer faktisk vil gjennomføre den når det
+kommer til stykket.
+#+end_examplebox
+
+Du møter samme resonnement flere steder i kurset: i kontraktssammenheng, når én part må
+investere først og den andre kan svikte etterpå (se [[#hvorfor-kontrakter][Hvorfor
+kontrakter]]); i forretninger uten fungerende domstoler (se
+[[#forretninger-uten-kontrakter][Forretninger uten kontrakter]]); og i sivilprosess, når
+vi vurderer om en trussel om søksmål er troverdig – vil parten faktisk gå til sak hvis
+det kommer til stykket? (se [[#sivilprosess-insentiver][Sivilprosess og insentiver]]).
+
+*** Normalform og Nash-likevekt
+
+Når aktørene velger samtidig – uten å se hva den andre gjør – bruker vi *normalform*: en
+matrise. Slik leser du den: hver *rad* er en strategi for den ene aktøren, hver *kolonne*
+en strategi for den andre, og hver *rute* gir utfallet for begge, oppgitt som (utfall for
+raden, utfall for kolonnen). Samme etableringsspill ser slik ut i normalform:
+
+#+ATTR_HTML: :class matrix
+|                    | Etablert aktør: priskrig | Etablert aktør: dele |
+|--------------------+--------------------------+----------------------|
+| Ny aktør: etablere seg | (−2, −2)             | *(3, 4)*             |
+| Ny aktør: holde seg unna | (0, 10)            | (0, 10)              |
+
+Løsningsbegrepet er *Nash-likevekt*: et strategipar der ingen av partene kan tjene på å
+endre strategi alene, gitt hva den andre gjør. Her er (etablere, dele) en Nash-likevekt:
+gitt at den etablerte deler, foretrekker den nye å etablere seg (3 > 0), og gitt at den
+nye etablerer seg, foretrekker den etablerte å dele (4 > −2). Legg merke til at
+normalformen viser de samme utfallene som treet, men skjuler rekkefølgen. Derfor tegner
+vi sekvensielle spill som tre: bare da ser vi at priskrig-trusselen ikke er troverdig.
+
+*Merk:* Nash-likevekt er ikke det samme som Nash-forhandlinger. Begge er oppkalt etter
+matematikeren John Nash, men er ulike verktøy. Nash-*likevekt* er løsningsbegrepet over.
+Nash-*forhandlinger* er en enkel antakelse om hvordan et overskudd deles i en forhandling
+(«møtes på midten»), som vi bruker på pris- og forliksforhandlinger – se
+[[#nash-forhandlinger][Nash-forhandlinger]]. Å blande dem er en vanlig feil på eksamen.
+
+#+NAME: fangens-dilemma
+#+ATTR_HTML: :data-title Fangens dilemma :id fangens-dilemma
+#+begin_examplebox
+I etableringsspillet var likevekten et godt utfall for begge. Slik er det ikke alltid.
+To medskyldige er tatt, men bevisene rekker bare til en mild dom hvis begge tier. Hver av
+dem tilbys strafferabatt mot å forklare seg. Utfallene er fengselsår, og hver vil ha
+færrest:
+
+#+ATTR_HTML: :class matrix
+|       | Den andre: tier | Den andre: tyster |
+|-------+-----------------+-------------------|
+| Tie   | (3, 3)          | (10, 1)           |
+| Tyste | (1, 10)         | *(6, 6)*          |
+
+Tenk det gjennom fra den enes side: tier den andre, lønner det seg å tyste (1 år mot 3);
+tyster den andre, lønner det seg fortsatt å tyste (6 år mot 10). Uansett hva den andre
+gjør, lønner det seg altså å tyste – så begge tyster og havner på 6 år hver
+(Nash-likevekten, markert). Det er verre for dem begge enn om begge hadde tiet (3 år hver),
+men taushet er ikke stabil: hver frykter at den andre snakker først.
+
+Poenget er at en Nash-likevekt kan være *ineffektiv* – individuelt rasjonelle valg fører
+begge til et utfall de helst ville unngått. Nettopp dette utnytter påtalemyndigheten når
+den tilbyr /lempning/; det utvikles i [[#handheving][Strategisk håndheving]]. Samme mønster
+forklarer hvorfor samarbeid uten domstoler kan rakne av seg selv (se
+[[#forretninger-uten-kontrakter][Forretninger uten kontrakter]]).
+#+end_examplebox
+
+*** Blandede strategier
+
+I noen spill finnes ingen Nash-likevekt i *rene* strategier – ethvert fast valg kan
+utnyttes av motparten. Tenk på et straffespark: skytteren sikter venstre eller høyre, og
+keeperen kaster seg venstre eller høyre. Gjetter keeperen riktig, reddes sparket (skytter
+0, keeper 1); gjetter han feil, blir det mål (skytter 1, keeper 0):
+
+#+ATTR_HTML: :class matrix
+|                  | Keeper: venstre | Keeper: høyre |
+|------------------+-----------------+---------------|
+| Skytter: venstre | (0, 1)          | (1, 0)        |
+| Skytter: høyre   | (1, 0)          | (0, 1)        |
+
+Ingen rute er stabil: uansett hvor skytteren sikter fast, vil keeperen lære det og redde,
+og omvendt. Løsningen er en *blandet strategi* – å velge tilfeldig, slik at motparten
+gjøres *indifferent* og ikke kan forutsi deg (som i stein-saks-papir). Den som lar seg
+forutsi, taper.
+
+Blandede strategier er det mest krevende verktøyet i kurset, og vi bruker det bare der det
+trengs. Den viktigste anvendelsen er hvordan en kontrollør – for eksempel en bank som
+bekjemper hvitvasking – bør randomisere kontrollen for å holde lovbryteren indifferent;
+det utvikles i [[#handheving][Strategisk håndheving]].
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-spillteori
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+- Når aktørene handler etter tur, tegn spillet som et spilltre og løs det bakfra
+  (baklengs induksjon).
+- En trussel virker bare hvis den som truer faktisk vil gjennomføre den; baklengs
+  induksjon avslører tomme trusler.
+- Ved samtidige valg settes spillet opp i normalform; løsningen er en Nash-likevekt,
+  der hver strategi er et best mulig svar på den andres. Nash-likevekt er ikke
+  Nash-forhandlinger.
+- Finnes ingen ren likevekt, er svaret en blandet strategi: velg uforutsigbart, slik at
+  motparten gjøres indifferent.
+
+*** Kilder
+:PROPERTIES:
+:UNNUMBERED: t
+:END:
+
+- Spillteorien som fag ble grunnlagt av von Neumann og Morgenstern (1944).
+- Nash-likevekten – også i blandede strategier – stammer fra Nash (1951).
+
+Fullstendige referanser finnes i [[#referanser][Referanser]].

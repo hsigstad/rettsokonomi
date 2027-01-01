@@ -1,0 +1,1596 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatisk tekstet av Autotekst med NB Whisper. Kan inneholde feil.]
+
+2
+00:13:16,278 --> 00:13:16,484
+Hva er det?
+
+3
+00:13:46,450 --> 00:13:46,550
+Hallo?
+
+4
+00:14:42,458 --> 00:14:51,403
+OK. To ting. For det første så hadde jeg ikke på mikrofon. For i det 
+vanlige forelesningsrommet trenger man ikke mikrofon. For det er
+
+5
+00:14:51,423 --> 00:15:00,049
+mikrofon i taket. Mens her var det mikrofon, men det var gjemt bak her. Så 
+beklager til de som følger med online, at dere ikke ... Får høre hva jeg sa
+
+6
+00:15:00,650 --> 00:15:13,306
+i første delen av forelesningen. Dette er alltid en risiko for de som 
+velger å følge med online, at deler av videoopptaket vil ikke eksistere
+
+7
+00:15:13,346 --> 00:15:21,692
+pga. feil som dette her. Så det er veldig bra. Lurt av dere som kommer i 
+forelesning.
+
+8
+00:15:21,732 --> 00:15:32,459
+Et annet teknisk problem er at jeg ikke klarer å vise ... Jeg prøver å 
+trykke på R for å vise svarene her, men det funker ikke. Så i stedet for å
+
+9
+00:15:32,499 --> 00:15:42,245
+vise det her, så må jeg høre argumentene deres. Så ... Er det noen som har 
+lyst til å komme med noen argumenter for bot eller for fengsel?
+
+10
+00:15:48,271 --> 00:15:48,411
+Ja.
+
+11
+00:16:18,612 --> 00:16:22,557
+Jeg vet ikke om du tenkte på andre typer kostnader, men det er én kostnad.
+
+12
+00:16:42,170 --> 00:16:52,852
+Godt poeng. Hvis man har mye penger, blir man ikke skremt av en bot. Og da 
+trenger man kanskje en fengselsstraff for å skremme.
+
+13
+00:16:56,633 --> 00:17:04,795
+Godt poeng. Jeg skal si mine tanker om det etterpå, men har noen 
+relaterte poeng?
+
+14
+00:17:15,802 --> 00:17:26,649
+OK.
+
+15
+00:17:26,689 --> 00:17:30,031
+Veldig bra. Et ene poeng er at en bot ...
+
+16
+00:17:35,155 --> 00:17:45,440
+Hvis man betaler en bot, så må man betale tilbake det man har tjent, og så 
+får man en straff i tillegg. Spørsmålet er om man har råd til å betale den
+
+17
+00:17:45,860 --> 00:17:56,630
+boten. Det er ikke sikkert alle har de pengene. Så det går jo på en måte ... 
+Det kan jo føre til at hvis man er rik og har mye penger, så kanskje bot
+
+18
+00:17:56,850 --> 00:18:05,418
+funker bedre. Fordi man har mulighet til å betale boten. Mens de som ikke 
+har mye penger, de har ikke mulighet til å betale den boten uansett.
+
+19
+00:18:09,278 --> 00:18:21,409
+Så det går litt mot det forrige poenget. Andre poeng er at fengsel også 
+har andre kostnader. Ikke bare å være i fengsel. Men det med rulleblad
+
+20
+00:18:21,449 --> 00:18:23,230
+får man kanskje uansett om det er bot eller fengsel.
+
+21
+00:18:27,814 --> 00:18:38,304
+Et annet poeng er at jeg ikke har sagt noe om størrelsen på boten. Eller 
+lengden på fengsel. Så man kan se for seg ... Én million i bot versus én dag
+
+22
+00:18:38,344 --> 00:18:49,386
+i fengsel. Så spørsmålet om hvor streng straffen skal være, er på en måte 
+litt urelatert til om det er bot eller fengsel. Man kan tenke seg at
+
+23
+00:18:49,506 --> 00:18:53,887
+fengsel er veldig avskrekkende, men én dag med fengsel er kanskje ikke 
+så avskrekkende.
+
+24
+00:19:03,886 --> 00:19:12,970
+Ja?
+
+25
+00:19:12,990 --> 00:19:19,474
+Det er en ordning som kanskje løser problemet med at noen ikke kan betale 
+boten? Hvis de ikke kan betale boten, må de i fengsel.
+
+26
+00:19:39,273 --> 00:19:48,520
+OK, det er veldig bra. Så fengsel har på en måte det ... Det fengsel gjør, 
+er at de burer folk inne og gjør at de ikke kan fortsette å begå
+
+27
+00:19:48,540 --> 00:19:54,665
+kriminaliteten. Det gjelder ikke bare hvitvasking, men all annen 
+kriminalitet. Så f.eks. folk som er veldig farlige, kan jo få en
+
+28
+00:19:55,626 --> 00:20:04,413
+forvaringsdom for å beskytte samfunnet mot dem. Eller en fordel med 
+fengsel er at man vet at de i hvert fall ikke begår kriminalitet.
+
+29
+00:20:04,713 --> 00:20:10,632
+Forhåpentligvis mens de er inne. Og det har jo ikke bot. Mere poenger?
+
+30
+00:20:40,748 --> 00:20:52,179
+Ja. Det er et veldig godt poeng. Det kan jo være at ... Hvis, la oss si, 
+hvitvaskinga fører til veldig høy inntekt ... La oss si du driver med
+
+31
+00:20:52,199 --> 00:21:04,427
+hvitvasking og tjener 100 000 i uka. Da skal du ha en ganske høy bot for å 
+... La oss si du må betale bøter for ... 80 000 i uka i snitt. Så tjener du
+
+32
+00:21:04,467 --> 00:21:15,617
+fortsatt på det. Det er jo et spørsmål om at boten må være høy nok, da, 
+også. Om fengsel ... For fengsel kan man også tenke det at en del
+
+33
+00:21:16,698 --> 00:21:25,925
+rasjonelle kriminelle ... La oss si fengsel er én dag. Én dag fengsel. 
+Ja, det har vært det. Og må være en dag i fengselen i ny og ne fordi man
+
+34
+00:21:25,985 --> 00:21:35,068
+tjener så bra på hvitvaskingen. De rasjonelle kriminelle kan begå 
+kriminaliteten hvis straffen er for lav. Uansett om det er bot eller
+
+35
+00:21:35,088 --> 00:21:40,132
+fengsel. Så det er ikke nødvendigvis at ... ... at
+
+36
+00:21:43,175 --> 00:21:49,461
+det er et argument for bot i mitt hode. Men kanskje det er et motargument.
+
+37
+00:22:02,558 --> 00:22:15,564
+Hvis du er en gjenganger, vil du få mer oppmerksomhet mot det. Større 
+sjanse for å bli tatt. Ofte også større, lengre straffer. Sånn at man har
+
+38
+00:22:15,584 --> 00:22:27,429
+et system hvor man håper å unngå at noen fortsetter å gjøre den samme 
+kriminaliteten fordi det lønner seg for dem. Det er uavhengig av om det
+
+39
+00:22:27,489 --> 00:22:31,571
+er bot eller fengsel, som du sa. Flere poenger?
+
+40
+00:22:39,633 --> 00:22:39,853
+Det er
+
+41
+00:22:45,335 --> 00:22:56,538
+to ting til som er ... Heller mot at fengsel er en dårlig ... Vi har nevnt at 
+det er kostbart for staten å drive fengslene. Men det er andre kostnader
+
+42
+00:22:56,578 --> 00:22:58,499
+med fengsel som vi ikke har snakket om ennå. Bare å se om det er flere.
+
+43
+00:23:18,243 --> 00:23:30,507
+Veldig bra. Så de som sitter i fengsel, jobber stort sett ikke. De bidrar 
+ikke produktivt til samfunnet hvis noen på en måte ... Altså denne David
+
+44
+00:23:30,547 --> 00:23:42,471
+som hvitvaska, han drev jo et lastebilselskap. Han gjorde faktisk 
+ærlig arbeid også. Så hvis han bare får en bot, og så kan han fortsette å
+
+45
+00:23:42,511 --> 00:23:51,937
+jobbe og bidra til samfunnet. Hvis han kommer i fengsel, så kan han ikke 
+gjøre det. Det er en veldig stor kostnad. Som kommer i tillegg til
+
+46
+00:23:51,977 --> 00:23:56,860
+kostnadene ved å drive fengselet. Og så er det én kostnad til ved 
+fengsel, som ikke har nevnt. Ja. Sånn at vi ... Altså ...
+
+47
+00:24:11,568 --> 00:24:20,545
+Kostnaden ved boten er at man må betale en bot. Så det er kostbart for den 
+kriminelle å betale en bot. Og det er kostbart for den kriminelle å måtte
+
+48
+00:24:20,585 --> 00:24:30,091
+sitte inne. Ingen vil det. Det er derfor vi har fengselsstraff. Fordi 
+man ikke liker å bli burt inne. Sånn at det fungerer som en straff. Men det
+
+49
+00:24:30,111 --> 00:24:40,334
+er fortsatt en kostnad at man må være den straffen. Og det er 
+selvfølgelig likt på bot og fengsel. Men poenget er at en bot fører til en
+
+50
+00:24:40,414 --> 00:24:49,696
+inntekt til staten. Sånn at den straffen ... Det at noen betaler en bot, 
+fører til at staten får mer penger til å betale for sykehus eller skoler
+
+51
+00:24:49,716 --> 00:24:59,557
+eller politiet eller hva det skal være. Men denne straffen, dette er 
+ikke noe som staten eller noen får igjen for. Det er på en måte en ren
+
+52
+00:24:59,577 --> 00:25:02,698
+kostnad at man sitter inne. Er
+
+53
+00:25:06,419 --> 00:25:13,640
+det mer kommentarer? Nå har vi dekket alt det jeg kommer til å si. Men 
+kanskje noen har noen flere tanker?
+
+54
+00:25:17,127 --> 00:25:29,591
+Ja.
+
+55
+00:25:30,931 --> 00:25:38,733
+Så det fins forskjellige typer former fengsel. Man kan gå med fotlenke 
+eller forskjellige typer ... Det fins mange flere alternativer enn
+
+56
+00:25:38,793 --> 00:25:39,793
+ubetinga fengsel og bot.
+
+57
+00:25:58,538 --> 00:26:08,307
+Veldig bra. Sånn at når man sitter i fengsel, så kan man møte andre 
+kriminelle. Lages et nettverk. Planlegge neste kriminelle
+
+58
+00:26:08,327 --> 00:26:16,815
+handlinger osv. Får seg et enormt nettverk. Mens man betaler en bot, så 
+får man ikke det samme nettverket. Man møter nødvendigvis ikke de andre
+
+59
+00:26:16,835 --> 00:26:30,903
+som må betale en bot. Så det er et veldig viktig poeng. I fengsel kan de få 
+utdanning og rehabilitering. Teoretisk, i hvert fall. At man i
+
+60
+00:26:30,923 --> 00:26:37,926
+fengselet får hjelp til å komme seg på rett vei. Om det funker eller ikke, 
+det er et stort spørsmålstegn.
+
+61
+00:26:40,625 --> 00:26:50,755
+Noe forskning viser at i Norge har man mindre sannsynlighet for å begå 
+kriminalitet etterpå enn de som ikke kommer i fengsel. Men i andre land
+
+62
+00:26:50,876 --> 00:26:53,278
+er det motsatt.
+
+63
+00:26:56,221 --> 00:27:00,265
+Det tyder på at i Norge funker det litt med rehabilitering i fengsel, men 
+stort sett så funker det ikke.
+
+64
+00:27:10,223 --> 00:27:21,164
+Så dette er det poenget jeg hadde om at bøter er bra fordi det ikke har noen 
+kostnad. Det koster, selvfølgelig. De kriminelle må betale en bot på
+
+65
+00:27:21,444 --> 00:27:30,991
+1000 kroner. Dette er en liten bot, men det har en nytte i 
+kost-nytte-analysen, som er at staten tjener 1000 og kan bruke de 1000
+
+66
+00:27:31,051 --> 00:27:43,299
+på noe annet. Så det er en overføring fra den kriminelle til staten. Det 
+har ikke noen kostnad totalt for samfunnet. Mens fengsel har masse
+
+67
+00:27:43,339 --> 00:27:44,560
+kostnader og ingen nytte.
+
+68
+00:27:48,867 --> 00:28:05,453
+Konsekvensen er at hvis man bryr seg om å redusere kostnadene, så er bot å 
+foretrekke. Problemet med bot er at hvis man må ha veldig høye bøter, så
+
+69
+00:28:05,533 --> 00:28:16,318
+er det mange som ikke vil kunne betale den boten, og man må ende opp med å 
+sitte i fengsel likevel. Så det er en maksgrense for hvor høye bøter man
+
+70
+00:28:16,358 --> 00:28:17,178
+kan klare å betale.
+
+71
+00:28:21,993 --> 00:28:29,256
+Så straff for hvitvasking i Norge er på en måte ... Får mindre 
+hvitvasking, så kan man ha bot. Får mer grov hvitvasking, så er det
+
+72
+00:28:31,677 --> 00:28:39,420
+fengsel. Sannsynligvis fordi ... Hvis
+
+73
+00:28:39,460 --> 00:28:48,247
+man skulle straffet grov hvitvasking med fengsel med bot, så måtte man 
+hatt en så høy bot at ingen kunne ha mulighet til å betale den. Man skal jo
+
+74
+00:28:48,348 --> 00:28:53,192
+avskrekke. Og ved grov hvitvasking tjener man sannsynligvis veldig 
+mye.
+
+75
+00:28:56,515 --> 00:28:59,698
+Sånn at straffen må være veldig høy. Og da holder det ikke med bot.
+
+76
+00:29:06,475 --> 00:29:16,638
+Man burde foretrekke bøter så lenge det er mulig. Så lenge man kan holde 
+bøtene på et lavt nivå og fortsatt avskrekke. For litt sånn mindre
+
+77
+00:29:16,658 --> 00:29:18,919
+hvitvasking så er kanskje bot avskrekkende nok.
+
+78
+00:29:25,342 --> 00:29:38,626
+Vi skal fikse det at vi ikke kan se svarene her. Så dette spørsmålet må vi 
+også ta ved håndsopprekning. Jeg fikser det i pausen.
+
+79
+00:29:41,027 --> 00:29:45,249
+Dette er spørsmål om hvem som burde ha høyere straff. Anta at person A 
+tjente ...
+
+80
+00:29:53,962 --> 00:30:07,131
+Mens person B tjente 100 000. Men begge hvitvaska én million. Og antar at 
+alt annet er likt. Burde man ha høyere straff til B fordi vi tjente mer på
+
+81
+00:30:07,151 --> 00:30:16,378
+det? Eller lik straff fordi de hvitvaska jo like mye? Diskuter sammen, 
+og så tar vi håndsopprekning etterpå.
+
+82
+00:31:20,210 --> 00:31:29,658
+OK. Skal vi ta en bare kort ... Dette er et veldig dypt spørsmål, så vi kan 
+jo ... Dere kunne ha fått mer tid. Men ...
+
+83
+00:31:33,422 --> 00:31:35,744
+Hvor mange tenker høyere straff til B?
+
+84
+00:31:39,427 --> 00:31:50,682
+Hvor mange tenker lik straff? OK. Så det er ganske vanskelig. Det er noen 
+på hver side, og veldig mange som ikke har bestemt seg ennå. Er det noen
+
+85
+00:31:50,702 --> 00:31:52,504
+som har noen argumenter for en av sidene?
+
+86
+00:32:00,213 --> 00:32:13,408
+OK. Veldig bra. Så B burde straffes mer, fordi ... Han tjente mer på det, 
+og for å avskrekke B ... Dette er sånn jeg tror du tenker. For å avskrekke B
+
+87
+00:32:13,448 --> 00:32:25,172
+burde man straffe høyere fordi han må få en bot som er ... La oss si at 
+sannsynligheten for å bli tatt var 10 %. Han må få en bot som er minst én
+
+88
+00:32:25,192 --> 00:32:38,616
+million. For å avskrekke A, så må man ha en bot ... Hvis sannsynligheten 
+for å bli tatt også var 10 %, så må man ha en bot på 100 000. Det er argumentet
+
+89
+00:32:38,656 --> 00:32:48,524
+for ... Eller et argument for høyere straff til B. Hvis man tjener mer på 
+noe, så må man bli straffet mer for å bli avskrekka. Det er det økonomiske
+
+90
+00:32:48,544 --> 00:32:50,765
+argumentet. Er det noen som har andre argumenter?
+
+91
+00:32:56,750 --> 00:32:58,732
+Det finnes også motargumenter her.
+
+92
+00:33:07,957 --> 00:33:10,100
+Det finnes et økonomisk argument for lik straff også.
+
+93
+00:33:41,723 --> 00:33:46,685
+Ja. Så det er noe med at de har hvitvasket like mye.
+
+94
+00:33:52,108 --> 00:34:05,901
+For å gjøre det om til et økonomisk argument så må man på en måte ... På en 
+eller annen måte tenke på hva kostnad og nytte er. Her tenker vi på høyere
+
+95
+00:34:05,921 --> 00:34:13,264
+straff til best, og bruker den enkle modellen på økonomisk rasjonelle 
+kriminelle.
+
+96
+00:34:20,347 --> 00:34:29,311
+For å argumentere at én million de hvitvasker, like mye, og derfor må de 
+ha like mye straff, må vi ha en økonomisk teori som tilsier at det er det
+
+97
+00:34:29,351 --> 00:34:34,732
+som har noe å si. Og det finnes det.
+
+98
+00:35:02,099 --> 00:35:14,066
+Hvor mye man tjente på hvitvasking, har ikke noe å si ifølge norsk lov. 
+Eller det står i hvert fall ikke i teksten. Kanskje i praksis har det noe å
+
+99
+00:35:14,086 --> 00:35:14,126
+si.
+
+100
+00:35:25,876 --> 00:35:28,137
+For å gi dere litt hint ... Det har noe med
+
+101
+00:35:31,438 --> 00:35:40,901
+hvorfor. Husk på hvorfor er hvitvasking straffbart? Vi har en 
+økonomisk teori på hvorfor hvitvasking er straffbart. Hvis man tenker
+
+102
+00:35:40,941 --> 00:35:49,864
+på det i lys av den teorien, så kanskje man kan klare å finne et økonomisk 
+argument for at straffen må være lik. Eller at man ...
+
+103
+00:35:58,613 --> 00:36:09,636
+Dere kan få tid til å snakke litt sammen om dette. Jeg vil ikke gi dere 
+svaret, for dette er på en måte ... Det er sånn dere lærer ved å bryne dere
+
+104
+00:36:09,676 --> 00:36:18,119
+på vanskelige problemer. Så prøv å snakke sammen om hvordan man kan 
+finne et økonomisk argument for lik straff.
+
+105
+00:37:24,760 --> 00:37:28,147
+Er det noen som har noen tanker? Noen ideer?
+
+106
+00:37:56,317 --> 00:38:06,623
+Man kan bli fristende til å ta mindre betalt for hvitvaskingen. Hvis du 
+tar 100 000 betalt for hvitvasking, så får du en høy straff. Hvis du tar 10
+
+107
+00:38:06,683 --> 00:38:22,372
+000 betalt, så får du mindre straff. Jeg vet ikke om det var det du tenkte 
+på. Alle hvitvasker én million, men man gir hvitvaskerne insentiver
+
+108
+00:38:22,392 --> 00:38:25,694
+til å ta mindre betalt. Hvorfor er det et problem?
+
+109
+00:38:36,614 --> 00:38:40,315
+Ja.
+
+110
+00:38:40,355 --> 00:38:52,017
+Vent litt. Hvitvaskebeløpet som hvitvaskes, er fortsatt en million. 
+Så selvfølgelig å overføre og hvitvaske i mindre deler måtte gjøre det
+
+111
+00:38:52,177 --> 00:38:59,939
+vanskeligere å oppdage. Men det kan jo hende at det at man får mindre 
+betalt også selv, kan gjøre det vanskeligere å oppdage. Det kan være et
+
+112
+00:38:59,979 --> 00:39:00,219
+argument.
+
+113
+00:39:16,726 --> 00:39:28,013
+Veldig bra. Korrekt. Så problemet med høyere straff til B er at det gir 
+incentiver for at hvitvaskerne tar mindre betalt. Og da blir det
+
+114
+00:39:28,073 --> 00:39:37,609
+billigere for de bedragerne å hvitvaske. Selve poenget med å gjøre 
+hvitvasking straffbart er å gjøre det kostbart å hvitvaske. Så hvis vi
+
+115
+00:39:37,649 --> 00:39:47,512
+gir incentiver til hvitvaskerne om å ta mindre betalt, så skyter man seg 
+selv i foten. Det er selve poenget med at hvitvasking er straffbart. Vi
+
+116
+00:39:47,572 --> 00:39:57,195
+burde egentlig gi B en premie for å ta så høyt betalt. Fordi det gjør at det 
+blir mindre profitt til de kriminelle. Så på en måte ... Men ...
+
+117
+00:40:02,153 --> 00:40:10,986
+Det argumentet vi starta med, er jo fortsatt gyldig. Det finnes også 
+økonomiske argumenter for høyere straff til B, som er at kanskje B ...
+
+118
+00:40:15,569 --> 00:40:22,711
+Det er en eller annen grunn til at B får bedre betalt, sånn at han må ha en 
+høyere straff for å avstå, mens A kanskje ikke trenger så høy straff for å
+
+119
+00:40:22,731 --> 00:40:32,975
+avstå fra hvitvasking. Så det kan jo hende at man kan argumentere for 
+dette. Men på en måte ...
+
+120
+00:40:37,476 --> 00:40:42,578
+Problemet med det er at det kan føre til at hvitvasking blir billigere 
+for de kriminelle.
+
+121
+00:40:46,518 --> 00:40:52,541
+Ja,
+
+122
+00:40:52,581 --> 00:41:00,366
+så dette er på en måte det første argumentet. Jeg skal ikke lese opp denne 
+sliden. Dere kan se på den hjemme. Det er argumenter for at B burde få
+
+123
+00:41:00,406 --> 00:41:02,887
+høyere straff. Her er argumenter for lik straff.
+
+124
+00:41:06,449 --> 00:41:14,813
+Som viser at det i dette tilfellet ville lønne seg for hvitvaskeren å ta 
+10 000 i betaling. Ta lavere betalt for å få lavere straff. Og da får selve
+
+125
+00:41:14,833 --> 00:41:15,754
+lovverket mindre effekt.
+
+126
+00:41:18,850 --> 00:41:35,403
+Og som jeg sa, i norsk lov så står det ikke noe om hvitvaskers fortjeneste 
+som relevant i straffeutmålingen. Så det som er det store spørsmålet,
+
+127
+00:41:35,443 --> 00:41:40,067
+er om hvitvasking er grov eller ikke. For å avgjøre om det er grovt, så er 
+det ...
+
+128
+00:41:43,640 --> 00:41:51,187
+Om hva slags handling utbyttet stammer fra. Og om utbyttet 
+hvitvaskeren har hatt befatning med, er av betydelig verdi. Så det som
+
+129
+00:41:51,207 --> 00:42:00,496
+har noe å si, er hvor mye som ble hvitvaska, ikke hvor mye hvitvaskeren 
+fikk betalt. Så i dette tilfellet er det én million, det er det alle som
+
+130
+00:42:00,516 --> 00:42:09,768
+har noe å si. For om hvitvaskingen er grov eller ikke. Det har ikke noe å si 
+hvor mye hvitvaskeren får betalt. Man kunne argumentert for at man
+
+131
+00:42:09,808 --> 00:42:22,497
+burde få en strafferabatt hvis man har tatt høyt betalt. For det da ville 
+gjøre det enda vanskeligere for de kriminelle å hvitvaske. Men det står
+
+132
+00:42:22,517 --> 00:42:28,221
+det ikke noe om. Men man kunne tenkt at det er formildende hvis man har 
+tatt veldig høyt betalt.
+
+133
+00:42:34,332 --> 00:42:43,738
+OK. Nytt spørsmål. Nå kan dere svare her. Fordi jeg kan trykke på 'vis 
+resultater'. Dette er det siste spørsmålet før pausen.
+
+134
+00:42:48,922 --> 00:42:56,907
+Burde hvitvaskeren straffes selv om han eller hun ikke vet at pengene 
+kommer fra en straffbar handling? Ja eller nei? Og jeg vil vite
+
+135
+00:42:56,947 --> 00:43:03,211
+argumentene. Men dere kan diskutere sammen og svare, og så tar vi 
+argumentene etter pausen.
+
+136
+01:00:14,757 --> 01:00:26,847
+Så nesten alle av dere svarte ja på dette spørsmålet. Og det er også mitt 
+svar. Kan noen forklare hvorfor man skal straffes for hvitvasking selv
+
+137
+01:00:26,867 --> 01:00:29,709
+om man ikke vet at pengene kommer fra en straffbar handling?
+
+138
+01:00:44,997 --> 01:00:52,703
+eh ...
+
+139
+01:00:53,504 --> 01:00:56,306
+Ja, så det ... eh ...
+
+140
+01:01:00,810 --> 01:01:07,555
+Ja, så de vil på en måte ... De kriminelle ville bruke folk som kanskje 
+ikke vet hvor pengene kommer fra, eller som ikke har ...
+
+141
+01:01:11,035 --> 01:01:24,345
+God grunn til å skjønne det. Og man kan tenke at det er kjipt for de 
+uskyldige personene. Så det
+
+142
+01:01:24,406 --> 01:01:25,526
+er kanskje ett poeng.
+
+143
+01:01:28,289 --> 01:01:30,991
+Det er på en måte et enda viktigere poeng.
+
+144
+01:01:41,748 --> 01:01:43,609
+Ja.
+
+145
+01:01:47,371 --> 01:01:54,274
+Altså ... Nå vet jeg ikke om det var akkurat dette du sa, men ... Hvis
+
+146
+01:01:54,314 --> 01:02:02,858
+man tar imot penger, så man trenger ikke å vite hvor pengene kommer fra 
+for å ta del i hvitvasking. Vent litt, skal jeg høre en til.
+
+147
+01:02:12,680 --> 01:02:16,823
+Ja ...
+
+148
+01:02:18,765 --> 01:02:28,172
+Sånn at det ville vært veldig lett å unngå straff. Ikke bare fordi man kan 
+si man ikke vet, men man trenger ikke å vite hvor pengene kommer fra.
+
+149
+01:02:30,894 --> 01:02:37,559
+Denne lastebilsjåføren David visste ikke hvor pengene kom fra. Han 
+fikk bare beskjed om at det kom til å komme noen penger inn på kontoen din.
+
+150
+01:02:41,198 --> 01:02:49,322
+For å begå hvitvasking trenger man ikke å vite hvor pengene kommer fra. 
+Hvis det ikke hadde vært straffbart, kunne man enkelt ha begått
+
+151
+01:02:49,342 --> 01:02:57,285
+hvitvasking. Så alle reglene mot hvitvasking ville vært ineffektive. 
+For å begå hvitvasking trenger man ikke vite hvor pengene kommer fra. Og
+
+152
+01:02:57,305 --> 01:02:57,806
+det er også ...
+
+153
+01:03:09,768 --> 01:03:13,751
+Loven i Norge, at du blir dømt for hvitvasking ...
+
+154
+01:03:17,394 --> 01:03:32,804
+Så lenge du burde skjønt at det kom fra en straffbar handling. Så at dette 
+er fra den rettssaken mot David. Hvor de finner det bevist, utover
+
+155
+01:03:32,864 --> 01:03:44,696
+enhver rimelig tvil, at A holdt det for mest sannsynlig at midlene var 
+utbytte fra en straffbar handling. Så David ... David mener at det er
+
+156
+01:03:44,716 --> 01:03:52,183
+bevist at David skjønte at dette kom fra en straffbar handling. Selv om 
+han ikke visste det. Han visste ikke hvor pengene kom fra, men han
+
+157
+01:03:52,623 --> 01:04:03,937
+skjønte jo ... Det er også noe som heter uaktsom hvitvasking. Selv om du 
+kanskje ikke skjønte det, så burde du ha skjønt det. Da kan du også bli
+
+158
+01:04:03,977 --> 01:04:11,039
+straffet, men det er mindre straffbart enn hvis du faktisk ... Man kan ha 
+sannsynlighet for at du skjønte det. At det høyst sannsynlig kom fra en
+
+159
+01:04:11,859 --> 01:04:16,541
+straffbar handling. Man burde ha undersøkt litt mer. Eller man burde ha 
+skjønt det.
+
+160
+01:04:27,697 --> 01:04:34,219
+Det
+
+161
+01:04:34,259 --> 01:04:43,121
+som er litt interessant, er om det er en grå hvitvasking eller ikke, 
+avhengig av hva slags handling utbyttet stammer fra. Men som jeg har
+
+162
+01:04:43,161 --> 01:04:54,316
+forklart, så trenger man ikke å vite hvor pengene kommer fra. Så denne 
+delen er i praksis veldig sjelden brukt. For de som hvitvasker, trenger
+
+163
+01:04:54,396 --> 01:05:01,960
+ikke å vite det. Og i dette tilfellet ble David fortalt at pengene kom fra 
+skatteunndragelse.
+
+164
+01:05:03,101 --> 01:05:14,006
+Og da ble han dømt på bakgrunn av at det var en skatteunndragelse og ikke 
+et bedrageri. Så liksom ... Dette her, siden de som hvitvasker, ikke vet
+
+165
+01:05:14,086 --> 01:05:23,232
+hvor pengene kommer fra ... Så vil på en måte ... Man ville aldri fortalt 
+at her kommer disse pengene fra barnepornografi. Kan du hjelpe med å
+
+166
+01:05:23,253 --> 01:05:31,042
+hvitvaske disse pengene? Det ville vanlig blitt fortalt. Og siden man 
+ikke vet hvor utbyttet stammer fra, så vil ikke det bli ansett som et
+
+167
+01:05:31,142 --> 01:05:42,843
+grovt ... Hvitvasking. Sånn jeg forstår, og i dette tilfellet her. Så 
+ble David dømt på bakgrunn av at det må legges til grunn at hans forsett
+
+168
+01:05:43,423 --> 01:05:48,865
+kun omfattet bistand til å sikre utbytte fra skatteunndragelse. For 
+det var det han ble fortalt at pengene kom fra.
+
+169
+01:06:01,640 --> 01:06:04,846
+Her vil jeg at dere skal diskutere litt sammen.
+
+170
+01:06:08,292 --> 01:06:19,804
+Gitt denne økonomiske teorien på hvitvasking. ... og grunnen til at 
+hvitvasking er straffbart ... Hvilke av disse handlingene burde
+
+171
+01:06:19,824 --> 01:06:29,151
+karakteriseres som hvitvasking? Hvis man ønsker at denne loven skal 
+være effektiv ut fra et økonomisk perspektiv. Her kan dere velge en
+
+172
+01:06:29,191 --> 01:06:39,779
+eller flere. Diskuter sammen hvilke av disse dere tenker burde 
+karakteriseres som hvitvasking, og gjerne også hvorfor dere tenker
+
+173
+01:06:39,799 --> 01:06:41,240
+det, basert på den økonomiske teorien.
+
+174
+01:08:13,349 --> 01:08:19,434
+Dette er imponerende. Dette er akkurat det jeg også selv ville svart.
+
+175
+01:08:23,157 --> 01:08:31,764
+Er det noen som vil ... Skal vi gå gjennom punkt etter punkt? Hvorfor 
+burde ikke dette karakteriseres som hvitvasking? Å få en pose med
+
+176
+01:08:31,804 --> 01:08:34,766
+kontanter som kanskje du skjønner kommer fra en straffeforhandling.
+
+177
+01:08:46,694 --> 01:08:47,497
+Kan bare se om det er flere.
+
+178
+01:09:00,633 --> 01:09:15,173
+Veldig bra. Det at hvitvasker tar imot pengene og så brenner i peisen, 
+det gjør at de kriminelle ikke får noe av profitten sin. Så det er noe som
+
+179
+01:09:15,194 --> 01:09:29,821
+vi burde applaudere, og ikke straffe. Vi ønsker at hvitvasking skal 
+være kostbart. Og at kriminelle skal sitte igjen med lite av profitten
+
+180
+01:09:29,841 --> 01:09:35,442
+sin. Så det burde ikke straffes ut fra den økonomiske teorien.
+
+181
+01:09:36,082 --> 01:09:42,023
+Selvfølgelig hvis du brente med peisen fordi du så at politiet kom på 
+døra, så kan det være litt annerledes.
+
+182
+01:09:55,443 --> 01:10:02,905
+Ja. Det er et godt poeng. Et annet perspektiv ... Man kan se på de små 
+numrene på sedlene og tracke det. Hvis man har de faktiske sedlene. Det
+
+183
+01:10:02,965 --> 01:10:09,807
+er et annet poeng som ikke er der. Man burde jo bevare bevisene. Det hadde 
+vært bedre å bare gjemme det unna. Og så varsle politiet.
+
+184
+01:10:25,531 --> 01:10:39,422
+OK. B. Oppsøke David med instrukser om å overføre pengene videre. 
+Hvorfor er det hvitvasking? Denne personen her ... Og dette var jo en av
+
+185
+01:10:39,442 --> 01:10:51,930
+de personene som ble faktisk dømt i denne saken. Så ja, man blir dømt for 
+dette. Det var en av personene som dro til David. Og sa at de måtte
+
+186
+01:10:51,990 --> 01:10:55,792
+overføre pengene til Hongkong, for de hadde ikke kommet.
+
+187
+01:10:57,153 --> 01:11:05,840
+Denne personen er ikke i nærheten av de pengene som skal hvitvaskes. 
+Eller overfører ikke penger selv. Hvorfor er det likevel hvitvasking?
+
+188
+01:11:13,422 --> 01:11:24,552
+Alt som hjelper til med hvitvaskingen, som gjør det mulig for 
+kriminelle å få pengene sine, selv om du ikke har befatning med pengene,
+
+189
+01:11:25,192 --> 01:11:36,382
+burde regnes som hvitvasking. Fordi det hjelper de kriminelle til å 
+nyte profitten fra den kriminelle virksomheten. Og det er også C. Det er
+
+190
+01:11:36,422 --> 01:11:49,189
+også at man hjelper til. Med å sørge for at de kriminelle får nyte av 
+profitten fra kriminaliteten. Så alt mulig, og dette er også det loven
+
+191
+01:11:49,229 --> 01:11:59,354
+sier ... Alt mulig som hjelper de kriminelle til å nyte godt av 
+gevinsten, er hvitvasking. Det har ikke noe å si om man direkte
+
+192
+01:12:00,074 --> 01:12:11,999
+overfører penger, eller tar imot penger, eller hva det nå er. Dette er 
+definisjonen i norsk lov. Hvitvasking er å yte bistand til å sikre
+
+193
+01:12:12,059 --> 01:12:22,461
+utbytte av en straffbar handling. Det står ingenting om at man må være i 
+nærheten av pengene. Man bare hjelper det kriminelle til å sikre
+
+194
+01:12:22,481 --> 01:12:23,002
+utbyttet sitt.
+
+195
+01:12:27,463 --> 01:12:40,248
+Siste D er veldig lignende A. Her ... Denne hvitvaskeren måtte ta imot 
+den betalingen, men så ringe politiet. Det burde applauderes. Det gjør
+
+196
+01:12:40,288 --> 01:12:54,273
+at ... For det første at de kriminelle ikke får ta del i utbyttet sitt. 
+Fordi ... Hvis man ikke tar imot, så vil kanskje de kriminelle sende
+
+197
+01:12:54,313 --> 01:13:02,134
+pengene via en annen kanal i stedet. Så det er veldig bra at du tok imot 
+pengene, og så varslet politiet. Jeg vet ikke om man vil få en belønning
+
+198
+01:13:02,174 --> 01:13:09,856
+for å gjøre dette, men man burde kanskje fått det. Fordi man hjelper. Det 
+er mye med å ta hele utbyttet fra de kriminelle.
+
+199
+01:13:13,133 --> 01:13:18,037
+Og det er bedre enn dette, kanskje, fordi man også beholder bevisene.
+
+200
+01:13:21,400 --> 01:13:29,466
+Mer kommentarer eller spørsmål?
+
+201
+01:13:29,606 --> 01:13:32,068
+Poenget mitt her er at den økonomiske teorien ...
+
+202
+01:13:35,645 --> 01:13:45,798
+Vil forklare hva som er hvitvasking og hva som ikke er hvitvasking. Og 
+det også er det som står i loven. Så i dette tilfellet og veldig ofte i
+
+203
+01:13:45,818 --> 01:13:55,512
+dette kurset vil du si at den økonomiske teorien og det som står i loven, 
+det er sammenfallende. Vi som driver med rettsøkonomi, tror ikke det er
+
+204
+01:13:55,572 --> 01:14:09,302
+en tilfeldighet. Vi tror at loven er designa på en måte som sørger for at 
+ting skal være samfunnsøkonomisk effektivt. I hvert fall veldig ofte.
+
+205
+01:14:09,342 --> 01:14:19,426
+Vi tror at det veldig ofte er en økonomisk begrunnelse bak loven. Hvis 
+man ... Klarer du å forstå det økonomiske rasjonalet bak loven, kan det
+
+206
+01:14:19,466 --> 01:14:24,931
+hjelpe deg med å tolke loven og vite hva som er hvitvasking og ikke.
+
+207
+01:14:29,775 --> 01:14:41,459
+En dommer vil kanskje ikke ta et sånt økonomisk argument i betraktning. 
+Det kan hende at man kan pakke inn de argumentene på en måte som en dommer
+
+208
+01:14:41,499 --> 01:14:48,722
+forstår. Eller på en måte da i dette tilfellet å bruke ordlyden i loven. 
+Dette er bare det som jeg har sagt allerede.
+
+209
+01:15:01,808 --> 01:15:11,931
+Veldig bra. Da er vi ferdig med hvitvasking. Men vi skal fortsette med 
+AML, antihvitvasking. Sånn at vi fortsetter med det samme temaet. Men
+
+210
+01:15:11,971 --> 01:15:18,053
+sett fra compliance-perspektiv. Neste uke. Nå skal vi begynne å snakke 
+om eksamensøvingene. Ops. Her var det ingenting.
+
+211
+01:15:32,588 --> 01:15:33,349
+La meg
+
+212
+01:15:37,233 --> 01:15:46,562
+be Claude Code legge inn denne løsningen. Så begynner vi å snakke om 
+dette i stedet. Så tar vi den løsningen på tyverispørsmålet etterpå.
+
+213
+01:15:52,366 --> 01:16:02,649
+Dette er den andre oppgaven i eksamens... Den andre eksamensøvingen. 
+Dette handler også om strafferett. Det handler om en annen type
+
+214
+01:16:02,689 --> 01:16:11,291
+kriminalitet. Dette er på en måte en typisk til eksamen, så kunne dere 
+fått dette. Siden dere får det som en eksamensøving, så blir ikke det
+
+215
+01:16:11,331 --> 01:16:23,212
+eksamen. Men liksom ... De gir en idé om hvor annerledes eksamen kan 
+være. Så vi har snakket om hvitvasking og narkotikasalg i
+
+216
+01:16:23,252 --> 01:16:33,332
+forelesningen. Her er det et spørsmål om skatteunndragelse. Og dere 
+skal ha den ferdigheten at dere klarer å skjønne hvordan dere kan
+
+217
+01:16:33,432 --> 01:16:42,415
+anvende den samme økonomiske teorien på skatteunndragelse. Og da er 
+det selvfølgelig teorien om de rasjonelle, kriminelle
+
+218
+01:16:42,995 --> 01:16:45,816
+nytte-kostnadsanalysene
+
+219
+01:16:46,916 --> 01:16:59,450
+osv. Dette er et spørsmål som dere burde være i stand til å svare på. Dette 
+er basert på en ekte rettssak. Det er ikke mye å si om det er ekte. Men det
+
+220
+01:16:59,470 --> 01:17:09,515
+var en riggmegler, altså en oljeriggmegler ... En som selger og kjøper 
+oljerigger. Som ble dømt til fengsel i fire år og seks måneder for grovt
+
+221
+01:17:09,675 --> 01:17:24,720
+skattesvik. Straffen ble skjerpet fordi det var et betydelig beløp som 
+ble unndratt skatt. Og unndragelsen var gjort på en måte som gjorde det
+
+222
+01:17:24,760 --> 01:17:33,429
+vanskelig å oppdage ved bruk av stråselskaper i skatteparadiser, 
+tildekte transaksjoner ... Det var gjort på en måte som gjorde det
+
+223
+01:17:33,449 --> 01:17:34,370
+veldig vanskelig å oppdage.
+
+224
+01:17:37,393 --> 01:17:49,881
+Spørsmålet i den oppgaven er hvorfor disse to momentene burde føre til 
+økt straff. Loven som fører dette til økt straff, det står under hva som
+
+225
+01:17:49,921 --> 01:18:01,610
+karakteriseres som grovt skattesvik. Spørsmålet til dere er hvorfor, 
+og da ... At dere skal bruke økonomisk teori til å forklare dette. Så
+
+226
+01:18:01,630 --> 01:18:02,290
+snakk sammen ...
+
+227
+01:18:05,212 --> 01:18:06,674
+Hva dere tenker, og så kan dere få ...
+
+228
+01:18:12,935 --> 01:18:22,791
+Snakk sammen om begge to momentene. Jeg er interessert i hvorfor 
+skatteunndragelsen som er vanskelig å oppdage, burde straffes mer.
+
+229
+01:18:22,831 --> 01:18:27,137
+Bruk litt tid på å diskutere sammen. Jeg skal ikke gi dere fasiten i dag, 
+men jeg skal gi dere noen hint.
+
+230
+01:19:52,835 --> 01:20:06,084
+Det skal være mulig å svare her nå. Hvis en av dere kan sende inn et svar, 
+kan jeg sjekke om det funker å vise. Vi kan også ta det felles. Det funker
+
+231
+01:20:06,104 --> 01:20:10,487
+veldig bra å ta det muntlig. Men hvis dere vil, kan dere også svare her.
+
+232
+01:20:48,505 --> 01:21:03,135
+Det kommer ut en allerede. Det er veldig fint. Er på en måte den første 
+her. Sannsynligheten for å bli tatt er såpass liten. P. Nå straffer en T.
+
+233
+01:21:03,235 --> 01:21:15,484
+Den er tilstrekkelig stor. Så dette svaret bruker teorien. Eller S er 
+vel kanskje straffen i vår modell, men man kan bruke T også.
+
+234
+01:21:19,657 --> 01:21:27,842
+Så dette er på en måte ... Burde være en del av alle sine svar. Det at det 
+koster mye å oppdage ...
+
+235
+01:21:49,137 --> 01:21:51,399
+Man kan også prøve å legge inn det som et moment.
+
+236
+01:21:54,821 --> 01:22:04,868
+Jeg skal ikke fortelle hvordan dere kan gjøre det, men det er et fint 
+poeng. Man burde ikke gi incentiver til å gjøre det vanskelig å oppdage,
+
+237
+01:22:04,888 --> 01:22:18,773
+for da koster det mer å oppdage skatteunndragelser. Så hvis man gjør det 
+... Dette er også et veldig fint poeng. Jeg tror kanskje i mitt svar så
+
+238
+01:22:18,793 --> 01:22:24,836
+kommer ikke dette til å ... Eller jeg skal ikke si så mye om mitt svar ennå 
+siden dere har til neste uke. Det
+
+239
+01:22:33,400 --> 01:22:36,641
+er også dette poenget med å fortsette eller ikke.
+
+240
+01:22:39,663 --> 01:22:40,503
+Man kan tenke på ...
+
+241
+01:22:43,390 --> 01:22:52,376
+Om man gjør ting med et uhell eller ikke. Typisk er det ting jeg har gjort 
+med forsett. Som fører til høyere straff. Det er loven. Man kan bruke
+
+242
+01:22:52,436 --> 01:22:55,178
+økonomisk teori til å forklare hvorfor det er sånn.
+
+243
+01:23:05,524 --> 01:23:09,407
+Når dere skriver opp dette, så sørg for at dere følger ...
+
+244
+01:23:12,736 --> 01:23:14,724
+De veiledningene som jeg har.
+
+245
+01:23:20,012 --> 01:23:31,914
+Og at dere eksplisitt skriver at vi bruker denne teorien ... Knytter det 
+til casen ... Bruker gjerne numeriske eksempler ... Skriver ned
+
+246
+01:23:31,974 --> 01:23:44,877
+antagelsene ... Man antar at de som driver med skatteunndragelser, er 
+rasjonelle og risikonøytrale f.eks. Osv. Så dere kommer til å se i min
+
+247
+01:23:44,897 --> 01:23:52,446
+løsning et eksempel på hvordan man kan skrive det opp. Er det noen 
+spørsmål?
+
+248
+01:24:12,153 --> 01:24:23,975
+I matematikken setter vi opp folk som risikonøytrale. Men man kan 
+snakke om hva som skjer hvis folk er risikoavverse uten å sette det opp
+
+249
+01:24:24,655 --> 01:24:30,736
+matematisk. Man kan si at hvis de er risikoavverse, så er de mindre 
+sannsynlige.
+
+250
+01:24:31,637 --> 01:24:41,877
+Men å sette det opp matematisk, en modell på risikoavverse personer, 
+det er for komplisert. Og det er ikke nødvendig. Man kan gjerne snakke om
+
+251
+01:24:41,897 --> 01:24:46,022
+hva som skjer hvis folk har risikoer, men uten å bruke matematikk. Mer 
+spørsmål?
+
+252
+01:25:01,057 --> 01:25:12,539
+Jeg vil ikke bruke tid på å diskutere dette. Det kan dere tenke på selv. 
+Hvorfor større skatteunndragelser burde straffes hardere. Dette er
+
+253
+01:25:12,559 --> 01:25:16,540
+kanskje et enklere spørsmål enn det første vi diskuterte. OK. Så prøv å 
+bruke tid på å sette dere ned og ...
+
+254
+01:25:29,120 --> 01:25:39,764
+Og skrive opp et svar. Da får dere mest ut av det. Så kan dere sammenligne 
+det svaret med mitt svar neste uke. Og nå håper jeg dette snart kommer
+
+255
+01:25:39,784 --> 01:25:41,604
+opp. Ja ... Vi kan begynne å snakke litt om AML.
+
+256
+01:25:59,107 --> 01:26:01,928
+OK.
+
+257
+01:26:07,470 --> 01:26:09,150
+Vi går direkte på en diskusjon.
+
+258
+01:26:12,431 --> 01:26:24,913
+Spørsmålet er hvordan ... Anta at du jobber. Med AML i DNB eller en annen 
+stor norsk bank eller internasjonal bank. Anta ... Dette er på en måte en
+
+259
+01:26:25,013 --> 01:26:34,496
+sterk antakelse. Anta at målet er å bekjempe kriminalitet. Ikke anta at 
+målet ditt er å følge hvitvaskingsloven eller ... Men anta at målet ditt
+
+260
+01:26:34,616 --> 01:26:47,467
+er å bekjempe kriminalitet. Hvorfor antar jeg dette? Selve grunnen til 
+at man har AML, og at hvitvasking er straffbart osv., er jo å bekjempe
+
+261
+01:26:47,507 --> 01:26:58,274
+kriminalitet. Så man håper jo at hvitvaskingslovgivningen gir ... ... 
+de ansatte i bankene insentiver til å bekjempe kriminalitet. Om det
+
+262
+01:26:58,315 --> 01:27:07,224
+funker eller ikke, er et annet spørsmål vi kan diskutere. Men først, la 
+oss bare anta at du som ansatt i en bank prøver å bekjempe kriminalitet.
+
+263
+01:27:08,005 --> 01:27:20,194
+Hva ville du da gjort i ditt ... Anti-hvitvaskingsarbeid. Her er det 
+mange ting man kan gjøre. Diskuter dette sammen. Dere trenger ikke
+
+264
+01:27:20,214 --> 01:27:28,759
+knytte det til den økonomiske teorien ennå, men vi skal selvfølgelig 
+gjøre det. Snakk sammen, og så kan dere svare her med den pollen.
+
+265
+01:29:14,587 --> 01:29:22,820
+Bare for å kommentere så langt ... Transaksjonsovervåkning, veldig 
+bra. Dere kan også tenke på hvilke typer transaksjoner, eller når dere
+
+266
+01:29:22,861 --> 01:29:24,243
+tenker at noe er mistenkelig, osv. Bare fortsett.
+
+267
+01:30:19,066 --> 01:30:27,394
+Klarer dere å svare? Eller har dere problemer med å svare? Eller vil dere 
+helst ... OK, her kommer det flere. Veldig bra.
+
+268
+01:30:50,403 --> 01:30:55,166
+Kontantuttak er nevnt.
+
+269
+01:30:57,107 --> 01:31:06,392
+Sammenlignet med vanlig atferd til kunden. Dette er klassiske ting som 
+man gjør. Og vi skal diskutere hvorfor dette er en god idé. Sjekke hvor
+
+270
+01:31:06,432 --> 01:31:06,812
+... Ja. Er det flere ...
+
+271
+01:31:20,221 --> 01:31:24,567
+Tanker som noen vil trekke opp hånda eller skrive inn?
+
+272
+01:31:40,808 --> 01:31:50,692
+Det er også andre ting som er sånn typisk AML, som når man ... Får nye 
+kunder, så må man bekjempe de kundene og vite liksom ... Spør de hva
+
+273
+01:31:50,712 --> 01:32:00,776
+kommer det til å være? Kommer de til å motta store beløp fra utlandet 
+eller ikke? Sånne typer ting. Som er klassiske AML-rutiner som banken
+
+274
+01:32:00,796 --> 01:32:00,917
+har.
+
+275
+01:32:06,079 --> 01:32:13,191
+Bare på en måte ... Se på ting som på en måte ... Kanskje det er uvanlig ... 
+Vi
+
+276
+01:32:17,574 --> 01:32:23,779
+skal se på en del andre ting man kan gjøre, og vi skal knytte dette til 
+økonomisk teori.
+
+277
+01:32:29,965 --> 01:32:38,752
+La meg bare gå tilbake til dette eksempelsvaret som nå er online. At vi 
+har tid til å dekke det. Hvis vi blir ferdige, kan vi gå tilbake og snakke
+
+278
+01:32:38,832 --> 01:32:50,302
+litt mer om AML. Beklager at dette ikke var online ennå. Jeg har et helt 
+nytt teknisk system i år, sånn at det er en del tekniske problemer i
+
+279
+01:32:50,322 --> 01:32:53,485
+starten. Men forhåpentligvis utover semesteret så vil ting funke.
+
+280
+01:32:58,737 --> 01:33:09,846
+Da må jeg først gå gjennom kort mitt argument på eksamensøving én. Så 
+skal jeg vise dere hele svaret etterpå. Spørsmålet var da 'Hvorfor er
+
+281
+01:33:09,886 --> 01:33:14,730
+tyveri straffbart?' Forklar ved på økonomisk teori.
+
+282
+01:33:15,391 --> 01:33:22,697
+Og da er selvfølgelig det man skal bruke, som dere også brukte, 
+nyttekostnadsanalyse og vise at nytten ved å gjøre tyveri straffbart
+
+283
+01:33:22,717 --> 01:33:32,850
+er høyere enn kostnaden. Nytten ved å gjøre tyveri straffbart er 
+forhåpentligvis at man får færre tyverier. Og så må man argumentere for
+
+284
+01:33:32,890 --> 01:33:42,358
+at tyveri er kostnadsfullt for samfunnet. Sånn at færre tyverier er 
+positivt.
+
+285
+01:33:43,980 --> 01:33:48,204
+Dette er på en måte det jeg snakka om forrige gang.
+
+286
+01:33:51,590 --> 01:34:01,899
+Man gjør en kostnadsanalyse. En tyv stjeler IT-utstyr for 100 000. 
+Bedriften taper 100 000, tyven tjener 100 000. Det går i null.
+
+287
+01:34:04,721 --> 01:34:12,525
+Vi trenger ikke at det juridisk skal være straffbart. Problemet med 
+argumentet er at man ikke tar med ... En del kostnader knytta til tyveri.
+
+288
+01:34:14,947 --> 01:34:15,707
+Kostnad nummer én ...
+
+289
+01:34:19,150 --> 01:34:29,857
+Jeg husker ikke om dere nevnte det forrige gang eller ikke. Det er feil 
+allokering av ressurser. Sånn at ... Sannsynligvis verdsetter tyven
+
+290
+01:34:29,877 --> 01:34:40,667
+dette IT-utstyret i mye mindre grad enn det bedriften gjør. F.eks. 
+bedriften har installert masse software eller ting som er verdifullt
+
+291
+01:34:40,707 --> 01:34:45,372
+for dem. Som ikke er verdifullt for tyven, som bare skal selge det 
+videre.
+
+292
+01:34:52,340 --> 01:35:01,783
+Det er kostbart for tyven å selge det videre. Og selve det videresalget 
+koster jo mye. Sånn at tyven sitter igjen med mindre profitt enn 100 000.
+
+293
+01:35:01,903 --> 01:35:02,363
+Og selv
+
+294
+01:35:05,404 --> 01:35:11,206
+om man tenker at de som kjøper det, tjener litt fordi de får et billig 
+IT-utstyr, så vil sannsynligvis nettoverdien ...
+
+295
+01:35:15,627 --> 01:35:23,111
+av at IT-utstyret er i tyvens hender, er mye mindre enn hvis det fortsatt 
+hadde vært i bedriftens hender.
+
+296
+01:35:31,135 --> 01:35:40,358
+Dette er en veldig viktig kostnad, som jeg vet ikke om dere nevnte 
+forrige gang. Manglende insentiv for investering. Hvis bedriften vet
+
+297
+01:35:40,398 --> 01:35:53,988
+at IT-utstyret kommer til å bli stjålet, har det mye mindre incentiver 
+til å investere i dyrt og velfungerende IT-utstyr. Kanskje ikke ha noe
+
+298
+01:35:54,028 --> 01:36:03,575
+IT-utstyr, men kjøre ting manuelt. Det ville vært veldig kostbart. 
+Hvis man lever i et samfunn hvor tyveri er veldig utbredt, har man mye
+
+299
+01:36:03,595 --> 01:36:08,896
+mindre incentiver til å investere i ting fordi ting blir stjålet. Det 
+kan ha enorme kostnader for samfunnet.
+
+300
+01:36:11,857 --> 01:36:22,060
+Den tredje kostnaden er kostnadene ved beskyttelse. Hvis tyveri hadde 
+vært mye mer utbredt, måtte bedriftene brukt mye ressurser på alarmer,
+
+301
+01:36:22,100 --> 01:36:27,222
+vektere osv. Som er veldig kostbart. Så hvis man gjør tyveri 
+straffbart, og det gjør at folk ikke begår tyverier fordi de tenker at
+
+302
+01:36:27,222 --> 01:36:32,464
+...
+
+303
+01:36:36,526 --> 01:36:48,435
+straffen er høyere enn det de kan tjene på tyveriene, så slipper man 
+alarmer osv. Jeg pleier ikke å låse døra til huset mitt, for det er nesten
+
+304
+01:36:48,575 --> 01:37:01,205
+ingen som driver med tyverier fra vanlige hjem lenger. For det er ikke 
+lønnsomt. Så man trenger ikke å bruke masse penger på alarmer osv. Selv
+
+305
+01:37:01,225 --> 01:37:05,168
+om det kommer på døra og sier at man burde ha den og den tyverialarmen, så 
+trenger man ikke det.
+
+306
+01:37:09,382 --> 01:37:17,686
+Den siste kostnaden er ressurssløsingen hos tyven. Tyven må bruke tid 
+på dette. Det er en kostnad for tyven. Tyven kunne brukt den tiden på noe
+
+307
+01:37:17,766 --> 01:37:24,169
+annet. Sånn
+
+308
+01:37:24,209 --> 01:37:34,694
+at det å gjøre tyveri straffbart ... Kan redusere disse kostnadene. 
+Hvis straffen og sannsynligheten er høy nok. Den nytten må da veies opp
+
+309
+01:37:34,714 --> 01:37:37,097
+mot kostnaden ved å gjøre tyveri straffbart.
+
+310
+01:37:43,334 --> 01:37:53,739
+Hvis straffen faktisk er avskrekkende, så vil man ikke ha masse 
+politiarbeid. Det er ikke mye politiarbeid i Norge knytta til at folk
+
+311
+01:37:53,779 --> 01:38:04,925
+bryter seg inn i hjemmene til folk og stjeler ting. Fordi det ikke er 
+lønnsomt for tyvene å gjøre det. De stjeler sykler i stedet. Så hvis
+
+312
+01:38:05,545 --> 01:38:08,807
+dette systemet funker bra, så er det ikke sikkert at kostnadene er så 
+veldig høye.
+
+313
+01:38:12,477 --> 01:38:18,862
+Så det er argumentene for mine for å gjøre tyveri straffbart.
+
+314
+01:38:21,944 --> 01:38:28,910
+Jeg skal kort vise hvordan mitt svar er. Dere kan bare se på det selv.
+
+315
+01:38:31,092 --> 01:38:35,135
+Dette er hvordan jeg skriver det opp. Skal vi se ... Dette var litt 
+kortere enn jeg hadde trodd.
+
+316
+01:38:40,068 --> 01:38:51,391
+Veldig viktig at man skriver her at vi bruker en nytt kostnadsanalyse. 
+Her har jeg ikke nevnt teorien om rasjonelle kriminelle. Som man da
+
+317
+01:38:51,431 --> 01:38:59,792
+burde også nevne. For hvis ikke straff er avskrekkende, så er det ikke 
+noe poeng. Som han også burde nevnt det. Det har jeg ikke nevnt her, men
+
+318
+01:38:59,832 --> 01:39:00,332
+det burde jeg gjort.
+
+319
+01:39:05,195 --> 01:39:15,857
+Så lister man opp kostnadene. Når man gjør en kostnads-nytte-analyse, 
+er det fint å ha en tabell hvor man ser kostnadene og nyttene, men her har
+
+320
+01:39:15,917 --> 01:39:25,679
+jeg lista dem opp. Dette er de kostnadene. Nyttene ved at tyveri er 
+straffbart. Det vil si, dette er kostnadene ved tyveri. Og så tar man
+
+321
+01:39:25,699 --> 01:39:32,200
+kostnadene. Og så må man da oppsummere og veie kostnadene mot nyttene. 
+Og argumentere for at i dette tilfellet er nyttene høyere enn
+
+322
+01:39:32,220 --> 01:39:42,286
+kostnadene. Eller ... Veldig ofte kan man ikke si noe om nytten er høyere 
+enn kostnadene. Så kan man heller si at dette er de faktorene som
+
+323
+01:39:42,326 --> 01:39:48,028
+påvirker om nytten er høyere enn kostnadene. Dette er de nyttene og 
+kostnadene man må veie opp mot hverandre.
+
+324
+01:39:51,550 --> 01:40:03,898
+Så dere kan lese dette svaret. Dette er et helt ... Dette ville vært et 
+A-svar på eksamen. Selv om jeg kanskje da burde ha nevnt. Teorien om de
+
+325
+01:40:03,938 --> 01:40:06,000
+rasjonelle kriminelle, men ellers er dette et veldig bra svar.
+
+326
+01:40:22,803 --> 01:40:34,190
+Stort sett ... Stort sett begge. Selvfølgelig, når dere får et spørsmål 
+om kontrakter ... Nå har vi kun snakket om strafferett, men vi skal jo
+
+327
+01:40:34,210 --> 01:40:41,615
+også snakke om kontrakter. Sivilprosess, er det andre teorier dere 
+bruker? Da vil dere ikke bruke teorien om de rasjonelle kriminelle på å
+
+328
+01:40:41,655 --> 01:40:51,317
+forstå kontrakter? Selv om vi kommer til å bruke den samme 
+underliggende modellen på hvorfor folk overholder kontrakter.
+
+329
+01:40:51,577 --> 01:41:01,823
+Sannsynligheten for å bli tatt der veldig høy hvis du ikke overholder 
+kontrakten. Vi skal bruke mye av de samme underliggende teoriene. Det
+
+330
+01:41:01,843 --> 01:41:12,444
+riktige er jo ikke å bruke alle teoriene. Alltid. Man må finne ut hvilke 
+teorier, men det er veldig ofte mer enn én teori. Nesten alltid
+
+331
+01:41:12,464 --> 01:41:17,266
+nytte-kostnads-analysene er en av de teoriene dere må bruke. Mer
+
+332
+01:41:20,288 --> 01:41:29,934
+spørsmål?
+
+333
+01:41:29,954 --> 01:41:43,560
+Hvis dere har skrevet opp deres eget svar på denne øvingen, så kan dere 
+... Gå inn i Notebook LM og få kommentarer på det hvis dere vil. Jeg skal
+
+334
+01:41:43,820 --> 01:41:56,350
+laste opp dette svaret i Notebook LM etterpå. Så bare vent litt med å 
+sende svarene deres til dit. For når Notebook LM vet hva mitt svar er, så
+
+335
+01:41:56,390 --> 01:41:58,812
+får dere bedre kommentarer på deres eget svar. Mer spørsmål?
+
+336
+01:42:11,191 --> 01:42:23,957
+Så neste gang skal vi snakke videre om AML. Jeg skal gi dere svaret på 
+dette skatteunndragelsesspørsmålet. Og så skal dere få en ny oppgave
+
+337
+01:42:23,998 --> 01:42:36,442
+som handler om beviskravet i strafferett sammenlignet med sivile 
+saker. Som er veldig interessant. Spørsmål hvor dere blir bedt om å
+
+338
+01:42:36,482 --> 01:42:45,593
+forklare hvorfor det er sånn at i straffesaker har man høyere beviskrav 
+enn i sivile saker. Så dere må se på denne oppgaven litt før neste
+
+339
+01:42:45,633 --> 01:42:47,535
+forelesning. Så da ses vi neste uke.
+

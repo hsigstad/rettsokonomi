@@ -1,0 +1,35 @@
+#+TITLE: M&A
+#+SUBTITLE: Kontraktsrett
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+Du er en del av en rådgivningsgruppe som bistår eierne av bedriften
+Norsk Teknologi AS i forbindelse med et forestående oppkjøp av
+bedriften av et større utenlandsk selskap, GlobalTech Inc.. Oppkjøpet
+er planlagt å skje gjennom en Mergers and Acquisitions
+(M&A)-transaksjon.
+
+Norsk Teknologi AS opererer innenfor utvikling av teknologiske
+løsninger for industriproduksjon og har hatt jevn vekst de siste ti
+årene. Selv om selskapet har gode framtidsutsikter, er kjøperne
+bekymret for en del risikomomenter:
+
+1. Mulige fremtidige rettstvister relatert til patentkrav fra
+   konkurrenter om teknologien.
+2. Mulig fremtidig nedgang i etterspørselen etter teknologien
+   bedriften tilbyr.
+3. At kulturen i de to selskapene kan vise seg å være vanskelig å forene.
+4. Mulige fremtidige skattekrav som følge av at selskapets skatteplanlegging
+   kan ha vært på grensen av det lovlige.
+5. Mulige fremtidige EU-regler som kan gjøre teknologien ulovlig.
+
+Som del av oppkjøpsprosessen har partene begynt å diskutere
+kontraktsvilkårene. GlobalTech Inc. ønsker å inkludere en klausul om
+garantier og erstatningsansvar (warranties and indemnities) hvor
+selgerne skal være erstatningsansvarlige om risikoene over
+inntreffer. Men eierne av Norsk Teknologi AS er skeptiske til å påta
+seg stort ansvar for om slike risikoer inntreffer etter oppkjøpet og
+ber deg om råd. Hvilke råd ville du gitt? Hvilke av risikoene (om
+noen) burde selgerne ta på seg erstatningsansvar for? Forklar ved
+hjelp av økonomisk teori.

@@ -1,0 +1,2026 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatisk tekstet av Autotekst med NB Whisper. Kan inneholde feil.]
+
+ 2
+00:00:16,636 --> 00:00:19,657
+Ok, så velkommen til andre forelesning.
+
+ 3
+00:00:22,638 --> 00:00:32,682
+Jeg har laget en app, eller Claude har laget en app for oss. Det er
+egentlig bare hjemmesiden, men det er en bedre interface for telefoner
+
+ 4
+00:00:32,722 --> 00:00:33,663
+og sånt. Så det skal se ca. ... ...
+
+ 5
+00:00:49,099 --> 00:00:54,363
+på en bedre måte enn i hjemmesiden. Så
+
+ 6
+00:00:57,286 --> 00:01:06,173
+for å gjøre det, så er det forskjellig i iPhone ... Det som er viktig i
+iPhone, er at du må åpne safari-appen. Ikke Chrome, eller det er safari
+
+ 7
+00:01:06,253 --> 00:01:08,715
+som man må bruke på appen. Og så må man sitte på del, og få noe mer på skjerm.
+
+ 8
+00:01:15,597 --> 00:01:17,199
+Spa-Andrej kan installere appen direkte via Chrome.
+
+ 9
+00:01:46,360 --> 00:01:53,362
+Jeg
+
+ 10
+00:01:53,382 --> 00:02:10,148
+har lagt til siden sist, som betyr at jeg tar forelesningsopptak, sånn
+at dere kan se på litt her. Så kan dere se fra det jeg sa i forelesning.
+
+ 11
+00:02:10,728 --> 00:02:17,468
+Forbedret versjon av det jeg sa. Så det er noe LLM-smoothie. Her ...
+
+ 12
+00:02:19,409 --> 00:02:31,779
+sånn at ting er lettere å lese. Problemet selvfølgelig kan jo være at ...
+at KPT har på en måte skrevet om til noe som ikke var akkurat det jeg mente,
+
+ 13
+00:02:31,799 --> 00:02:43,108
+men stort sett er det bra hvis dere føler at det ligner for lite på akkurat
+det jeg sa i forelesningen, så kan jeg investere på det. Sånn at dere kan
+
+ 14
+00:02:43,128 --> 00:02:44,409
+lese hva jeg sa her, eller ... ...
+
+ 15
+00:02:51,771 --> 00:03:06,683
+så også når dere går inn på lysfilene, så kan dere også se hva jeg sa her.
+... hvis
+
+ 16
+00:03:06,703 --> 00:03:15,630
+vi ikke får en vis transkript. ... og det viktigste med at vi har det
+transkriptet, er at når dere laster opp ting i Notepok.lm, så er det på en
+
+ 17
+00:03:15,670 --> 00:03:19,133
+måte med. Da er det disse filene med det jeg sa.
+
+ 18
+00:03:24,910 --> 00:03:38,278
+Sånn at noen vet hva jeg sier de forretningene.
+
+ 19
+00:03:38,298 --> 00:03:42,301
+For å se de faktiske videoopptakene fra Panopto, så må dere inn i Canvas.
+
+ 20
+00:03:45,583 --> 00:03:49,065
+Eller eventuelt dere kan logge rett inn på Panopto.
+
+ 21
+00:03:57,901 --> 00:04:05,105
+Ok, noen spørsmål
+
+ 22
+00:04:05,425 --> 00:04:16,571
+om det? Da skal vi nå gjøre oss ferdig med den casen om narkotikasalg. Så
+skal vi snakke litt mer om nytte-kostnad-analyse i dag. Og så skal vi
+
+ 23
+00:04:16,611 --> 00:04:19,313
+begynne sannsynligvis på delen om hvitvasking.
+
+ 24
+00:04:22,963 --> 00:04:30,365
+Jeg kommer til å gå litt tilbake for å minne dere på hva vi snakker om. Så vi
+snakker da om salg av narkotika burde legaliseres. Dere hadde en del
+
+ 25
+00:04:30,385 --> 00:04:37,146
+argumenter for eller mot. De er ikke her lenger. Men dere kan se dem på
+videoen. Vi lagrer ikke over tid deres svar. Men det er på videoen. Og for
+
+ 26
+00:04:37,166 --> 00:04:37,626
+å svare på ...
+
+ 27
+00:04:52,947 --> 00:05:06,031
+Så bruker vi det som kalles nytte-kostnadsanalyse. Man samler opp
+nyttene ved ... Eller i dette tilfellet kostnadene ved legalisering
+
+ 28
+00:05:06,071 --> 00:05:08,752
+mot kostnadene
+
+ 29
+00:05:09,512 --> 00:05:16,994
+ved fortsatt kriminalisering. Så ser man hva som reduserer
+kostnadene, og så summerer man opp på begge sider.
+
+ 30
+00:05:21,500 --> 00:05:32,182
+Og ser hva som genererer minst kostnader for samfunnet. Og
+nyttekostnadsanalyser sier at da velger man det som koster minst. Selv
+
+ 31
+00:05:32,243 --> 00:05:41,285
+om kostnadene vil bæres av forskjellige personer. I
+nyttekostnadsanalyser summerer man opp alt, og så ser man den totale
+
+ 32
+00:05:41,905 --> 00:06:05,774
+kostnaden. Du tar ikke høyde for ulikhet. Ulikhet må man analysere
+separat. Det skal vi se litt mer på. Dette
+
+ 33
+00:06:05,894 --> 00:06:17,799
+er min foreløpige nyttekostnadsanalyse. Kriminalisering som har
+kostnader ved politi, masse politiarbeid. Kostnader ved fengsel,
+
+ 34
+00:06:18,319 --> 00:06:28,942
+inkludert frihetsberøvelsen til de som sitter i fengsel. Masse vold
+som er knytta til narkotikasalg. Kanskje
+
+ 35
+00:06:28,962 --> 00:06:36,084
+fordi de ikke kan håndheve kontrakter i dette markedet. Fordi det er et
+ulovlig marked, så hvis noen bryter en avtale, så kan de dytte vold for å
+
+ 36
+00:06:36,104 --> 00:06:47,064
+håndheve. Så er det kostnadene ved legalisering, som kan være økt bruk.
+Økt bruk i seg selv er ikke en kostnad, men det kan føre til kostnader som
+
+ 37
+00:06:47,084 --> 00:06:56,348
+helsekostnader osv. Det som er vanskelig med en
+nyttekostnadsanalyse, er å finne ut hvilke kostnader det er som er de
+
+ 38
+00:06:56,368 --> 00:07:06,852
+reelle kostnadene man skal inkludere. Og for det andre er å
+kvantifisere det. I dette kurset blir dere ikke bedt om å finne et tall.
+
+ 39
+00:07:08,082 --> 00:07:19,448
+Men dere kommer til å bli spurt om å finne ut hvilke faktorer som avgjør
+hvor store disse kostnadene er. Og det vi skal se på nå, er hvor mye tror vi
+
+ 40
+00:07:19,709 --> 00:07:32,596
+narkotikabruk øker hvis det legaliseres. Vi vil ikke få et fullt svar på
+dette, for det er avhengig av normer og sånn. Som jeg ikke skal si noe om.
+
+ 41
+00:07:32,616 --> 00:07:40,839
+Vi skal snakke mer om ting som har med markedet å gjøre. Hvordan de
+kriminelle oppfører seg. Responderer på straff.
+
+ 42
+00:07:58,572 --> 00:08:14,983
+Vi har teorien om disse rasjonelle kriminelle som selger narkotika
+hvis de tjener på det. Og hvis straffen er høy, så må de ... Da må de tjene
+
+ 43
+00:08:15,023 --> 00:08:17,725
+mer på narkotika for å være villige til å selge. Nå skal
+
+ 44
+00:08:20,707 --> 00:08:25,070
+vi se på hvordan det igjen påvirker prisen på narkotika i markedet.
+
+ 45
+00:08:28,863 --> 00:08:37,768
+Det siste vi gjorde forrige uke, var å se på Jenny, som vurderer å selge
+narkotika. Hun har 100 000, og muligheten for å ta det er 20 %, og da får hun
+
+ 46
+00:08:37,968 --> 00:08:51,015
+en bot på 300 000. Veldig ofte så er det fengsel, men ... Eller ... Det er
+ofte ikke bot. Men det er litt lettere å regne på hvis det er bot. Og hvis
+
+ 47
+00:08:51,035 --> 00:08:54,857
+hun her er rasjonell og risikonøytral, så er svaret ja. Hun velger å
+selge.
+
+ 48
+00:08:59,896 --> 00:09:10,080
+Her kunne vi også tatt med alternativ postmann over tid, hvis hun har en
+annen jobb. Eller jobber for å tjene penger i stedet for. Så måtte det
+
+ 49
+00:09:10,100 --> 00:09:15,742
+regnes inn her da. Så denne gevinsten må bare sammenlignes med de
+alternative jobbene man har.
+
+ 50
+00:09:29,292 --> 00:09:36,117
+Ok. Så spørsmålet er hvordan påvirker denne straffen
+
+ 51
+00:09:37,037 --> 00:09:50,826
+narkotikamarkedet. Og da må vi bruke markedsteorien. Så som dere
+husker, så har man tilbud - blått. Og etterspørsel - direkte. Tilbud går
+
+ 52
+00:09:50,846 --> 00:10:05,452
+oppover. Eller det vil si, hvis prisen er høyere, så tilbyr de som selger
+narkotika, mer. Narkotika. Men hvis prisen er høyere, så vil jo de som
+
+ 53
+00:10:05,612 --> 00:10:13,819
+kjøper narkotika, kjøpe mindre. Så at det finnes en pris som gjør at
+markedet klareres. Det er like mye tilbud og etterspørsel, og det er der
+
+ 54
+00:10:13,839 --> 00:10:25,508
+hvor prisen på narkotika vil legge seg. Og det vil være en viss mengde
+narkotika. Hvis man legger til en straff ... Så vil det føre til at for å
+
+ 55
+00:10:25,548 --> 00:10:35,104
+være villig til å selge en viss mengde narkotika, så må de som selger
+narkotika, få kompensert for denne risikoen for å få denne straffen. Så
+
+ 56
+00:10:35,144 --> 00:10:46,210
+det vil kreve en høyere pris. Det er den første ordenseffekten av en
+straff. Du er ikke lenger villig til å selge til den vanlige prisen, for
+
+ 57
+00:10:46,250 --> 00:10:55,615
+den er ikke verdt lenger. Så hvis du skal selge like mye, må du selge en
+høyere pris, eventuelt så selger du mindre. Spørsmålet er hvordan
+
+ 58
+00:10:55,715 --> 00:11:10,908
+påvirkes likevekten? Vil det være at man selger mindre, eller vil det
+være at prisen går opp? Begge deler kan påvirkes. I dette tilfellet ser
+
+ 59
+00:11:10,948 --> 00:11:21,311
+man at prisen går opp fra P1 til P2. Så prisen går opp en del, og mengden går
+også ned
+
+ 60
+00:11:23,672 --> 00:11:36,193
+en del. Siden når prisen går opp her til hit, så vil folk ikke være villige
+til å kjøpe ut like mye som før. De som selger narkotika, må kreve å bli
+
+ 61
+00:11:36,213 --> 00:11:47,539
+kompensert for denne straffen. Men det er ikke nok som vil kjøpe til
+denne prisen, sånn at man får mindre tilbud. Og da vil prisen gå litt ned
+
+ 62
+00:11:47,559 --> 00:11:50,701
+igjen, fordi det blir litt billigere
+
+ 63
+00:11:52,082 --> 00:12:03,487
+for dem å tilby. Jo mer de tilbyr, jo dyrere blir det å skaffe varene. Hvis
+de tilbyr litt mindre, så blir prisen litt nede. Så prisen går ikke like
+
+ 64
+00:12:03,527 --> 00:12:08,091
+mye opp som
+
+ 65
+00:12:08,111 --> 00:12:18,080
+man skulle tro. Det store spørsmålet er på en måte hvor høy blir det under
+prisøkninga? Det man egentlig ønsker, er at folk skal konsumere
+
+ 66
+00:12:18,100 --> 00:12:29,042
+mindre. Man ønsker at mengden narkotika i samfunnet skal gå ned. Så man
+håper at denne effekten er stor. Om den er stor, har ikke så mye
+
+ 67
+00:12:32,543 --> 00:12:43,267
+å si. For at straff for narkotika skal være vellykket, så må denne
+distansen være ganske stor. Og hva påvirker det? Jo, det som påvirker
+
+ 68
+00:12:43,327 --> 00:12:48,029
+hvor stort dette hoppet er, er hvor slake disse kurvene er.
+
+ 69
+00:12:55,268 --> 00:12:59,330
+Dette er det jeg allerede nevnte. Da må jeg først nevne en ... En
+konklusjon som kommer ut av bildet her, er at det vil være vanskelig å bli
+
+ 70
+00:12:59,350 --> 00:13:00,351
+kvitt narkotika helt. Da må du ha en blå. ...
+
+ 71
+00:13:23,382 --> 00:13:32,610
+kurven flyttes ekstremt høyt opp. Fordi det er noen som er villig til å
+kjøpe, som trenger narkotika, som vil kjøpe det uansett, som er villig
+
+ 72
+00:13:32,630 --> 00:13:42,657
+til å betale en veldig høy pris. Sånn at selv om man prøver å bekjempe
+narkotika, så vil det være ... Prisene på narkotika går veldig høyt opp.
+
+ 73
+00:13:42,697 --> 00:13:53,723
+Og noen vil være villige til å selge det. Fordi det er noen som er villige
+til å betale en høy pris, og noen er ... Selv om sannsynligheten for å bli
+
+ 74
+00:13:53,743 --> 00:13:59,385
+tatt og straffen er veldig høy. Fordi de blir kompensert med en høyere
+pris, sånn at det sannsynligvis alltid vil være litt narkotika i omløp.
+
+ 75
+00:13:59,525 --> 00:14:01,966
+Med mindre straffen er bare ekstremt høy eller man klarer å skremme alle
+fra å selge.
+
+ 76
+00:14:22,850 --> 00:14:30,732
+Så dette er på en måte en konfliksjon at man selv ... Det er noe som dere
+kommenterte på forrige gang, at det selges narkotika selv om det er
+
+ 77
+00:14:30,772 --> 00:14:41,035
+straffbart. Og det er litt den effekten vi ser her. Gjør man det
+straffbart, så vil prisene øke. Det vil være mer interessant å selge. Så
+
+ 78
+00:14:41,095 --> 00:14:52,906
+det vil på en måte være vanskelig å bli kvitt. Totalt. Men man kan jo håpe
+at mengden narkotika går ned. Og det må være et måte å ønske ved å gjøre det
+
+ 79
+00:14:52,926 --> 00:15:00,870
+kriminelt. At mengden går ned selv om den ikke går til null.
+
+ 80
+00:15:00,910 --> 00:15:10,974
+Et lite paradoks er at strengere straffer for narkotika øker profitten
+ved å selge. Jo strengere straffene er høyere sannsynlighet for å bli
+
+ 81
+00:15:11,014 --> 00:15:12,815
+tatt, jo mer tjener de som selger narkotika.
+
+ 82
+00:15:16,394 --> 00:15:29,777
+Selvfølgelig fordi det blir feil som selger. Og kun de som er villige til
+å betale en veldig høy pris, får kjøpt. Fordi de som selger, må bli
+
+ 83
+00:15:29,817 --> 00:15:37,239
+kompensert for denne risikoen.
+
+ 84
+00:15:39,479 --> 00:15:54,203
+Man kan se for seg at det vil være en optimal mengde narkotika i ... Man må
+veie opp kostnadene ved å bekjempe det mot den man tjener på å bekjempe
+
+ 85
+00:15:54,263 --> 00:16:04,610
+det. Jo mer narkotika som konsumeres, jo høyere skadekostnader blir
+det i samfunnet. Helseproblemer osv. Men jo lavere, jo billigere er det
+
+ 86
+00:16:04,630 --> 00:16:11,635
+å bekjempe det. Hvis man prøver å bekjempe alt, så vil det bli ekstremt
+dyrt. Så det er sannsynligvis det flate midtpunktet som er det
+
+ 87
+00:16:11,655 --> 00:16:12,015
+optimale.
+
+ 88
+00:16:19,979 --> 00:16:31,386
+Så her er litt av problematikken. Eller litt hvorfor vi snakket om disse
+elastisitetene. Hvis den røde kurven er veldig bratt, som her ... Det
+
+ 89
+00:16:31,426 --> 00:16:40,191
+vil si, de som kjøper narkotika, er desperate. De kjøper til enhver
+pris. Da vil effekten av å gjøre salg av narkotika straffbart være
+
+ 90
+00:16:40,211 --> 00:16:56,557
+veldig liten på mengden. Det eneste som vil skje, er at prisene går opp.
+Men folk kjøper uansett. De som selger, må kreve en høyere pris for
+
+ 91
+00:16:56,697 --> 00:17:07,743
+risikoen for å bli tatt. Men de som kjøper narkotika, er villige til å
+betale den prisen. Så det er den pessimistiske historien. Hvor
+
+ 92
+00:17:07,823 --> 00:17:18,986
+effekten av kriminalisering ut på mengde solgt vil være. Den er veldig
+liten. Men så kan man jo kanskje tro at det er en del kjøpere av narkotika
+
+ 93
+00:17:19,726 --> 00:17:29,912
+som vil slutte å kjøpe hvis prisen blir høyere. Det er disse elastiske
+kjøperne. Så hvis det er en stor andel av dem, så kanskje man kan bli kvitt
+
+ 94
+00:17:30,573 --> 00:17:40,255
+en god mengde narkotika. Og det er spesielt viktig å bli kvitt konsumet
+blant de som faktisk klarer å slutte før de blir avhengige. Hvor
+
+ 95
+00:17:40,355 --> 00:17:49,957
+effektfullt denne politikken med å kriminalisere salg er på konsum,
+vil være avhengig av hvordan spesielt denne røde linja ser ut. Det er
+
+ 96
+00:17:49,977 --> 00:17:55,379
+også litt å si hvordan den blå linja ser ut, men det er mest å si hvordan den
+røde ser ut. Noen spørsmål?
+
+ 97
+00:18:09,818 --> 00:18:21,881
+Dette er ikke så viktig poeng. Men et aspekt som man kan tenke på, er disse
+avhengige som må kjøpe uansett. De kan jo da begå mer kriminalitet fordi
+
+ 98
+00:18:21,902 --> 00:18:30,044
+de nå må finansiere konsumet sitt, som har blitt dyrere. Så ved å gjøre
+salg av narkotika straffbart, så kan man øke kriminaliteten i andre
+
+ 99
+00:18:30,084 --> 00:18:33,585
+deler av samfunnet blant de avhengige, for at de skal klare å betale.
+
+ 100
+00:18:39,586 --> 00:18:50,854
+Vi skal ikke komme med en konklusjon om man burde eller ikke legalisere.
+Poenget var å vise en metode for å diskutere offentlig politikk, om det
+
+ 101
+00:18:50,894 --> 00:18:55,437
+er en god eller dårlig politikk, som da bruker økonomisk teori.
+
+ 102
+00:18:59,240 --> 00:19:08,123
+Så et typisk eksamensspørsmål kunne vært dette, hvor salg av narkotika
+burde legaliseres. Bruke økonomisk teori. Og husker dere hvilke
+
+ 103
+00:19:08,163 --> 00:19:13,626
+faktorer som avgjør om det burde eller ikke burde legaliseres? Og da er
+det jo disse faktorene. Hvor store er disse kostnadene? Og så kan vi
+
+ 104
+00:19:13,666 --> 00:19:16,607
+diskutere hvordan narkotikabruk påvirkes ved at det ikke lenger blir
+straffbart å selge det.
+
+ 105
+00:19:33,873 --> 00:19:48,600
+I stedet for å gjøre det straffbart, kan man innføre skatter for å holde
+prisen oppe. Dette har jeg ikke diskutert ennå, men hvis målet med å
+
+ 106
+00:19:49,340 --> 00:19:54,683
+kriminalisere salg er å øke prisen på narkotika, hvorfor kan man ikke
+bare legge til en skatt og få sanne effekt?
+
+ 107
+00:19:59,422 --> 00:20:06,703
+Det argumentet dreper litt grunnen som jeg har diskutert, ved å gjøre
+det kriminalisert for å øke prisen. Man kunne jo lagt inn en skatt i
+
+ 108
+00:20:06,723 --> 00:20:12,724
+stedet, så kanskje den hovedgrunnen er mer det på normene som dere var
+inne på, som er en ting vi ikke skal diskutere. Jeg som samfunnsøkonom
+
+ 109
+00:20:12,744 --> 00:20:14,505
+kan ikke si så veldig mye om hvordan de utvikler seg.
+
+ 110
+00:20:36,479 --> 00:20:44,926
+Sannsynligvis på eksamen vil dere få noe som er litt mer
+businessrelevant. Forhåpentligvis. Dette er ikke en business som er
+
+ 111
+00:20:45,026 --> 00:20:56,055
+relevant for dere. Men dere kunne fått et sånt spørsmål. Hvilke
+faktorer avgjør hvorvidt salg av narkotika burde legaliseres? Et
+
+ 112
+00:20:56,135 --> 00:21:05,840
+typisk eksamensspørsmål er hvilke faktorer avgjør. Da må man liste opp
+faktorene som avgjør det, og gjerne si noe om hvor store. Da må dere på
+
+ 113
+00:21:06,000 --> 00:21:09,223
+eksamen
+
+ 114
+00:21:09,283 --> 00:21:16,669
+bruke nytte-kostnadsanalyse. Gjerne sett opp en tabell, eller i hvert
+fall liste opp. Dette er de kostnadene som er på hver side. Dere får poeng
+
+ 115
+00:21:16,689 --> 00:21:23,975
+hvis dere bruker det riktig. Dere setter opp ... Dere identifiserer de
+nyttene og kostnadene som er relevante.
+
+ 116
+00:21:33,500 --> 00:21:40,924
+Og så burde man også bruke i dette tilfellet de andre teoriene.
+Markedsteorier og teorier, når man er kriminell og rasjonell. Som
+
+ 117
+00:21:40,964 --> 00:21:44,746
+sannsynligvis er en ganske bra fit for de som selger narkotika. De er
+ganske rasjonelle. Det er et ganske taklepillert valg om man selger
+
+ 118
+00:21:44,766 --> 00:21:46,787
+eller ikke. Kanskje man ikke vet helt sannsynligheten for å bli tatt.
+...
+
+ 119
+00:22:03,073 --> 00:22:09,575
+hvor ille det påvirker framtida di. Noen flere spørsmål? Vi er ferdige
+med denne casen, tror jeg. ...
+
+ 120
+00:22:32,937 --> 00:22:39,701
+kan dere få en hvilken som helst annen type spørsmål. Det kan være
+hvordan en kontrakt burde ... Hvordan man har denne klusulen i
+
+ 121
+00:22:39,761 --> 00:22:41,902
+kontrakten eller ikke. Burde dette være ulovlig? Samme type spørsmål
+som dette burde ... En del andre typer spørsmål også som vi kommer til å ha
+
+ 122
+00:22:41,902 --> 00:22:45,784
+... ...
+
+ 123
+00:23:23,569 --> 00:23:29,373
+så da går vi over til neste
+
+ 124
+00:23:29,413 --> 00:23:35,498
+tema, som er å gå litt dypere inn i nytte-kostnadsanalyse. Poenget med
+dette er å vise det på en måte ... ...
+
+ 125
+00:23:39,861 --> 00:23:49,687
+at nytte-kostnadsanalyse kan være produsert problematisk i noen
+settinger. Dere skal skjønne i dette kurset at nytte-kostnadsanalyse
+
+ 126
+00:23:49,727 --> 00:23:51,208
+er veldig nyttig. Det kan også misbrukes.
+
+ 127
+00:23:57,646 --> 00:24:03,668
+Ok. La oss skippe dem ned ...
+
+ 128
+00:24:06,289 --> 00:24:16,333
+Kalorikskriteriet er da at et forslag skal gjennomføres. Vis vinneren
+at du har vunnet mer enn taperen og taperen. Det er det som da er nyttig
+
+ 129
+00:24:16,373 --> 00:24:26,574
+kostnadsanalyse, er anvendelsen av dette kriteriet. Å telle opp
+fordelene og uleppene og se om fordelene er høyere enn uleppene. Og hvis
+
+ 130
+00:24:26,594 --> 00:24:37,023
+det er det, så sier man ja. Og alt som kan ... Alt som folk verdsetter i
+samfunnet, skal være med i denne nye kostnadsanalysen, og ikke minst om
+
+ 131
+00:24:37,043 --> 00:24:39,585
+målelse i penger. Ok. Så dette er en oppgave som dere skal diskutere
+sammen. ...
+
+ 132
+00:24:53,553 --> 00:25:05,419
+så skal vi diskutere det alle sammen til slutt. Anta at Thea og Jon står i
+kø for å motta en nyretransplantasjon. Thea er foran Jon i køen. En lege
+
+ 133
+00:25:05,459 --> 00:25:15,703
+foreslår at Jon likevel burde få ny nyre først siden han er rikere. Anta
+at han nettopp har arva en formue. Dette høres ut som et veldig sprøtt
+
+ 134
+00:25:15,803 --> 00:25:25,585
+forslag, men la oss anta at dette er forslaget, og foreta en liten
+kostnadsanalyse av dette forslaget. Snakk
+
+ 135
+00:25:25,605 --> 00:25:41,032
+sammen når dere svarer ... Om dere tenker ... Først vil jeg vite
+konklusjonen av deres nyttige kostnadsanalyse. Er dette forslag hvor
+
+ 136
+00:25:41,072 --> 00:25:45,334
+nytten er høyere enn kostnaden? Nytten er lik kostnaden, eller nytten
+er lavere kostnaden? ...
+
+ 137
+00:25:52,197 --> 00:25:53,338
+vil jeg ha godt av.
+
+ 138
+00:26:20,594 --> 00:26:22,055
+Nå må du ha noen penner på skjoldet. ...
+
+ 139
+00:26:36,460 --> 00:26:37,300
+men det er det vi skal ha.
+
+ 140
+00:26:55,205 --> 00:26:55,645
+Jeg vil skrive det ned.
+
+ 141
+00:27:26,120 --> 00:27:32,727
+Jeg
+
+ 142
+00:27:32,787 --> 00:27:35,290
+vil ha litt flere svar før vi ser hva dere har svart.
+
+ 143
+00:27:48,260 --> 00:27:59,902
+Så riktig svar er at hvis man gjør en klassisk nytte-kostnadsanalyse,
+så er nytten i dette tilfellet høyere enn kostnadene.
+
+ 144
+00:28:02,443 --> 00:28:13,085
+OK. Sånn å generere mot dem. Hvorfor det er nytte-kostnadsanalyser,
+kan kanskje være problematisk. Jeg skal få fortelle dere hvorfor.
+
+ 145
+00:28:14,565 --> 00:28:25,650
+Siden Jon er rikere, så verdsetter han penger mindre. Jo mer penger du
+har, jo mindre verdt er penger sammenlignet med f.eks. helse. Sånn at
+
+ 146
+00:28:26,071 --> 00:28:38,680
+Jon er da villig til å betale mer for denne nyra. Det er bare fordi han har
+mer penger. Jo mer penger du har, jo mer vilje er du til å betale for f.eks.
+
+ 147
+00:28:38,700 --> 00:28:42,183
+helse. Vil du ha færre andre ting å bruke penger på? Så anta at ...
+
+ 148
+00:28:46,563 --> 00:28:54,305
+Jon vil være villig til å betale 200 000 for denne nyra. Thea er bare
+villig til å betale 100 000 fordi hun har andre ting hun må bruke penger
+
+ 149
+00:28:54,425 --> 00:28:56,105
+på.
+
+ 150
+00:28:58,286 --> 00:29:05,687
+Så da er spørsmålet hvem som får den første. Thea kan være villig til å
+vente litt. Så får du penger til å betale for anledning til det.
+
+ 151
+00:29:16,567 --> 00:29:27,396
+Jon får den først. Kostnaden er 100 000. Kostnaden er å la Thea meg vente.
+Nytten er da høyere enn kostnaden, så kostnadsanalyser sier at dette
+
+ 152
+00:29:27,936 --> 00:29:29,217
+burde vi gjøre.
+
+ 153
+00:29:32,900 --> 00:29:42,067
+Så for å se hvordan dette henger sammen, så ser dere at her kunne jo Jon
+kompensert Thea, betalt henne 150 000 for ...
+
+ 154
+00:29:45,507 --> 00:29:58,371
+Å komme forhånd i køa, og begge ville fått det bedre. Måtte de ha målt i
+penger. De ville vært villige til å få 150 000 i cash for å vente. Jon ville
+
+ 155
+00:29:58,431 --> 00:30:09,175
+vært glad for å betale de 150 000 for å komme først i kø. Sånn at man kunne
+gjort begge for det bedre. Men Karl og Viks kriterier om
+
+ 156
+00:30:09,215 --> 00:30:12,196
+nytte-kostnadsanalyse krever ikke at denne typen kompensasjon
+skjer.
+
+ 157
+00:30:15,494 --> 00:30:25,802
+Hvorfor føles dette så nytt i kostnadsanalyser? Sier at man burde gjøre
+dette? Men det føles feil? Hvorfor føles det feil? Fordi det øker
+
+ 158
+00:30:25,882 --> 00:30:34,249
+ulikhet. Det er i hvert fall én grunn til at dette føles feil. Det øker
+ulikhet, og det er ikke noen god grunn ... Siden du er rik, så burde du få
+
+ 159
+00:30:34,269 --> 00:30:34,910
+denne nyra først.
+
+ 160
+00:30:42,933 --> 00:30:47,576
+I et rent privat marked for helse ville det i hvert fall at de
+riksdekkende hadde betalt tidsheving i helsetjenester. Men i Norge
+
+ 161
+00:30:47,596 --> 00:30:53,320
+har vi et offentlig system, som vi har valgt å ha, av en grunn. Når man gjør
+denne nyttekostnadsanalysen inni det offentlige systemet, så
+
+ 162
+00:30:53,340 --> 00:30:55,201
+beveger man seg mot en mer privatisert runde.
+
+ 163
+00:31:15,215 --> 00:31:19,579
+Så ... vil
+
+ 164
+00:31:19,619 --> 00:31:28,065
+gjerne ha en liten diskusjon. Hva tenker dere? Gitt dette, er
+nytte-kostnadsanalyse et godt verktøy? Skal man bruke det, eller
+
+ 165
+00:31:28,166 --> 00:31:35,111
+ikke? Når skal man bruke det? Så alle mulige tanker dere har, vil jeg
+gjerne diskutere dette sammen og dele mine tanker.
+
+ 166
+00:31:38,688 --> 00:31:46,754
+Dette er et kontroversielt tema. Det er ikke et riktig svar noe stedere.
+Men det er veldig viktig at dere er klar over at dette er potensielt
+
+ 167
+00:31:46,814 --> 00:31:53,680
+kontroversielt. Og når man bruker nytt kostnadsanalyse, så må man være
+på disse
+
+ 168
+00:31:53,700 --> 00:32:02,367
+tingene. Så snakk litt sammen. Dere kan gjøre tankene deres her, eller
+så kan dere lekke opp hånda hvis dere har noe ... Jeg gir dere i hvert fall
+
+ 169
+00:32:02,447 --> 00:32:05,549
+elleve minutter til å snakke sammen før vi tar det felles.
+
+ 170
+00:32:37,193 --> 00:32:37,273
+He-he!
+
+ 171
+00:33:00,683 --> 00:33:02,824
+Det var faen meg hektisk. Det var gøy.
+
+ 172
+00:33:31,480 --> 00:33:32,601
+Og det var jo så veldig mange som har skjønt det.
+
+ 173
+00:33:48,406 --> 00:33:50,847
+Da må jeg kanskje kommentere på disse. Jeg er stort sett enig med Bente.
+
+ 174
+00:34:18,410 --> 00:34:33,941
+Altså ... Til visse formål er det viktig her. Og som en del av flere
+faktorer som man ser på, bl.a. ulikhet. I noen settinger er ikke ulikhet
+
+ 175
+00:34:33,961 --> 00:34:43,088
+så veldig viktig. Hvis man jobber i en setting hvor ulikheter er en
+faktor, så må man se på det separat. Hvis man driver med nyttig
+
+ 176
+00:34:43,108 --> 00:34:57,755
+kostnadsanalyse i ... I helsesektoren eller i skolesektoren eller i
+andre deler av offentlig sektor ... Så er det på en måte ... Og så gjør man
+
+ 177
+00:34:57,835 --> 00:35:08,882
+en nyttig kostnadsanalyse hvor man måler ting i penger. Da blir det
+veldig fort et problem.
+
+ 178
+00:35:09,422 --> 00:35:23,133
+Da må man være veldig forsiktig, og vi skal ikke bevege oss inn i de
+områdene ... Hvis man jobber med skatt, f.eks., temaet har mye med
+
+ 179
+00:35:23,393 --> 00:35:34,257
+omfordeling å gjøre. Hvis man reduserer skattene, så gir man til ikke
+rike og tar fra de fattige. Som da kan se ut til å øke effektiviteten i
+
+ 180
+00:35:34,277 --> 00:35:43,381
+samfunnet, men ikke nødvendigvis en god idé likevel, fordi det øker
+ulikheten. Så med en gang man har spørsmål om ulikhet som kommer opp ...
+
+ 181
+00:35:45,839 --> 00:35:51,842
+Så må man se på det som et separat punkt, og man må se hva det er verdt. Hvis
+det øker ulikheten mye, har man da kompensasjonsordninger eller
+
+ 182
+00:35:51,862 --> 00:35:56,784
+generelle trygdeordninger som på en måte dekker for de som da blir
+taperne. Det føles urettferdig. Alle begynner ikke med å konversere
+
+ 183
+00:35:56,804 --> 00:35:57,965
+taperen, og det er kanskje spesielt ... ...
+
+ 184
+00:36:15,880 --> 00:36:19,921
+passer kanskje ikke på sånne moralske spørsmål, så på en måte endrer
+avveiningen mellom ulikhet og effektivitet, eller hvor mye ulikhet
+
+ 185
+00:36:19,941 --> 00:36:21,602
+man ønsker i samfunnet.
+
+ 186
+00:36:45,931 --> 00:36:46,671
+Noen flere tanker?
+
+ 187
+00:37:13,032 --> 00:37:22,154
+Vi kommer til å bruke brukte kostnadsanalyser hele tiden. Noen
+
+ 188
+00:37:22,194 --> 00:37:35,677
+ganger er ulikhet en faktor, og da må man diskutere det. Dere ble ikke
+bedt på eksamen til å si hvor mye ulikhet dere vil ha av likemåte i
+
+ 189
+00:37:35,717 --> 00:37:39,758
+samfunnet, men hvis det er en eksamensoppgave hvor ulikhet er en
+faktor, så må dere si det at ...
+
+ 190
+00:38:14,913 --> 00:38:19,279
+Så
+
+ 191
+00:38:19,299 --> 00:38:25,368
+dette er min oppsummering. Eller mitt, selvfølgelig. Kan dere stå
+fritt til å ha andre meninger? Noen spørsmål?
+
+ 192
+00:38:47,600 --> 00:38:51,103
+Vi har fem minutter til å starte på et nytt tema før pausa. Som da er ...
+
+ 193
+00:39:16,473 --> 00:39:25,898
+Dette er også en diskusjonsoppgave. Dette er eksamensøving én. Så jeg
+ba dere å se på denne eksamensøvingen før i dag. Vi skal nå diskutere den
+
+ 194
+00:39:25,918 --> 00:39:37,323
+litt. Jeg skal ikke komme med svaret på den. Men jeg skal på en måte gi dere
+en tromodi. Og fram til neste uke holder dere jobb med den. Dette er deres
+
+ 195
+00:39:37,383 --> 00:39:47,465
+mulighet til å øve til eksamen. Hvis dere ikke bruker muligheten, men
+bare venter på å høre svaret, så høres svaret veldig enkelt ut. Men det er
+
+ 196
+00:39:47,706 --> 00:39:58,173
+ikke så enkelt. Så dere må faktisk øve dere. Det er ikke hvis dere sitter i
+forelesninga og sier at dette hørtes så greit ut ... Det er ikke så enkelt
+
+ 197
+00:39:58,253 --> 00:40:05,018
+om det ser sånn ut. Så dere må faktisk bruke hodene deres og måtte bryne
+dere på disse oppgavene. Så ikke så kan det gå dårlig på eksamen.
+
+ 198
+00:40:10,439 --> 00:40:18,167
+Dette er et veldig enkelt spørsmål. Det er ikke åpenbart at teori er
+straffbart. Det er kriminelt.
+
+ 199
+00:40:20,169 --> 00:40:29,538
+Men spørsmålet er, da ... Forklar ved hjelp av økonomisk teori hvorfor.
+Så dette er en test i ... Ikke om dere syns ... Ikke deres moralske
+
+ 200
+00:40:29,558 --> 00:40:41,007
+fordømmelse av tyveri, men om dere forstår hvordan man bruker
+økonomisk teori. Så snakk sammen litt med de deler dere sitter sammen
+
+ 201
+00:40:41,027 --> 00:40:43,989
+med. Skal jeg gå litt rundt og snakke med dere? Og så tar vi litt sammen, så
+tar vi en pause ...
+
+ 202
+00:40:55,512 --> 00:40:57,452
+Hva er det med deg?
+
+ 203
+00:41:56,600 --> 00:41:58,721
+Det er jo mye mer. NKM er jo ganske bra.
+
+ 204
+00:42:47,377 --> 00:42:54,602
+Veldig
+
+ 205
+00:42:54,662 --> 00:42:58,865
+bra. Hvilken økonomisk teori, eller teorier, holder man på å bruke her?
+
+ 206
+00:43:16,655 --> 00:43:27,077
+Stort sett nytte- og kostnadsanalyser vi kan bruke. En del lover er der
+pga. ulikhet og sånn. Der kan man ikke bruke nytte- og kostnadsanalyse.
+
+ 207
+00:43:28,357 --> 00:43:34,899
+Lover som hadde med fordeling å gjøre. Dette passer veldig dårlig. Men
+veldig ofte kan man bruke nytte- og kostnadsanalyse til å forklare
+
+ 208
+00:43:34,939 --> 00:43:35,999
+hvorfor loven er som den er, og man kan ...
+
+ 209
+00:43:42,457 --> 00:43:53,321
+Veldig ofte komme med en logisk forklaring som bruker nyttekostnader.
+Som viser at ja, dette er ulovlig fordi kostnadene ved tyveri er høyere
+
+ 210
+00:43:53,381 --> 00:44:03,885
+enn nytten.
+
+ 211
+00:44:03,945 --> 00:44:09,507
+Det er hovedteorien. Og så kan man også bruke teorien om rasjonelle
+kriminelle og sånn.
+
+ 212
+00:44:13,523 --> 00:44:25,006
+Hvis det å gjøre ting ulovlig ikke gjør at de slutter med det, så vil det
+ikke ha noen effekt. Man må jo tro at de som vurderer å være tyver, er
+
+ 213
+00:44:25,026 --> 00:44:29,947
+rasjonelle, og de responderer på straff, alle ting er straffbart, og
+det går mindre tyveri når det er straffbart. Ett minutt igjen.
+
+ 214
+00:44:43,527 --> 00:44:54,732
+La meg ta dette eksempelet for å gjøre det konkret. Anta at en tyv bryter
+seg inn på et kontor og stjeler datautstyr for 100 000. Spørsmålet
+
+ 215
+00:44:55,152 --> 00:45:07,297
+som dere kan tenke på nå, og vi diskuterer etter pausen ... Dere kan svare
+gjerne før dere tar pause ... Er ... Hva tenker dere er de
+
+216
+00:45:07,597 --> 00:45:16,838
+samfunnsøkonomiske kostnadene ved dette tyveriet? Tenker dere at det
+er 100 000? Kanskje mindre eller mer. Snakk sammen om det. Egentlig er
+
+ 217
+00:45:16,878 --> 00:45:22,501
+det pause nå, så dere kan få et par minutter etter pausa til å snakke
+sammen om det. Dere kan ta pause nå, så snakker dere sammen om det etter
+
+ 218
+00:45:22,521 --> 00:45:22,661
+pausa.
+
+ 219
+01:01:09,483 --> 01:01:15,666
+Så mange tenker mer her. Ingen tenker akkurat 100 000. Det er
+interessant. Her er mitt, syns gutta. Det er veldig naivt. Nytt
+
+ 220
+01:01:15,726 --> 01:01:18,007
+kostnadsanalyse. Kostnadene ved dette er bedriften taper 100 000.
+
+ 221
+01:01:37,934 --> 01:01:44,276
+Netto tyveri har ingen samfunnsøkonomisk kostnad. Så i denne analysen
+vil kostnaden være mindre enn 100 000. Fordi man må jo også regne med det
+
+ 222
+01:01:44,296 --> 01:01:48,798
+tyven tjener på det. Som jeg sa tidligere, vi regner med innholdet til
+alle i samfunnet. Selv de som går lovbrudd.
+
+ 223
+01:02:09,912 --> 01:02:15,994
+Dette føles ikke riktig ut. Så hva er galt med dette resonnementet mitt?
+Hva gjorde jeg feil i min nytte-kostnadsanalyse? Så snakk sammen, og så
+
+ 224
+01:02:16,014 --> 01:02:18,034
+kan dere gjerne svare her. Dere ser på hva jeg gjorde feil.
+
+ 225
+01:02:29,774 --> 01:02:31,414
+Ja, det er det.
+
+ 226
+01:02:59,761 --> 01:02:59,941
+Ikke sant? ...
+
+ 227
+01:03:29,667 --> 01:03:30,467
+men jeg har ti minutter på meg.
+
+ 228
+01:03:47,315 --> 01:03:50,436
+Jeg vil låne dere poengene her. Jeg har kommentert opp igjen. Don't
+queer.
+
+ 229
+01:04:15,817 --> 01:04:21,581
+Det er mange perspektiver om at pc-en har mer verdi for eieren enn den har
+for typen, så verdien ... Jeg antar her at verdien var 100 000 for begge
+
+ 230
+01:04:21,642 --> 01:04:25,505
+parter. Det kan ha vært en høyere verdi og betydning enn for typen. ...
+
+ 231
+01:04:51,089 --> 01:04:57,131
+skal ikke komme med alle svarene mine her, men vi har til neste uke. Til å
+skrive det ut. Men det med alarmer og forsikringer og ... vakter osv. er
+
+ 232
+01:04:57,171 --> 01:04:59,411
+en del av historien. Dere burde ha med én ting til som ikke er her.
+
+ 233
+01:05:16,313 --> 01:05:31,802
+Som kanskje er den vanskeligste tingen, som jeg også har glemt. Jeg skal
+ikke si hva de er. Eller er det noen som har noen ideer?
+
+ 234
+01:05:31,882 --> 01:05:42,127
+En sånn rettsprosess og anmeldelse? Ja. Så rettsprosess og
+anmeldelse, det ville på en måte vært en ... ... kostnad ved å gjøre
+
+ 235
+01:05:42,187 --> 01:05:51,149
+tyveri straffbart. Så det vil på en måte ... Alle de kostnadene med
+politi og sånn, det vil på en måte tale for at tyveri burde ikke være
+
+ 236
+01:05:51,169 --> 01:06:03,112
+straffbart. De burde også være med. Men det er kostnader som går på den
+andre siden. I favør av tyveri som burde være lovlig.
+
+ 237
+01:06:03,152 --> 01:06:16,834
+Det er veldig bra. Men det er et til som er kostnadene ved selve tyveriet.
+Som er en veldig viktig kostnad.
+
+ 238
+01:06:17,034 --> 01:06:31,160
+Vi kan gå til neste uke og tenke på det. Kanskje en av de viktigste
+kostnadene vi vil glemme. Som dere ser, det er ikke så lett å gjøre en god
+
+ 239
+01:06:31,200 --> 01:06:32,120
+og nyttig kostnadsanalyse.
+
+ 240
+01:06:36,925 --> 01:06:41,929
+Førte til en konklusjon som ... Denne kostnadsanalysen ville
+konkludert med at gyveri burde være lovlig. Men det er kostnader som jeg
+
+ 241
+01:06:41,949 --> 01:06:44,811
+ikke lista opp. To av de er her. En til. Minst én til. Som dere burde prøve å
+tenke på en stund.
+
+ 242
+01:07:21,020 --> 01:07:30,682
+Da går jeg over på neste case. Dette er fortsatt innen strafferetten.
+Tenk på dette som en case. Vi kommer til å snakke om hvitvasking. Det
+
+ 243
+01:07:30,702 --> 01:07:39,264
+betyr ikke at dere får nødvendigvis hvitvasking på eksamen. Dette er et
+nytt eksempel innen strafferett. På eksamen kan dere få noe helt annet
+
+ 244
+01:07:39,344 --> 01:07:47,707
+innen strafferett. Verken narkotika eller salg eller hvitvasking.
+Det kan være en annen type straffbar handling eller noe. Vi skal snakke
+
+ 245
+01:07:47,727 --> 01:07:59,479
+ganske mye om hvitvasking fordi ... Det er et interessant tema, og fordi
+en del av dere kanskje vil jobbe med AML, for eksempel, i banker i
+
+ 246
+01:07:59,539 --> 01:08:12,447
+karrieregjeringer, så det er relevant for en stor andel studenter på
+Bay, og fordi det er noe jeg er interessert
+
+ 247
+01:08:12,507 --> 01:08:22,711
+i. Så vi kan ta et tilsvarende spørsmål her. Hvorfor er hvitvasking
+straffbart? Dette er på en måte ... Litt vanskeligere enn hvorfor det er
+
+ 248
+01:08:22,731 --> 01:08:28,014
+tyveristraffbart. Det er ikke så åpenbart.
+
+ 249
+01:08:29,875 --> 01:08:37,839
+Vi skal bruke denne casen her, dette er en ekte case fra rettssystemet i
+Norge. En lastebilsjåfør
+
+ 250
+01:08:37,859 --> 01:08:48,245
+som het David, spurte om å motta et beløp på sin enkeltmannsforetaks
+konto og sende det videre til en annen konto. Han ble kontakta om han vil
+
+ 251
+01:08:48,285 --> 01:08:58,029
+gjøre det. I etterkant så viste det seg at disse pengene kom fra et
+bedrageri. David ble da dømt for hvitvasking.
+
+ 252
+01:08:59,270 --> 01:09:00,191
+Hvorfor er dette straffbart?
+
+ 253
+01:09:08,357 --> 01:09:14,241
+Det er en diskusjon. Diskuter sammen hvorfor dette er straffbart å
+gjøre. Hvorfor kom David i fengsel på grunn av dette? Og ...
+
+ 254
+01:09:18,301 --> 01:09:27,105
+Prøve å finne en økonomisk forklaring på hvorfor dette er. Dette er å
+overføre penger fra en konto til en annen konto. Penger hvis de kommer
+
+ 255
+01:09:27,145 --> 01:09:37,410
+fra et bedrageri. David tok ikke del i dette bedrageriet. Visste ikke om
+det. Han visste ikke hvor pengene kom fra. Han bare flytta pengene
+
+ 256
+01:09:37,610 --> 01:09:49,192
+videre. Hvorfor skal han sitte i fengsel for dette? Så er vi sammen, og så
+er det ikke mulig å svare ... Vi har flighter som vi skal rekke opp hånda
+
+ 257
+01:09:49,212 --> 01:09:50,453
+etterpå. Men brukt litt tid på å snakke om det.
+
+ 258
+01:10:57,745 --> 01:10:57,825
+Hva?
+
+ 259
+01:11:26,281 --> 01:11:27,281
+Det skjedde ikke.
+
+ 260
+01:11:54,766 --> 01:11:54,946
+Ja, det er ...
+
+ 261
+01:12:38,540 --> 01:12:51,085
+Og må være medvirkelig til å få ulovlig tilegnede penger til å bli
+registrert på en lovlig måte. Veldig bra. Så hvitvasking er på en måte at
+
+ 262
+01:12:51,105 --> 01:12:55,347
+man hjelper de kriminelle til å få ... ...
+
+ 263
+01:12:57,508 --> 01:13:08,290
+fylte pengene på en eller annen måte, så det kan virke som de kriminelle
+har fått tjent dette på en lovlig måte. Det er egentlig ... Det er
+
+ 264
+01:13:08,310 --> 01:13:10,251
+egentlig svaret.
+
+ 265
+01:13:17,417 --> 01:13:28,266
+Og hvordan vil man da sette opp dette ... Hvis dere da skulle prøvd på
+eksamen å forklare og bruke kommunisk teori for å forklare dette, hva
+
+ 266
+01:13:28,306 --> 01:13:29,107
+slags teori vil man bruke?
+
+ 267
+01:13:48,132 --> 01:13:58,554
+Kunne man brukt nyttige kostnader på det? Absolutt. Hvis man tar
+antakelser om at han får betalt for å gjøre det, eller? Ja, altså ... Man
+
+ 268
+01:13:58,574 --> 01:14:08,457
+trenger jo ikke å ... En viss kostnadsanalyse, så trenger man ikke å anta
+om man får betalt eller ikke. For i en nyttig kostnadsanalyse så vil det
+
+ 269
+01:14:08,497 --> 01:14:14,218
+gå i null. Men absolutt, som en type spørsmål om hvorfor det er noe
+straffbart, så må man tenke på det i en nyttig kostnadsanalyse. At
+
+ 270
+01:14:14,238 --> 01:14:17,739
+nyttigdelen ved at det er straffbart, er høyere enn kostnaden.
+
+ 271
+01:14:27,198 --> 01:14:28,559
+Så spørsmålet er å regne ut nytten av ...
+
+ 272
+01:14:57,843 --> 01:15:12,047
+Jeg vet ikke om det blir feil å si, men jeg tenkte liksom at for de
+rasjonelle kriminelle, da. Den forventede nytten ved å hvitvaske når
+
+ 273
+01:15:12,087 --> 01:15:23,069
+det er kriminelt, er jo negativ. Da vil vel de rasjonelle kriminelle
+ikke, som er risikonøytrale i hvert fall, ikke foreta en slik handling.
+
+ 274
+01:15:23,089 --> 01:15:32,272
+Veldig bra. Så det at de er kriminelle ... Dette er helt riktig. Det at det
+er straffbart, vil gjøre at sånne folk som David ... Det bør være folk som
+
+ 275
+01:15:32,292 --> 01:15:43,501
+vil tilby å gjøre dette. David gjorde dette fordi han var desperat etter
+penger. Han hadde masse gjeld. Han skjønte sikkert at dette kunne føre
+
+ 276
+01:15:43,521 --> 01:15:51,627
+til en straff, han gjorde det likevel. Men de fleste vil, som er klar over
+at dette er ulovlig, tenke å være rasjonelle og ikke ta imot disse
+
+ 277
+01:15:51,667 --> 01:15:52,368
+pengene.
+
+ 278
+01:16:00,854 --> 01:16:10,196
+Og ved å gjøre det straffbart, så gjør man den hvitvaskingen
+vanskeligere. Det i seg selv er på en måte ikke nytt at det blir mindre
+
+ 279
+01:16:10,216 --> 01:16:18,338
+hvitvasking. Det er ikke noe man setter opp i en nyttig
+kostnadsanalyse, så man mangler ett til element i historien vår for å
+
+ 280
+01:16:18,358 --> 01:16:28,380
+forklare hvorfor det er straffbart. Når det er straffbart, så vil de
+motta hvitvasking mindre, men hvitvasking i seg selv er kanskje ikke
+
+ 281
+01:16:28,400 --> 01:16:34,441
+noe kostbart. Det er bare å flytte penger. Det fører til litt
+transaksjonskostnader i banken, men det er en liten kostnad i seg selv.
+
+ 282
+01:16:34,481 --> 01:16:36,482
+Er det fordi de skulle betalt skatt på
+
+ 283
+01:16:39,645 --> 01:16:42,307
+de pengene, så det koster samfunnet de skattepengene, på
+
+ 284
+01:16:46,570 --> 01:16:56,052
+en måte? Ja, veldig bra. Sånn at det ... I dette tilfellet var det ikke
+skatteunndragelse, men ofte kan det være det. Pengene kan komme fra en
+
+ 285
+01:16:56,133 --> 01:17:03,716
+eller annen. Pengene stammer jo fra kriminalitet. Det kan være
+skatteunndragelse. I dette tilfellet var det et bedrageri. Det kan
+
+ 286
+01:17:03,736 --> 01:17:07,857
+være narkotika. Forskjellige
+
+ 287
+01:17:09,658 --> 01:17:16,921
+straffbare forhold. Poenget er at de straffbare forholdene har en
+kostnad for samfunnet. Som f.eks. unndragelse av skatt.
+
+ 288
+01:17:21,719 --> 01:17:37,087
+Så spørsmålet er hvordan det at hvitvasking er straffbart, gjør at man
+får mindre av denne kostnaden. Og det er på en måte den siste delen av
+
+ 289
+01:17:37,107 --> 01:17:42,770
+puslespillet, og det er noe man må tenke på. Hvordan
+
+ 290
+01:17:43,751 --> 01:17:57,437
+det at hvitvasking er straffbart, gjør det mindre lukrativt for meg å
+begå et bedrageri eller ... Og for
+
+ 291
+01:17:57,517 --> 01:18:06,444
+det må man anvende denne teorien om rasjonelle kriminelle en gang til på
+de originale kriminelle. For å tenke på dette må man anvende teorien om
+
+ 292
+01:18:06,504 --> 01:18:16,731
+rasjonelle kriminelle på hvitvaskerne og på de som begår den originale
+kriminaliteten, de som prøver å hvitvaske.
+
+ 293
+01:18:16,751 --> 01:18:31,918
+Så vi skal gå gjennom dette nå. Eller flere kommentarer før vi går
+videre?
+
+ 294
+01:18:31,958 --> 01:18:42,901
+Dette er bare litt av casen. Dette var en belgisk forretningsmann. De
+hadde klart å hacke seg inn i e-posten hans og sende Vepo til hans
+
+ 295
+01:18:43,041 --> 01:18:53,584
+personlige bankperson om å overføre disse pengene. Og de pengene landa
+rett i Dagens Konto. Som var de pengene han skulle få. Han visste ikke
+
+ 296
+01:18:54,104 --> 01:19:02,054
+hvor pengene kom fra, men pengene kom direkte fra kontoen til denne
+forretningsmannen og inn på Davids konto. David hadde instrukser om å
+
+ 297
+01:19:02,134 --> 01:19:04,197
+overføre pengene videre til en bank i Hongkong.
+
+ 298
+01:19:08,318 --> 01:19:19,766
+Disse pengene som skulle stjeles fra denne mannen, måtte da overføres
+fra en annen konto og så videre til en annen konto igjen osv., sånn at det
+
+ 299
+01:19:19,786 --> 01:19:25,430
+til slutt blir umulig å følge hvor pengene endte
+
+ 300
+01:19:25,470 --> 01:19:34,456
+opp. Så han da sendte disse pengene videre til Hongkong mot 5 % i
+betaling. En ganske grei betaling. 5 % av 17 millioner.
+
+ 301
+01:19:42,777 --> 01:19:50,903
+Det er generelt om hvitvasking. Dette har ikke noe med økonomisk teori å
+gjøre. Men bare hvordan hvitvasking typisk skjer ... Først må man
+
+ 302
+01:19:50,923 --> 01:20:02,150
+plassere de pengene inn i banksystemet. Dette er det mest risikable
+stedet. Det er veldig lett å oppdage. I dette tilfellet kunne man jo se
+
+ 303
+01:20:03,131 --> 01:20:12,330
+hvor pengene hadde blitt overført. Så var det veldig lett å oppdage
+David. Og så skal han sende det videre til Hongkong, hvor det er
+
+ 304
+01:20:12,350 --> 01:20:23,417
+vanskelig å følge pengestrømmene mellom bankene osv. Etter hvert
+sendes disse pengene tilbake til de faktiske kriminelle, sånn at de får
+
+ 305
+01:20:23,437 --> 01:20:34,144
+det i kontoen sin. Kanskje det ser ut som de tjente masse penger på å selge
+en eiendom, eller noe sånt. Sånn at de kan hvitvaske disse pengene, og
+
+ 306
+01:20:34,164 --> 01:20:35,926
+det ser ut som de er tjent på lovlig måte. ...
+
+ 307
+01:20:38,844 --> 01:20:49,748
+uten at ... De kunne jo selvfølgelig ikke bare overført det til sin egen
+konto. Da ville de blitt tatt for
+
+ 308
+01:20:49,928 --> 01:20:58,151
+en gangs skyld. ... en del av ... Hvorfor er det vanskelig å følge ...? Det
+at man sender pengene videre mellom mange kontoer, gjør det vanskelig å
+
+ 309
+01:20:58,171 --> 01:21:07,714
+følge. La oss si det kommer penger inn på konto A. De ulovlige pengene
+kommer inn på denne kontoen. Og så går det penger ut videre. Så hvor er det
+
+ 310
+01:21:07,734 --> 01:21:07,854
+de ...
+
+ 311
+01:21:12,755 --> 01:21:21,417
+At man har et nettverk av transaksjoner mellom forskjellige kontoer,
+gjør det vanskelig å følge hvor pengene går. I tillegg så er det
+
+ 312
+01:21:21,797 --> 01:21:31,619
+jurisdiksjoner eller land hvor det er vanskelig å få innsyn i
+transaksjoner, selv for politiet.
+
+ 313
+01:21:31,839 --> 01:21:47,462
+Krypto brukes også til hvitvasking. Man har en del såkalte mixers, som
+bare er dette i stor skala. Hvor det da blir vanskelig å skjønne hvor
+
+ 314
+01:21:47,623 --> 01:21:51,566
+pengene faktisk ender
+
+ 315
+01:21:54,209 --> 01:22:01,536
+opp. Andre måter å gjøre det vanskelig å følge pengene på, er å ta ut
+penger i kontanter og sette dem inn igjen, f.eks., så mister man sporet.
+
+ 316
+01:22:01,576 --> 01:22:04,819
+Kjøper diamanter og så flytter man diamanter rundt eller kunster det.
+
+ 317
+01:22:13,724 --> 01:22:24,609
+Poenget med denne hvitvaskingen er selvfølgelig at det kriminelle
+skal kunne bruke av den kriminelle inntekten, og det må se ut som ekte
+
+ 318
+01:22:24,729 --> 01:22:35,454
+inntekt de har tjent på. De har vunnet i Lotto, eller oftere tjent på kjøp
+og salg av eiendom eller kjøpesalg av brukte biler eller et eller annet.
+
+ 319
+01:22:35,494 --> 01:22:38,035
+Restaurant som jeg eier, eller et eller annet.
+
+ 320
+01:22:43,475 --> 01:22:57,383
+Så utvasking er da ulovlig. Dette er straffeloven. Og da er vi ute i
+bistand for å sikre utbyttet av en straffbar
+
+ 321
+01:22:57,423 --> 01:23:04,687
+handel. Da må vi sette opp denne teorien, sånn som da dere vil bli
+forventa å sette opp på eksamen. Tenk på hvitvaskeren først.
+
+ 322
+01:23:09,007 --> 01:23:17,273
+Man tenker på både hvitvaskeren og de originale kriminelle som
+rasjonelle. I denne teorien. Gevinsten
+
+ 323
+01:23:18,073 --> 01:23:28,881
+til hvitvaskeren er da de 5 % som David får. 1 % av 17 millioner. Så kan det
+være ... Det er på en måte en betaling som da blir avtalt mellom de
+
+ 324
+01:23:28,901 --> 01:23:39,097
+kriminelle og de som skal hvitvaske. Som man da får beholde hvis man ikke
+blir satt. I dette tilfellet er det en veldig høy sannsynlighet for
+
+ 325
+01:23:39,117 --> 01:23:50,505
+oppytatt. For David, det visste han ikke, men ... Det var nærmest 100 %
+framstående straff, for pengene kom direkte fra kontoen til denne
+
+ 326
+01:23:50,605 --> 01:24:00,992
+direktøren og rett over på Davids konto, så det var på den måten ... Han
+ble automatisk tatt. Forventa straff vil da være sannsynlighet for
+
+ 327
+01:24:01,012 --> 01:24:13,198
+oppytatt og straffen. Som da er fengsel eller bot, avhengig av hvor
+alvorlig hvitvaskingen er. Og David vil da gjøre dette hvis gevinsten
+
+ 328
+01:24:13,318 --> 01:24:27,309
+er høyere enn forventet. Selvfølgelig avhengig av hvor mye han liker
+risiko. David likte risiko. Og han var også desperat etter penger, som
+
+ 329
+01:24:27,329 --> 01:24:35,952
+også gjør at man kanskje er mer risikovillig. Klarer å betale tilbake
+gjelda. Hvis han får de 5 %, så klarer han å betale tilbake. Hvis
+
+ 330
+01:24:38,274 --> 01:24:45,438
+ikke, så er han uansett i hjelpeproblemet.
+
+ 331
+01:24:45,818 --> 01:24:56,125
+Ålreit. Så hvor mye antar David er risikonøytral? Hvor mye trenger han
+betalt, hvis vi antar at sannsynligheten for å bli tatt er 20 %? ...
+
+ 332
+01:24:59,173 --> 01:25:06,842
+og anta også at straffen er én million i bot. Anta at han kan betale det. I
+praksis er det fengsel for David, siden han nok ikke har det enkelt å
+
+ 333
+01:25:06,882 --> 01:25:16,954
+betale en stor bot. Men anta for enkelhets skyld at boten er én million.
+Sannsynligheten for å bli tatt er 20 %. Hvor mye trenger han betalt for å
+
+ 334
+01:25:16,994 --> 01:25:19,056
+være villig til å hvitvaske det?
+
+ 335
+01:26:41,058 --> 01:26:46,581
+Vi trenger litt flere svar før vi diskuterer det sammen. Dette er på en
+måte gangstrøm. Man må nok bruke penn og papir for å regne ut dette.
+
+ 336
+01:27:04,109 --> 01:27:10,431
+Det er ikke så lett å ta det i hodet, men det er ikke komplisert
+matematikk. Og dette er typer matematikk som dere blir forventet at
+
+ 337
+01:27:10,471 --> 01:27:11,511
+dere kan på eksamen.
+
+ 338
+01:27:52,456 --> 01:28:08,765
+Jeg viser fasit nå. Veldig bra. Så flertallet av de som har svart, har
+svart riktig. 250 000. Da må jeg vise matematikken. Så dette er
+
+ 339
+01:28:08,785 --> 01:28:19,308
+modellen, ikke sant? Han vil hvitvaske hvis forventa profitt er høyere
+enn forventa straff. Det som gjør det litt vanskeligere, er 1 minus PR.
+
+ 340
+01:28:19,328 --> 01:28:29,996
+PR. Men vi vet B, så det er bare å plugge det inn. Sannsynligheten for å bli
+tatt er 20 %. Så det er 80 % sannsynlighet for å beholde G, som er da det som
+
+ 341
+01:28:30,016 --> 01:28:41,104
+vi ikke vil. Altså G er den ukjente her. Vi vet ikke hvor mye han trenger,
+men hvis G er høy nok, så vet vi at han vil hvitvaske. Spørsmålet er hvor
+
+ 342
+01:28:41,825 --> 01:28:56,149
+høy må G være for at dette er høyere enn null. Sannsynligheten for å bli
+tatt er 20 %. Må betale en bot på 1 million. Så kan man da flytte dette over
+
+ 343
+01:28:56,169 --> 01:29:03,712
+til den andre siden. Så forventa straff er 200 000. Så 0,8G må være høyere
+enn 200 000. Så jeg gir meg på 0,8. G må være ...
+
+ 344
+01:29:15,194 --> 01:29:21,277
+Høyere eller lik 250 000 for at David skal være villig til å hvitvaske.
+
+ 345
+01:29:23,899 --> 01:29:28,881
+I praksis fikk han en god del mer enn det. Han fikk 5 % av 1,7 millioner, som
+er da ...
+
+ 346
+01:29:40,304 --> 01:29:46,986
+En prosent av 17 millioner. Som jeg tar ikke i hodet. Men det er endeles
+
+ 347
+01:29:49,867 --> 01:30:03,110
+mer enn det. Ok. Dette er et enkelt spørsmål. Hva hvis hvitvasking ikke
+hadde vært straffbart? Hvor mye ville David trengt i betaling for å
+
+ 348
+01:30:03,611 --> 01:30:04,331
+gjøre hvitvaskingen da?
+
+ 349
+01:30:34,574 --> 01:30:47,098
+Svaret er null. Han kan jo gjøre det gratis. For det er ikke noen
+kostnader ved å begå hvitvasking. Det koster han ingenting. Kanskje
+
+ 350
+01:30:47,138 --> 01:30:54,460
+jeg har opptatt litt betalt for å klikke inn i nettpakken sin og overleve
+pengene til Hongkong, men han hadde ikke tenkt å ta noe særlig betalt.
+
+ 351
+01:30:54,480 --> 01:31:07,703
+Hvis man ser for seg et marked for hvitvasking, så ville prisen bli
+pressa ned mot null. Kostnaden. Men kommer han til å gjøre det når han er
+
+ 352
+01:31:07,783 --> 01:31:19,150
+indifferent, også når prisen er akkurat lik null? Eller må du være noe
+som helst over null? Om han blir riktig ... Det er samme om dere sier lik
+
+ 353
+01:31:19,290 --> 01:31:24,593
+eller litt over. Det har ikke så mye å si. I praksis, hvis jeg er
+indifferent, så vet vi ikke hva du gjør. Så sannsynligvis får han mer
+
+ 354
+01:31:24,613 --> 01:31:25,114
+betalt enn null.
+
+ 355
+01:31:31,915 --> 01:31:36,918
+Men hvis han er på null, så kan han like gjerne gjøre det.
+
+ 356
+01:31:39,900 --> 01:31:46,364
+Siden han ikke har noe kostnad for det. Så hvis det var lovlig med
+hvitvasking, så kunne man sett for seg et marked for det, og prisene gikk
+
+ 357
+01:31:46,404 --> 01:31:53,348
+ned mot null fordi forskjellige tilbydere av hvitvasking ville
+konkurrere mot hverandre og få prisen ned mot null.
+
+ 358
+01:31:54,569 --> 01:32:07,694
+Men når hvitvasken gjelder straffbart, så må da hvitvasker få betalt
+for risikoen. ... det som er involvert.
+
+ 359
+01:32:07,714 --> 01:32:16,781
+Så hovedeffekten ved å gjøre hvitvasking straffbart, er at det øker
+prisen på hvitvasking.
+
+ 360
+01:32:17,481 --> 01:32:26,767
+Man kan jo håpe at hvitvasking forsvinner helt, men på samme måte som med
+markedet for narkotika, så vil på en måte noen som er villige til å betale
+
+ 361
+01:32:26,807 --> 01:32:37,770
+veldig mye for hvitvasking fordi ... ... så må de hvitvasker ta høyere
+betalt. Men sannsynligvis så er det noen som er villige til å betale
+
+ 362
+01:32:37,810 --> 01:32:41,992
+veldig mye. Så effekten av straff er å øke prisen på hvitvasking og ikke
+fjerne det helt.
+
+ 363
+01:33:00,256 --> 01:33:09,318
+Det er sikkert vanskelig
+
+ 364
+01:33:09,498 --> 01:33:15,620
+å fjerne det 100 %, på samme måte som Saldaen. Ok. Enkeltspørsmål for å
+sjekke om dere følger med. Hvis strafferammen for hvitvasking øker,
+
+ 365
+01:33:15,720 --> 01:33:23,262
+fører det til mer bedragerier, færre bedragerier eller ingen endring i
+bedragerier. Merk at dette er ikke noen forskjell i straffen for
+
+ 366
+01:33:23,302 --> 01:33:26,923
+bedragerier i seg selv. Men kun hvitvaskingen.
+
+ 367
+01:33:45,397 --> 01:33:55,903
+Så riktig svar er forhåpentligvis færre bedragerier. Det er ikke
+sikkert, det er ikke garantert. Men det man må håpe på, er at det følger
+
+ 368
+01:33:55,943 --> 01:34:09,311
+til færre bedragerier. Hvorfor? Fordi når hvitvasking er straffbart,
+så må de som begår bedragerier, betale en del av summen til hvitvaskerne
+
+ 369
+01:34:09,751 --> 01:34:19,475
+og sitte igjen med mindre selv. De vil tjene mindre på bedragerier og
+forhåpentligvis begå færre bedragerier. Og det er det teorien behover
+
+ 370
+01:34:19,575 --> 01:34:33,445
+for. Egentlig teorien som vi mangla litt i starten. Hvordan er det å
+gjøre hvitvasking straffbart fører til mindre av den originale
+
+ 371
+01:34:33,465 --> 01:34:36,668
+kriminaliteten?
+
+ 372
+01:34:36,688 --> 01:34:45,609
+Hvis det hadde vært ingen endring, så ville på en måte ... Poenget med å
+gjøre hvitvasking straffbart er lite interettiv politikk. Det vil
+
+ 373
+01:34:45,649 --> 01:34:57,516
+ikke føre til noe nytt. Så vi håper at det fører til ferdighet, mindre
+kriminalitet. Mindre av den typen som er kostbar. Selve hvitvaskingen
+
+ 374
+01:34:57,656 --> 01:35:06,561
+er ikke kostbar. Det er kun en overfører av penger. Det er den originale
+kriminaliteten som er kostbar. Og vi håper at ved å gjøre hvitvasking
+
+ 375
+01:35:06,581 --> 01:35:14,389
+straffbart får man færre av den originale kriminaliteten. Og så tenkte
+jeg på at hvis ... Altså, hvis strafferammen kan jo endres drastisk, men
+
+ 376
+01:35:14,409 --> 01:35:22,479
+hvis sannsynligheten for å bli tatt fortsatt er forsvinnende lav,
+f.eks. 0,1 %, da vil jo ... Veldig godt poeng. ...
+
+ 377
+01:35:50,639 --> 01:35:51,620
+til Davids konto.
+
+ 378
+01:36:19,600 --> 01:36:23,422
+Dette
+
+ 379
+01:36:23,502 --> 01:36:33,306
+er forventa gevinst fra bedrageriet. Dette er forventa straff. Det er
+også en sannsynlighet for å bli tatt for bedrageriet. Den er
+
+ 380
+01:36:33,326 --> 01:36:44,151
+forskjellig fra sannsynligheten for at hvitvaskeren ble tatt. I dette
+tilfellet så ble David tatt, men bedragerne som sto bak, de ble tatt. For
+
+ 381
+01:36:44,171 --> 01:36:45,331
+selv David visste ikke hvem det var.
+
+ 382
+01:36:51,241 --> 01:36:54,926
+Det å gjøre hvitvasking straffbart kan dere jo gjøre i noen tilfeller.
+
+ 383
+01:37:08,251 --> 01:37:19,133
+For bedragerne er det 17,1 millioner minus det de må betale til David. Og
+andre folk som er med i den hvitvaskinga. Så sannsynligvis må de også
+
+ 384
+01:37:19,173 --> 01:37:28,656
+betale en del for de som er med i hvitvaskinga i Hongkong osv. Og hele
+kjeden av hvitvaskinga må de betale en del til. Så det dere ender opp med,
+
+ 385
+01:37:28,816 --> 01:37:31,796
+er det som blir igjen etter at det er betalt for hvitvasking.
+
+ 386
+01:37:34,913 --> 01:37:42,536
+Hvitvasking straffbart øker kostnadene ved hvitvasking, og som da
+reduserer gevinsten ved å gjøre kriminalitet fordi man må betale i
+
+ 387
+01:37:42,556 --> 01:37:43,217
+hvitvasking.
+
+ 388
+01:37:45,578 --> 01:37:55,622
+Det er teorien. Og hvis det var helt umulig å hvitvaske, så ville
+gevinsten vært null uansett. Sannsynligvis er man ikke der.
+
+ 389
+01:37:55,662 --> 01:38:06,323
+Hvitvaskerne er veldig kreative og finner måter å gjøre det vaskelige
+oppdaget på. Men man kan håpe at man øker kostnadene, i hvert fall for de
+
+ 390
+01:38:06,343 --> 01:38:16,466
+kriminelle. Og at de da velger å begå mindre kriminalitet fordi de
+sitter igjennom inngripen. Det er den økonomiske teorien på hvorfor
+
+ 391
+01:38:16,526 --> 01:38:23,508
+hvitvasking er straffbart. Om det funker eller ikke, det er et empirisk
+spørsmål som vi ikke skal svare på.
+
+ 392
+01:38:29,029 --> 01:38:38,493
+Så i dette tilfellet så betalte de David. ... 85 % av dette, som er 855 000,
+så det de sitter igjen med, er fortsatt ganske mye. Så det er ikke sikkert
+
+ 393
+01:38:38,533 --> 01:38:46,520
+at de ville tenkt at dette ... At vi må betale nesten en million til David,
+betyr at vi ikke begår denne kriminaliteten. Men det er kanskje i andre
+
+ 394
+01:38:46,540 --> 01:38:53,127
+bedragerier, hvor også det å måtte betale nesten en million til
+hvitvasker, gjør at du tenker at det er ikke verdt det.
+
+ 395
+01:39:02,225 --> 01:39:12,353
+Straff for hvitvasking gjør at de som tar del i hvitvaskingen, tar en
+høyere risiko. De må da ha høyere betalt for denne risikoen. Og de
+
+ 396
+01:39:12,413 --> 01:39:21,700
+bedragerne, eller de originale kriminelle, får mindre igjen av
+utbyttet selv, og de da tenker at det er mindre lukrativt å kunne gå. Så
+
+ 397
+01:39:21,740 --> 01:39:32,664
+det er en annen måte å bekjempe kriminalitet på enn å øke straff, eller å
+øke sannsynligheten for å bli tatt for bedragerne. Man kan se for seg tre
+
+ 398
+01:39:32,684 --> 01:39:40,447
+forskjellige måter å bekjempe kriminalitet på. Det ene er å øke
+sannsynligheten for å bli tatt på bidragere. Det andre er å øke
+
+ 399
+01:39:40,487 --> 01:39:53,152
+straffen. Det tredje er å gjøre det vanskeligere for dem å bruke
+avgivelsen. Så jeg sitter igjen med mindre avgivelse.
+
+ 400
+01:39:53,192 --> 01:39:58,014
+Så mitt svar på hvorfor hvitvaskingen er straffbart, er å redusere
+antall andre lovbrudd. Det er ikke fordi hvitvaskingen i seg selv er et
+
+ 401
+01:39:58,034 --> 01:39:58,334
+problem.
+
+ 402
+01:40:07,497 --> 01:40:15,842
+Så ... Det kunne ha vært en eksamensoppgave. Det blir ikke det, siden vi
+har nå dekket den i forelesninga. Men hvis vi ikke hadde dekket den, så
+
+ 403
+01:40:15,862 --> 01:40:24,147
+hadde det vært en veldig fin eksamensoppgave. Hvor da typisk har jeg
+spurt om faktorer som avgjør om det burde være straffbart. Så må man
+
+ 404
+01:40:24,167 --> 01:40:33,248
+liste opp de faktorene som har lov å si, bruke nytte-kostnadsanalyse
+... Si litt sånn OK. Dette er kanskje kostnadene ved å etterforske
+
+ 405
+01:40:33,288 --> 01:40:43,531
+hvitvasking. Det er jo kostbart. Nytten er at man får mindre original
+kriminalitet. Men hvor stor er den effekten? Hvilke faktorer avgjør
+
+ 406
+01:40:43,551 --> 01:40:48,373
+hvor stor den effekten er? Så kunne man diskutert masse. Og de to
+teoriene man da må bruke, er teorien om det rasjonelle kriminelle, som
+
+ 407
+01:40:48,393 --> 01:40:49,453
+da må brukes to ganger. Og nyttekostnadene.
+
+ 408
+01:41:00,130 --> 01:41:09,632
+Dere ville vært en vanskelig eksamensoppgave hvis dere ikke hadde sett
+dette i forelesning. Hvorfor tyveri er straffbart? Det ville vært en
+
+ 409
+01:41:10,972 --> 01:41:19,774
+relativt enkel eksamensoppgave. Dette ville vært en krevende
+eksamensoppgave hvis dere ikke hadde sett det. Nå når dere har sett det,
+
+ 410
+01:41:19,794 --> 01:41:25,575
+så er det lett for dere å reprodusere. Men på eksamen så får dere en case
+som dere ikke har sett før.
+
+ 411
+01:41:31,737 --> 01:41:45,167
+Man kan også tenke på markedsteori. Se for dere et marked for
+hvitvasking. Så kan man se litt sånn øking av straff. Samme måte som vi så
+
+ 412
+01:41:45,187 --> 01:41:54,533
+på det narkotikamarkedet. Øking av straff betyr at hvitvaskerne må
+være høyere betalt. Så de vil ... Så avhengig
+
+ 413
+01:41:54,553 --> 01:42:06,796
+av hvordan etterspørselen er etter hvitvasking, så vil enten prisen på
+hvitvasken gå opp. Eller mengden hvitvasking vil gå ned. Og hvis
+
+ 414
+01:42:06,836 --> 01:42:16,241
+mengden hvitvasking går ned, så må mengden originalkriminalitet gå
+ned. For nesten all profitt fra kriminalitet må jo hvitvaskes. Så hvis
+
+ 415
+01:42:16,301 --> 01:42:22,985
+man får ned mengden hvitvasking, så vil man også få ned
+originalkriminaliteten.
+
+ 416
+01:42:23,005 --> 01:42:26,967
+Hvis etterspørselen etter hvitvasking er veldig bratt ...
+
+ 417
+01:42:30,226 --> 01:42:43,211
+De vil ikke ... De kriminelle, de har veldig lukrative måter å tjene
+penger på, og de trenger å hvitvaske uansett. Så vil effekten av straff
+
+ 418
+01:42:43,231 --> 01:42:51,835
+og hvitvasking være kun at prisen på hvitvasking går opp. Når man får
+ikke mindre kriminalitet. Så man håper da, i dette tilfellet også, at
+
+ 419
+01:42:51,875 --> 01:42:55,857
+det er en del ... At denne kurven er litt ...
+
+ 420
+01:43:25,694 --> 01:43:34,584
+Hvor stor sannsynlighet for å bli opptatt er. Straff for hvitvasking
+vil bare ha noe å si hvis det er sannsynlighet for å bli opptatt. Hvordan
+
+ 421
+01:43:34,664 --> 01:43:37,648
+disse kurvene ser ut, har også noe å si. Eller mye å si for effekten.
+
+ 422
+01:43:47,682 --> 01:43:55,508
+Som jeg allerede nevnte, en annen mulig effekt av straff og hvitvasking
+er at det kan øke sannsynligheten for at den originale kriminaliteten
+
+ 423
+01:43:55,548 --> 01:44:05,275
+blir oppdaget. For bankene ser en mistenkelig transaksjon, og så
+prøver man å skjønne at dette kommer fra et momsbedrag eller et eller
+
+ 424
+01:44:05,315 --> 01:44:05,496
+annet.
+
+ 425
+01:44:15,678 --> 01:44:27,524
+I dette tilfellet så gjorde det ikke ... Så hjalp ikke hvitvaskingen med
+å oppdage kriminaliteten. For det første så ville ikke David snakke. Og
+
+ 426
+01:44:27,624 --> 01:44:34,248
+så visste han heller ikke hvem som sto på. Han ble kontakta av noen som var
+et slags mellomledd.
+
+ 427
+01:44:36,489 --> 01:44:43,892
+Eller jo, faktisk så hjalp det litt i dette tilfellet, så ... De
+bakmennene visste ikke at David hadde blitt tatt, sa en av
+
+ 428
+01:44:44,493 --> 01:44:44,953
+politimennene. ...
+
+ 429
+01:44:49,482 --> 01:44:53,696
+via Davids telefon,
+
+ 430
+01:44:53,957 --> 01:44:54,819
+og så fikk de tatt noen ...

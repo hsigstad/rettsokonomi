@@ -1,0 +1,712 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sivilprosess · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+<style>
+  /* Chat-bubble layout for the negotiation dialogues. Marte = left/green,
+     Peder (and the other counterparty) = right/blue, so the back-and-forth reads
+     as an exchange. Scoped here because theme.css is the vendored teach-kit file. */
+  .reveal .chat{ display:flex; flex-direction:column; gap:.5em; max-width:960px; margin:.5em auto 0; }
+  .reveal .chat .turn{ display:flex; }
+  .reveal .chat .turn.right{ justify-content:flex-end; }
+  .reveal .chat .bubble{ max-width:74%; text-align:left; padding:.42em .72em; border-radius:16px;
+    background:var(--card); box-shadow:0 1px 5px rgba(0,0,0,.09); }
+  .reveal .chat .turn.left  .bubble{ border-bottom-left-radius:4px;  border-left:5px solid var(--good); }
+  .reveal .chat .turn.right .bubble{ border-bottom-right-radius:4px; border-right:5px solid var(--accent); }
+  .reveal .chat .who{ display:block; font-size:.6em; font-weight:700; letter-spacing:.03em;
+    text-transform:uppercase; margin-bottom:.08em; }
+  .reveal .chat .turn.left  .who{ color:#0b7a5e; }
+  .reveal .chat .turn.right .who{ color:var(--accent); }
+</style>
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- Ported 2026-08-23 from lectures/05-litigation/1process.tex, then realigned
+     2026-10-19 to the course book chapter 17 (book/chapters/17_forlik_soksmaal.org).
+     Pensumbok screenshots (game trees f1-f4, forhandlingskostnader f8, akseptable
+     forliksbeløp f9/f10) replaced by own-drawn inline SVG; asym-info section rebuilt
+     on the book's 90 %/10 % optimism example (drops the contested 14 000
+     forhandlingskostnader and the "uenig med boka" slides). Peder/Marte example and
+     numbers (95 400 / 127 400 / 111 400) unchanged. Illustrative photos/clippings kept
+     (crash, war, coase, escobar, used_car_dealer, Sveaas series, Mexico/Sadka et al).
+     Every Mentimeter / Diskusjon ask-the-room moment is a live poll (data-poll ids
+     prefixed prosess_). -->
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Cover: full-bleed hero image + overlaid title card -->
+    <section class="cover" data-background-image="assets/prosess-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard">
+        <div class="course">Rettsøkonomi</div>
+        <h1>Sivilprosess</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <!-- ===== Lesing ===== -->
+    <section>
+      <h2>Lesing</h2>
+      <ul>
+        <li><a href="../book.html#forlik-soksmaal">Kapittel 17: Forlik og søksmål</a></li>
+      </ul>
+    </section>
+
+    <!-- ============ Kapittel 9: Sivilprosess ============ -->
+
+    <section>
+      <h2>Case fra boka</h2>
+      <img src="assets/prosess_crash.jpg" alt="Bilkrasj" style="width:90%;max-width:1150px">
+      <ul>
+        <li>Peder Ås lånte Marte Kirkerud sin bil</li>
+        <li>Han påførte bilen skader for 150 000 som han nektet å betale</li>
+        <li>Burde Marte saksøke Peder? Hvilke faktorer er avgjørende?</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Å saksøke eller ikke?</h2>
+      <svg viewBox="0 0 820 340" role="img" aria-label="Spilltre: Marte velger å saksøke eller ikke, deretter avgjør domstolen"
+           style="width:92%;max-width:1040px;height:auto;font-family:inherit;font-size:18px">
+        <defs>
+          <marker id="arrg" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="1.5" refY="5" orient="auto">
+            <path d="M0,0 L12,5 L0,10 z" fill="#555"/>
+          </marker>
+        </defs>
+        <!-- grener (pil ender like før løvnoden) -->
+        <line x1="86" y1="178" x2="366" y2="100" stroke="#555" stroke-width="2.4" marker-end="url(#arrg)"/>
+        <line x1="86" y1="182" x2="362" y2="246" stroke="#555" stroke-width="2.4" marker-end="url(#arrg)"/>
+        <line x1="396" y1="246" x2="684" y2="192" stroke="#555" stroke-width="2.4" marker-end="url(#arrg)"/>
+        <line x1="396" y1="254" x2="684" y2="298" stroke="#555" stroke-width="2.4" marker-end="url(#arrg)"/>
+        <!-- grenetiketter: i det åpne feltet over/under grenen, aldri på streken -->
+        <g text-anchor="middle" fill="#222">
+          <text x="205" y="118">Ikke saksøke</text>
+          <text x="205" y="240">Saksøke</text>
+          <text x="545" y="205">Marte vinner</text>
+          <text x="545" y="300">Marte taper</text>
+        </g>
+        <!-- noder -->
+        <circle cx="80"  cy="180" r="6" fill="#222"/>
+        <circle cx="380" cy="250" r="7" fill="#f4f4f2" stroke="#555" stroke-width="2.4"/>
+        <text x="80"  y="162" text-anchor="middle" fill="#12508f" font-weight="700">Marte</text>
+        <text x="380" y="282" text-anchor="middle" fill="#12508f" font-weight="700">Domstol</text>
+        <text x="392" y="100" fill="#555" font-size="16">Ingen sak</text>
+      </svg>
+      <p class="caption">Marte velger først om hun vil saksøke. Gjør hun det, avgjør domstolen utfallet.
+        <br>Vi ser foreløpig bort fra forlik — det kommer senere.</p>
+    </section>
+
+    <section>
+      <h2>Talleksempel</h2>
+      <ul>
+        <li>Sannsynligheten for at Marte vinner i retten er 70 %
+          <ul><li>Hun får da 150 000 i erstatning</li></ul>
+        </li>
+        <li>Peder sine saksomkostninger er 16 000</li>
+        <li>Marte sine saksomkostninger er 16 000</li>
+        <li>Den tapende part betaler alle saksomkostningene</li>
+      </ul>
+    </section>
+
+    <!-- Talleksempel-ask: Burde Marte saksøke? (Svar: Ja) -->
+    <section><div class="pollmount" data-poll="prosess_saksoke"></div></section>
+
+    <section>
+      <h2>Svar: Ja</h2>
+      <svg viewBox="0 0 900 330" role="img" aria-label="Spilltre med utfall: Marte saksøker, domstolen avgjør med 70 % for Marte"
+           style="width:90%;max-width:1020px;height:auto;font-family:inherit;font-size:16px">
+        <defs>
+          <marker id="arrN" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="1.5" refY="5" orient="auto">
+            <path d="M0,0 L12,5 L0,10 z" fill="#555"/>
+          </marker>
+          <marker id="arrG" markerUnits="userSpaceOnUse" markerWidth="14" markerHeight="12" refX="1.5" refY="5" orient="auto">
+            <path d="M0,0 L12,5 L0,10 z" fill="#0f9d78"/>
+          </marker>
+        </defs>
+        <!-- grener; piler ender like før løvnoden, tekst ligger i åpent felt -->
+        <line x1="100" y1="158" x2="348" y2="92"  stroke="#555"    stroke-width="2.4" marker-end="url(#arrN)"/>
+        <line x1="100" y1="164" x2="362" y2="224" stroke="#0f9d78" stroke-width="3.4" marker-end="url(#arrG)"/>
+        <line x1="398" y1="224" x2="666" y2="180" stroke="#555" stroke-width="2.4" marker-end="url(#arrN)"/>
+        <line x1="398" y1="236" x2="666" y2="290" stroke="#555" stroke-width="2.4" marker-end="url(#arrN)"/>
+        <g text-anchor="middle">
+          <text x="205" y="100" fill="#222">Ikke saksøke</text>
+          <text x="205" y="225" fill="#0b7a5e">Saksøke</text>
+          <text x="560" y="176" fill="#222">Marte vinner (70 %)</text>
+          <text x="560" y="304" fill="#222">Marte taper (30 %)</text>
+        </g>
+        <!-- noder -->
+        <circle cx="80"  cy="160" r="6" fill="#222"/>
+        <circle cx="380" cy="230" r="7" fill="#f4f4f2" stroke="#555" stroke-width="2.4"/>
+        <text x="80"  y="142" text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Marte</text>
+        <text x="380" y="262" text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Domstol</text>
+        <!-- utfall ved løvnodene -->
+        <text x="372" y="90"  fill="#222">(0, 0)</text>
+        <text x="694" y="178" fill="#222">(150 000, −182 000)</text>
+        <text x="694" y="300" fill="#222">(−32 000, 0)</text>
+      </svg>
+      <p class="caption">Utfall (Marte, Peder) i kroner. Taper Marte, dekker hun begge parters omkostninger (32 000).</p>
+      <p class="eq">0,70 · 150 000 − 0,30 · 32 000 = 95 400</p>
+    </section>
+
+    <!-- Mentimeter: Anta Marte saksøker. Hva vil Peder gjøre? (prediksjon, ingen fasit) -->
+    <section><div class="pollmount" data-poll="prosess_peder_valg"></div></section>
+
+    <section>
+      <h2>Saksøktes forventede nettotap</h2>
+      <p>Med 70 % sannsynlighet må Peder betale erstatningen på 150 000, og med samme
+         sannsynlighet taper han og dekker begge parters omkostninger (32 000):</p>
+      <p class="eq">0,70 · 150 000 + 0,70 · 32 000 = 127 400</p>
+      <p>Billigere enn å betale kravet på 150 000 direkte — så Peder lar heller saken gå
+         til retten enn å innfri kravet fullt ut.</p>
+    </section>
+
+    <section class="center" data-background-image="assets/prosess_forlik.png" data-background-size="cover" data-background-position="center"><h2>Forlik</h2></section>
+
+    <!-- Mentimeter: Høyeste beløp Peder vil betale i forlik (Svar: 127 400) -->
+    <section><div class="pollmount" data-poll="prosess_peder_forlik"></div></section>
+
+    <section>
+      <h2>Svar: 127 400</h2>
+      <p>Peder betaler aldri mer i forlik enn han forventer å tape i retten:</p>
+      <p class="eq">0,70 · 150 000 + 0,70 · 32 000 = 127 400</p>
+    </section>
+
+    <!-- Mentimeter: Laveste beløp Marte vil motta i forlik (Svar: 95 400) -->
+    <section><div class="pollmount" data-poll="prosess_marte_forlik"></div></section>
+
+    <section>
+      <h2>Svar: 95 400</h2>
+      <p>Marte godtar aldri mindre i forlik enn hun forventer å få i retten:</p>
+      <p class="eq">0,70 · 150 000 − 0,30 · 32 000 = 95 400</p>
+    </section>
+
+    <!-- Mentimeter: Hva tror dere forliket blir? (Svar: 111 400, Nash) -->
+    <section><div class="pollmount" data-poll="prosess_forlik_blir"></div></section>
+
+    <section>
+      <h2>Nash-forhandlinger</h2>
+      <svg viewBox="0 0 760 180" role="img" aria-label="Forliksrommet mellom 95 400 og 127 400 med Nash-midtpunktet 111 400"
+           style="width:92%;max-width:1000px;height:auto;font-family:inherit;font-size:16px">
+        <!-- forliksrom-bånd -->
+        <rect x="268" y="75" width="245" height="20" fill="#cdeee4"/>
+        <!-- akse -->
+        <line x1="150" y1="85" x2="610" y2="85" stroke="#555" stroke-width="2.4"/>
+        <!-- trusselpunkt-markører -->
+        <line x1="268" y1="70" x2="268" y2="100" stroke="#555" stroke-width="2.4"/>
+        <line x1="513" y1="70" x2="513" y2="100" stroke="#555" stroke-width="2.4"/>
+        <!-- Nash-midtpunkt -->
+        <line x1="391" y1="64" x2="391" y2="106" stroke="#0f9d78" stroke-width="3.4"/>
+        <circle cx="391" cy="85" r="6" fill="#0f9d78"/>
+        <text x="391" y="48" text-anchor="middle" fill="#0b7a5e" font-weight="700">Nash: 111 400</text>
+        <g text-anchor="middle" fill="#555">
+          <text x="268" y="126">Marte godtar</text><text x="268" y="144">≥ 95 400</text>
+          <text x="513" y="126">Peder gir</text><text x="513" y="144">≤ 127 400</text>
+        </g>
+      </svg>
+      <p class="eq">(95 400 + 127 400) / 2 = 111 400</p>
+      <p><em>På eksamen:</em> Skriv for eksempel «vi antar Nash-forhandlinger» eller «vi bruker Nash sin forhandlingsteori»</p>
+      <p class="src">Repetisjon: <a href="../book.html#nash-forhandlinger">Nash-forhandlinger (kap. 10)</a> — samme logikk som bruktbil-eksemplet</p>
+    </section>
+
+    <section>
+      <h2>Alltid mulighet for forlik</h2>
+      <p>Man kan vise at for alle mulige verdier av</p>
+      <ol>
+        <li>Martes sannsynlighet for å vinne</li>
+        <li>tvistesum</li>
+        <li>saksomkostninger</li>
+      </ol>
+      <p>vil det alltid finnes forlik begge parter foretrekker framfor rettssak.</p>
+      <p><strong>Grunn:</strong> Rettssaker er dyre</p>
+      <p class="eq">⇒ forlik er en Kaldor-Hicks-forbedring</p>
+      <p class="eq">⇒ det finnes forliksbeløp som begge foretrekker framfor rettssak</p>
+      <p style="opacity:0.5">= Pareto-forbedring</p>
+    </section>
+
+    <!-- ============ Så hvorfor inngår ikke alle forlik? ============ -->
+    <!-- Diskusjon (fritekst): Så hvorfor inngår ikke alle forlik? -->
+    <section><div class="pollmount" data-poll="prosess_hvorfor_ikke_forlik"></div></section>
+
+    <section>
+      <img src="assets/prosess_war.jpg" alt="Krig" style="max-height:440px;max-width:80%">
+      <p>Spørsmålet om hvorfor søksmål oppstår ligner spørsmålet om hvorfor kriger oppstår.</p>
+      <p>Det finnes alltid en fredsavtale som er bedre for begge enn krig.</p>
+    </section>
+
+    <section>
+      <h2>Mulige årsaker til rettssaker</h2>
+      <ol>
+        <li>I noen tilfeller er forlik ikke tillatt</li>
+        <li>Sammenbrudd i forhandlinger:
+          <ul><li>Asymmetrisk informasjon</li></ul>
+        </li>
+        <li>Ønske om at domstolene skal avklare et juridisk spørsmål</li>
+        <li>Omdømme</li>
+        <li>…</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Coase-teoremet</h2>
+      <div style="display:flex;gap:28px;align-items:center;justify-content:center">
+        <div style="flex:0 0 26%">
+          <img src="assets/coase.jpg" alt="Ronald Coase" style="max-height:280px;max-width:100%">
+          <p class="src">Ronald Coase (1910–2013) · Foto: <a href="https://commons.wikimedia.org/wiki/File:Coase_profile_2003.jpg" style="color:inherit;text-decoration:none">University of Chicago Law School</a></p>
+        </div>
+        <div style="flex:1;text-align:left">
+          <blockquote>Hvis rettigheter er veldefinerte og omsettelige, og transaksjonskostnadene er lik null, vil partene, uavhengig av rettslig fordeling av rådigheter, gjennom samarbeid frembringe et Pareto-effektivt resultat.</blockquote>
+          <p class="muted">Med andre ord: hvis det er billig å forhandle og håndheve kontrakter, vil vi få gode resultater.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Coase-teoremet</h2>
+      <ul>
+        <li>Et søksmål er ikke Kaldor-Hicks effektivt. Pengene brukt på advokater kunne vært brukt på noe produktivt.</li>
+        <li>Coase-teoremet sier derfor:</li>
+      </ul>
+      <blockquote>«Hvis transaksjonskostnadene er lave og eiendomsrettighetene er klart definerte og omsettelige, vil forlik sikre at det aldri blir noen søksmål.»</blockquote>
+      <p>Siden søksmål skjer, må det derfor være at enten transaksjonskostnadene er høye, eller at eiendomsrettighetene er uklart definerte eller ikke omsettelige.</p>
+    </section>
+
+    <section>
+      <h2>Omsettelige eiendomsrettigheter</h2>
+      <ul>
+        <li>For at forlik skal fungere, må Marte ha lov til å gi opp sin rett til å saksøke Peder i bytte mot en betaling</li>
+        <li>I Norge har Marte denne muligheten</li>
+        <li>Fravær av muligheten til å «omsette» denne retten (forlik ikke tillatt) kan forklare søksmål i andre sammenhenger</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Mulige årsaker til rettssaker</h2>
+      <ol>
+        <li><strong>Forlik ikke tillatt</strong></li>
+        <li>Sammenbrudd i forhandlinger
+          <ul><li>Asymmetrisk informasjon</li></ul>
+        </li>
+        <li>Ønske om at domstolene skal avklare et juridisk spørsmål</li>
+        <li>Omdømme</li>
+        <li>…</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Høye transaksjonskostnader</h2>
+      <p>I konteksten av forlik kan «høye transaksjonskostnader» bety «høye <strong>forhandlingskostnader</strong>»</p>
+      <p>En viktig årsak til at forhandlinger kan mislykkes: Asymmetrisk informasjon</p>
+    </section>
+
+    <section>
+      <h2>Mulige årsaker til rettssaker</h2>
+      <ol>
+        <li>Forlik ikke tillatt</li>
+        <li><strong>Sammenbrudd i forhandlinger</strong>
+          <ul><li><strong>Asymmetrisk informasjon</strong></li></ul>
+        </li>
+        <li>Ønske om at domstolene skal avklare et juridisk spørsmål</li>
+        <li>Omdømme</li>
+        <li>…</li>
+      </ol>
+    </section>
+
+    <!-- ============ Asymmetrisk informasjon ============ -->
+    <section class="center"><h2>Asymmetrisk informasjon</h2></section>
+
+    <section>
+      <h2>Ulik optimisme</h2>
+      <p><strong>Anta</strong> at partene er uenige om hvem som vinner:</p>
+      <ul>
+        <li>Marte er optimistisk og tror hun vinner med <strong>90 %</strong> sannsynlighet</li>
+        <li>Peder er optimistisk den andre veien og tror Marte bare vinner med <strong>10 %</strong></li>
+      </ul>
+      <p>Alt annet er som før: kravet er 150 000, og taperen dekker begge parters omkostninger (32 000).</p>
+    </section>
+
+    <section>
+      <h2>Ulik optimisme</h2>
+      <ul>
+        <li>Marte krever minst: <span class="eq" style="font-size:.95em">0,90 · 150 000 − 0,10 · 32 000 = 131 800</span></li>
+        <li>Peder gir høyst: <span class="eq" style="font-size:.95em">0,10 · 182 000 = 18 200</span> &nbsp;<span style="opacity:.6;font-size:.8em">(182 000 = 150 000 + 32 000)</span></li>
+      </ul>
+      <svg viewBox="0 0 880 230" role="img" aria-label="Partenes akseptable beløp overlapper ikke: Peder gir høyst 18 200, Marte krever minst 131 800"
+           style="width:92%;max-width:1020px;height:auto;font-family:inherit;font-size:16px">
+        <!-- Peder: gir ≤ 18 200 -->
+        <rect x="120" y="58" width="60" height="22" fill="#f6d6d3"/>
+        <text x="120" y="50" fill="#b3261e" font-size="15">Peder gir ≤ 18 200</text>
+        <!-- Marte: krever ≥ 131 800 -->
+        <rect x="555" y="102" width="225" height="22" fill="#cdeee4"/>
+        <text x="780" y="94" text-anchor="end" fill="#0b7a5e" font-size="15">Marte krever ≥ 131 800</text>
+        <!-- akse -->
+        <line x1="120" y1="150" x2="780" y2="150" stroke="#555" stroke-width="2"/>
+        <!-- markører -->
+        <line x1="180" y1="58"  x2="180" y2="156" stroke="#b3261e" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <line x1="555" y1="102" x2="555" y2="156" stroke="#0b7a5e" stroke-width="1.5" stroke-dasharray="4 3"/>
+        <text x="180" y="172" text-anchor="middle" fill="#b3261e" font-size="13">18 200</text>
+        <text x="555" y="172" text-anchor="middle" fill="#0b7a5e" font-size="13">131 800</text>
+        <!-- konklusjon -->
+        <text x="450" y="212" text-anchor="middle" fill="#222" font-weight="700" font-size="17">Tomt forliksrom ⇒ saken går til retten</text>
+      </svg>
+    </section>
+
+    <section>
+      <h2>Hvorfor ulike oppfatninger?</h2>
+      <p>Marte kan tro at sjansene hennes for å vinne er høyere enn hva Peder tror fordi:</p>
+      <ol>
+        <li>Hun kjenner til bevis <strong>som Peder ikke er klar over</strong> som viser at Peder er skyldig i skadene</li>
+        <li>Hun kjenner til presedenser og juridiske argumenter <strong>som Peder ikke er klar over</strong> som kan overbevise dommeren</li>
+      </ol>
+    </section>
+
+    <!-- Diskusjon: Er dette en overbevisende forklaring på rettssaker? -->
+    <section><div class="pollmount" data-poll="prosess_overbevisende"></div></section>
+
+    <section>
+      <h2>Hvorfor ulike oppfatninger?</h2>
+      <p>Marte kan tro at sjansene hennes for å vinne er høyere enn hva Peder tror fordi:</p>
+      <ol>
+        <li>Hun kjenner til bevis <strong>som Peder ikke er klar over</strong> som viser at Peder er skyldig i skadene</li>
+        <li>Hun kjenner til presedenser og juridiske argumenter <strong>som Peder ikke er klar over</strong> som kan overbevise dommeren</li>
+      </ol>
+      <p><strong>Problemet med denne forklaringen:</strong> Hvorfor deler ikke Marte informasjonen med Peder?</p>
+    </section>
+
+    <section>
+      <h2>Marte har insentiver til å dele informasjonen</h2>
+      <p>Anta at Marte legger fram beviset, og at Peder blir overbevist — nå er også han
+         enig i at Marte vinner med 90 %:</p>
+      <ul>
+        <li>Marte krever minst: <span class="eq" style="font-size:.95em">0,90 · 150 000 − 0,10 · 32 000 = 131 800</span></li>
+        <li>Peder gir høyst: <span class="eq" style="font-size:.95em">0,90 · 182 000 = 163 800</span></li>
+      </ul>
+      <svg viewBox="0 0 760 150" role="img" aria-label="Forliksrommet 131 800 til 163 800 med Nash-midtpunktet 147 800"
+           style="width:88%;max-width:900px;height:auto;font-family:inherit;font-size:16px">
+        <rect x="300" y="55" width="210" height="18" fill="#cdeee4"/>
+        <line x1="180" y1="64" x2="630" y2="64" stroke="#555" stroke-width="2.4"/>
+        <line x1="300" y1="50" x2="300" y2="78" stroke="#555" stroke-width="2.4"/>
+        <line x1="510" y1="50" x2="510" y2="78" stroke="#555" stroke-width="2.4"/>
+        <line x1="405" y1="44" x2="405" y2="84" stroke="#0f9d78" stroke-width="3.4"/>
+        <circle cx="405" cy="64" r="6" fill="#0f9d78"/>
+        <text x="405" y="32" text-anchor="middle" fill="#0b7a5e" font-weight="700">Nash: 147 800</text>
+        <text x="300" y="100" text-anchor="middle" fill="#555" font-size="14">131 800</text>
+        <text x="510" y="100" text-anchor="middle" fill="#555" font-size="14">163 800</text>
+      </svg>
+      <p>Marte får <strong>147 800</strong> ved å dele informasjonen, mot <strong>131 800</strong>
+         (= rettssak) ved ikke å dele. Hun har altså insentiver til å dele den!</p>
+    </section>
+
+    <section>
+      <h2>Mulig konklusjon</h2>
+      <ul>
+        <li>Det virker usannsynlig at søksmål skyldes asymmetrisk informasjon</li>
+        <li>Begge parter har insentiver til å dele informasjon som gjør dem optimistiske om utfallet i retten (for å få et bedre forlik)</li>
+      </ul>
+    </section>
+
+    <!-- Diskusjon: Argumenter for at søksmål likevel kan skyldes asymmetrisk informasjon -->
+    <section><div class="pollmount" data-poll="prosess_argumenter_asym"></div></section>
+
+    <section>
+      <h2>Rettssaker kan likevel skyldes asymmetrisk informasjon</h2>
+      <ol>
+        <li>Partene kan ha privat informasjon som er vanskelig eller umulig å dele på en troverdig måte.
+          <ul>
+            <li>Eksempel: Deres <em>preferanser</em></li>
+            <li>Eksempel: Peder vet at det ikke finnes vitner</li>
+          </ul>
+        </li>
+        <li>Å dele informasjon før rettssaken kan gjøre det lettere for den andre parten å forberede gode motargumenter.</li>
+        <li>Advokater kan velge å ikke dele informasjon med sine klienter.</li>
+      </ol>
+      <p class="src">For nysgjerrige: <a href="https://doi.org/10.2307/1911016" target="_blank" rel="noopener">Rubinstein (1985)</a></p>
+      <aside class="notes">
+        Punkt 1, eksempelet «preferanser»: en parts tålmodighet er privat og kan ikke deles
+        troverdig — prat er billig, og en utålmodig part vil gjerne framstå som tålmodig, siden
+        tålmodighet er forhandlingsmakt (Rubinstein). Rubinstein (1985) modellerer dette:
+        privat informasjon om tidspreferanser gjør at forhandlinger trekker ut og noen ganger
+        bryter sammen. Samme logikk dukker opp igjen i omdømme-forklaringen senere.
+      </aside>
+    </section>
+
+    <!-- ============ Preferanser ============ -->
+    <section class="center"><h2>Preferanser</h2></section>
+
+    <section>
+      <h2>Peders preferanser</h2>
+      <p>Anta begge tror sannsynligheten for at Marte vinner er 70 %</p>
+      <ul><li>Da koster søksmålet 127 400 i forventning for Peder</li></ul>
+      <p>Men Peders <em>subjektive kostnad</em> ved søksmålet kan være</p>
+      <table>
+        <thead>
+          <tr><th>mindre enn 127 400 hvis han</th><th>mer enn 127 400 hvis han</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>verdsetter å kunne utsette betalingen</li>
+              <li>ønsker et rykte som «tøff» i forliksforhandlinger</li>
+              <li>liker risiko</li>
+              <li>…</li>
+            </ul></td>
+            <td><ul>
+              <li>lider omdømmekostnader som følge av søksmålet</li>
+              <li>lider psykologisk stress fra søksmålet</li>
+              <li>ikke liker risiko</li>
+              <li>…</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Martes preferanser</h2>
+      <p>Anta begge tror sannsynligheten for at Marte vinner er 70 %</p>
+      <ul><li>Da gir søksmålet 95 400 i forventning for Marte</li></ul>
+      <p>Men Martes <em>subjektive verdi</em> av søksmålet kan være</p>
+      <table>
+        <thead>
+          <tr><th>mindre enn 95 400 hvis hun</th><th>mer enn 95 400 hvis hun</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><ul>
+              <li>ikke liker risiko</li>
+              <li>er utålmodig</li>
+              <li>lider psykologisk stress fra søksmålet</li>
+              <li>…</li>
+            </ul></td>
+            <td><ul>
+              <li>ønsker et rykte som «tøff» i forliksforhandlinger</li>
+              <li>«får glede av å se Peder lide»</li>
+              <li>…</li>
+            </ul></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Gleden ved å se Peder lide</h2>
+      <ul>
+        <li>Ved at Peder lider styrkes Martes omdømme — andre forstår at det ikke lønner seg å forsøke å utnytte henne</li>
+        <li>«Hevn» kan forstås som en rasjonell handling for å styrke ens omdømme</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Relatert eksempel</h2>
+      <p>Kriminelle kan ha nytte av et omdømme om å være villige til å ty til vold mot sine fiender</p>
+      <figure class="img-omitted" data-file="prosess_escobar.png" aria-label="Pablo Escobar"><figcaption>Bilde utelatt i åpen versjon</figcaption><!--teach:img <img src="assets/prosess_escobar.png" alt="Pablo Escobar" style="max-height:380px;max-width:70%">
+      <p class="src">Pablo Escobar</p> --></figure>
+    </section>
+
+    <section>
+      <h2>Omdømme om å være villig til å gå til sak</h2>
+      <div style="display:flex;flex-direction:column;gap:6px;align-items:center;max-width:680px;margin:.2em auto 0">
+        <figure class="img-omitted" data-file="prosess_sveaas1.png" aria-label="Omdømme om å gå til sak (1)"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Dagens Næringsliv</figcaption><!--teach:img <img src="assets/prosess_sveaas1.png" alt="Omdømme om å gå til sak (1)" style="width:100%"> --></figure>
+        <figure class="img-omitted" data-file="prosess_sveaas2.png" aria-label="Omdømme om å gå til sak (2)"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Dagens Næringsliv</figcaption><!--teach:img <img src="assets/prosess_sveaas2.png" alt="Omdømme om å gå til sak (2)" style="width:100%"> --></figure>
+        <figure class="img-omitted" data-file="prosess_sveaas3.png" aria-label="Omdømme om å gå til sak (3)"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Dagens Næringsliv</figcaption><!--teach:img <img src="assets/prosess_sveaas3.png" alt="Omdømme om å gå til sak (3)" style="width:100%"> --></figure>
+        <figure class="img-omitted" data-file="prosess_sveaas4.png" aria-label="Omdømme om å gå til sak (4)"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Dagens Næringsliv</figcaption><!--teach:img <img src="assets/prosess_sveaas4.png" alt="Omdømme om å gå til sak (4)" style="width:100%"> --></figure>
+        <figure class="img-omitted" data-file="prosess_sveaas5.png" aria-label="Omdømme om å gå til sak (5)"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Dagens Næringsliv</figcaption><!--teach:img <img src="assets/prosess_sveaas5.png" alt="Omdømme om å gå til sak (5)" style="width:100%"> --></figure>
+        <figure class="img-omitted" data-file="prosess_sveaas6.png" aria-label="Omdømme om å gå til sak (6)"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Dagens Næringsliv</figcaption><!--teach:img <img src="assets/prosess_sveaas6.png" alt="Omdømme om å gå til sak (6)" style="width:100%"> --></figure>
+        <figure class="img-omitted" data-file="prosess_sveaas7.png" aria-label="Omdømme om å gå til sak (7)"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Dagens Næringsliv</figcaption><!--teach:img <img src="assets/prosess_sveaas7.png" alt="Omdømme om å gå til sak (7)" style="width:100%"> --></figure>
+      </div>
+      <p class="src">Faksimile: Dagens Næringsliv</p>
+    </section>
+
+    <!-- ============ Kan informasjon om preferanser deles? ============ -->
+    <section class="center"><h2>Kan informasjon om preferanser deles?</h2></section>
+
+    <section class="dense">
+      <h2>Eksempel</h2>
+      <p>Anta Marte verdsetter søksmålet til</p>
+      <ul>
+        <li>95 400 hvis hun er <em>tålmodig</em></li>
+        <li>50 000 hvis hun er <em>utålmodig</em></li>
+      </ul>
+      <p>Nash-forhandlingsløsningen er</p>
+      <p class="eq">(95 400 + 127 400) / 2 = 111 400 hvis hun er tålmodig</p>
+      <p class="eq">(50 000 + 127 400) / 2 = 88 700 hvis hun er utålmodig</p>
+      <p>Hvis Marte er tålmodig, har hun insentiver til å fortelle dette til Peder for å styrke sin forhandlingsposisjon!</p>
+      <p>Fungerer dette? <strong>Sannsynligvis ikke. Det er vanskelig for Marte å troverdig kommunisere at hun er tålmodig.</strong></p>
+      <p>Problemet er at Marte har insentiver til å bløffe og hevde at hun er tålmodig også om hun er utålmodig.</p>
+    </section>
+
+    <section>
+      <h2>Eksempel på forliksforhandlinger hvis Marte er utålmodig</h2>
+      <div class="chat">
+        <div class="turn left"><div class="bubble"><span class="who">Marte</span>Jeg er veldig tålmodig, så jeg vil avslå ethvert forlikstilbud under 95 400.</div></div>
+        <div class="turn right"><div class="bubble"><span class="who">Peder</span>Jeg tror du bløffer. Du vil være villig til å akseptere 50 000. Mitt siste tilbud er 50 000.</div></div>
+        <div class="turn left"><div class="bubble"><span class="who">Marte</span>Ok, jeg aksepterer 50 000.</div></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Eksempel på forliksforhandlinger hvis Marte er tålmodig</h2>
+      <div class="chat">
+        <div class="turn left"><div class="bubble"><span class="who">Marte</span>Jeg er veldig tålmodig, så jeg vil avslå ethvert forlikstilbud under 95 400.</div></div>
+        <div class="turn right"><div class="bubble"><span class="who">Peder</span>Jeg tror du bløffer. Du vil være villig til å akseptere 50 000. Mitt siste tilbud er 50 000.</div></div>
+        <div class="turn left"><div class="bubble"><span class="who">Marte</span>Jeg avslår tilbudet. Vi sees i retten.</div></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Forhandlinger og asymmetrisk informasjon</h2>
+      <div style="display:flex;gap:30px;align-items:center;justify-content:center">
+        <img src="assets/prosess_used_car_dealer.jpg" alt="Bruktbilselger" style="flex:0 0 32%;max-width:32%;max-height:300px">
+        <div class="chat" style="flex:1;margin:0">
+          <div class="turn left"><div class="bubble"><span class="who">Du</span>«Jeg er ikke villig til å gi mer enn 150 000 for den»</div></div>
+          <div class="turn right"><div class="bubble"><span class="who">Bilselger</span>«Jeg selger den ikke for under 300 000»</div></div>
+        </div>
+      </div>
+      <p>Forhandlinger om pris kan trekke ut og i verste fall føre til at effektive avtaler ikke blir inngått.</p>
+    </section>
+
+    <section>
+      <h2>Forhandlinger og asymmetrisk informasjon</h2>
+      <div style="display:flex;gap:30px;align-items:center;justify-content:center">
+        <img src="assets/prosess_crash.jpg" alt="Bilkrasj" style="flex:0 0 32%;max-width:32%;max-height:300px">
+        <div class="chat" style="flex:1;margin:0">
+          <div class="turn right"><div class="bubble"><span class="who">Peder</span>«Jeg er ikke villig å betale mer enn 80 000 i et forlik»</div></div>
+          <div class="turn left"><div class="bubble"><span class="who">Marte</span>«Jeg aksepterer ikke et forlik under 120 000»</div></div>
+        </div>
+      </div>
+      <p>Forliksforhandlinger kan trekke ut og i verste fall føre til at et forlik ikke blir inngått.</p>
+    </section>
+
+    <section>
+      <h2>Konklusjon</h2>
+      <p class="big">Asymmetrisk informasjon om <em>preferanser</em> kan føre til søksmål.</p>
+    </section>
+
+    <section>
+      <h2>Rettssaker kan likevel skyldes asymmetrisk informasjon</h2>
+      <ol>
+        <li>Partene kan ha privat informasjon som er vanskelig eller umulig å dele på en troverdig måte.
+          <ul>
+            <li>Eksempel: Deres <em>preferanser</em></li>
+            <li>Eksempel: Peder vet at det ikke finnes vitner</li>
+          </ul>
+        </li>
+        <li>Å dele informasjon før rettssaken kan gjøre det lettere for den andre parten å forberede gode motargumenter.</li>
+        <li><strong>Advokater kan velge å ikke dele informasjonen med sine klienter.</strong></li>
+      </ol>
+    </section>
+
+    <!-- ============ Advokater som ikke deler informasjon ============ -->
+    <section class="center"><h2>Advokater som ikke deler informasjon</h2></section>
+
+    <section>
+      <h2>Advokater som ikke deler informasjon</h2>
+      <ul>
+        <li>Advokater får betalt for å gå i retten</li>
+        <li>De kan derfor råde sine klienter til å saksøke i stedet for å inngå forlik</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Eksperiment i arbeidsretten i Mexico</h2>
+      <img src="assets/prosess_mexico2.jpg" alt="Eksperiment i arbeidsretten i Mexico" style="max-height:420px;max-width:80%">
+      <p>Sadka et al (2024) fant at</p>
+      <ul>
+        <li>å informere arbeidere om sannsynligheten for å vinne rettssaken doblet andelen forlik</li>
+        <li>å informere deres advokater om dette hadde ingen effekt</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Mulige årsaker til rettssaker</h2>
+      <ol>
+        <li>Forlik ikke tillatt</li>
+        <li>Sammenbrudd i forhandlinger
+          <ul><li>Asymmetrisk informasjon</li></ul>
+        </li>
+        <li>Ønske om at domstolene skal avklare et juridisk spørsmål</li>
+        <li><strong>Omdømme</strong></li>
+        <li>…</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Omdømme som forklaring på rettssaker</h2>
+      <p>En annen teori om rettssaker involverer – i hvert fall <em>tilsynelatende</em> – ikke asymmetrisk informasjon:</p>
+      <ol>
+        <li>Saksøker vil beskytte sitt <strong>omdømme</strong> ved å vise at motparten ikke slipper billig unna</li>
+        <li>Saksøkte vil beskytte sitt <strong>omdømme</strong> ved å ikke gi seg uten kamp, for å unngå å invitere nye søksmål i fremtiden.</li>
+      </ol>
+      <p>Dersom de samlede omdømmekostnadene ved et forlik er høyere enn advokatkostnadene, vil partene ikke finne et forlik begge kan akseptere.</p>
+      <p>Dette er en veletablert idé i forhandlingsteori, men vi går ikke nærmere inn på den her.</p>
+      <p class="src">For nysgjerrige: <a href="https://doi.org/10.1111/1468-0262.00094" target="_blank" rel="noopener">Abreu &amp; Gul (2000)</a> · <a href="https://plato.stanford.edu/entries/game-evolutionary/" target="_blank" rel="noopener">hauk–due</a></p>
+      <aside class="notes">
+        Dette er egentlig samme sak som punkt 2 (asymmetrisk informasjon): den private infoen
+        gjelder <em>preferanser</em> — som i Rubinstein-mekanismen tidligere, der en utålmodig part
+        holder ut for å framstå som tålmodig. Det distinkte her er <em>lag 2</em>: man holder ut
+        ikke bare for å bedre <em>denne</em> delingen, men for å verne omdømmet overfor
+        <em>framtidige</em> motparter. Ønsket om å virke tøff <em>forsterker</em> altså det
+        opprinnelige informasjonsproblemet: etterligningen ødelegger informasjonen som ellers
+        kunne gitt forlik.
+
+        Den klassiske omdømmelitteraturen (Abreu &amp; Gul 2000; kjededrivermodellene Kreps &amp;
+        Wilson 1982, Milgrom &amp; Roberts 1982; «repeat players» hos Galanter 1974) bygger på en
+        antatt sannsynlighet for en «sta»/forpliktet type som rasjonelle parter etterligner — en
+        omdiskutert antagelse. Et mer tilfredsstillende, fullstendig «rasjonelt» alternativ er
+        evolusjonær spillteori: i hauk–due eksisterer harde og føyelige side om side i likevekt
+        (ESS) uten at noen er irrasjonelle, og kostbar konflikt oppstår med positiv sannsynlighet.
+        Poenget vi trenger: en stabil <em>fordeling</em> av konfliktvilje i befolkningen kan være
+        et likevektstrekk, ikke en anomali — å være tøff lønner seg akkurat når det er sjeldent.
+        Hvor en parts type kommer fra (arv, oppvekst, strategisk forpliktelse, rollen som
+        storspiller) spiller ingen rolle for argumentet.
+
+        Hvis vi lar omdømme virke over gjentatte tvister: det trekker to veier — flere kamper på
+        den intensive marginen (man holder ut lenger for å verne ryktet), men færre på den
+        ekstensive (et troverdig rykte skremmer motparter fra å utfordre, og kjent type fjerner
+        screening-behovet). Tommelfinger: omdømme gjør hver konflikt verre, men færre konflikter
+        blir utkjempet. Mot engangsmotparter dominerer avskrekkingen (færre saker); er begge
+        storspillere, kan gjensidig ryktevern gi flere og lengre saker.
+      </aside>
+    </section>
+
+    <section>
+      <h2>Konklusjoner</h2>
+      <ul>
+        <li>Saksøkernes preferanser former utfallet av forliksforhandlinger</li>
+        <li>Forlik er alltid mulig i teorien</li>
+        <li>Men asymmetrisk informasjon om preferanser betyr at forhandlinger noen ganger bryter sammen og søksmål skjer</li>
+        <li>Advokater kan også lure sine klienter til å avvise forlik</li>
+      </ul>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();   // adds the "Vis transkript" toggle when the deck has a transcript
+</script>
+</body>
+</html>

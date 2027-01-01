@@ -1,0 +1,7 @@
+#+TITLE: Tyveri
+#+SUBTITLE: Strafferett
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+Hvorfor er tyveri straffbart? Forklar ved hjelp av økonomisk teori.

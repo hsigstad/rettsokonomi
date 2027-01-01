@@ -1,0 +1,267 @@
+** Advokatmarkedet
+:PROPERTIES:
+:CUSTOM_ID: advokatmarkedet
+:END:
+
+# KILDER: lec05 (2025-09-16) ~[00:17–01:41] + slides 05-litigation/3lawyer.org. Alle
+#   tall fra 3lawyer.org: case (selskap saksøker leverandør 5 mill; advokat 5 000 kr/t);
+#   timer→P-tabell (0/10/…/110 t → 0,0/23,3/…/59,2 %); klient-optimum 100 t (fordel av
+#   10 t faller under kostnad 50 etter 100 t); timepris-fallgruver; 10 % suksesshonorar
+#   → 20 t; forlikstilbud 1,7 mill (klient beholder 1,5 vs føre videre ~1,6; advokat
+#   170 000 vs 125 000); selge søksmålet 2,3 mill (begge bedre stilt: selskap 2,3 vs 1,6,
+#   advokat 100 000 vs 75 000; forbudt selv i USA); tre grunner salg ikke funker; norsk
+#   forbud (RGA 3.3.2); kombinasjon timepris+suksesshonorar (10 000/2 000 per t).
+# REVIDERT 2026-10-26 (Henriks hypothes.is-merknader): fjernet Mexico/Sadka 2024,
+#   forbudsbegrunnelsene (NOU 1992:24/2001:32/2002:18, Ryssdal, Eisen, Santore & Viard
+#   2001, Kongsberg/korrupsjon), Vlantana-avsnittet og hele «Advokatfirmaer»-seksjonen
+#   (5 store firmaer); §19.2 omdøpt til «Suksesshonorar», «Hvorfor forbudet i Norge?» →
+#   «Suksesshonorar i Norge».
+# RESOLVED (jf. skjelett-hint + brief åpne-spm): suksesshonorarsats = SLIDENE 10 % → 20 t
+#   (ikke forelesningens muntlige 20 %); "selge søksmålet"-pris = SLIDENE 2,3 mill (COMMENT
+#   2,4 = advokatens forventede verdi ved 100 t; 2,3 er prisen som gir advokaten 100 000).
+# FLAGG for Henrik: i forlik-eksemplet blander sliden faktorene litt (klient: 1,7·0,90=1,5
+#   vs 5·0,42·0,80=1,6; advokat bruker P=35 %). Jeg gjengir Henriks konklusjonstall
+#   (1,5 vs 1,6; 170 000 vs 125 000) og selve poenget (advokaten råder til forlik mot
+#   klientens interesse) uten å eksponere faktor-uoverensstemmelsen. Bekreft.
+# REDAKSJONELT: agentproblem brukes UFORMELT (ikke "moral hazard"). "Grunnlag som brukes"
+#   utvidet med Effektive kontrakter (selge-søksmålet hviler på maksimer-summen-logikken);
+#   Nash-forhandlinger, Forlik og søksmål og Omdømme refereres i brødtekst.
+# EKSAMENSOPPGAVE = meglerhonorar = ØVING 3 (assignments/3megler). Per spec-regel
+#   (Henrik 2026-08-16): live eksamensøving → DATO-GATET examquestion, plassert i det
+#   kapitlet den passer best (advokat-honorar → her), og den ferdig-utregnede løsningen
+#   skal IKKE stå i brødteksten (brødteksten bruker det ikke-øvings-caset "leie advokat",
+#   5 mill). goodanswer/examplesolution gates av `release` under `--gate`.
+#   RELEASE er provisorisk 2026-12-01 — sett den til rett ETTER Øving 3 når 2026-
+#   øvingskalenderen er klar (bekreft med Henrik).
+
+#+begin_chapterorientationbox
+
+*Grunnlag som brukes:*
+- [[#rettslige-insentiver][Rettslige insentiver]]
+- [[#asymmetrisk-info][Asymmetrisk informasjon]]
+- [[#effektive-kontrakter][Effektive kontrakter]]
+
+*Læringsmål:*
+analysere agentproblemer og hvordan honorar- og insentivordninger bør utformes for å styre en
+agents innsats, med forholdet mellom klient og advokat som gjennomgangseksempel.
+
+#+end_chapterorientationbox
+
+*Typer spørsmål du bør kunne svare på*
+
+#+begin_questionblock
+
+- Hvordan bør en advokat betales, og hvordan vrir de ulike honorarformene innsatsen og rådene hennes?
+- Kan du stole på at advokaten gir råd i din interesse – og ikke i sin egen?
+
+#+end_questionblock
+
+#+ATTR_HTML: :data-activation-id am-1 :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: Du betaler advokaten en andel (f.eks. 10 %) av det du vinner. Hvordan vrir det innsatsen hennes?
+
+#+OPTION: a
+Hun jobber for mange timer, siden hun tjener på hver time
+
+#+OPTION: b :correct t
+Hun jobber for få timer og blir for ivrig etter å forlike, siden hun bare bærer en liten del av gevinsten men hele kostnaden ved egen tid
+
+#+OPTION: c
+Hun jobber akkurat det antallet timer som er optimalt for deg
+
+#+OPTION: d
+Insentivene endres ikke – honorarformen er uten betydning
+
+#+CORRECT_EXPLANATION:
+Riktig. Med et suksesshonorar bærer advokaten hele kostnaden ved egen tid, men får
+bare en andel av gevinsten. Da lønner det seg for henne å stanse innsatsen tidlig – og
+å ta et raskt forlik framfor å arbeide videre. Insentivene til effektivitet er bedre enn
+ved ren timepris, men innsatsnivået blir for lavt.
+
+#+INCORRECT_EXPLANATION:
+Ikke helt. Poenget er at advokaten bærer hele kostnaden ved sin egen tid, men bare får
+en andel (f.eks. 10 %) av gevinsten. Da jobber hun for få timer og blir for ivrig etter
+å forlike. (For mange timer er derimot faren ved timepris.)
+#+end_activationquestion
+
+Når du havner i en tvist, må du som regel leie inn en advokat til å føre saken. Men
+advokatens interesser er ikke uten videre de samme som dine: hun tjener på saken på en
+annen måte enn du gjør. Forholdet mellom klient og advokat er et *agentproblem* – du
+(prinsipalen) må få en agent til å handle i din interesse – og honorarkontrakten er
+verktøyet du har. Som i [[#rettslige-insentiver][Rettslige insentiver]] er det
+kontrakten som setter agentens gevinst, og dermed hennes insentiver.
+
+*** Klient og advokat: et agentproblem
+
+Tenk deg at selskapet ditt vil saksøke en leverandør. Jo mer advokaten arbeider, desto
+større er sjansen for å vinne – men med avtakende utbytte. Du vil ha henne til å arbeide
+så lenge, men bare så lenge, de neste timene øker den forventede gevinsten (økt
+vinnersannsynlighet ganger det saken er verdt) mer enn de koster. Det gir et optimalt
+timetall for deg: der marginalnytten av mer arbeid akkurat dekker timekostnaden. Det
+gjennomgåtte eksemplet nedenfor regner det ut med tall.
+
+Problemet er at du sjelden kan kontrollere om advokaten faktisk arbeider mot dette nivået.
+Med en ren *timepris*-kontrakt kan flere ting gå galt: hun kan føre opp flere timer enn hun
+jobber, jobbe ineffektivt, si at hun trenger mer tid enn hun gjør, og gi råd – om å ikke
+forlike, om å anke – som først og fremst øker antall fakturerbare timer. Advokaten vet mer
+om saken enn deg (se [[#asymmetrisk-info][Asymmetrisk informasjon]]), og den kunnskapen kan
+hun bruke i egen favør.
+
+Et direkte grep er å knytte betalingen til resultatet – et suksesshonorar. Men det løser
+ikke alt, som vi nå skal se.
+
+*** Suksesshonorar
+
+Får advokaten i stedet en andel av det du vinner, bærer hun hele
+kostnaden ved egen tid, men får bare en brøkdel av gevinsten. Fordelen av å arbeide mer
+skaleres derfor ned til den samme brøkdelen, mens kostnaden er uendret – og hun stopper
+langt under det timetallet som er best for deg.
+
+Suksesshonoraret vrir også forliksrådene. Et forlik gir advokaten en andel av
+forlikssummen med det samme, mot å slippe mer eget arbeid; å føre saken videre koster henne
+full tid for bare en brøkdel av den ekstra gevinsten. Derfor kan hun råde deg til å forlike
+selv når du selv er best tjent med å føre saken videre – stikk i strid med din egen
+interesse. Timepris og suksesshonorar feiler altså på hver sin måte:
+
+#+ATTR_HTML: :class matrix
+| Suksesshonorar | Timepris |
+|---+---|
+| Advokaten jobber for få timer | Advokaten fakturerer for mange timer |
+| Insentiv til å være effektiv | Ingen insentiv til å være effektiv |
+| For ivrig etter å forlike | For tilbakeholden med å forlike |
+
+*Å selge søksmålet.* Finnes det en kontrakt som gir de riktige insentivene? Tenk deg at
+advokaten kjøper hele saken: hun får \(100\,\%\) av utfallet mot en fast betaling til deg.
+Nå bærer hun både hele kostnaden og hele gevinsten, og vil derfor arbeide akkurat det
+timetallet som er samfunnsøkonomisk optimalt. Dette er den samme logikken som i
+[[#effektive-kontrakter][Effektive kontrakter]]: den beste kontrakten maksimerer summen av
+begge parters nytte, og prisen kan så justeres slik at begge kommer bedre ut (se
+[[#worked-examples-advokatmarkedet][det gjennomgåtte eksemplet]]).
+
+Denne type kontrakt er forbudt – til og med i USA. Men selv om det hadde vært lov, ville
+det sannsynligvis ikke løst alle problemene i markedet for tvisteløsning i praksis: For det
+første mister du all interesse i å hjelpe til: har du solgt saken, har du ingen grunn
+til å bidra med bevis eller stå troverdig i vitneboksen, og mange saker vinnes bare med
+klientens medvirkning. For det andre vet du ikke sikkert hva saken er verdt, og
+advokaten kan friste deg til å selge billig – noe du kan motvirke ved å la flere
+advokater by. For det tredje har du privat informasjon om saken, og advokaten kan
+frykte at du prøver å selge henne en dårlig sak – akkurat lemons-problemet fra
+[[#asymmetrisk-info][Asymmetrisk informasjon]].
+
+*Suksesshonorar i Norge.* Regler for god advokatskikk (§ 3.3.2) forbyr salær på
+prosent- eller andelsbasis. En «no cure no pay»-avtale – at advokaten bare får betalt
+hvis du vinner – er tillatt; det som ikke er tillatt, er at betalingen er en andel av
+det du vant. En grunn til forsiktighet er at sterke resultatbaserte insentiver også kan
+friste til uetisk opptreden for å vinne – å presse vitner, pynte på bevis, eller i verste
+fall forsøke å påvirke dommeren utilbørlig.
+
+I praksis kombinerer norske advokater ofte timepris og et mildt suksesselement (for
+eksempel \(10\,000\) kroner timen ved seier, \(2\,000\) ved tap). Det gir noe insentiv til
+å vinne, men trolig for svakt, og faren for overfakturering består.
+
+*** Omdømme og relasjoner
+
+Ingen honorarform løser agentproblemet alene – hver form har sin svakhet. Da blir mindre
+formelle mekanismer desto viktigere. Du kan velge en advokat med godt omdømme, bygge en
+langsiktig relasjon der advokaten har noe å tape på å skuffe deg, eller bruke en fast
+internadvokat hvis interesser ligger tettere opp til dine (se
+[[#omdomme][Omdømme og gjentatte interaksjoner]]). I et marked der innsatsen og rådene er
+vanskelige å observere – og dermed vanskelige å feste i en kontrakt – bærer omdømme og
+relasjoner mye av tilliten mellom klient og advokat.
+
+*** Gjennomgåtte eksempler
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: worked-examples-advokatmarkedet
+:HTML_CONTAINER_CLASS: structural-section worked-examples-section
+:END:
+
+#+ATTR_HTML: :data-title Tre honorarkontrakter for samme sak
+#+begin_workedexample
+Saken: selskapet krever \(5\) millioner, og advokaten koster \(5\,000\) kroner timen. Jo mer
+hun arbeider, desto større vinnersannsynlighet – men med avtakende utbytte:
+
+#+ATTR_HTML: :class matrix
+| Advokattimer | Sannsynlighet for å vinne | Fordel av de siste 10 timene |
+|---+---+---|
+| 0 | 0,0 % | – |
+| 10 | 23,3 % | 1 165 |
+| 20 | 35,0 % | 583 |
+| 50 | 50,0 % | 167 |
+| 90 | 57,3 % | 64 |
+| *100* | *58,3 %* | *53* |
+| 110 | 59,2 % | 45 |
+
+#+ATTR_HTML: :class caption
+Fordel = økningen i vinnersannsynlighet \(\times 5\) millioner, i NOK 1 000. Kostnaden ved
+10 timer er \(10 \times 5\,000 = 50\,000\) (altså 50 i samme enhet).
+
+Du vil ha advokaten til å arbeide så lenge de neste ti timene øker forventet gevinst mer enn
+de koster. Kostnaden er alltid \(50\); ved \(100\) timer er fordelen \(53 > 50\), men de
+neste ti gir bare \(45 < 50\), så det optimale er 100 timer. Hva gjør hver honorarform?
+
+- *Timepris.* Du observerer ikke hvor mange timer hun faktisk jobber. Hun kan derfor
+  fakturere \(100\) timer, men legge ned mindre; hun kan jobbe ineffektivt; hun kan
+  hevde at hun trenger mer enn \(100\) timer for å vinne saken; og hun kan råde deg til
+  å la være å forlike eller til å anke, slik at hun kan fakturere flere timer. Det kan
+  også slå motsatt vei: har hun en mer verdifull bruk av tiden sin – en annen klient som
+  betaler mer per time – kan hun hevde at saken trenger mindre enn \(100\) timer, eller bli
+  for ivrig etter å råde deg til å forlike.
+- *Suksesshonorar (\(10\,\%\)).* Advokaten får bare en tidel av gevinsten, men bærer hele
+  kostnaden ved egen tid. Fordelen av ti ekstra timer blir \(117, 58, 35, \dots\) mot en
+  kostnad på \(50\) – hun stopper etter \(20\) timer. Får hun et forlikstilbud på
+  \(1{,}7\) millioner, råder hun deg til å ta det (\(170\,000\) mot \(125\,000\) for
+  henne), selv om du er best tjent med å føre saken videre (\(1{,}6\) mot \(1{,}5\)
+  millioner for deg).
+- *Selge søksmålet.* Advokaten får \(100\,\%\) av utfallet mot å betale deg
+  \(2{,}3\) millioner. Nå bærer hun både kostnad og gevinst, jobber \(100\) timer, og
+  begge kommer bedre ut enn ved suksesshonorar (selskapet \(2{,}3\) mot \(1{,}6\)
+  millioner; advokaten \(100\,000\) mot \(75\,000\)). Kontrakten maksimerer summen av
+  nyttene – men er forbudt, og svekker dessuten dine egne insentiver til å bidra i saken.
+
+*Lærdom.* Ingen enkel honorarform gir perfekte insentiver. Den som maksimerer den
+samlede nytten (og lar prisen justeres) er best i teorien, men praktiske hensyn –
+klientens medvirkning, asymmetrisk informasjon og regelverket – gjør at omdømme,
+relasjoner og valg av advokat fortsatt betyr mye.
+#+end_workedexample
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-advokatmarkedet
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+- Klient og advokat er et agentproblem: honorarkontrakten setter advokatens gevinst og
+  dermed hennes innsats og råd.
+- Timepris gir for mange (og ineffektive) timer og for lite forlik; du kan sjelden
+  kontrollere den faktiske innsatsen.
+- Suksesshonorar gir for få timer og for ivrige forliksråd, fordi advokaten bare får en
+  andel av gevinsten men bærer hele kostnaden ved egen tid.
+- Å selge søksmålet gir riktige innsatsinsentiver for advokaten, men er forbudt, fjerner
+  klientens egne insentiver og støter dessuten på lemons-problemet.
+- Norge forbyr andelsbaserte salær, men tillater «no cure no pay».
+- Suksesshonorar løser ikke alle problemene i markedet for tvisteløsning; omdømme,
+  internadvokat og langsiktige relasjoner vil derfor fortsatt være viktige.
+
+*** Eksamensoppgaver
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-advokatmarkedet
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+ATTR_HTML: :data-question-id advokatmarkedet-eq1
+#+begin_examquestion
+#+EXAM_TITLE: Honorarmodell for et eiendomsmeglerfirma (Eksamensøving 11)
+#+PROPERTY: chapter 19
+#+PROPERTY: source Eksamensøving 11
+#+PROPERTY: release 2026-12-01
+#+PROPERTY: oving megler-honorar
+#+INCLUDE: "../../assignments/questions/.gen/megler-honorar.question.org"
+#+begin_goodanswer
+#+INCLUDE: "../../assignments/questions/.gen/megler-honorar.goodanswer.org"
+#+end_goodanswer
+#+begin_examplesolution
+#+INCLUDE: "../../assignments/questions/.gen/megler-honorar.examplesolution.org"
+#+end_examplesolution
+#+end_examquestion

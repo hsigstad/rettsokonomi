@@ -1,0 +1,22 @@
+name: Public-safety guard
+
+# This repo is public and is the instructor's working repo, so every push is a
+# publish. This guard fails the build if anything that must stay private (the
+# live/upcoming exam, the future question bank, or student data) is tracked.
+# It is the real backstop — local pre-commit hooks can be bypassed; CI cannot.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check that no private material is tracked
+        run: python build/check_public_safe.py

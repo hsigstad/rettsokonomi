@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Hvis du bruker eller tilpasser dette materialet, siter det som angitt nedenfor."
+title: "Rettsøkonomi"
+abstract: >-
+  Åpen lærebok med forelesningsslides, øvingsoppgaver og øvelseseksamener for
+  et kurs i rettsøkonomi på norsk. Lisensiert under CC BY 4.0 (med unntak av
+  tredjeparts figurer; se NOTICE).
+type: software
+authors:
+  - family-names: Sigstad
+    given-names: Henrik
+    affiliation: "Handelshøyskolen BI"
+license: CC-BY-4.0
+repository-code: "https://github.com/hsigstad/rettsokonomi"
+url: "https://hsigstad.github.io/rettsokonomi/"
+date-released: 2027-01-01
+keywords:
+  - rettsøkonomi
+  - law and economics
+  - åpen lærebok
+  - open textbook
+  - OER
+  - undervisning

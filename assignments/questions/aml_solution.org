@@ -1,0 +1,62 @@
+#+TITLE: AML
+#+SUBTITLE: Eksempelsvar
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+Ifølge en [[https://risk.lexisnexis.com/global/en/insights-resources/research/true-cost-of-financial-crime-compliance-study-global-report][studie]] koster AML 274,1 milliarder dollar årlig på verdensbasis.
+Til sammenligning er det anslått at mengden penger som hvitvaskes hvert år ligger mellom 767 milliarder og 2 000 milliarder dollar ([[https://www.unodc.org/unodc/en/money-laundering/overview.html][UNODC]]).
+Ifølge UNODC blir bare 0,2 % av kriminelle inntekter beslaglagt gjennom AML – kostnadene er med andre ord mer enn 100 ganger høyere enn beløpet som beslaglegges.
+Er de store utgiftene til AML rettferdiggjort? Hvilke faktorer vil være viktige for svaret? Diskuter ved bruk av økonomisk teori og gi konkrete eksempler.
+
+# SINGLE SOURCE: the book (når øvingen kobles inn) pulls the two blocks below
+# into its exam-question boxes via build/inject_oving.py, og studentsiden +
+# instruktør-cockpit rendrer dem som bokser. Hold sub-punkter som *bold lead-ins*
+# (ikke ** overskrifter), og unngå nøstede blokker inne i blokkene, så innholdet
+# er gyldig i bokas example-solution-blokk. (Sjekkes av build/lint_solutions.py.)
+
+#+begin_goodanswer
+Et godt svar bygger på nytte-kostnadsanalyse og den økonomiske teorien om kriminalitet. Poenget er at AML ikke rettferdiggjøres av hvor mye som beslaglegges, men av om den reduserte kriminaliteten er verdt mer enn kostnadene. Et sterkt svar viser at AML i hovedsak virker ved å gjøre hvitvasking dyrere – en kostnad de kriminelle må bære – og ikke primært gjennom beslag, og setter opp nytten (redusert kriminalitet) mot kostnadene (de oppgitte AML-utgiftene pluss at hvitvasking blir mer ressurskrevende). Det beste svaret drøfter hva nytten avhenger av: hvor mye AML øker prisen på og oppdagelsesrisikoen ved hvitvasking, hvor mye kriminalitet som dermed ikke lenger lønner seg, og de sosiale kostnadene ved den kriminaliteten – og påpeker at målet er å gjøre hvitvasking kostbar, ikke å stoppe den helt, slik at et fortsatt stort hvitvasket beløp ikke i seg selv betyr at AML er mislykket. Gjerne med et talleksempel.
+#+end_goodanswer
+
+#+begin_examplesolution
+En god besvarelse bør basere seg på en nytte-kostnadsanalyse og den økonomiske teorien om kriminalitet. Her er et eksempel på en mulig analyse. Se for deg en bedrager som vurderer å begå et bedrageri som kan gi NOK 1 million. Anta at straffen om bedrageren blir oppdaget er en bot på NOK 5 millioner, og at sannsynligheten for å bli oppdaget er 10 %. Bedrageren vil begå bedrageriet om han kan dra nytte av utbyttet:
+
+\[ 1\,000\,000 \times 90\,\% > 5\,000\,000 \times 10\,\% \]
+
+I praksis må beløpet hvitvaskes. Anta at hvitvaskeren blir oppdaget med sannsynlighet 20 % og da får en bot på NOK 1 million. For å være villig til å ta på seg hvitvaskingen må hvitvaskeren få betalt et beløp \(X\) slik at
+
+\[ X \times 80\,\% > 1\,000\,000 \times 20\,\% \]
+
+Hvitvaskeren må med andre ord få betalt minst 250 000. Etter å ha betalt 250 000 til hvitvaskeren sitter bedrageren igjen med 750 000. Bedrageriet lønner seg fortsatt:
+
+\[ 750\,000 \times 90\,\% > 5\,000\,000 \times 10\,\% \]
+
+Men om AML gjør sannsynligheten for at hvitvaskeren blir tatt tilstrekkelig høy, vil det ikke lenger lønne seg å begå bedrageriet. AML kan også øke sannsynligheten for at bedrageren blir tatt. Nytten ved AML, ifølge denne teorien, er at den reduserer antall bedragerier (og annen kriminalitet). Kostnaden ved AML er oppgitt i oppgaveteksten. I tillegg kommer kostnaden ved selve hvitvaskingen: AML gjør hvitvasking mer kompleks og legger dermed beslag på ressurser (hvitvaskerens tid) som kunne vært brukt til produktivt arbeid (denne økningen motvirkes delvis av lavere etterspørsel etter hvitvasking). En nytte-kostnadsanalyse blir derfor:
+
+| *Nytte ved AML*       | *Kostnader ved AML*      |
+|-----------------------+--------------------------|
+| Redusert kriminalitet | USD 274,1 milliarder     |
+|                       | Mer kompleks hvitvasking |
+
+Hvorvidt AML-kostnadene kan rettferdiggjøres, avhenger av om nytten av redusert kriminalitet er over USD 274,1 milliarder (pluss de økte kostnadene til hvitvasking). Denne reduksjonen avhenger av:
+
+1. Hvor mye AML
+   - a. øker prisen på hvitvasking
+   - b. øker sannsynligheten for at utbyttet blir beslaglagt
+   - c. øker sannsynligheten for at bedrageren blir tatt
+2. Hvor mye kriminalitet som ikke lenger er lønnsomt på grunn av disse økte kostnadene
+3. De sosiale kostnadene ved kriminaliteten som ikke lenger blir begått
+
+*1a. Hvor mye AML øker prisen på hvitvasking.* Dette avhenger av (1) hvor mye AML øker sannsynligheten for at hvitvaskeren blir tatt, (2) hva straffen for hvitvasking er, og (3) hvor mye ressurser hvitvaskeren må bruke på å omgå AML (f.eks. ved å hvitvaske gjennom reelle selskaper i stedet for stråselskaper). AML har for eksempel ingen effekt om det finnes én måte å hvitvaske på som ikke oppdages og ikke gir ekstra kostnader. Det er derfor avgjørende at det ikke finnes «hull» i systemene: finnes det én bank uten effektiv AML, vil hvitvaskere bruke den. (For å hindre dette kan man se for seg at banken «svartelistes» som høyrisiko av andre banker, slik at det blir vanskelig for de kriminelle å bruke pengene de har der.) I forelesning har vi sett et eksempel der hvitvaskeren blir betalt 30 % av utbyttet; antar vi at prisen på hvitvasking ville vært tilnærmet null uten AML, er dette en indikasjon på at AML øker kostnaden ved hvitvasking betraktelig.
+
+*1b. Hvor mye AML øker sannsynligheten for at utbyttet blir beslaglagt.* Av oppgaveteksten er det estimert at 0,2 % av utbyttet beslaglegges i snitt. Denne mekanismen gir derfor en svært liten reduksjon i lønnsomheten til kriminelle handlinger.
+
+*1c. Hvor mye AML øker sannsynligheten for at bedrageren blir tatt.* Dette er vanskelig å kvantifisere.
+
+*2. Hvor mye kriminalitet som ikke lenger er lønnsomt.* Dette avhenger av hvor mange kriminelle handlinger som «så vidt» er lønnsomme, og er også vanskelig å kvantifisere.
+
+*3. De sosiale kostnadene ved kriminaliteten som ikke lenger blir begått.* Å kvantifisere den økonomiske kostnaden ved ulike typer kriminalitet er vanskelig. Den økonomiske kostnaden ved et tyveri på NOK 100 000 er for eksempel ikke lik NOK 100 000: offerets tap på 100 000 motsvares av tyvens gevinst. De sosiale kostnadene ved tyveri er de som ble diskutert i løsningen på Innlevering 1 – feilallokering av ressurser, svekket investeringsinsentiv, økte beskyttelseskostnader – og kan være langt høyere (eller lavere) enn 100 000.
+
+*Oppsummering.* Vårt beste estimat er at AML gjør at kriminelle må betale 30 % av utbyttet til hvitvaskeren, og at 0,2 % beslaglegges; i tillegg kan AML øke sannsynligheten for at kriminelle blir tatt. Spørsmålet er da (1) hvor mange kriminelle handlinger som ikke lenger er lønnsomme når utbyttet reduseres med 30,2 %, og (2) hva de sosiale kostnadene ved disse handlingene er. Er de sosiale kostnadene over USD 274,1 milliarder (pluss de økte kostnadene til hvitvasking), er AML-arbeidet verdt det. Merk at målet med å bekjempe hvitvasking ikke er å stoppe den, men å gjøre den mer kostbar – at det fortsatt hvitvaskes mellom 767 og 2 000 milliarder dollar hvert år, betyr derfor ikke nødvendigvis at AML er en fiasko.
+#+end_examplesolution

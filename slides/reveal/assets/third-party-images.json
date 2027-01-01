@@ -1,0 +1,1200 @@
+{
+  "_about": "Third-party images used in the slide decks (news/faksimile screenshots, press photos, logos, document/filing screenshots, book covers, infographics). These are NOT relicensed under the repo's CC BY 4.0 — they remain their owners' property, reproduced for teaching (sitatrett / citation). This file is the provenance ledger: the `source` is the credit shown on the slide; `url` points an adapter (or its agent) to where the material came from, for re-sourcing or replacement. Own-made diagrams, game trees, payoff tables, economic graphs and AI-generated images (see ai-images.json) are NOT listed here. PUBLIC-BUILD STRIP: this ledger doubles as the strip-list — build/img_strip.py replaces every non-free-licensed entry's <img> with a captioned placeholder in the public repo and moves the real pixel into ELE3786-private/slides-assets/ (run `img_strip.py . restore` to rebuild the full teaching decks). Freely-licensed/AI/own images are left as real pixels. See docs/image_strip_workflow.md.",
+  "_schema": {
+    "file": "asset filename",
+    "decks": "decks that use it",
+    "kind": "news-screenshot | press-photo | logo | filing | book-cover | infographic | historical",
+    "source": "credit string shown on the slide (Norwegian: 'Faksimile: <outlet>', 'Foto: <>', 'Logo: <>', 'Bokomslag: <>'), or 'NEEDS SOURCE' if unresolved",
+    "url": "link to the originating article/page where known, else \"\"",
+    "note": "optional"
+  },
+  "_status": "IN PROGRESS — oving8 + sveaas decks credited in the HTML; others pending. 'NEEDS SOURCE' entries await Henrik's source (he took the screenshots).",
+  "images": {
+    "ov9_panama_title.png": {
+      "decks": [
+        "oving8",
+        "oving8_solution"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Aftenposten, 2016",
+      "url": "",
+      "note": "Panama Papers reveal headline; Aftenposten was the Norwegian ICIJ partner. CREDITED in HTML."
+    },
+    "ov9_panama0.png": {
+      "decks": [
+        "oving8",
+        "oving8_solution"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Aftenposten (Panama Papers), 2016",
+      "url": "",
+      "note": "Mossack Fonseca document/office montage. CREDITED in HTML."
+    },
+    "ov9_panama_dnb1.png": {
+      "decks": [
+        "oving8",
+        "oving8_solution"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Aftenposten, 2016",
+      "url": "",
+      "note": "'DNB sendte rike nordmenn til skatteparadis' — Aftenposten's DNB exposé. CREDITED in HTML."
+    },
+    "ov9_straamenn.png": {
+      "decks": [
+        "oving8",
+        "oving8_solution"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Aftenposten, 2016",
+      "url": "",
+      "note": "'DNBs tre stråmenn satt i 4000 styrer hver'. CREDITED in HTML. (DN also ran a similar angle; Aftenposten house style on this crop.)"
+    },
+    "ov9_jahre.png": {
+      "decks": [
+        "oving8",
+        "oving8_solution"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Aftenposten",
+      "url": "",
+      "note": "'60 prosent av den hemmelige Jahre-formuen borte'. CREDITED in HTML."
+    },
+    "ov8_zucman.jpg": {
+      "decks": [
+        "oving8_solution"
+      ],
+      "kind": "book-cover",
+      "source": "Bokomslag: Gabriel Zucman, «The Hidden Wealth of Nations» (2015)",
+      "url": "",
+      "note": "CREDITED in HTML."
+    },
+    "ov8_birkenfeld.png": {
+      "decks": [
+        "oving8_solution"
+      ],
+      "kind": "book-cover",
+      "source": "Bokomslag: Bradley C. Birkenfeld, «Lucifer's Banker» (2016)",
+      "url": "",
+      "note": "CREDITED in HTML."
+    },
+    "ov9_adverstising_secrecy.png": {
+      "decks": [
+        "oving8_solution"
+      ],
+      "kind": "infographic",
+      "source": "Faksimile: Privacy Management Group (nettsted)",
+      "url": "",
+      "note": "Screenshot of an offshore nominee-services firm's website. CREDITED in HTML."
+    },
+    "ov8_abscam.jpg": {
+      "decks": [
+        "oving8_solution"
+      ],
+      "kind": "press-photo",
+      "source": "Foto: FBI, ABSCAM-operasjonen (1979)",
+      "url": "",
+      "note": "Already credited inline (figcaption)."
+    },
+    "ov8_sortesvane.jpg": {
+      "decks": [
+        "oving8_solution"
+      ],
+      "kind": "news-screenshot",
+      "source": "«Den sorte svane» (TV 2, 2024)",
+      "url": "",
+      "note": "Already credited inline (figcaption)."
+    },
+    "sveaas1.png": {
+      "decks": [
+        "omdomme",
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": "Sveaas litigation collage. CREDITED collectively in HTML."
+    },
+    "sveaas2.png": {
+      "decks": [
+        "omdomme"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "https://www.dn.no/topic/Solstad_Offshore",
+      "note": "'Sveaas saksøker også Pareto i Solstad-krangelen' — DN Solstad coverage."
+    },
+    "sveaas3.png": {
+      "decks": [
+        "omdomme",
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": "Christen Sveaas (45) v. Sem og Johnsen, Gimle terrasse (~2001). Serif ingress; DN assumed."
+    },
+    "sveaas4.png": {
+      "decks": [
+        "omdomme",
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": "Kistefos-Museet v. Bjarke Ingels Group. DN assumed."
+    },
+    "sveaas5.png": {
+      "decks": [
+        "omdomme",
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": "'Sveaas tapte i retten for tredje gang'. DN assumed."
+    },
+    "sveaas6.png": {
+      "decks": [
+        "omdomme",
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": "'Sveaas anker skogkrangel til Høyesterett' — Stangeskovene case (HR-2013-508-A)."
+    },
+    "sveaas7.png": {
+      "decks": [
+        "omdomme"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "https://www.dn.no/topic/Christen_Sveaas",
+      "note": "'Sveaas rekrutterer til gruppesøksmål mot Røkkes Aker' — DN."
+    },
+    "prosess_sveaas1.png": {
+      "decks": [
+        "prosess"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": "Sveaas collage (prosess variant). CREDITED collectively in HTML."
+    },
+    "prosess_sveaas2.png": {
+      "decks": [
+        "prosess"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": ""
+    },
+    "prosess_sveaas3.png": {
+      "decks": [
+        "prosess"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": ""
+    },
+    "prosess_sveaas4.png": {
+      "decks": [
+        "prosess"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": ""
+    },
+    "prosess_sveaas5.png": {
+      "decks": [
+        "prosess"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": ""
+    },
+    "prosess_sveaas6.png": {
+      "decks": [
+        "prosess"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": ""
+    },
+    "prosess_sveaas7.png": {
+      "decks": [
+        "prosess"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": ""
+    },
+    "rokke_sveaas_saksoker.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv (DN)",
+      "url": "",
+      "note": "DN: «Sveaas og Kistefos saksøker Aker og Solstad Offshore-styret»."
+    },
+    "truer.png": {
+      "decks": [
+        "intro"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": "alt='DN-oppslag'."
+    },
+    "truer2.png": {
+      "decks": [
+        "intro"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": "alt='DN-oppslag'."
+    },
+    "jonsson_fa.png": {
+      "decks": [
+        "aml"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Finansavisen",
+      "url": "",
+      "note": "alt='Finansavisen-oppslag'."
+    },
+    "norberg_filing_history.png": {
+      "decks": [
+        "aml"
+      ],
+      "kind": "filing",
+      "source": "Kilde: Companies House (UK)",
+      "url": "",
+      "note": "Skjermbilde av selskapets filing history (Henrik)."
+    },
+    "grimstad.png": {
+      "decks": [
+        "aml"
+      ],
+      "kind": "press-photo",
+      "source": "Faksimile: NRK",
+      "url": "https://www.nrk.no/norge/bekymret-for-norske-forhold-etter-ny-brennpunkt-dokumentar-1.16900374",
+      "note": "Erling Grimstad; sitat fra NRK (Brennpunkt-sak). Henrik bytter nåværende foto til sitt NRK-skjermbilde (annet foto) — dropp i Downloads, så bytter jeg filen."
+    },
+    "secrecy.png": {
+      "decks": [
+        "aml"
+      ],
+      "kind": "infographic",
+      "source": "Figur: Tax Justice Network (FSI 2022)",
+      "url": "https://fsi.taxjustice.net/",
+      "note": "Tax Justice Network, Financial Secrecy Index 2022."
+    },
+    "dnb_risiko.png": {
+      "decks": [
+        "aml"
+      ],
+      "kind": "filing",
+      "source": "Kilde: DNB (AML-dokument)",
+      "url": "",
+      "note": "Risikomatrise; nøyaktig dokumenttittel ubekreftet (per Henrik)."
+    },
+    "dnb_bot.png": {
+      "decks": [
+        "aml"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv (DN)",
+      "url": "",
+      "note": "DN: «Finanstilsynet gir bot på 400 mill. og refser DNB-ledelsen og styret»."
+    },
+    "advokat_eisen.png": {
+      "decks": [
+        "advokat"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: The New York Times",
+      "url": "",
+      "note": "alt='New York Times-oppslag'."
+    },
+    "advokat_schjodt_dn.png": {
+      "decks": [
+        "advokat"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": "alt='Schjødt-oppslag i DN'."
+    },
+    "advokat_legal500.png": {
+      "decks": [
+        "advokat"
+      ],
+      "kind": "logo",
+      "source": "Kilde: The Legal 500",
+      "url": "https://www.legal500.com/",
+      "note": "Ranking screenshot/logo."
+    },
+    "advokat_advokatguiden.png": {
+      "decks": [
+        "advokat"
+      ],
+      "kind": "logo",
+      "source": "Kilde: Advokatguiden.no",
+      "url": "https://advokatguiden.no/",
+      "note": ""
+    },
+    "advokat_spier_doctorate.png": {
+      "decks": [
+        "advokat"
+      ],
+      "kind": "press-photo",
+      "source": "Foto: BI Norwegian Business School",
+      "url": "",
+      "note": "Kathryn Spier honorary doctorate at BI."
+    },
+    "advokat_top_incomes.png": {
+      "decks": [
+        "advokat"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": "Lønnsrangering (per Henrik; bekreft utgave)."
+    },
+    "advokat_top_incomes8.png": {
+      "decks": [
+        "advokat"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": "Lønnsrangering (per Henrik; bekreft utgave)."
+    },
+    "advokat_5storste.png": {
+      "decks": [
+        "advokat"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Dagens Næringsliv",
+      "url": "",
+      "note": "VERIFY: per Henrik mest sannsynlig DN; ikke bekreftet ved søk (overskrift 'Solid vekst for de fem største', 2022)."
+    },
+    "india_14bn.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Firstpost",
+      "url": "",
+      "note": "alt='Firstpost-oppslag'."
+    },
+    "india_telenor.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "news-screenshot",
+      "source": "Logo: Telenor",
+      "url": "",
+      "note": "Telenors logo."
+    },
+    "india_telenor_lawsuit.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Corporate Law Reporter",
+      "url": "https://corporatelawreporter.com/telenor-files-14-billion-lawsuit-unitech/",
+      "note": "Overskrift «Telenor files 14 billion lawsuit against Unitech» (Corporate Law Reporter). FAKTA-FLAGG: de fleste andre kilder sier $14 mrd-kravet gikk mot den indiske STATEN, ikke Unitech — overskriftens innramming er omstridt."
+    },
+    "india_norge_india.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Aftenposten",
+      "url": "",
+      "note": "Kilde synlig i ingressen (Aftenposten.no)."
+    },
+    "india_oldest_case1.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: The Times of India",
+      "url": "",
+      "note": "TNN, 16.01.2023 (byline synlig)."
+    },
+    "india_oldest_case2.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "news-screenshot",
+      "source": "Foto: The Times of India",
+      "url": "",
+      "note": "Bilde i samme TOI-sak (Indias eldste sak)."
+    },
+    "india_unitech.png": {
+      "decks": [
+        "india",
+        "romania"
+      ],
+      "kind": "logo",
+      "source": "Logo: Unitech",
+      "url": "https://commons.wikimedia.org/wiki/File:Unitech_logo.svg",
+      "note": "PD-textlogo (logo under originalitetsterskelen); fritt via Wikimedia Commons."
+    },
+    "india_unitech2.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "news-screenshot",
+      "source": "Illustrasjon: Unitech",
+      "url": "",
+      "note": "Unitech prosjektrendering (markedsføring); samme bilde som romania_unitech2."
+    },
+    "india_uninor2.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "logo",
+      "source": "Logo: Uninor",
+      "url": "",
+      "note": ""
+    },
+    "india_dtac.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "logo",
+      "source": "Logo: dtac (Total Access Communication)",
+      "url": "",
+      "note": ""
+    },
+    "india_tata.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "logo",
+      "source": "Logo: Tata Group",
+      "url": "",
+      "note": ""
+    },
+    "india_tata_family.jpg": {
+      "decks": [
+        "india"
+      ],
+      "kind": "photo",
+      "source": "Foto: AroundTheGlobe / Wikimedia Commons (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Bombay_House,_Tata_Group_Headquarters_in_Mumbai.jpg",
+      "note": "Bombay House (Tatas hovedkontor), Mumbai. Erstatter tidligere ukreditert familiebilde med fritt lisensiert Commons-foto."
+    },
+    "india_india_supreme.jpg": {
+      "decks": [
+        "india"
+      ],
+      "kind": "press-photo",
+      "source": "Foto: Subhashish Panigrahi / Wikimedia Commons (CC BY-SA 4.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_India_01.jpg",
+      "note": "Free-licensed swap (close, car-free front view of the domed building)."
+    },
+    "india_singapore.jpg": {
+      "decks": [
+        "india"
+      ],
+      "kind": "press-photo",
+      "source": "Foto: Jacklee / Wikimedia Commons (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Supreme_Court_of_Singapore_-_20100830-01.jpg",
+      "note": "Free-licensed swap (the modern Supreme Court building housing the SICC)."
+    },
+    "india_singapore_arbitration.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "press-photo",
+      "source": "Faksimile: Business Standard",
+      "url": "",
+      "note": "BS Reporters, 20.01.2013 (byline synlig)."
+    },
+    "india_fastest1.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "infographic",
+      "source": "Faksimile: The Economist",
+      "url": "",
+      "note": "Bekreftet av Henrik."
+    },
+    "india_fastest2.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "infographic",
+      "source": "Illustrasjon: The Economist",
+      "url": "",
+      "note": "Samme Economist-sak som india_fastest1 (bekreftet av Henrik)."
+    },
+    "india_fdi1.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "infographic",
+      "source": "Faksimile: TFIPOST (tfipost.com)",
+      "url": "",
+      "note": "'India dwarfs every country...in terms of FDI', mai 2022."
+    },
+    "india_fdi2.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "infographic",
+      "source": "Illustrasjon: TFIPOST (tfipost.com)",
+      "url": "",
+      "note": "Illustrasjon i samme tfipost-sak (India-kart + FDI)."
+    },
+    "india_wb_days.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "infographic",
+      "source": "Kilde: Verdensbanken (Doing Business)",
+      "url": "https://www.worldbank.org/",
+      "note": ""
+    },
+    "india_telecom.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "infographic",
+      "source": "Logoer: indiske teleoperatører (Airtel, Jio, BSNL m.fl.)",
+      "url": "",
+      "note": "Logomontasje av indiske teleoperatører — selvidentifiserende varemerker (nominativ bruk), ingen fotokreditt nødvendig (jf. øvrige logoer)."
+    },
+    "romania_kongsberg_logo.svg": {
+      "decks": [
+        "romania"
+      ],
+      "kind": "logo",
+      "source": "KONGSBERG-logo · Wikimedia Commons (offentlig eiendom)",
+      "url": "https://commons.wikimedia.org/wiki/File:Kongsberg_logo.svg",
+      "note": "Offisiell KONGSBERG-logo, public domain (ikke opphavsrettsbeskyttet). Ren vektor-SVG."
+    },
+    "romania_sekkelsten2.png": {
+      "decks": [
+        "romania"
+      ],
+      "kind": "press-photo",
+      "source": "kilde: Dagens Næringsliv (reportasje)",
+      "url": "",
+      "note": "Kongsberg's sales chief."
+    },
+    "romania_abscam.png": {
+      "decks": [
+        "romania"
+      ],
+      "kind": "press-photo",
+      "source": "Foto: FBI, ABSCAM-operasjonen (1979)",
+      "url": "",
+      "note": "Same as ov8_abscam; credit FBI."
+    },
+    "romania_omnilogic.png": {
+      "decks": [
+        "romania"
+      ],
+      "kind": "logo",
+      "source": "Logo: Omnilogic",
+      "url": "",
+      "note": ""
+    },
+    "romania_unitech2.png": {
+      "decks": [
+        "romania"
+      ],
+      "kind": "news-screenshot",
+      "source": "Illustrasjon: Unitech",
+      "url": "",
+      "note": "Unitech prosjektrendering (markedsføring); samme bilde som india_unitech2."
+    },
+    "ov7_oppkjop_dyrt.png": {
+      "decks": [
+        "oving6"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: E24",
+      "url": "https://e24.no/boers-og-finans/i/Vq4gpW/adevintas-gigantoppkjoep-koster-naer-en-milliard",
+      "note": "Faksimile av E24-overskrift (jan. 2021): «Adevintas gigantoppkjøp koster nær én milliard» — ca. 944 mill. kr i transaksjonskostnader ved kjøpet av eBay Classifieds."
+    },
+    "ov7_nasdaq_warranties.png": {
+      "decks": [
+        "oving6"
+      ],
+      "kind": "filing",
+      "source": "Faksimile: aksjekjøpsavtale Nord Pool ASA–OMX AB (2008)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1120193/000119312509039333/dex1020.htm",
+      "note": "Share Purchase Agreement Nord Pool ASA–OMX AB, 21.02.2008; innlevert som SEC/EDGAR-vedlegg (NASDAQ OMX Group Form 10-K FY2008, Exhibit 10.20). Bekreftet ordrett match."
+    },
+    "ov8_diamond_exchanges.jpg": {
+      "decks": [
+        "oving7"
+      ],
+      "kind": "photo",
+      "source": "Foto: Mark Ahsmann / Wikimedia Commons (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:Diamond_exchange_building_Antwerpen.jpg",
+      "note": "Diamantbørsen i Antwerpen (Beurs voor Diamanthandel). Erstatter montasje med ett fritt lisensiert Commons-foto."
+    },
+    "ov8_diamon_brokers.png": {
+      "decks": [
+        "oving7",
+        "oving7_solution"
+      ],
+      "kind": "press-photo",
+      "source": "Faksimile: Israeli Diamond Industry (en.israelidiamond.co.il)",
+      "url": "",
+      "note": "Ehud Laniado-sak, 18.10.2017."
+    },
+    "coase.jpg": {
+      "decks": [
+        "kontrakt",
+        "prosess"
+      ],
+      "kind": "press-photo",
+      "source": "Foto: University of Chicago Law School",
+      "url": "https://commons.wikimedia.org/wiki/File:Coase_profile_2003.jpg",
+      "note": "Free-licensed swap (attribution-only). Replaced an un-sourced crop."
+    },
+    "nash.jpg": {
+      "decks": [
+        "kontrakt"
+      ],
+      "kind": "press-photo",
+      "source": "Foto: Economicforum / Wikimedia Commons (CC BY-SA 3.0)",
+      "url": "https://commons.wikimedia.org/wiki/File:John_Forbes_Nash,_Jr..jpg",
+      "note": "Free-licensed swap (Wikimedia Commons; Artist 'Economicforum', IV Astana Economic Forum, 2011). Cropped to portrait."
+    },
+    "naf.png": {
+      "decks": [
+        "kontrakt"
+      ],
+      "kind": "logo",
+      "source": "Logo: NAF (Norges Automobil-Forbund)",
+      "url": "",
+      "note": ""
+    },
+    "yousseff.jpeg": {
+      "decks": [
+        "hvitvasking"
+      ],
+      "kind": "press-photo",
+      "source": "Foto: Geraldo Magela/Agência Senado",
+      "url": "https://commons.wikimedia.org/wiki/File:Alberto_Youssef.jpg",
+      "note": "Free-licensed swap (attribution). Replaced an un-sourced perp-walk crop."
+    },
+    "murati.png": {
+      "decks": [
+        "hvitvasking"
+      ],
+      "kind": "press-photo",
+      "source": "Faksimile: Dagbladet",
+      "url": "https://borsen.dagbladet.no/nyheter/nye-spor-leder-til-norge/80441097",
+      "note": "«Luka» Murati; Dagbladet (Børsen) gjengir et bilde Murati selv la ut på LinkedIn. Dagbladets fotokreditt: «Foto: Privat»."
+    },
+    "legalisering1.png": {
+      "decks": [
+        "narkotika"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: norsk presse (cannabisdebatten)",
+      "url": "",
+      "note": "Kollasj av avisoverskrifter; enkeltutgivere ikke bekreftet ved søk. Ingen kreditt på sliden (ryddighet) — provenens i manifestet."
+    },
+    "legalisering3.png": {
+      "decks": [
+        "narkotika"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: norsk presse (cannabisdebatten)",
+      "url": "",
+      "note": "Kollasj av avisoverskrifter; enkeltutgivere ikke bekreftet ved søk. Ingen kreditt på sliden (ryddighet) — provenens i manifestet."
+    },
+    "legalisering5.png": {
+      "decks": [
+        "narkotika"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: norsk presse (cannabisdebatten)",
+      "url": "",
+      "note": "Kollasj av avisoverskrifter; enkeltutgivere ikke bekreftet ved søk. Ingen kreditt på sliden (ryddighet) — provenens i manifestet."
+    },
+    "legalisering7.png": {
+      "decks": [
+        "narkotika"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: norsk presse (cannabisdebatten)",
+      "url": "",
+      "note": "Kollasj av avisoverskrifter; enkeltutgivere ikke bekreftet ved søk. Ingen kreditt på sliden (ryddighet) — provenens i manifestet."
+    },
+    "legalisering9.png": {
+      "decks": [
+        "narkotika"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: norsk presse (cannabisdebatten)",
+      "url": "",
+      "note": "Kollasj av avisoverskrifter; enkeltutgivere ikke bekreftet ved søk. Ingen kreditt på sliden (ryddighet) — provenens i manifestet."
+    },
+    "5store.png": {
+      "decks": [
+        "intro"
+      ],
+      "kind": "press-photo",
+      "source": "",
+      "url": "",
+      "note": "NEEDS SOURCE — de fem største advokatfirmaenes kontorer"
+    },
+    "advokat_contingency.png": {
+      "decks": [
+        "advokat"
+      ],
+      "kind": "infographic",
+      "source": "",
+      "url": "",
+      "note": "NEEDS SOURCE — nedlastet infografikk (contingency fees)"
+    },
+    "advokat_inhouse.png": {
+      "decks": [
+        "advokat"
+      ],
+      "kind": "infographic",
+      "source": "",
+      "url": "",
+      "note": "NEEDS SOURCE — nedlastet infografikk (internadvokater)"
+    },
+    "airbnb.png": {
+      "decks": [
+        "omdomme"
+      ],
+      "kind": "news-screenshot",
+      "source": "Skjermbilde: Airbnb.com",
+      "url": "",
+      "note": ""
+    },
+    "aml_dyrt.png": {
+      "decks": [
+        "aml"
+      ],
+      "kind": "news-screenshot",
+      "source": "",
+      "url": "",
+      "note": "NEEDS SOURCE — nyhetsoppslag"
+    },
+    "bunching.png": {
+      "decks": [
+        "aml"
+      ],
+      "kind": "infographic",
+      "source": "",
+      "url": "",
+      "note": "NEEDS SOURCE — gjengitt rapportfigur (bunching)"
+    },
+    "escobar.png": {
+      "decks": [
+        "omdomme"
+      ],
+      "kind": "press-photo",
+      "source": "",
+      "url": "",
+      "note": "Pressefoto av Pablo Escobar"
+    },
+    "fiktiv_faktura.png": {
+      "decks": [
+        "aml"
+      ],
+      "kind": "filing",
+      "source": "",
+      "url": "",
+      "note": "NEEDS SOURCE — faktura-faksimile"
+    },
+    "hansen_kapital.png": {
+      "decks": [
+        "hvitvasking"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Kapital",
+      "url": "",
+      "note": ""
+    },
+    "india_slutt1.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Aftenposten, 2017",
+      "url": "",
+      "note": ""
+    },
+    "india_slutt2.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "press-photo",
+      "source": "Faksimile: Aftenposten, 2017",
+      "url": "",
+      "note": ""
+    },
+    "kredittsjekk.png": {
+      "decks": [
+        "omdomme"
+      ],
+      "kind": "news-screenshot",
+      "source": "",
+      "url": "",
+      "note": "NEEDS SOURCE — skjermbilde kredittsjekktjeneste"
+    },
+    "oppsum_kredittsjekk.png": {
+      "decks": [
+        "oppsummering"
+      ],
+      "kind": "news-screenshot",
+      "source": "",
+      "url": "",
+      "note": "NEEDS SOURCE — skjermbilde kredittsjekktjeneste"
+    },
+    "ov12_megler_tillit.png": {
+      "decks": [
+        "oving10_solution"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: E24",
+      "url": "",
+      "note": ""
+    },
+    "ov6_barecon_title.png": {
+      "decks": [
+        "oving5_solution"
+      ],
+      "kind": "filing",
+      "source": "Faksimile: BIMCO BARECON",
+      "url": "",
+      "note": ""
+    },
+    "ov7_nasdaq_litigation.png": {
+      "decks": [
+        "oving6_solution"
+      ],
+      "kind": "filing",
+      "source": "Faksimile: selskapsavtale (SEC-innlevering)",
+      "url": "",
+      "note": ""
+    },
+    "ov7_nasdaq_tax.png": {
+      "decks": [
+        "oving6_solution"
+      ],
+      "kind": "filing",
+      "source": "Faksimile: selskapsavtale (SEC-innlevering)",
+      "url": "",
+      "note": ""
+    },
+    "ov8_network.png": {
+      "decks": [
+        "oving7",
+        "oving7_solution"
+      ],
+      "kind": "press-photo",
+      "source": "",
+      "url": "",
+      "note": "NEEDS SOURCE — foto fra diamanthandelsgulv"
+    },
+    "ov9_dnb1.png": {
+      "decks": [
+        "oving8",
+        "oving8_solution"
+      ],
+      "kind": "infographic",
+      "source": "Faksimile: Aftenposten",
+      "url": "",
+      "note": "DNB/Panama Papers-dekning"
+    },
+    "ov9_dnb2.png": {
+      "decks": [
+        "oving8",
+        "oving8_solution"
+      ],
+      "kind": "infographic",
+      "source": "Faksimile: Aftenposten",
+      "url": "",
+      "note": "DNB/Panama Papers-dekning"
+    },
+    "prosess_escobar.png": {
+      "decks": [
+        "prosess"
+      ],
+      "kind": "press-photo",
+      "source": "",
+      "url": "",
+      "note": "Pressefoto av Pablo Escobar"
+    },
+    "rokke_aker.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "infographic",
+      "source": "Grafikk: Stavanger Aftenblad, 2009 (Kjell A. Berge)",
+      "url": "",
+      "note": ""
+    },
+    "rokke_aker_solution_kurs.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "infographic",
+      "source": "",
+      "url": "",
+      "note": "NEEDS SOURCE — aksjekursgraf (Aker Solutions/OSEBX)"
+    },
+    "rokke_anke.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: DN, 2026",
+      "url": "",
+      "note": "Sveaas anker tingrettsdommen (27. mai 2026); eksakt dato ikke bekreftet"
+    },
+    "rokke_dialog_avsluttet.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: E24, 25. januar 2024",
+      "url": "",
+      "note": ""
+    },
+    "rokke_dialog_avsluttet2.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "press-photo",
+      "source": "Faksimile: E24, 25. januar 2024",
+      "url": "",
+      "note": ""
+    },
+    "rokke_gruppesoksmaal.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Kistefos",
+      "url": "",
+      "note": "Pressemelding"
+    },
+    "rokke_rabatt.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: DN, 5. desember 2023",
+      "url": "",
+      "note": ""
+    },
+    "rokke_rabatt2.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: DN, 5. desember 2023",
+      "url": "",
+      "note": ""
+    },
+    "rokke_refinansiering.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: DN, 23. oktober 2023",
+      "url": "",
+      "note": ""
+    },
+    "rokke_saksoke1.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: VG, 15. april 2009",
+      "url": "",
+      "note": ""
+    },
+    "rokke_saksoke2.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "press-photo",
+      "source": "Faksimile: VG, 15. april 2009",
+      "url": "",
+      "note": ""
+    },
+    "rokke_smeaas2.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "press-photo",
+      "source": "Faksimile: DN, 20. desember 2023",
+      "url": "",
+      "note": ""
+    },
+    "rokke_solstad.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "press-photo",
+      "source": "",
+      "url": "",
+      "note": "Pressefoto — Solstad Offshore-fartøy (Normand Maximus)"
+    },
+    "rokke_solstad2025_1.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: DN, 7. oktober 2025",
+      "url": "",
+      "note": ""
+    },
+    "rokke_solstad2025_2.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: DN, 7. oktober 2025",
+      "url": "",
+      "note": ""
+    },
+    "rokke_solstad2025_3.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: DN, 7. oktober 2025",
+      "url": "",
+      "note": ""
+    },
+    "rokke_solstad2025_4.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: DN, 7. oktober 2025",
+      "url": "",
+      "note": ""
+    },
+    "rokke_tilgodeser.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: DN, 2023",
+      "url": "",
+      "note": "Solstad-restruktureringen/refinansieringen okt. 2023; eksakt dato ikke bekreftet"
+    },
+    "rokke_truer.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: DN, 7. desember 2023",
+      "url": "",
+      "note": ""
+    },
+    "rokke_truer2.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "press-photo",
+      "source": "Faksimile: DN, 7. desember 2023",
+      "url": "",
+      "note": ""
+    },
+    "rokke_utfall.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: DN, 27. mai 2026",
+      "url": "",
+      "note": ""
+    },
+    "fine.png": {
+      "decks": [
+        "hvitvasking"
+      ],
+      "kind": "infographic",
+      "source": "",
+      "url": "",
+      "note": "NEEDS SOURCE — stock-klipart (politibetjent skriver bot); byte-identisk med MST fine.png, bekreftet tredjepart"
+    },
+    "rokke_dette_krangler.png": {
+      "decks": [
+        "rokke"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: DN, 2023",
+      "url": "",
+      "note": "Faktaboks «Dette krangler de om» — Solstad Offshore-striden (Røkke/Aker vs. Sveaas), okt. 2023. Sto LIVE på publisert site til 2027-01-01 (sluppet gjennom strip: manglet i manifestet). Eksakt avis/dato ikke bekreftet (DN-klyngen)."
+    },
+    "india_independence.png": {
+      "decks": [
+        "india"
+      ],
+      "kind": "news-screenshot",
+      "source": "Faksimile: Reuters, 2014",
+      "url": "",
+      "note": "Reuters-artikkel «U.N. expert says UAE judicial system controlled by executive» (Regan Doherty). Ligger i en UTKOMMENTERT (deaktivert) seksjon i india.html, men pikselen var likevel tracked/public. Pixel fjernet; original i privat repo."
+    },
+    "moodys.svg": {
+      "decks": [
+        "omdomme"
+      ],
+      "kind": "logo",
+      "source": "Logo: Moody's",
+      "url": "https://commons.wikimedia.org/wiki/File:Moody%27s_Logo_2024.svg",
+      "note": "PD-textlogo (below the threshold of originality); free via Wikimedia Commons."
+    },
+    "sp_global.svg": {
+      "decks": [
+        "omdomme"
+      ],
+      "kind": "logo",
+      "source": "Logo: S&P Global",
+      "url": "https://commons.wikimedia.org/wiki/File:S%26P_Global_logo.svg",
+      "note": "PD-textlogo (below the threshold of originality); free via Wikimedia Commons."
+    },
+    "fitch.svg": {
+      "decks": [
+        "omdomme"
+      ],
+      "kind": "logo",
+      "source": "Logo: Fitch Ratings",
+      "url": "https://commons.wikimedia.org/wiki/File:Fitch_Ratings_logo.svg",
+      "note": "PD-textlogo (below the threshold of originality); free via Wikimedia Commons."
+    },
+    "ruter.png": {
+      "decks": [
+        "oving2_solution"
+      ],
+      "kind": "logo",
+      "source": "Logo: Ruter",
+      "url": "",
+      "note": ""
+    }
+  }
+}

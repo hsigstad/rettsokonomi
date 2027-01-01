@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksamensøving 3: Beviskrav · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<!-- Eksamensøving 3, Beviskrav. Short in-class deck: question + hints + live polls
+     only. Deliberately stops before the worked straffesak/sivil-sak comparison — the
+     lecture gives hints, not a joint walkthrough or an in-class solution; students work
+     the answer themselves. Reveal port of legacy beamer assignments/1crime_slides_Q3.org. -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Rettsøkonomi · Eksamensøving 3</div>
+      <h1>Beviskrav</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+    </section>
+
+    <section class="center">
+      <p class="big">I straffesaker er beviskravet «utover enhver rimelig tvil», i sivile saker «sannsynlighetsovervekt». Bruk økonomisk teori til å forklare hvorfor beviskravet er høyere i straffesaker.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov3_beviskrav"></div></section>
+
+    <section>
+      <h2>Hint: Nytte-kostnadsanalyse</h2>
+      <p><strong>Nytten</strong> ved en domfellelse = den avskrekkende effekten — høyere jo større sannsynligheten for skyld er.</p>
+      <p><strong>Kostnaden</strong> = de samfunnsøkonomiske kostnadene ved en domfellelse.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov3_kostnad"></div></section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();
+</script>
+</body>
+</html>

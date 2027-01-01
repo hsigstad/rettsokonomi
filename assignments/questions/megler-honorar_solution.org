@@ -1,0 +1,65 @@
+#+TITLE: Meglerhonorar
+#+SUBTITLE: Eksempelsvar
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+# SINGLE SOURCE: the book (ch. 19) pulls the two blocks below via
+# build/inject_oving.py; the student site renders them as boxes. The question is
+# single-sourced from megler-honorar.org. Keep sub-points as *bold lead-ins*. Edit HERE.
+
+Hvilken honorarmodell bør et meglerfirma foreslå, og bør progressiv provisjon være tillatt?
+(Se oppgaveteksten.)
+
+#+begin_goodanswer
+Et godt svar på (a) tar utgangspunkt i at den beste kontrakten *maksimerer summen* av
+meglerfirmaets og utbyggerens nytte (forventet salgsverdi minus meglerens
+tidskostnad); da kan betalingen justeres slik at begge kommer bedre ut enn under
+alternativene. Svaret bør vise, med et talleksempel, hvilke innsatsinsentiver hver
+honorarform gir: fastpris → for lav innsats; timepris → for høy innsats / overfakturering;
+flat provisjon → ofte for lav innsats fordi megleren bare får en liten andel av
+merverdien; progressiv provisjon → sterke insentiver til å skape verdi på marginen, og
+kan derfor treffe det innsatsnivået som maksimerer summen. For (b) bør svaret bruke at en
+frivillig avtale mellom opplyste, rasjonelle parter uten skade på tredjepart er en
+Pareto-forbedring, og at et forbud derfor må begrunnes i manglende
+informasjon/rasjonalitet, ufrivillighet eller tredjepartsvirkninger (for eksempel at en
+privat selger er mindre profesjonell enn en utbygger). Et sterkt svar gjør
+forutsetningene eksplisitte og trekker paralleller til agentproblemet klient–advokat.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker logikken om effektive kontrakter (maksimer summen, juster prisen) og
+agentproblemet mellom oppdragsgiver og megler. (Beløp i NOK 1 000.)
+
+*(a)* Anta at megleren kan legge inn \(500\), \(1\,000\) eller \(5\,000\) timer, med
+salgsverdier på henholdsvis \(250\,000\), \(255\,000\) og \(256\,000\), og en
+tidskostnad på \(2\) per time. Samlet nytte (verdi minus kostnad) er:
+\[ 250\,000 - 500\times 2 = 249\,000, \quad 255\,000 - 1\,000\times 2 = 253\,000, \quad
+   256\,000 - 5\,000\times 2 = 246\,000. \]
+Summen er størst ved \(1\,000\) timer. Den beste kontrakten gir altså megleren insentiv
+til nettopp dette nivået:
+
+- *Fastpris*: samme betaling uansett innsats → megleren velger \(500\) timer (for lite).
+- *Timepris* (over \(2\) per time): megleren velger \(5\,000\) timer (for mye), med fare
+  for overfakturering.
+- *Flat provisjon* (f.eks. \(1\,\%\)): fortjenesten er \(2\,560 - 10\,000 < \) den ved
+  \(1\,000\) timer (\(2\,550 - 2\,000 = 550\)) og ved \(500\) timer (\(2\,500 - 1\,000 =
+  1\,500\)) → megleren velger \(500\) timer, fordi andelen av merverdien er for liten.
+- *Progressiv provisjon* (f.eks. \(0{,}1\,\%\) opp til \(250\) mill og en høy sats over):
+  megleren får en stor del av verdien *over* \(250\) millioner og får dermed sterke
+  insentiver til å legge inn de \(1\,000\) timene.
+
+Konklusjon: velg den progressive modellen, og juster et fast ledd slik at både firmaet
+og utbyggeren kommer bedre ut enn under de andre kontraktene. Poenget er det samme som
+for advokathonorarer: en kontrakt som maksimerer summen av partenes nytte, med en pris
+som deler gevinsten.
+
+*(b)* En frivillig avtale mellom opplyste og rasjonelle parter uten skade på tredjepart
+er en Pareto-forbedring, og bør i utgangspunktet være tillatt. Et forbud må derfor
+begrunnes i at en av forutsetningene svikter. Overfor en *profesjonell* utbygger er de
+stort sett oppfylt, og et forbud er vanskelig å forsvare. Overfor en *privatperson* kan
+derimot informasjons- og rasjonalitetsforutsetningen svikte: selgeren forstår kanskje
+ikke insentivvirkningene, og en progressiv sats kan lokke megleren til aggressiv atferd
+som selgeren ikke fullt ut overskuer. At forbudet gjelder *nettopp* når selgeren er en
+privatperson, passer godt med denne begrunnelsen.
+#+end_examplesolution

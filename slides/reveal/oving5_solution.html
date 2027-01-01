@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksamensøving 5: Innleie av tankskip — løsning · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+<style>
+  /* Clean horizontal-rule tables, no wrapping in data cells */
+  .reveal table.ov5{ font-size:.95em; }
+  .reveal table.ov5 th,
+  .reveal table.ov5 td{ border:none; border-bottom:1px solid var(--line); }
+  .reveal table.ov5 thead th{ text-align:center; white-space:normal; border-bottom:2px solid var(--fg); }
+  .reveal table.ov5 tbody td{ white-space:nowrap; }
+</style>
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- Eksamensøving 5, Innleie av tankskip — SOLUTION deck (full worked walkthrough,
+     shown the solution week). Truly gated: withheld from decks/ until the øving's
+     solution_released flips. Reveal port of assignments/questions/bareboat_solution.org
+     + the solution portions of the legacy beamer assignments/4shipping_slides.org
+     (BARECON-klausuler, minstekostnadsprinsippet). No polls; lean script. -->
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Cover: full-bleed hero image + overlaid title card -->
+    <section class="cover" data-background-image="assets/oving5_solution-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard tc-tl">
+        <div class="course">Rettsøkonomi · Eksamensøving 5 — løsning</div>
+        <h1>Innleie av tankskip</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <section class="center">
+      <p>Du er rådgiver i et internasjonalt shippingselskap som vurderer en langsiktig <strong>bareboat-charter</strong> av et tankskip. Skipet leies ut uten mannskap eller utstyr — leietaker er ansvarlig for driften, inkludert bemanning, drivstoff og alle operative kostnader.</p>
+    </section>
+
+    <!-- ===================== OPPGAVE 1 ===================== -->
+
+    <section class="center"><h2>Oppgave 1</h2>
+      <p class="big">Bør en klausul gjøre <strong>rederiet</strong> ansvarlig for <strong>vedlikeholdet</strong> gjennom hele kontraktsperioden? Hva vil du svare sjefen?</p>
+    </section>
+
+    <section>
+      <h2>Nytte-kostnads-analyse</h2>
+      <p>Rederiet burde være ansvarlig for vedlikehold <strong>bare hvis</strong> dette reduserer de <strong>totale</strong> kostnadene ved vedlikehold og drift.</p>
+      <p>En mest mulig effektiv kontrakt er ønskelig for begge parter — ligger den totale kostnaden lavest når leietaker har ansvaret, er det best at ansvaret ligger der.</p>
+    </section>
+
+    <section>
+      <h2>Talleksempel</h2>
+      <p>Anta at vedlikehold koster <strong>100</strong> for reder og <strong>200</strong> for leietaker. Nytte-kostnads-analyse av at rederiet er ansvarlig:</p>
+      <table class="ov5">
+        <thead><tr><th>Nytte</th><th>Kostnad</th></tr></thead>
+        <tbody><tr><td>Leietaker sparer 200</td><td>Rederiet betaler 100</td></tr></tbody>
+      </table>
+      <p class="eq">⇒ Kaldor-Hicks-forbedring at rederiet tar på seg vedlikeholdet</p>
+    </section>
+
+    <section>
+      <h2>Juster leieprisen ⇒ Pareto-forbedring</h2>
+      <p>Anta at leieprisen ville vært <strong>1000</strong> om leietaker har ansvaret. Flytt ansvaret til reder og øk prisen til <strong>1150</strong> — begge får det bedre:</p>
+      <ul>
+        <li>Leietaker betaler 1150 i stedet for 1000 + 200 = <strong>1200</strong></li>
+        <li>Reder får 1150 − 100 = <strong>1050</strong> i stedet for 1000</li>
+      </ul>
+      <p>Ansvaret bør derfor allokeres slik at de totale vedlikeholdskostnadene blir lavest.</p>
+    </section>
+
+    <section>
+      <h2>Men: insentiver (moral hazard)</h2>
+      <p>Det er god grunn til å tro at kostnadene blir lavest om <strong>leietaker</strong> har ansvaret.</p>
+      <p>Har reder ansvaret, kan leietaker ha insentiver til å overbelaste eller bruke skipet på en måte som gir kortsiktig gevinst, men sliter på skipet — vel vitende om at vedlikeholdet er eierens ansvar.</p>
+      <p class="eq">⇒ høyere totale vedlikeholdskostnader</p>
+    </section>
+
+    <section>
+      <h2>Svaret til sjefen</h2>
+      <p>Det vil <strong>ikke</strong> være fordelaktig å gjøre rederiet ansvarlig for vedlikeholdet. Da har vi ikke insentiv til å bruke skipet forsiktig, og de totale vedlikeholdskostnadene øker.</p>
+      <p>Selv om reder betaler kostnadene, vil reder kreve en høyere leiepris for å ta på seg ansvaret. Er totalkostnaden høyere når reder har ansvaret, øker leieprisen mer enn vi sparer. Det er derfor lurt at <strong>vi tar på oss vedlikeholdsansvaret selv</strong>.</p>
+    </section>
+
+    <section>
+      <h2>Andre faktorer</h2>
+      <p>Man kan også diskutere hva som minimerer de totale vedlikeholdskostnadene:</p>
+      <ul>
+        <li>Det kan være billigere for <strong>leietaker</strong> å utføre enkelte oppgaver — de har allerede mannskap ombord.</li>
+        <li>Det kan være billigere om <strong>reder</strong> utfører vedlikehold som krever spesialisert utstyr og kompetanse, dersom reder allerede innehar dette.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>I standardkontrakten</h2>
+      <figure class="img-omitted" data-file="ov6_barecon_title.png" aria-label="BARECON 2017 standard bareboat charter party"><figcaption>Bilde utelatt i åpen versjon · Faksimile: BIMCO BARECON</figcaption><!--teach:img <img src="assets/ov6_barecon_title.png" alt="BARECON 2017 standard bareboat charter party" style="width:70%;max-width:760px"> --></figure>
+      <blockquote>«The Charterers shall properly maintain the Vessel in a good state of repair […] at their own expense»</blockquote>
+      <p class="src">BARECON 2017, Clause 13</p>
+    </section>
+
+    <section>
+      <h2>Særklausuler</h2>
+      <p>Det er vanlig å bruke en standardkontrakt med særklausuler:</p>
+      <blockquote>«Denne certeparti er inngått på BARECON 2017, med særklausuler som fremgår av vedlegg 1.»</blockquote>
+      <blockquote>«Rederen skal bære kostnadene ved større strukturelle reparasjoner som overstiger USD 500 000 per hendelse, forutsatt at slike reparasjoner ikke kan tilskrives befrakterens uaktsomhet eller mislighold.»</blockquote>
+    </section>
+
+    <!-- ===================== OPPGAVE 2 ===================== -->
+
+    <section class="center"><h2>Oppgave 2</h2>
+      <p class="big">Ulykker som kollisjoner, forlis og grunnstøting kan skje. Hvilke faktorer påvirker hvem som burde bære kostnadene?</p>
+    </section>
+
+    <section>
+      <h2>Samme rammeverk</h2>
+      <p>Leietaker burde være ansvarlig for en ulykke <strong>bare hvis</strong> dette reduserer de totale kostnadene ved <strong>ulykker og forebygging</strong> av ulykker.</p>
+      <p>Også her kan leieprisen justeres slik at begge parter kommer bedre ut.</p>
+    </section>
+
+    <section>
+      <h2>Eksempel: kollisjoner</h2>
+      <p>Om rederiet har ansvaret, vil leietaker være mindre forsiktig, og antall kollisjoner øker. Leietaker bør derfor bære kostnadene:</p>
+      <table class="ov5">
+        <thead><tr><th>Kostnad</th><th>Nytte</th></tr></thead>
+        <tbody><tr><td>Mer forsiktighet</td><td>Mindre ulykker</td></tr></tbody>
+      </table>
+      <p>Siden leietaker da betaler både for forsiktighet og for ulykker, vil en rasjonell leietaker minimere de <strong>totale</strong> kostnadene.</p>
+    </section>
+
+    <section>
+      <h2>Talleksempel</h2>
+      <p>Forsiktighet koster <strong>10</strong> og reduserer sannsynligheten for kollisjon fra <strong>1 %</strong> til <strong>0,1 %</strong>. En kollisjon koster <strong>10 000</strong>.</p>
+      <table class="matrix ov5">
+        <thead><tr><th>Ansvar</th><th>Leietaker velger</th><th>Kostnad forsiktighet</th><th>Kostnad kollisjoner</th><th>Total kostnad</th></tr></thead>
+        <tbody>
+          <tr><td>Leietaker</td><td>Forsiktig</td><td>10</td><td>0,001 · 10 000 = 10</td><td><strong>20</strong></td></tr>
+          <tr><td>Reder</td><td>Uforsiktig</td><td>0</td><td>0,01 · 10 000 = 100</td><td><strong>100</strong></td></tr>
+        </tbody>
+      </table>
+      <p class="eq">⇒ leietakeransvar er Kaldor-Hicks-effektivt (20 &lt; 100)</p>
+    </section>
+
+    <section>
+      <h2>Juster leieprisen ⇒ Pareto-forbedring</h2>
+      <p>Anta leieprisen ville vært <strong>1000</strong> om reder har ansvar for kollisjoner. Flytt ansvaret til leietaker og reduser prisen til <strong>950</strong>:</p>
+      <ul>
+        <li>Leietaker betaler 950 + 10 + 0,001 · 10 000 = <strong>970</strong> i stedet for 1000</li>
+        <li>Reder får <strong>950</strong> i stedet for 1000 − 0,01 · 10 000 = 900</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Men: noen ulykker bør reder bære</h2>
+      <p>Ved ulykker som <strong>reder</strong> lettest kan avverge ved «forsiktighet», bør reder ha ansvaret.</p>
+      <p>Eksempel: et forlis som skyldes strukturelle mangler eller defekter som eksisterte før leieperioden. Bærer reder ansvaret, får reder insentiv til å rette opp defektene — og de totale kostnadene ved ulykker og forebygging reduseres på samme måte som over.</p>
+    </section>
+
+    <section class="center">
+      <h2>Minstekostnadsprinsippet</h2>
+      <p class="big">Den som billigst kan <strong>avverge eller bære</strong> en risiko, bør ha ansvaret.</p>
+    </section>
+
+    <section>
+      <h2>I standardkontrakten</h2>
+      <figure class="img-omitted" data-file="ov6_barecon_title.png" aria-label="BARECON 2017 standard bareboat charter party"><figcaption>Bilde utelatt i åpen versjon · Faksimile: BIMCO BARECON</figcaption><!--teach:img <img src="assets/ov6_barecon_title.png" alt="BARECON 2017 standard bareboat charter party" style="width:70%;max-width:760px"> --></figure>
+      <blockquote>«The Charterers shall indemnify the Owners against any loss, damage or expense arising out of or in relation to the operation of the Vessel by the Charterers […] during the Charter Period.»</blockquote>
+      <p class="src">BARECON 2017, Clause 22</p>
+    </section>
+
+    <section>
+      <h2>Eksempler på tilleggsklausuler</h2>
+      <blockquote>«Chartereren skal ikke være ansvarlig for tap, skade eller utgifter som skyldes force majeure-hendelser, herunder krig, naturkatastrofer, pandemier, streik eller embargo, med mindre hendelsen skyldes chartererens egen uaktsomhet.»</blockquote>
+      <blockquote>«Dersom tap oppstår som følge av teknisk svikt eller konstruksjonsfeil ved fartøyet som eksisterte før levering, skal eieren bære det fulle ansvar for slik skade.»</blockquote>
+    </section>
+
+    <section>
+      <h2>En siste faktor: risikovilje</h2>
+      <p>Vilje til å bære risiko kan også spille inn. Er reder mer risikovillig, kan det tale for at reder bærer kostnadene — særlig for ulykker ingen har skyld i (force majeure: naturkatastrofer, krig). Forsikring vil også være relevant her, men en nærmere analyse av det forventes ikke i svaret.</p>
+    </section>
+
+    <section class="center">
+      <h2>Konklusjon</h2>
+      <blockquote>Den som mest kostnadseffektivt kan forebygge en ulykke, bør ha ansvaret.</blockquote>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  Transcript.deck();
+</script>
+</body>
+</html>

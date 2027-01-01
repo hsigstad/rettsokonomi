@@ -1,0 +1,2273 @@
+1
+00:04:00,660 --> 00:04:06,900
+[Transcrição gerada automaticamente. Podem ter sido aplicadas edições para maior clareza.]
+Okay, så vi skal nå gå gjennom eksamensøvingen om oppkjøp.
+
+2
+00:04:07,620 --> 00:04:13,740
+Så skal vi snakke om neste møte, eksamens, diskutere neste eksamensøving for neste uke.
+
+3
+00:04:15,220 --> 00:04:18,700
+Så skal vi snakke litt om omdømme før vi går over på.
+
+4
+00:04:22,100 --> 00:04:33,420
+En ny case om anti-korrupsjon. Så i denne oppgaven så var det dette norske teknologiselskapet som skulle bli kjøpt opp.
+
+5
+00:04:36,380 --> 00:04:45,340
+Og spørsmålet var hvilke av disse fem risikoene som selgerne burde ta på seg erstatningsansvar for, hvis de risikoene.
+
+6
+00:04:48,380 --> 00:04:57,700
+Utspiller seg? Her er det to teorier som jeg ville at dere skulle trekke på.
+
+7
+00:04:58,860 --> 00:05:09,980
+Det ene er ren nytte kostnadsanalyse. Akkurat det samme som i forrige eksamensøving Om denne shipping kontrakten.
+
+8
+00:05:12,020 --> 00:05:21,260
+Velg det! Det er bra å ha erstatningsansvar hvis det reduserer den totale kostnaden knyttet til transaksjonen.
+
+9
+00:05:24,700 --> 00:05:28,740
+Jeg skal fortelle dere mer om hvordan dere anvender det i denne saken.
+
+10
+00:05:32,220 --> 00:05:40,700
+Det andre, Den andre teorien er det med asymmetrisk informasjon, hvor jeg da bare tenker på denne typen som selger.
+
+11
+00:05:41,020 --> 00:05:45,500
+En bruktbil som ønsker å garantere for at motoren er i er i god stand.
+
+12
+00:05:48,540 --> 00:05:59,540
+Denne typen. Så dette perspektivet fungerer bra på skatteplanlegging eller om det er noen.
+
+13
+00:06:03,060 --> 00:06:08,540
+Pågående potensielle. Potensielle.
+
+14
+00:06:12,740 --> 00:06:18,020
+Rettssaker fra konkurrenter om teknologien For dette er ting som de som selger selskapet.
+
+15
+00:06:18,580 --> 00:06:22,060
+De vet hvordan de har, om de har skattet riktig eller ikke.
+
+16
+00:06:22,740 --> 00:06:28,620
+Eller de burde i hvert fall vite det. De vet mye mer om dette enn kjøperen.
+
+17
+00:06:29,580 --> 00:06:35,300
+Det er vanskelig for en kjøper å vite om man har betalt skatt på riktig måte.
+
+18
+00:06:37,340 --> 00:06:43,180
+Det kan også være vanskelig for kjøperen å vite om hvor nærme er teknologien, konkurrenter og så videre.
+
+19
+00:06:43,740 --> 00:06:44,740
+Og er det på en måte noen mulige?
+
+20
+00:06:45,780 --> 00:06:54,740
+Dette er en type informasjon som som kanskje de som selger bedriften vet mye mer enn de som kjøper, så det kan være gunstig for dem å.
+
+21
+00:06:57,180 --> 00:07:02,100
+Si at vi er villig til å betale erstatning hvis. Hvis det viser seg at vi ikke har betalt for mye skatt, for eksempel.
+
+22
+00:07:03,620 --> 00:07:13,380
+Hmmm. Ja.
+
+23
+00:07:15,180 --> 00:07:23,380
+Problemet er da det samme som denne bruktbilselgeren. Man kan jo si at ja, vi har betalt skatt og sannsynligheten for tvister er lav.
+
+24
+00:07:25,180 --> 00:07:33,860
+Men kjøper vil ikke nødvendigvis stole på dette, fordi selger vil jo på en måte prøve å framstille det man selger på en best mulig måte,
+
+25
+00:07:35,580 --> 00:07:46,180
+så kjøperen kan tenke at her er det sannsynligvis. Det er kanskje en del ubetalt skatt eller andre ting som er gjemt i dette selskapet,
+
+26
+00:07:47,430 --> 00:07:53,910
+som gjør at det de da ønsker å betale mindre enn de ville betalt hvis de kunne.
+
+27
+00:07:55,110 --> 00:07:58,270
+Hvis jeg hadde visst at det ikke var tilfelle at de måtte betale noe sånt.
+
+28
+00:08:03,830 --> 00:08:09,190
+Her er det et veldig enkelt tall eksempel som jeg har i mitt. Løsningsforslag.
+
+29
+00:08:13,310 --> 00:08:21,670
+Her antar jeg at kjøper tror det er 50 procent sannsynlig at det kommer en skattesmell, mens selger vet at sannsynligheten egentlig er en procent.
+
+30
+00:08:23,070 --> 00:08:29,550
+I det tilfellet så vil det lønne seg for selger å ta på seg erstatningsansvaret, som vil være en procent sannsynlighet for 10 millioner i skattesmell.
+
+31
+00:08:31,350 --> 00:08:40,350
+Og kjøper som da tror det er så stor sannsynlighet for en skattesmell, vil da være villig til å betale mye mer fordi de tenker åja,
+
+32
+00:08:40,630 --> 00:08:45,100
+vi sparer 5 millioner på at selger tar på seg det erstatningsansvaret.
+
+33
+00:08:48,420 --> 00:08:52,660
+Selvfølgelig det du gjør. Det er ikke nødvendigvis sånn at kjøper tror det er mer sannsynlig enn selger,
+
+34
+00:08:54,620 --> 00:09:00,180
+men hvis selger vet at sannsynligheten er lav, så burde de ta på seg erstatningsansvaret.
+
+35
+00:09:02,940 --> 00:09:09,220
+Og det vil si hvis hvis hvis man. Hvis selger nekter å ta på seg erstatningsansvaret, så får du kjøper.
+
+36
+00:09:09,540 --> 00:09:12,700
+Skjønner at her er det noen problemer, sånn at.
+
+37
+00:09:15,940 --> 00:09:20,660
+Det trenger ikke å vise deg på eksamen, men jeg kan vise at at det blir en såkalt unraveling effekt,
+
+38
+00:09:20,940 --> 00:09:26,900
+sånn at de som tror det er to procent sannsynlighet vil også da passerestatningsansvar får du ikke.
+
+39
+00:09:27,460 --> 00:09:30,860
+For at ikke kjøper skal tro at det er opp til 50 procent.
+
+40
+00:09:38,580 --> 00:09:43,500
+Og anta at de som antatt antar at alle opptil 50 procent sannsynlighet tar på seg erstatningsansvaret.
+
+41
+00:09:44,380 --> 00:09:49,780
+Da tenker man ja. Hvis man ikke er villig til å ta på seg erstatningsansvaret, så er sannsynligheten høyere enn 50 procent.
+
+42
+00:09:52,900 --> 00:09:58,340
+Så de som har da 01:51 procent sannsynlighet vil sannsynligvis også da tap av erstatningsansvar og så videre.
+
+43
+00:09:59,220 --> 00:10:06,740
+Så man kan. Kan man egentlig argumentere for at uansett hvor høy selger tror at sannsynligheten er,
+
+44
+00:10:06,860 --> 00:10:10,340
+så burde de ta erstatningsansvaret fordi det ser veldig mistenkelig ut.
+
+45
+00:10:10,460 --> 00:10:27,140
+Hvis man sier at man ikke er villig til å ta på seg det ansvaret. Det samme kan man argumentere da for patent tvister.
+
+46
+00:10:31,860 --> 00:10:46,570
+Og i standardavtaler for oppkjøp så er dette typisk klausul at hvis man ikke har betalt nok skatt, så kan man da.
+
+47
+00:10:47,130 --> 00:10:54,770
+Må da selger erstatte det i fremtiden? Og det samme gjelder tvister.
+
+48
+00:10:55,250 --> 00:10:58,050
+Hvis det er pågående tvister som som man har,
+
+49
+00:10:58,610 --> 00:11:06,010
+ikke har fortalt om potensielle tvister som man ikke har fortalt om til kjøper, så må man da erstatte i etterkant.
+
+50
+00:11:11,770 --> 00:11:16,210
+Hmmm. Den andre teorien som jeg ønsket at dere skulle bruke var ren nytte kostnadsanalyse.
+
+51
+00:11:20,410 --> 00:11:30,890
+Dette er det samme minste kostnadsprinsippet som vi diskuterte i kontrakten om leie av tankskip, hvor vi går.
+
+52
+00:11:31,090 --> 00:11:42,650
+Vi sa at det var optimalt for den som kan redusere kostnaden på en billigst måte og ha ansvaret Og på risiko to, tre og fem.
+
+53
+00:11:43,810 --> 00:11:49,930
+Så kan man argumentere for at det er kjøper som kan kontrollere denne risikoen på den billigste måte.
+
+54
+00:11:52,290 --> 00:11:56,210
+Nedgang i etterspørselen. Ingen av de kan kontrollere nedgang i etterspørsel,
+
+55
+00:11:57,450 --> 00:12:06,490
+men kjøper kan på en måte tilpasse teknologien til etterspørsel, for eksempel for å redusere denne kostnaden.
+
+56
+00:12:09,290 --> 00:12:15,130
+Hvis selger har erstatningsansvar for en nedgang i etterspørselen i fremtiden,
+
+57
+00:12:16,170 --> 00:12:21,770
+så vil kjøper ikke ha insentiver til å tilpasse teknologien og bare komme med et enormt erstatningsansvar til kjøper.
+
+58
+00:12:22,690 --> 00:12:35,250
+Det er tilfeller i etterkant. For å være villig til å ta på seg den risikoen, fordi da selger trenger en veldig høy pris for å selge.
+
+59
+00:12:37,730 --> 00:12:41,210
+Så dette er verken ny interesse til selger eller kjøper.
+
+60
+00:12:41,570 --> 00:12:49,650
+At selger har ansvaret for denne risikoen, fordi det er en risiko som kjøper kan kontrollere mest, og som da insentiver til å redusere.
+
+61
+00:12:52,970 --> 00:12:55,970
+Det samme med kulturforening og nye EU regler.
+
+62
+00:12:56,250 --> 00:13:01,370
+Dette er ting som kan skje i fremtiden dette. Dette er risikoer som kjøper kan.
+
+63
+00:13:03,890 --> 00:13:07,610
+Redusere kostnaden ved. De kan tilpasse teknologien til de nye reglene.
+
+64
+00:13:08,050 --> 00:13:16,010
+De kan gjøre noe for at denne kulturen, disse kulturene skal fungere godt sammen senere, har ikke noe særlig makt.
+
+65
+00:13:18,970 --> 00:13:22,050
+Har ikke noe de skulle sagt i hvordan denne kulturforeningen ble gjort.
+
+66
+00:13:30,850 --> 00:13:35,050
+Ja, dere kan se på på mitt løsningsforslag hvordan jeg setter opp.
+
+67
+00:13:36,210 --> 00:13:42,210
+Hmm. Jeg vet ikke om dette er det aller beste måten å sette det opp på, men dette er en måte.
+
+68
+00:13:44,130 --> 00:13:44,650
+Det er både kostnader.
+
+69
+00:13:45,850 --> 00:13:53,730
+Kostnadene ved at kjøper tar ansvaret er at for tidlig nedgang i etterspørsel er at kjøper kommer til å bruke ressurser på å tilpasse teknologien.
+
+70
+00:13:54,250 --> 00:14:04,730
+Det er en kostnad. Nytten er at nedgangen i etterspørselen blir mindre, og siden kjøper har kontroll på hvor mye ressurser som brukes, og også.
+
+71
+00:14:07,770 --> 00:14:11,810
+Får denne nytten fordi de eier selskapet, så vil de.
+
+72
+00:14:14,210 --> 00:14:17,290
+Bruke ressurser på en optimal måte sånn at den.
+
+73
+00:14:20,010 --> 00:14:25,610
+Nytten blir så mye høyere som mulig enn kostnaden som profitten blir så høy som mulig.
+
+74
+00:14:27,010 --> 00:14:37,090
+Hvis de ikke har ansvaret, så vil de ikke bruke noe ressurser på å tilpasse teknologien og Denne investeringen blir da suboptimal.
+
+75
+00:14:41,730 --> 00:14:50,210
+Det vil føre til at kostnadene ved nedgang i etterspørsel, pluss kostnadene ved denne tilpasningen blir mye høyere enn mens de selv har kontroll.
+
+76
+00:14:58,010 --> 00:15:04,610
+Hmmm. La meg gå gjennom talleksempelet mitt. Anta at hvis man ikke.
+
+77
+00:15:08,530 --> 00:15:11,210
+Ikke tilpasser teknologien, vil det redusere profitten med 100.
+
+78
+00:15:11,850 --> 00:15:18,130
+Men hvis de tilpasser så vil reduksjonen i profitten bli kun 50, og at denne tilpasningen koster bare ti.
+
+79
+00:15:19,050 --> 00:15:25,810
+Her lønner det seg å tilpasse teknologien. For å ikke tape 100, men kun tape 50.
+
+80
+00:15:30,530 --> 00:15:35,450
+Så man hvor det ønsker en kontrakt hvor Faktisk kjøper har insentiver til å gjøre denne tilpasningen,
+
+81
+00:15:36,730 --> 00:15:45,370
+men vi selger har ansvaret for å betale den reduserte profitten i erstatning, så vil ikke kjøpe deg insentiver til å investere disse disse tingene.
+
+82
+00:15:47,930 --> 00:15:54,610
+Det betyr at totalt vil kostnadene øke. Begge deler.
+
+83
+00:15:55,130 --> 00:16:00,890
+Begge sider vil sannsynligvis komme dårlig ut av det, fordi da vil man justere prisen.
+
+84
+00:16:03,410 --> 00:16:12,050
+Selger vil ikke gå med på å ta på seg dette ansvaret uten en uten å få mye mer betalt for å selge selskapet.
+
+85
+00:16:19,410 --> 00:16:31,500
+Man kan. Dette er det poenget med prisjustering, sånn at hvis prisen hadde vært 1000.
+
+86
+00:16:32,020 --> 00:16:41,020
+Om celler hadde vært hadde hatt ansvaret, så kunne man senket prisen til 920 og overføre ansvaret til kjøper.
+
+87
+00:16:41,780 --> 00:16:46,060
+Og begge kan komme bedre ut av det. Kjøper betaler.
+
+88
+00:16:49,820 --> 00:16:54,700
+920 som er som er den nye prisen, pluss 50 som er den rød produserte profitten,
+
+89
+00:16:56,140 --> 00:17:01,220
+pluss ti som er tilpasningskostnadene som er 980, som er som er lavere enn 1000.
+
+90
+00:17:02,500 --> 00:17:18,620
+Som de da som da ville vært prisen om selger hadde ansvaret. Selger får 920I stedet for å få 1000, men da må du betale 100I erstatning som gir 900.
+
+91
+00:17:19,140 --> 00:17:32,210
+Sånn at begge sider av avtalen kommer bedre ut av at selger og at kjøper har ansvaret Ved reduksjonen i etterspørsel.
+
+92
+00:17:35,970 --> 00:17:41,490
+På eksamen er det veldig fint hvis dere finner på et tall som dette for å vise hvordan dere tenker,
+
+93
+00:17:42,090 --> 00:17:49,610
+men at det kommer veldig tydelig fram at man tenker på riktig måte og setter opp ting på riktig måte.
+
+94
+00:17:49,810 --> 00:17:55,650
+Det krever litt øvelse å sette opp disse tall eksemplene, så hvis dere har tenkt å gjøre det på eksamen,
+
+95
+00:17:56,010 --> 00:18:02,690
+så må dere øve dere og sette det opp sånn at tallene funker for å for å demonstrere det dere ønsker å demonstrere.
+
+96
+00:18:09,370 --> 00:18:12,490
+Akkurat det samme kan man gjøre på risiko tre og fem.
+
+97
+00:18:18,530 --> 00:18:28,170
+Man kunne også diskutere på tre og fem at her kan det også være noe informasjons asymmetrier at selger vet mer om kulturen til bedriften.
+
+98
+00:18:29,770 --> 00:18:34,170
+En kjøper eller selger vet mer om teknologien og om det følger EU regler eller ikke.
+
+99
+00:18:34,730 --> 00:18:41,410
+Man kunne også diskutert asymmetrisk informasjon på de andre punktene her, men sannsynligvis så er det,
+
+100
+00:18:41,610 --> 00:18:47,890
+eller i hvert fall sånn jeg tenker på det, så er problemene med asymmetrisk informasjon mye mindre her, sånn at sannsynligvis.
+
+101
+00:18:49,970 --> 00:18:55,730
+Det jeg ville gjort er å at kjøper har ansvaret for disse risikoene,
+
+102
+00:18:56,330 --> 00:19:03,210
+men i deres svar så kunne jeg endt opp med med å konkludere at her burde selger ha ansvaret på grunn av asymmetrisk informasjon.
+
+103
+00:19:03,650 --> 00:19:11,370
+Og hvis dere klarer å argumentere for det på en god måte, hvor dere også tar høyde for de insentivene, så kan det være et godt svar.
+
+104
+00:19:17,010 --> 00:19:39,360
+På noen spørsmål. Okay, la oss nå snakke om neste eksamensøving eller diskutere dette.
+
+105
+00:19:39,600 --> 00:19:47,160
+Vi skal se på svaret neste uke, men. Jeg vil bruke litt tid for at jeg skal komme i gang og tenke på dette,
+
+106
+00:19:47,400 --> 00:19:54,360
+sånn at dere i hvert fall har prøvd litt på på oppgaven før dere får svaret neste uke.
+
+107
+00:19:54,920 --> 00:20:01,680
+Og selvfølgelig der Jeg anbefaler dere veldig å faktisk jobbe med oppgaven og skrive deres eget svar.
+
+108
+00:20:07,960 --> 00:20:13,000
+La meg bare. La meg vise dette på etterpå.
+
+109
+00:20:13,440 --> 00:20:19,520
+Etter pausen så skal jeg vise dere hvordan dere kan legge inn deres eget svar i Notebook LM,
+
+110
+00:20:19,800 --> 00:20:27,240
+og få tilbakemeldinger hvis dere ikke har gjort det allerede. Okay.
+
+111
+00:20:27,960 --> 00:20:32,760
+Denne oppgaven handler om diamanthandel. Dette er et lite diamanter.
+
+112
+00:20:34,080 --> 00:20:40,000
+De kommer fra rådiamanter. De må slipes før de selges til kundene.
+
+113
+00:20:42,920 --> 00:20:46,320
+Og denne handelen foregår på såkalte diamant børser.
+
+114
+00:20:48,960 --> 00:20:55,640
+Hvor de da selger ubehandlede diamanter, selges til de som sliper de og selger de videre.
+
+115
+00:21:06,160 --> 00:21:11,400
+Vanligvis tar det et par opptil et par måneder å polere og videreselge diamantene.
+
+116
+00:21:12,280 --> 00:21:22,960
+Diamantene er ekstremt dyre, så det er veldig vanlig at kjøper betaler etter 60 dager etter at de har solgt dem videre.
+
+117
+00:21:24,120 --> 00:21:30,280
+De kjøper de som kjøper og polerer. Han har nødvendigvis ikke pengene til å betale up front.
+
+118
+00:21:33,240 --> 00:21:38,040
+Dette er en typisk setting hvor man kan se for seg at man trenger en kontrakt,
+
+119
+00:21:39,600 --> 00:21:45,920
+fordi det er en såkalt forsinket utveksling hvor man får diamanten først, og så betaler man etter 60 dager.
+
+120
+00:21:46,480 --> 00:21:53,120
+Så man ville anta at her bruker man kontrakter som kan håndheves i domstolene.
+
+121
+00:21:54,640 --> 00:21:59,320
+Interessant nok så bruker det ikke kontrakter, og i hvert fall den.
+
+122
+00:22:00,320 --> 00:22:03,720
+Dette er basert på en studie fra 1900, og du kan anta at de bruker mer kontrakter nå.
+
+123
+00:22:03,920 --> 00:22:10,600
+Men i hvert fall da den studien som som jeg kommer til å referere til senere ble publisert,
+
+124
+00:22:11,120 --> 00:22:20,560
+så brukte man ikke kontrakter, kun et håndtrykk og et par magiske ord på disse som skaper en bindende avtale.
+
+125
+00:22:27,530 --> 00:22:31,090
+Hvis det er en tvist, så bruker de denne klubben.
+
+126
+00:22:31,930 --> 00:22:40,690
+Diamond Traders Club bruker sin egen voldgiftssystem. Hvis hvis et medlem tar en tvist i domstolene, blir man bøtelagt eller utvist fra klubben.
+
+127
+00:22:45,570 --> 00:22:56,330
+Oppgaven er da. Det er en del kjennetegn ved dette systemet, hvordan de handler med hverandre,
+
+128
+00:22:57,410 --> 00:23:01,170
+og oppgaven deres er å forklare det vi ser ved hjelp av økonomisk teori,
+
+129
+00:23:02,450 --> 00:23:07,730
+og forklare dette i lys av det faktum at de ikke bruker håndhevbare kontrakter.
+
+130
+00:23:08,890 --> 00:23:14,730
+Altså, disse voldgiftavgjørelsene er kun er på en måte avgjørelser.
+
+131
+00:23:15,330 --> 00:23:24,130
+Men men, de kan ikke håndheves på en annen måte enn at de publiserer en avgjørelse om at her er borte.
+
+132
+00:23:25,490 --> 00:23:29,370
+Her var det en person som ikke har betalt det han skulle gjort.
+
+133
+00:23:32,450 --> 00:23:41,170
+Og det ene kjennetegnet, som da sannsynligvis er en del av den historien, er at hvis man ikke følger denne beslutningen til voldgift.
+
+134
+00:23:47,010 --> 00:23:55,770
+Til klubbens voldgiftssystem, så vil et bilde av deg bli hengt opp et godt synlig sted i klubbens lokaler,
+
+135
+00:23:56,290 --> 00:24:07,250
+at her var det en person som ikke fulgte avgjørelsene. Disse denne disse voldgift avgjørelsene har ikke noen annen effekt enn dette,
+
+136
+00:24:09,010 --> 00:24:14,170
+og siden man ikke kan ta det til domstolene og få erstatning, så er det på en måte ender det der.
+
+137
+00:24:16,810 --> 00:24:23,610
+Andre Kjennetegnet, i hvert fall tradisjonelt, er at denne handelen har vært dominert av en etnisk gruppe.
+
+138
+00:24:25,010 --> 00:24:29,130
+At det er ortodokse jøder, det har ikke så mye å si for oppgaven, men.
+
+139
+00:24:31,610 --> 00:24:37,730
+Dere skal kunne forklare hvorfor eller hvorfor.
+
+140
+00:24:38,250 --> 00:24:46,250
+Hva kan være en teori for hvorfor dette blir dominert av en etnisk gruppe, istedenfor en miks av forskjellige grupper?
+
+141
+00:24:48,730 --> 00:24:54,050
+Det tredje kjennetegnet er. At man ofte bruker mellommenn.
+
+142
+00:24:57,370 --> 00:25:03,690
+Til handlene, såkalte meglere. Hva er.
+
+143
+00:25:04,650 --> 00:25:12,370
+Hva kan være rollen til disse meglerne? Hvorfor kan man ikke bare gå og finne en kjøper og selge direkte til til den kjøperen?
+
+144
+00:25:12,730 --> 00:25:22,950
+Hvorfor trenger man disse meglerne? Fjerde kjennetegn er at en selger eller forhandler som nettverk anser som en av de
+
+145
+00:25:23,070 --> 00:25:28,710
+viktigste faktorene for suksess som nettverk er veldig viktig i denne handelen.
+
+146
+00:25:31,790 --> 00:25:41,430
+Så oppgaven er å forklare hvordan disse fire egenskapene kjennetegnene kan bidra til å lette handler i fravær av formelle kontrakter,
+
+147
+00:25:42,910 --> 00:25:48,670
+og da knyttet det til økonomisk teori. Så snakk sammen med hverandre en god stund.
+
+148
+00:25:48,990 --> 00:25:55,830
+Hva dere tenker kan forklare dette og hvordan og hvilke teorier økonomiske teorier kan dere bruke for å forklare det vi ser?
+
+149
+00:25:58,990 --> 00:26:18,470
+Hva tenker du? Hvis du skal være i bransjen så er det litt.
+
+150
+00:26:22,350 --> 00:26:25,470
+Sånn. Ja, ja.
+
+151
+00:26:28,510 --> 00:26:35,910
+Kanskje litt. Neida, du skjønner ikke med de sjeldne.
+
+152
+00:26:40,070 --> 00:26:44,430
+Og det er ikke så veldig mange.
+
+153
+00:26:48,830 --> 00:27:00,510
+Andre. Men så fant jeg. Ut at jeg fikk mitt første møte da jeg spilte.
+
+154
+00:27:00,830 --> 00:27:10,590
+Jeg som ikke er spesielt skikkelig likte andre spillere med nettverkene, sier Det er ikke bare bare.
+
+155
+00:27:11,070 --> 00:27:15,600
+Da vil du eller? er du en mann som har business?
+
+156
+00:27:18,520 --> 00:27:23,520
+Med dårlig rykte? Da blir det i hvert fall ikke noe av det som er.
+
+157
+00:27:28,400 --> 00:27:36,880
+Viktig her. Det kan se ut som det er ganske gøy.
+
+158
+00:27:37,560 --> 00:27:41,040
+Og så tror jeg. Det er det.
+
+159
+00:27:44,160 --> 00:27:48,520
+Vi vil. Du klarer deg ikke uten.
+
+160
+00:27:50,120 --> 00:27:53,720
+Du tror du klarer deg uten å være innenfor den heldige klubben.
+
+161
+00:27:54,600 --> 00:27:58,600
+Da vil du. Da vil du se på det å være selvstendig.
+
+162
+00:27:59,960 --> 00:28:08,440
+Nå vet ikke jeg hva det er Som om det var så godt å komme til noe halvår for å se på.
+
+163
+00:28:08,760 --> 00:28:15,190
+Joda, det er okay. Det var mer på å være det fordi du burde ta på det.
+
+164
+00:28:15,550 --> 00:28:19,990
+Kanskje finner du tapt tid hvis man ikke har lurt på det.
+
+165
+00:28:22,030 --> 00:28:33,270
+Når jeg frem til nå kan du se det for meg hvis det ikke er noen der ute etter lunsj med eiendomsmegler.
+
+166
+00:28:33,950 --> 00:28:36,990
+Det er jo vanskelig når det ikke er noe de håndhever da.
+
+167
+00:28:37,510 --> 00:28:46,790
+Sikkert i det though money systemet, så det er veldig vanskelig for deg.
+
+168
+00:28:51,710 --> 00:29:00,870
+Å kjøpe en bolig, men det er veldig personlig. Jeg har personlig integritet siden den er høyere og jeg ikke kjøpe det du ikke bryr seg om.
+
+169
+00:29:01,830 --> 00:29:08,150
+Det er en viktig forskjell der og. Jeg vet, skal vi ta det litt sammen?
+
+170
+00:29:08,510 --> 00:29:12,480
+Er det noen som har noen forklaringer på en av de fire punktene?
+
+171
+00:29:17,600 --> 00:29:24,080
+Enten enten en uformell forklaring eller en forklaring med hjelp av en av de økonomiske teoriene vi har sett.
+
+172
+00:29:28,400 --> 00:29:33,320
+Vi snakket om det der med omdømme og det at folk ikke vil inngå kontrakter igjen, og kanskje knytte opp med det med spillteori.
+
+173
+00:29:35,040 --> 00:29:40,360
+Ja, da var det virkelig bra. Hvilken av disse?
+
+174
+00:29:43,120 --> 00:29:48,400
+Fire punktene er omdømme tenker dere?
+
+175
+00:29:49,040 --> 00:29:52,640
+Omdømme vi tenkte på Det måtte henges opp synlig bilde av deg.
+
+176
+00:29:52,920 --> 00:29:59,160
+Kanskje litt med det at det med at det er dominert av en gruppe, og at folk gjerne kjenner hverandre veldig bra.
+
+177
+00:30:00,320 --> 00:30:03,920
+Hmmm, så absolutt på punkt en.
+
+178
+00:30:04,680 --> 00:30:08,840
+Dette er et typisk Trond omdømme, at det at det henges opp et bilde av der på en måte.
+
+179
+00:30:09,080 --> 00:30:15,880
+Det har ikke noe egentlig noe å si direkte, men det er fordi da tenker folk at du ikke er til å stole på,
+
+180
+00:30:17,000 --> 00:30:23,120
+og da vil de på en måte ikke handle med deg i fremtiden, for eksempel.
+
+181
+00:30:24,760 --> 00:30:30,080
+Så veldig bra! Dette er et veldig godt hint på nummer en, og det er også relevant.
+
+182
+00:30:31,560 --> 00:30:34,640
+Jeg tenker at uten at jeg skal si for mye av mitt eget svar, men.
+
+183
+00:30:38,000 --> 00:30:42,400
+Det kan så absolutt brukes på de andre. Spesielt kanskje nummer to?
+
+184
+00:30:42,520 --> 00:30:46,840
+Jeg. Hmmm. Noen flere?
+
+185
+00:30:51,200 --> 00:30:55,600
+Er det? Når dere bruker omdømmet må dere. Ja, vi skal faktisk.
+
+186
+00:30:56,280 --> 00:31:00,800
+Etterpå skal vi. Skal jeg snakke hvordan dere. Hvordan dere skal skrive om.
+
+187
+00:31:00,960 --> 00:31:05,840
+Om det i rumpa. Så la meg vite det. Ja, nå vet jo ikke jeg.
+
+188
+00:31:06,870 --> 00:31:09,310
+Det varierer jo veldig sikkert hvilket språk de gjør det på,
+
+189
+00:31:09,430 --> 00:31:14,030
+men jeg tenkte litt på den nr to at det at det er på en måte dominert av enhetenes gruppe,
+
+190
+00:31:14,310 --> 00:31:22,550
+vil jo tilsi at de kan snakke samme språk som vil tilsi at det kan bli lavere transaksjonskostnader fordi en nå blir kontrakt.
+
+191
+00:31:22,950 --> 00:31:23,630
+Feil ord å bruke da,
+
+192
+00:31:23,750 --> 00:31:32,790
+Men en handel vil kunne på en måte inngås mer effektivt raskere enn hvis det er en utenforstående som ikke snakker hebraisk, for eksempel.
+
+193
+00:31:33,950 --> 00:31:38,390
+Veldig bra. Så jeg vet ikke hvordan jeg kan se for meg at det er på engelsk, siden det er at dette er i New York.
+
+194
+00:31:40,310 --> 00:31:45,790
+Men det kan også være at det kan være en del språklige koder og sånt allikevel,
+
+195
+00:31:46,310 --> 00:31:49,950
+som gjør at man også selvfølgelig gjør at man skjønner hverandre, og man skjønner.
+
+196
+00:31:51,910 --> 00:32:01,510
+Da skjønner jeg hva som har blitt avtalt. Unngå misforståelser og så videre.
+
+197
+00:32:03,270 --> 00:32:06,580
+Veldig bra. Hmmm. Det kommer.
+
+198
+00:32:06,860 --> 00:32:09,060
+Det kommer bare bare for å si det.
+
+199
+00:32:09,180 --> 00:32:16,900
+Akkurat det kommer ikke til å være en del av mitt svar, men det kunne vært et veldig godt, veldig godt bruk av av pc en.
+
+200
+00:32:19,380 --> 00:32:22,860
+Flere tanker er det noen som vil fortelle noe om?
+
+201
+00:32:23,340 --> 00:32:26,380
+Tre eller fire? Hva dere tenker?
+
+202
+00:32:48,180 --> 00:32:57,300
+På den nr tre. Kanskje at de, hvis jeg vet nå, vet ikke om jeg regner med det er den som kjøper diamantene som bruker en mellommann vanligvis.
+
+203
+00:32:57,980 --> 00:33:00,900
+Eller er det ikke det noen selvfølge? Akkurat det vet jeg faktisk ikke.
+
+204
+00:33:01,340 --> 00:33:04,060
+Nei, men hvis det er den som kjøper, da, for eksempel som bruker en mellommann,
+
+205
+00:33:04,700 --> 00:33:12,780
+så vil jo det kunne være mer effektivt hvis den som er en megler er en som den som selger diamanter,
+
+206
+00:33:13,300 --> 00:33:21,260
+har større tillit til mellommann enn den som ønsker å kjøpe dem, så vil det kunne føre til en mer effektiv, mer effektiv handler.
+
+207
+00:33:21,660 --> 00:33:24,420
+Da kommer jo selvfølgelig litt an på hvilken pris megleren vil ta igjen,
+
+208
+00:33:24,580 --> 00:33:30,020
+men sånn hvis på en måte den effektivitetsgevinsten er større enn den prisen megleren tar, så er det en gunstig.
+
+209
+00:33:32,100 --> 00:33:36,060
+Veldig bra. Veldig fint, tenkte jeg, at det kan ha noe med tillit å gjøre.
+
+210
+00:33:37,300 --> 00:33:41,340
+Hmmm. Hmm.
+
+211
+00:33:42,220 --> 00:33:48,580
+Hvilken teori ville dere brukt for å snakke om det?
+
+212
+00:33:57,220 --> 00:34:00,790
+Den derre du snakket om i stad. Transaksjonskostnader og asymmetrisk informasjon kanskje?
+
+213
+00:34:04,230 --> 00:34:10,430
+Mmmmmmmmm. Det kunne man helt sikkert ha.
+
+214
+00:34:13,150 --> 00:34:16,230
+Det rasjonelle å si for mye. Men ja, det er.
+
+215
+00:34:18,670 --> 00:34:24,390
+Da må man tenke på hva slags informasjonsproblemer det løser på en måte.
+
+216
+00:34:24,790 --> 00:34:28,070
+Det kan være en god, absolutt en.
+
+217
+00:34:28,310 --> 00:34:31,670
+En god tanke kommer ikke til å. Det kommer igjen.
+
+218
+00:34:31,870 --> 00:34:37,790
+Ikke til å være det jeg skriver i oppgaven din. Men men, det ville vært en fin handling egentlig.
+
+219
+00:34:46,910 --> 00:34:54,670
+På punkt fire. Relasjonskontrakter. Fordi nettverk anses som en av de viktigste faktorene for suksess.
+
+220
+00:34:55,950 --> 00:34:59,620
+Så da vil de holde på kontakten med. Da er det bra.
+
+221
+00:35:00,780 --> 00:35:08,500
+Veldig bra. Så. Den siste teorien som jeg på en måte som dere burde bruke er det.
+
+222
+00:35:08,700 --> 00:35:17,020
+Det er også. Mitt siste hint er at tenk på relasjonskontrakter og det vi snakket om i i India.
+
+223
+00:35:17,420 --> 00:35:23,100
+Casen og hvordan? Hvordan?
+
+224
+00:35:25,820 --> 00:35:32,140
+Noen av disse punktene kan på en måte gjøre at sånne relasjonskontrakter fungerer, eller det kan gjøre at de fungerer på en måte.
+
+225
+00:35:36,460 --> 00:35:41,420
+Og det gjør at man ikke trenger domstolene for å ha noen.
+
+226
+00:35:44,900 --> 00:35:50,940
+Problemer hvor man stikker av med pengene. Eller vil ha mer?
+
+227
+00:35:52,460 --> 00:36:05,300
+Tanker eller spørsmål? Jeg skal ikke gi dere mer hint.
+
+228
+00:36:05,780 --> 00:36:08,780
+Prøv å svare på dette selv.
+
+229
+00:36:10,340 --> 00:36:13,660
+Jeg kommer til å vise i mitt svar neste uke.
+
+230
+00:36:15,540 --> 00:36:20,580
+Og ja, det har allerede kommet noen flere ting som ikke kommer til å være mitt svar, som også er gode.
+
+231
+00:36:21,980 --> 00:36:30,540
+Gode svar og god bruk av teorien fra kurset, sånn at jeg aldri tenkt på mitt svar som det eneste mulige gode svaret.
+
+232
+00:36:33,860 --> 00:36:38,540
+Du kan se. Bare for å gjenta mitt hint.
+
+233
+00:36:39,060 --> 00:36:48,460
+Mitt hint er å bruke disse to teoriene. Det er også flere teorier som dere kan bruke, altså det med asymmetrisk informasjon, f.eks.
+
+234
+00:36:48,940 --> 00:36:54,380
+Som som som er en veldig fin ting å anvende.
+
+235
+00:37:01,470 --> 00:37:20,110
+Spørsmål. La meg nå snakke om hvordan jeg vil at jeg lever.
+
+236
+00:37:20,510 --> 00:37:25,910
+La oss nå tenke oss fram til hvordan, når omdømmet fungerer og når det ikke fungerer.
+
+237
+00:37:27,790 --> 00:37:30,790
+Vi kommer til å tenke oss frem til en veldig enkel teori,
+
+238
+00:37:31,990 --> 00:37:38,110
+med fire fem faktorer som påvirker når omdømmet fungerer som en mekanisme, og når det ikke gjør det.
+
+239
+00:37:40,310 --> 00:37:44,510
+Og det er det jeg vil at dere skal bruke på på eksamen når dere snakker om omdømme.
+
+240
+00:37:48,350 --> 00:38:00,140
+I kapittel ni i boka. Så omdømme kan vi.
+
+241
+00:38:00,780 --> 00:38:06,500
+Det kan være omdømmet for forskjellige ting. Det kan være et omdømme for å holde avtaler, være helt å stole på.
+
+242
+00:38:07,180 --> 00:38:11,740
+Det kan også være omdømme om å være må slå hardt ned på sine fiender.
+
+243
+00:38:17,300 --> 00:38:27,780
+Og så videre. Det kan være omdømme for forskjellige typer atferd som man ønsker at folk skal tenke at man oppfører seg.
+
+244
+00:38:27,980 --> 00:38:40,140
+På denne måten tenker man at man kommer til å være nådeløs mot sine fiender, så kanskje gir det andre insentiver til å ikke bli din fiende.
+
+245
+00:38:46,700 --> 00:38:54,490
+Og dette behovet, dette ønsket om å ha et omdømme gi kan gi incentiver til å ikke bryte avtaler eller å faktisk.
+
+246
+00:38:57,610 --> 00:39:03,970
+Faktisk følge det som omdømme sier. Så ideen er veldig enkel.
+
+247
+00:39:05,210 --> 00:39:08,530
+Hvordan? Omdømme. Omdømme handler også om informasjon, selvfølgelig.
+
+248
+00:39:09,130 --> 00:39:11,930
+Det vi prøver å tenke på folks omdømme om vi ønsker å inngå en handel.
+
+249
+00:39:12,450 --> 00:39:19,370
+Men omdømme gir også insentiver fordi man ønsker selv å ha et godt eller et spesifikt omdømme.
+
+250
+00:39:22,570 --> 00:39:26,090
+Så la oss for å tenke ut hvilke faktorer som påvirker.
+
+251
+00:39:28,970 --> 00:39:35,410
+Når omdømmet gir deg insentiver som ser for dere at dere holder på å bli kommet for sent til et forretningsmøte.
+
+252
+00:39:39,170 --> 00:39:46,610
+Dere kan rekke det ved å betale en veldig dyr taxi. Og da er på en måte det som står litt på spill.
+
+253
+00:39:46,810 --> 00:39:51,370
+Her er ditt omdømme om å komme presist i møter. Implisitt, selvfølgelig.
+
+254
+00:39:51,890 --> 00:39:58,090
+Det kan være at akkurat det møtet er veldig viktig. Men la oss tenke på det på det større omdømmeperspektivet.
+
+255
+00:40:00,530 --> 00:40:06,450
+Når er det omdømmet vil gi deg insentiver til å faktisk betale for denne dyre taxien?
+
+256
+00:40:09,450 --> 00:40:14,890
+Og det er det jeg vil. Det er en god del faktorer som er ute etter fire eller fem,
+
+257
+00:40:15,410 --> 00:40:25,250
+så snakk sammen og prøv å komme på så mange mulige faktorer som avgjør om omdømmet vil gi deg et insentiv i dette tilfellet.
+
+258
+00:40:56,170 --> 00:41:10,490
+Du kan. Faktisk. Bare.
+
+259
+00:41:18,210 --> 00:41:45,410
+Så vidt. Begynne å kommentere på disse.
+
+260
+00:41:46,690 --> 00:41:49,850
+Det er flere ting som som jeg vil ha her,
+
+261
+00:41:50,130 --> 00:41:58,530
+men altså kostnadene er at andre ikke vil måtte inngå avtaler eller avtale møte med deg fordi du kommer til å komme for sent.
+
+262
+00:41:58,930 --> 00:42:03,010
+Det er på en måte en bryter.
+
+263
+00:42:08,250 --> 00:42:12,010
+Er det sånn at dere bare kan skrive ett svar og suksess og skrive til til å bli byttet ut?
+
+264
+00:42:12,850 --> 00:42:18,170
+Ja. Da skal jeg bare fikse det.
+
+265
+00:42:32,290 --> 00:42:38,530
+Hmmm. Ja, gevinsten er større.
+
+266
+00:42:38,810 --> 00:42:44,010
+Kostnaden ja. Veldig fint poeng, men dette er ikke en faktor.
+
+267
+00:42:44,770 --> 00:42:52,130
+Men dette er på en måte omdømmekostnaden, altså omdømme idéinsentiver.
+
+268
+00:42:52,930 --> 00:43:03,010
+Hvis vil på en måte det. Gevinsten er å opprettholde det omdømmet som det å møte Røkke møtet er, er høyere enn en kostnad med taxi.
+
+269
+00:43:04,730 --> 00:43:10,490
+Spørsmålet er da Hva er det som avgjør denne gevinsten? Hvilke faktorer er det som avgjør hvor høy denne gevinsten er?
+
+270
+00:43:11,210 --> 00:43:14,330
+Og selvfølgelig, det kan være viktig å rekke akkurat det møtet på en måte.
+
+271
+00:43:14,530 --> 00:43:16,530
+Det er en annen. En annen faktor.
+
+272
+00:43:16,770 --> 00:43:25,370
+Det har ikke noe med omdømme å gjøre, men spørsmålet er når er det gevinsten ved å opprettholde et vi har opprettholdt et omdømme er høy.
+
+273
+00:43:28,890 --> 00:43:33,370
+Og en faktor er selvfølgelig omdømme. Dette er hva omdømme er.
+
+274
+00:43:36,170 --> 00:43:40,730
+Her er det en faktor hvor folk kjenner deg fra før eller ikke. Dette er en måte en ting som jeg er ute etter.
+
+275
+00:43:41,650 --> 00:43:44,090
+Hvis folk ikke kjenner deg godt fra før,
+
+276
+00:43:44,290 --> 00:43:51,330
+så kanskje det svekker omdømmet ditt mye mer enn hvis folk allerede kjenner deg og vet at du stort sett dukker opp på møtet.
+
+277
+00:43:53,170 --> 00:43:57,570
+Hmmm. Dette er også veldig fint.
+
+278
+00:43:59,450 --> 00:44:02,970
+Det kan være at du ikke bryr deg om et omdømme. Du må være det.
+
+279
+00:44:03,170 --> 00:44:09,050
+Omdømme for å komme tidsnok må være verdt noe for deg, for at du skal gidde å komme til start.
+
+280
+00:44:10,170 --> 00:44:15,370
+Hvis det ikke har noen verdi for deg å ha et omdømme for å komme tidsnok, så vil ikke det gi insentiver.
+
+281
+00:44:21,770 --> 00:44:24,810
+Okay, og veldig bra hvis det blir offentlig kjent, hvis mange får vite om det,
+
+282
+00:44:24,930 --> 00:44:29,730
+hvis ingen får vite om det annet enn de som er på det møtet, så vil ikke omdømme havneffekt.
+
+283
+00:44:31,890 --> 00:44:38,250
+Så omdømme. For at omdømme skal være effektiv, så må det være noe som blir kjent utenfor den relasjonen.
+
+284
+00:44:39,010 --> 00:44:46,610
+Selvfølgelig, relasjonen kan også være riktig, men vi skiller mellom relasjoner og omdømme.
+
+285
+00:44:49,210 --> 00:44:54,450
+Det kan ofte ødelegge relasjonen at du kommer for sent, men omdømmet handler om noe bredere.
+
+286
+00:44:55,330 --> 00:44:55,570
+En relasjon.
+
+287
+00:44:56,290 --> 00:45:04,570
+Det handler om hvordan folk flest ser på deg, eller en større gruppe mennesker ser på deg eller andre som ikke er en del av denne relasjonen.
+
+288
+00:45:05,650 --> 00:45:09,930
+Se på det i hvert fall sånn vi tenker på det i dette kurset.
+
+289
+00:45:12,970 --> 00:45:16,010
+Jeg tror vi skal ha pause nå etter pausen.
+
+290
+00:45:16,450 --> 00:45:23,290
+Så skal jeg snakke, fortelle hva mine faktorer er og hvordan dere skal snakke om omdømmet på eksamen.
+
+291
+01:01:12,020 --> 01:01:39,940
+De. Som jeg snakket med før pause, så ville jeg gi et en liten demonstrasjon av Loop Notebook LM for de som ikke har allerede brukt den.
+
+292
+01:01:41,740 --> 01:01:46,900
+Om hvordan dere kan bruke den til å få tilbakemeldinger på deres eget svar.
+
+293
+01:01:47,180 --> 01:01:54,940
+Hvis dere har skrevet et eget svar. Dette er selvfølgelig på egen risiko for dette genererte tilbakemeldinger dere får,
+
+294
+01:01:55,340 --> 01:02:03,340
+men jeg har laget en en god front som da er en av de filmene dere laster opp i Notebook LM, sånn at dere får.
+
+295
+01:02:06,380 --> 01:02:16,580
+Så godt det lar seg gjøre. Tilbakemeldinger som er som ligner på de jeg ville gitt, og som bruker de kriteriene som jeg kommer til å bruke på eksamen.
+
+296
+01:02:23,980 --> 01:02:27,060
+Så for å vise hvordan det funker så er det skrevet et eksempel.
+
+297
+01:02:27,460 --> 01:02:32,540
+Svar på oppgave en. Dette er en.
+
+298
+01:02:33,980 --> 01:02:37,820
+Dette er ikke et perfekt svar. Dette er på en måte et middels svar.
+
+299
+01:02:39,140 --> 01:02:45,620
+Så dere skal vi se om eleven kommer til å oppdage de feilene som er her?
+
+300
+01:02:51,580 --> 01:02:58,900
+Her står det at vi burde prøve å begrense ansvaret sitt mest mulig, og ikke ta på seg så mye som mulig noe.
+
+301
+01:03:07,540 --> 01:03:11,460
+Vi bør ikke selge deg, Nei.
+
+302
+01:03:12,300 --> 01:03:20,300
+Her står det at de burde ta på seg. Det meste.
+
+303
+01:03:27,660 --> 01:03:32,100
+Ser dere bør ta ansvar for de risikoene som henger sammen med selskaper slik det er i dag, siden det var de som bygde opp selskapet.
+
+304
+01:03:32,780 --> 01:03:44,140
+Dette er på en måte. Dette høres fornuftig ut, men vi har argumentert for at at for eksempel kulturen, selv om det var de som bygde kulturen,
+
+305
+01:03:44,500 --> 01:03:50,100
+så er det kjøper som burde ha ansvaret fordi de har mulighet til å redusere de
+
+306
+01:03:50,260 --> 01:03:59,460
+kostnadene knyttet til risikoen ved å kombinere kultur i de to selskapene,
+
+307
+01:03:59,980 --> 01:04:15,740
+for eksempel. Sånn at.
+
+308
+01:04:22,020 --> 01:04:26,260
+Dere må gå inn på nettsiden, og så må dere finne alle disse filene.
+
+309
+01:04:28,620 --> 01:04:33,740
+Og så er det viktig å laste opp de aller siste filene jeg så.
+
+310
+01:04:33,900 --> 01:04:42,340
+Jeg hadde ikke lastet opp løsningsforslag. Mine løsningsforslag og så videre på alle de tidligere øvingene.
+
+311
+01:04:42,740 --> 01:04:52,260
+Men nå har jeg gjort det sånn at dere må laste inn disse her inne i notebook elevene deres, for da får dere mye bedre tilbakemeldinger.
+
+312
+01:04:58,700 --> 01:05:05,990
+Så da skriver dere. For eksempel sånn som her gir meg tilbakemelding på følgende.
+
+313
+01:05:07,590 --> 01:05:13,670
+Svar på øvingstekst og skriv inn deres eget svar, så kan dere få.
+
+314
+01:05:16,270 --> 01:05:22,950
+Tilbakemeldinger. Det er. Fem forskjellige kriterier før jeg svarer på spørsmålet.
+
+315
+01:05:23,590 --> 01:05:36,030
+Åpenbart viktig kriterium. Velger dere teori riktig og ikke bare om dere velger teori, men skriver dere hvilke teori dere bruker?
+
+316
+01:05:37,230 --> 01:05:45,870
+Det er viktig at dere gjør. Her skriver vi bruker nytte kostnadsanalyser, eller vi bruker teorien om asymmetrisk informasjon.
+
+317
+01:05:46,350 --> 01:05:49,470
+Eller. Her er det Ble det ikke gjort?
+
+318
+01:05:51,150 --> 01:05:55,790
+Hmmm. Og så er det. Bruker dere økonomisk teorien riktig måte?
+
+319
+01:05:56,510 --> 01:06:04,270
+Resonnerer dere riktig i på en måte argumenter konsistent. Her er det svakt fordi man ikke man.
+
+320
+01:06:05,630 --> 01:06:09,830
+Man klarte ikke å resonnere seg frem til de insentivproblemene og så videre.
+
+321
+01:06:14,910 --> 01:06:19,670
+Fjerde kriteriet er kobling til casen. Svaret ditt må kobles til casen.
+
+322
+01:06:19,990 --> 01:06:23,830
+Hvis ikke så får jeg mistanke når jeg vurderer på eksamen.
+
+323
+01:06:24,230 --> 01:06:30,710
+At dere bare kopierer et svar fra en annen oppgave, uten å egentlig klare å anvende det på en på en ny case.
+
+324
+01:06:32,150 --> 01:06:38,790
+Det er viktig at at når jeg leser besvarelsen at det er connection til den casen som er i oppgaven.
+
+325
+01:06:42,910 --> 01:06:48,550
+Det siste er forutsetninger og robusthet. Her er det.
+
+326
+01:06:49,670 --> 01:06:55,590
+Min erfaring er at a genererte feedback dere får er på en måte litt forstyrrende her.
+
+327
+01:06:57,190 --> 01:07:10,410
+Her er det. Det er en del antakelser som dere på en måte ikke trenger å si eksplisitt, som er så åpenbare, og de er ikke så viktige for konklusjonen.
+
+328
+01:07:11,850 --> 01:07:17,210
+Men hvis det er antakelser som dere tar som påvirker konklusjonen, så er det viktig å skrive.
+
+329
+01:07:17,730 --> 01:07:22,010
+Vi antar dette, og hvis dere vil ha en del, så gjerne diskuter.
+
+330
+01:07:22,730 --> 01:07:24,770
+Hva skjer hvis denne antakelsen ikke holder?
+
+331
+01:07:28,490 --> 01:07:35,450
+Men de tilbakemeldingene dere får her som er genererte er kanskje litt for pirkete på akkurat det med antakelser.
+
+332
+01:07:40,210 --> 01:07:45,130
+Jeg har ikke opplevd at den sier noe feil, men det kan være at den er litt for pirkete,
+
+333
+01:07:45,530 --> 01:07:50,970
+sånn at dere trenger å være så nøye som som dere sier at dere skal være.
+
+334
+01:07:52,770 --> 01:07:59,610
+Jeg har ikke. Jeg får ikke til å tro. Ikke planter sånn at sånn at det blir helt kalibrert på akkurat det.
+
+335
+01:08:00,730 --> 01:08:06,010
+Men ellers så synes jeg at at feedback man får er av bra kvalitet.
+
+336
+01:08:06,490 --> 01:08:08,130
+Det er mye bedre å bruke det enn å ikke bruke det.
+
+337
+01:08:09,170 --> 01:08:14,450
+Selvfølgelig alltid en risiko for at dere får tilbakemelding som er litt annet enn det jeg ville gjort,
+
+338
+01:08:14,970 --> 01:08:17,290
+men stort sett er min erfaring at at det fungerer bra.
+
+339
+01:08:20,130 --> 01:08:26,410
+Hvis dere genererer tilbakemeldinger på noe, og dere får tilbake svar som dere er usikre på om er riktig eller ikke,
+
+340
+01:08:26,930 --> 01:08:34,410
+vil jeg gjerne høre, for da kan det være at det er et eller annet jeg kan fikse i fronten.
+
+341
+01:08:35,290 --> 01:08:39,770
+Så bare for å si at dere skjønner hvor dette kommer fra, så kommer dette fra denne fila.
+
+342
+01:08:40,890 --> 01:08:45,450
+Her står. Alle instruksjonene.
+
+343
+01:08:51,050 --> 01:08:57,410
+Til notebook kjernen. Om hvordan den skal gi tilbakemelding.
+
+344
+01:08:58,250 --> 01:09:02,490
+Så hadde vi jeg ville vite hvor det dette kommer fra og hva som er det plottet som jeg har beskrevet, så kan jeg lese.
+
+345
+01:09:05,090 --> 01:09:14,090
+Her står det det for eksempel hva vi dekker i kurset. Hvordan dere er forventet å svare og så videre.
+
+346
+01:09:17,610 --> 01:09:21,210
+Spørsmål? Jeg lurer på det der på nummer fem der robusthet?
+
+347
+01:09:22,090 --> 01:09:26,730
+Hva ligger i det? Er det liksom? Hvis forutsetningen ikke hadde holdt, ville konklusjonen endret seg.
+
+348
+01:09:26,850 --> 01:09:35,330
+Er det det som det det er? Altså hvor? Hvor robust er konklusjonene til å forandre antakelsen på en måte?
+
+349
+01:09:35,530 --> 01:09:40,610
+Er det på en måte okay? Dette er veldig avhengig av antakelsen eller ikke. Det er på en måte det.
+
+350
+01:09:40,770 --> 01:09:44,930
+Robusthet betyr at du føler dere trenger å bruke det ordet.
+
+351
+01:09:49,490 --> 01:09:55,810
+Mer. Spørsmål. Når dere.
+
+352
+01:09:58,330 --> 01:10:04,170
+Øver dere på å skrive svar, så er det veldig. Hvis dere har skrevet et svar så burde dere sende den inn for å få tilbakemeldingen.
+
+353
+01:10:07,450 --> 01:10:25,050
+Det gjør dere bedre rustet til eksamen. Kommer vi?
+
+354
+01:10:25,970 --> 01:10:31,850
+Det er litt sånn praktisk spørsmål, men sånn som du har jo blant annet brukt spillet i undervisningen, kommer vi til å kunne.
+
+355
+01:10:33,410 --> 01:10:36,890
+Vi har mulighet til å få innføringsarket som på eksamen, så vi kan tegne hvis vi har lyst til det.
+
+356
+01:10:37,330 --> 01:10:47,370
+Ja, dere skal ha godt spørsmål. Dere skal kunne få få ark til å tegne med, og så ta bilde med webkamera og laste inn.
+
+357
+01:10:48,450 --> 01:10:52,450
+Jeg kan jeg skal sende dere instruksjoner om det når det nærmer seg eksamen.
+
+358
+01:10:56,850 --> 01:11:03,650
+Jeg kan skrive at jeg ikke glemmer det. Med et spørsmål.
+
+359
+01:11:08,490 --> 01:11:13,290
+Okay, så la oss gå tilbake til omdømmet. Når er det omdømme gir deg insentiver?
+
+360
+01:11:15,930 --> 01:11:20,490
+De punktene som har kommet opp. Hvorvidt folk kjenner deg godt fra før.
+
+361
+01:11:25,490 --> 01:11:34,690
+Blir det offentlig kjent? Er det en grunn til å tro at det at du kom for sent til møtet, blir denne informasjonen blir spredd til andre eller ikke?
+
+362
+01:11:36,050 --> 01:11:46,210
+Det kan være en viktig faktor. Selvfølgelig.
+
+363
+01:11:46,970 --> 01:11:50,130
+Hvor dyrt vaksinen er er også en faktor på om de tre tingene er sterke nok.
+
+364
+01:11:52,810 --> 01:11:58,770
+Og. det var et punkt her som har blitt forsvunnet om hvorvidt omdømme er viktig.
+
+365
+01:12:00,130 --> 01:12:04,290
+Ja, det er det. Det er ikke om hvorvidt omdømmet er viktig for deg.
+
+366
+01:12:04,730 --> 01:12:05,890
+Er det viktig for deg å ha et omdømme?
+
+367
+01:12:06,290 --> 01:12:14,290
+Er det viktig for deg at folk tenker at du kommer presis, eller har ikke det så mye verdi for deg å ha et omdømme om å komme presis?
+
+368
+01:12:18,050 --> 01:12:21,970
+Og det er egentlig de faktorene som jeg også kommer til å nevne her.
+
+369
+01:12:24,650 --> 01:12:28,530
+Hmmm. Min mediefaktor er hvor mange kommer til å vite det?
+
+370
+01:12:29,890 --> 01:12:34,650
+Omdømme. Det er noe annet enn relasjoner altså. Kanskje du ødelegger den relasjonen, men ingen andre får vite det.
+
+371
+01:12:35,010 --> 01:12:41,690
+Da vil det på en måte kanskje ødelegge relasjonen til den forretningspartneren, men ikke ditt videre omdømme.
+
+372
+01:12:47,210 --> 01:12:52,010
+Det andre punktet er om det påvirker omdømmet ditt.
+
+373
+01:12:52,290 --> 01:13:00,290
+De som får vite det. Hvis du allerede har det kan jo være at folk vet allerede mye om deg.
+
+374
+01:13:01,050 --> 01:13:04,930
+Det at du kommer for sent til et møte da har ikke så mye å si. Mens hvis det er første.
+
+375
+01:13:05,490 --> 01:13:09,690
+Men hvis det er første gangen du møter noen, så er det første gangen folk får informasjon om det.
+
+376
+01:13:09,810 --> 01:13:13,730
+Så kan det påvirke omdømmet ditt mye mer fordi det er det første de får vite om det.
+
+377
+01:13:13,890 --> 01:13:18,690
+Så derfor har har dette punktet hvor godt de kjenner deg fra før noe å si.
+
+378
+01:13:19,810 --> 01:13:26,650
+Selvfølgelig vil jo føre til at de oppdaterer negativt om deg, men det vil ikke ha så stor effekt og komme for sent.
+
+379
+01:13:27,170 --> 01:13:36,010
+Den tiende gangen som den første gangen. Det tredje punktet er Hvor viktig er dette omdømmet for deg?
+
+380
+01:13:39,970 --> 01:13:44,090
+Er det sånn at om andre tror du ikke vil være positiv, så kommer du ikke til å bli innkalt til møte.
+
+381
+01:13:44,370 --> 01:13:49,130
+Viktige møter hvor du får når du går glipp av viktige forretningsmuligheter og så videre.
+
+382
+01:13:51,090 --> 01:13:53,410
+Hvis det er tilfelle, så er omdømme for å være presis viktig.
+
+383
+01:13:55,210 --> 01:13:59,890
+Hvis disse møtene ikke er så viktig for deg i det hele tatt, så kanskje det omdømmet ikke har så mye å si.
+
+384
+01:14:01,210 --> 01:14:04,410
+Eller om du uansett blir kalt inn til møtene. Og det på en måte. Det kommer ikke.
+
+385
+01:14:04,690 --> 01:14:14,690
+Du kommer til å vente på det uansett. Så her er de fire faktorene som dere kan diskutere på eksamen.
+
+386
+01:14:15,050 --> 01:14:20,530
+Når dere snakker om omdømme, og hvorvidt omdømme ville være en faktor eller ikke.
+
+387
+01:14:21,490 --> 01:14:26,330
+Den ene faktoren er hvorvidt den viktigste faktoren er kanskje hvorvidt blir dette kjent?
+
+388
+01:14:29,730 --> 01:14:33,810
+For andre er det noen mekanismer som gjør at dette blir kjent for andre.
+
+389
+01:14:35,770 --> 01:14:39,730
+Det andre er Selvfølgelig er det. Punkt nummer to er på en måte.
+
+390
+01:14:43,210 --> 01:14:48,210
+Hvorvidt omdømme gir nok insentiver sammenlignet med fristelsen for å bryte en avtale, nerver.
+
+391
+01:14:49,530 --> 01:14:59,250
+Kom for sent. Dette er hvor mye teksting koster. Høydepunktet fører et avtalebrudd til et stort tap av omdømme eller ikke.
+
+392
+01:14:59,610 --> 01:15:08,690
+Og det fjerde punktet er om omdømme er viktig for deg. Så det er de fire punktene som dere kan diskutere på på eksamen.
+
+393
+01:15:14,370 --> 01:15:26,330
+Så for å gi deg noen eksempler. Det er en kredittsjekk hvis man ikke betaler gjelden sin.
+
+394
+01:15:27,730 --> 01:15:37,970
+Det kan påvirke din relasjon til din bank, men det kan også påvirke ditt videre omdømme fordi bankene deler denne informasjonen med hverandre.
+
+395
+01:15:39,170 --> 01:15:43,090
+Så det er en mekanisme her som gjør at denne informasjonen blir delt mellom bankene,
+
+396
+01:15:43,490 --> 01:15:47,240
+sånn at det påvirker din mulighet til å få lån i andre banker også.
+
+397
+01:15:48,800 --> 01:15:54,360
+Det får at omdømme skal virke, så må det være en eller annen mekanisme som gjør at den informasjonen blir spredd.
+
+398
+01:15:57,680 --> 01:16:05,400
+Og i tilfelle i dette tilfellet med. Kredittsjekk, så blir denne informasjonen delt mellom bankene.
+
+399
+01:16:13,720 --> 01:16:19,680
+Så omdømmet gir deg insentiver til å betale tilbake gjelden hvis dette blir delt.
+
+400
+01:16:20,360 --> 01:16:29,720
+Det blir offentlig kjent og det blir det. Så den handler. Om fristelsen ved å ikke betale tilbake er lav.
+
+401
+01:16:31,320 --> 01:16:39,120
+Så mye gjeld det er snakk om. Et avtalebrudd fører til et stort tap av omdømme.
+
+402
+01:16:39,480 --> 01:16:43,720
+Hvor mye påvirker det at du ikke betaler en en gang din kredittscore?
+
+403
+01:16:44,320 --> 01:16:51,690
+Det har noe å si, tilfeldig og kjernepunkter. Hvor viktig er det at ungdommen må betale tilbake gjeld?
+
+404
+01:16:52,570 --> 01:16:55,690
+Hvis du ikke har tenkt å ta opp gjeld i fremtiden, så vil ikke dette ha noe å si,
+
+405
+01:16:57,250 --> 01:17:03,050
+fordi du kommer ikke til å trenge å ha en lav kredittscore eller høy kredittscore i fremtiden.
+
+406
+01:17:08,410 --> 01:17:12,090
+På samme måte kan man snakke om selskaper og kredittvurdering, selvfølgelig.
+
+407
+01:17:14,250 --> 01:17:23,610
+Et annet eksempel på omdømme er ratings på sider som en forskjellige sider som som Airbnb for eksempel.
+
+408
+01:17:24,090 --> 01:17:24,610
+Det er også et omdømme.
+
+409
+01:17:25,650 --> 01:17:33,610
+Hvis man behandler en kunde dårlig, så vil man få en dårlig rating, og det er den informasjonsmekanismen som gjør at andre får vite om det.
+
+410
+01:17:35,010 --> 01:17:45,160
+Så det som er rating mekanismer er en måte å hvor omdømmet fungerer i praksis, hvordan man får den informasjonen til andre kunder.
+
+411
+01:17:48,320 --> 01:17:53,600
+Hmm. Så kan man da anvende de fire punktene til å diskutere.
+
+412
+01:17:54,080 --> 01:18:00,640
+Når er det omdømme gir? De som leier ut via Airbnb insentiver til å ikke svindle kundene sine?
+
+413
+01:18:03,240 --> 01:18:06,880
+Og det er kanskje det viktigste punktet er at dette blir offentlig kjent.
+
+414
+01:18:07,120 --> 01:18:13,280
+Hvis det ikke er en sånn rating mekanisme, så vil de kunne svindle en kunde uten at andre kunder får vite om det.
+
+415
+01:18:20,400 --> 01:18:25,200
+Det siste punktet er også viktig, og det er det viktig for deg å ha et omdømme hvis dette er siste gangen du skal leie ut på Airbnb.
+
+416
+01:18:25,880 --> 01:18:32,040
+Kanskje du svindler den siste kunden, fordi du har ikke behov for å ha rating lenger på elbilen din?
+
+417
+01:18:36,960 --> 01:18:41,370
+Som sagt, man kan også tenke på omdømme for andre ting enn å være ærlig.
+
+418
+01:18:43,810 --> 01:18:48,530
+Spesielt kriminelle kan ha nytte av et omdømme for å slå hardt ned på sine fiender.
+
+419
+01:18:51,570 --> 01:18:59,330
+Eventuelt, for mindre kriminelle, kan det være en fordel å ha et rykte for å saksøke sine fiender.
+
+420
+01:19:00,970 --> 01:19:08,090
+Så noen fortalte meg at Christen Sveaas har et rykte om at om å saksøke.
+
+421
+01:19:12,090 --> 01:19:16,770
+Sine fiender, Og det kan jo på en måte være nyttig for han å ha et sånt rykte,
+
+422
+01:19:17,410 --> 01:19:23,330
+fordi da vet man at man tuller ikke med fritidsledelsen fordi han kommer til å
+
+423
+01:19:23,370 --> 01:19:27,930
+gjøre alvor av trusler om søksmål hvis man ikke holder det man har lovet ham.
+
+424
+01:19:32,050 --> 01:19:40,200
+Et annet eksempel En foreleser truer med å flytte ut av videoopptak hvis under 20 studenter møter opp i forelesningen det.
+
+425
+01:19:41,040 --> 01:19:52,360
+Den trusselen kom jeg med i fjor. Når vi nevner trusselen være troverdig, så snakk sammen og og tenk på.
+
+426
+01:19:53,240 --> 01:20:00,400
+Prøv å anvende det rammeverket på dette spørsmålet og kom med deres tanker på Når er det et sånt tilfelle vil være troverdig?
+
+427
+01:20:03,360 --> 01:20:06,880
+Det er veldig viktig for dere å tenke på om det er troverdig, siden jeg kommer med den trusselen uansett.
+
+428
+01:20:09,240 --> 01:20:13,160
+Video. Det.
+
+429
+01:20:19,800 --> 01:20:30,520
+Du sier. Er så troverdig, men jeg tror det fungerer.
+
+430
+01:20:32,880 --> 01:20:37,120
+Selv. Om man sier det man sier.
+
+431
+01:20:37,480 --> 01:20:41,080
+Thomas. På strak arm. Er du klar hvis noe annet?
+
+432
+01:20:45,280 --> 01:20:49,520
+Er vanskelig. Det går ikke an å gjøre det på en video på brutalt.
+
+433
+01:21:05,800 --> 01:21:09,200
+Vis. Sa jeg på det?
+
+434
+01:22:00,630 --> 01:22:11,550
+Jeg. Sier ikke mer om dere ikke har oversikt over hvem.
+
+435
+01:22:12,750 --> 01:23:01,150
+Eller. Ja, det er det.
+
+436
+01:23:01,310 --> 01:23:05,110
+Det er allerede kommentert på dette her, så det er sånn jeg tolker på det her på en måte jeg.
+
+437
+01:23:05,510 --> 01:23:09,390
+Har jeg gjort denne trusselen før og faktisk gjennomført det?
+
+438
+01:23:11,630 --> 01:23:21,350
+Og ja, i fjor så sluttet jeg med forelesninger i. De etter det var de tre siste forelesningene som ikke ble videoopptak.
+
+439
+01:23:24,550 --> 01:23:31,390
+Så det er på en måte en måte å se om brukeren er troverdig på Om har man gjennomført denne rutinen før?
+
+440
+01:23:32,390 --> 01:23:39,230
+Hmmm. Det kan jo være at man ikke har har gjort denne trusselen, men den møtte jeg alltid med over 20.
+
+441
+01:23:39,870 --> 01:23:43,070
+Da vet man ikke om det er troverdig. Så det er flere.
+
+442
+01:23:46,790 --> 01:23:50,430
+Og selvfølgelig, dette er dette andre. Dette er på en måte et nytt sted.
+
+443
+01:23:50,950 --> 01:23:57,150
+Hvis jeg på en måte, hvis jeg ikke hadde gjennomført kurset i fjor, når det kom 18I forelesning, så hadde jeg det.
+
+444
+01:23:58,310 --> 01:24:01,390
+Hadde det ikke vært, hadde dere skjønt i år at det ikke er troverdig.
+
+445
+01:24:05,430 --> 01:24:10,430
+Men hva hvis? Hva hvis? I fjor hadde det alltid kommet mer enn 20.
+
+446
+01:24:11,030 --> 01:24:14,310
+Så dere hadde ikke hatt den informasjonen? Hvordan kan dere vite?
+
+447
+01:24:14,830 --> 01:24:24,710
+Kan dere tenke om det ville vært troverdig eller ikke? Er det noen faktorer som som dere likevel kunne brukt til å tenke dere fram til om?
+
+448
+01:24:24,830 --> 01:24:40,870
+Er dette troverdig eller ikke? Du kan gjerne rekke opp hånda i stedet for å skrive investering her.
+
+449
+01:24:41,910 --> 01:24:52,470
+Da kan du stille det spørsmålet en gang til. Jeg bare fikk det ikke helt, men jeg tror at begge disse to er avhengig av at det var 120I forelesning.
+
+450
+01:24:54,710 --> 01:25:00,430
+Hva hvis jeg alltid var over 20I forelesningen i fjor? Da vet dere ikke.
+
+451
+01:25:01,430 --> 01:25:05,430
+Da kan dere ikke bruke det som informasjon om om det er troverdig eller ikke.
+
+452
+01:25:06,830 --> 01:25:13,990
+Men kan Er det noen andre ting dere kan bruke til å teorisere? Teoretisk resonnere dere frem til om det er troverdig eller ikke?
+
+453
+01:25:15,230 --> 01:26:10,110
+Er ikke det? Men når jeg tenker på på disse punktene her.
+
+454
+01:26:14,310 --> 01:26:23,950
+Når virker omdømme? Jeg har ikke brukt disse punktene enda, så når dere får et sånt spørsmål så skal dere tenke på en måte.
+
+455
+01:26:24,470 --> 01:26:29,990
+Når er det et omdømme for meg å gjøre alvor av slike trusler, men det er verdifullt for meg.
+
+456
+01:26:31,910 --> 01:26:37,310
+Det er jo ikke så farlig for deg om du blir tatt. Video klager ikke, selv om du tjener på en måte.
+
+457
+01:26:37,470 --> 01:26:43,230
+Jeg kunne få tatt videoopptak uansett. Det går ut over de jeg møter,
+
+458
+01:26:43,750 --> 01:26:52,110
+sånn at det her er på en måte det å gjennomføre den og å slutte å ta videoopptak på meg er ikke så veldig kostbart for meg,
+
+459
+01:26:54,270 --> 01:26:58,790
+men det er jo litt kostbart for meg. Det er grunnen til at jeg gjør, for jeg tror at det at det er bra for studentene på en måte.
+
+460
+01:26:59,110 --> 01:27:04,150
+Så jeg vil jo på en måte, men det er ikke så veldig kostbart for meg å å å gjennomføre den til slutt.
+
+461
+01:27:04,950 --> 01:27:13,910
+Det handler vel om å bo her. Hvis det hadde vært veldig kostbart for meg å gjennomføre trusselen, så ville det vært mindre troverdig.
+
+462
+01:27:17,910 --> 01:27:24,070
+Flere punkter Kan dere relatere til noen av de andre punktene her,
+
+463
+01:27:24,790 --> 01:27:29,110
+For du snakket jo litt om det der med hvis du slutter, hva var det hvis du sluttet å ta opptak?
+
+464
+01:27:29,870 --> 01:27:33,190
+Selv om det er mer enn 20 som møter opp? Var det det du nevnte i stad?
+
+465
+01:27:33,430 --> 01:27:37,990
+Nei, nei. Hvis jeg. Hvis du møter mer enn 20 og jeg har opptak hele tiden.
+
+466
+01:27:39,310 --> 01:27:42,550
+Det eneste dere vet er at jeg alltid har vært mer enn 20, og jeg har alltid hatt opptak.
+
+467
+01:27:44,310 --> 01:27:49,630
+Dere vet ikke. Hvis det blir under 20. Kommer jeg til å slutte å gjøre alvor av trusselen, eller er det en tom trussel?
+
+468
+01:27:56,350 --> 01:28:01,150
+Det vil jo på en måte bli gjort offentlig kjent via potensielt via andre medstudenter.
+
+469
+01:28:01,830 --> 01:28:07,350
+Men samtidig er det jo du som absolutt sitter på med informasjonen, vil jeg tro.
+
+470
+01:28:08,710 --> 01:28:13,950
+Kanskje alle som er i rommet har muligheten til å telle, men det er kanskje du som ofte gjør det da.
+
+471
+01:28:14,350 --> 01:28:18,950
+Så hvis du du legger lettere merke til om det er 20 eller færre til stede?
+
+472
+01:28:19,910 --> 01:28:23,830
+På en måte. Så det er veldig bra.
+
+473
+01:28:24,070 --> 01:28:32,270
+Og at det kan være at dere, at det er under 20 og så. Nå har ikke jeg gjort denne trusselen i år, så jeg har ikke sagt 20 som heter som jeg har.
+
+474
+01:28:32,670 --> 01:28:36,550
+Jeg har ikke sett hvor grensa ligger, men i fjor satte jeg grensa på 20.
+
+475
+01:28:38,670 --> 01:28:45,670
+Så det er om du blir kjent eller ikke. Altså, det er jo ikke sikkert at at dere teller, og dere merker at kanskje jeg bare jeg ser det er 19.
+
+476
+01:28:45,910 --> 01:28:49,790
+Men det er på en måte jeg sier det ikke, for jeg har ikke lyst til å faktisk gjennomføre straffen.
+
+477
+01:28:52,630 --> 01:29:00,710
+Så da ville det kanskje ikke være troverdig hvis jeg på en måte egentlig har lyst til å gi videoopptak hele semesteret.
+
+478
+01:29:01,150 --> 01:29:08,110
+Men grunnen til at jeg tror på dette, er fordi jeg ønsker å gi folk insentiver til å komme i komme i forelesning med folk ikke oppdager.
+
+479
+01:29:08,550 --> 01:29:20,190
+Hvis jeg ikke fullfører trusselen fordi dere ikke teller, så vil det være en grunn til å tenke at det kan kanskje jeg ikke kommer til å gjennomføre.
+
+480
+01:29:23,780 --> 01:29:29,500
+Hmmm. Dette er altså. Dette handler også om på en måte som du også nevnte av informasjonsflyten.
+
+481
+01:29:30,540 --> 01:29:34,900
+Men fra i fjor og til i år er det noen av dere som fikk vite.
+
+482
+01:29:35,260 --> 01:29:40,020
+Har fått vite at jeg sluttet med forelesning video i de tre siste forelesningene i fjor.
+
+483
+01:29:41,780 --> 01:29:42,820
+Du sa du på første forelesning.
+
+484
+01:29:43,380 --> 01:29:50,020
+Tror jeg hadde sagt ja, okay, men dere fikk ikke vite det fra medstudentene sånn at den informasjonsflyten, den var ikke til stede.
+
+485
+01:29:52,820 --> 01:29:57,860
+Sånn at ja, det er en fordel for meg å kunne si noe og at jeg gjennomførte det.
+
+486
+01:29:58,460 --> 01:30:02,300
+Men hvis jeg ikke hadde gjennomført i fjor, hvis jeg hadde vært 18 og jeg ikke hadde.
+
+487
+01:30:03,860 --> 01:30:06,980
+Da får jeg på en måte det hadde vært en tom trussel. Det er ikke sikkert at dere hadde fått vite det.
+
+488
+01:30:09,300 --> 01:30:12,020
+Sånn at kostnaden ved å ikke gjennomføre trusselen er ikke så høy.
+
+489
+01:30:13,740 --> 01:30:18,140
+Men selvfølgelig er en fordel for meg i år å kunne si at jeg faktisk gjennomførte det. For nå kan jeg fortelle deg det.
+
+490
+01:30:18,220 --> 01:30:22,270
+Men hvis jeg ikke hadde gjennomført det selv, hadde ikke jeg fortalt at at jeg ikke gjennomførte det?
+
+491
+01:30:22,350 --> 01:30:29,110
+Selvfølgelig. Så for å tenke om denne trusselen er troverdig eller ikke når man tenker på mitt.
+
+492
+01:30:30,870 --> 01:30:35,350
+Jeg ønsker jo selvfølgelig et omdømme for å gjøre alvor av disse truslene. Hvis ikke så ville det ikke fungere.
+
+493
+01:30:38,830 --> 01:30:45,470
+Og for at det skal fungere, så må det være en eller annen eller annen slags informasjonsflyt fra hva jeg gjorde i fjor og til i år.
+
+494
+01:30:47,990 --> 01:30:52,190
+Hmmm. Jeg må også diskutere.
+
+495
+01:30:55,150 --> 01:30:58,670
+Dette altså. Her er vi jo på en måte avtalebruddverket vårt. Avfall om det.
+
+496
+01:30:58,790 --> 01:31:04,070
+Men siden det var første gang jeg gjorde en tur feil, hvis jeg hadde på en måte fullført den trusselen.
+
+497
+01:31:04,670 --> 01:31:09,350
+La oss si fire av fem ganger de siste fem årene, så ville det vært mer troverdig.
+
+498
+01:31:10,430 --> 01:31:18,590
+Da ville jeg ikke tapt så mye på å ikke gjennomføre en gang. Den treeren ville vel også være hvor stort det omdømmetapet vil være.
+
+499
+01:31:18,790 --> 01:31:22,620
+Vi også avhengige, trolig av hva slags type avtalebrudd det er tale om.
+
+500
+01:31:22,780 --> 01:31:28,740
+Altså, hvis det er avtalebrudd i form av at jeg er snill å ta opptak, uansett om du er under 20, så tviler jeg på at det er omdømmetap,
+
+501
+01:31:29,340 --> 01:31:34,540
+og kanskje ikke er like stort som hvis du slutter å ta opptak selv om du møter flere enn 20,
+
+502
+01:31:35,180 --> 01:31:40,020
+som er en annen form for avtalebrudd, som kanskje jeg i hvert fall ville blitt litt mer irritert på.
+
+503
+01:31:40,540 --> 01:31:48,020
+Ja, ja ja, sikkert flere andre ja, så at det går ikke ut over meg.
+
+504
+01:31:50,740 --> 01:31:53,700
+Om jeg gjør det. For det er snilt, det kan kanskje være. Å ja, det er snill forelesninger.
+
+505
+01:31:54,340 --> 01:31:58,700
+Han har gjort alvor av truslene sine, men det kan jo på en måte påvirke omdømmet ditt positivt.
+
+506
+01:32:02,500 --> 01:32:05,820
+På en annen. En annen dimensjon det går på.
+
+507
+01:32:09,860 --> 01:32:16,020
+Så spørs det hva som er viktigst for meg og omdømmet. Å gjøre alvor av trusler eller å ha et omdømme til å hugge.
+
+508
+01:32:19,180 --> 01:32:24,660
+Det ser jeg ikke. Hmm okay.
+
+509
+01:32:30,060 --> 01:32:36,700
+Hmmm. Ja, så dette er på en måte en anmeldelse av den lista på punkt en fire.
+
+510
+01:32:37,820 --> 01:32:44,620
+Hmmm. Og det kan dere bruke på hvilken som helst setting hvor omdømme er et aspekt.
+
+511
+01:32:45,580 --> 01:32:53,380
+Omdømmet kan være et aspekt i veldig mange eksamensoppgaver, uten at det står Dette er om omdømmet, sånn at.
+
+512
+01:32:56,860 --> 01:33:02,340
+Det er bra og på en måte kunne trekke på teorien om omdømme hvis det er relevant for eksamen.
+
+513
+01:33:04,460 --> 01:33:31,700
+Noen spørsmål. La oss starte på denne nye dette nye temaet om anti-korrupsjon.
+
+514
+01:33:32,340 --> 01:33:36,580
+Så dette kommer til å være en anmeldelse av ting vi allerede har sett på en ny case.
+
+515
+01:33:37,780 --> 01:33:40,420
+Vi kommer ikke til å innføre noen ny teori her,
+
+516
+01:33:40,660 --> 01:33:48,140
+men vi kommer til at det kommer til å vise hvordan man anvender det vi allerede har snakket om i India.
+
+517
+01:33:48,540 --> 01:33:54,780
+Casen på en helt annen case. Selvfølgelig, På eksamen kan dere få en helt ny case igjen.
+
+518
+01:33:55,100 --> 01:34:02,380
+Dette viser hvordan man kan anvende denne generelle teorien i flere settinger.
+
+519
+01:34:05,180 --> 01:34:19,860
+Så dette er fortsatt kapittel 16. Det handler om den statskontrollerte teknologiselskapet Kongsberg.
+
+520
+01:34:21,780 --> 01:34:35,020
+De fokuserer på forsvarsindustrien. De leverte våpen til Romania for 1,5 milliarder kr i perioden 1999 til 2008.
+
+521
+01:34:35,540 --> 01:34:41,940
+De er trolig fortsatt leverer våpen til Romania, men denne casen handler om denne perioden.
+
+522
+01:34:46,260 --> 01:34:52,100
+Dessverre viste det seg at salgssjefen til Kongsberg hadde benyttet seg av bestikkelser for å skaffe disse kontraktene.
+
+523
+01:34:58,140 --> 01:35:02,620
+Vi vet veldig mye om denne casen, fordi den salgssjefen gikk ut i DN og fortalte hele historien.
+
+524
+01:35:04,500 --> 01:35:15,890
+Så vi vet alle detaljene om hvordan denne korrupsjonen foregikk og hvordan Kongsberg Prøvde eller ikke prøvde å unngå korrupsjon i selskapet.
+
+525
+01:35:17,930 --> 01:35:30,290
+Så hvis dere vil lese hele reportasjen så er det en link der nede. Denne saken kunne ha enorme konsekvenser for Kongsberg, selvfølgelig.
+
+526
+01:35:30,890 --> 01:35:41,290
+Etterforskning. Negativ medieomtale. Kongsberg kan bli strafferettslig ansvarlig.
+
+527
+01:35:42,490 --> 01:35:45,610
+Selv om dette var en salgssjef innad i Kongsberg.
+
+528
+01:35:46,250 --> 01:35:52,930
+Vil måtte. Ville hele selskapet være.
+
+529
+01:35:55,850 --> 01:36:00,410
+Kunde kunne få foretaksstraff for eksempel, og selvfølgelig også sivil sivile krav.
+
+530
+01:36:01,610 --> 01:36:08,530
+Den aller viktigste konsekvensen ville sannsynligvis vært eksplosjon fra offentlige anskaffelser i Norge, EU og USA.
+
+531
+01:36:09,530 --> 01:36:17,260
+Det ville vært kroken på døra for Kongsberg, så dette er på en måte veldig spesielt.
+
+532
+01:36:17,780 --> 01:36:22,140
+Punkt fire Veldig stor konsekvens for Kongsberg. Så.
+
+533
+01:36:26,220 --> 01:36:32,860
+Man. Så spørsmålet er da hvordan er det Kongsberg burde organisere seg for å unngå at de havner i sånne skandaler?
+
+534
+01:36:36,260 --> 01:36:45,700
+Hmm, ja. Et annet punkt i jussen er at selv om dette er bestikkelse av utenlandske tjenestemenn er en forbrytelse i Norge.
+
+535
+01:36:46,820 --> 01:36:52,580
+Men det er ikke så lenge siden det ble det. Denne. Det var det i denne perioden her også.
+
+536
+01:36:56,700 --> 01:37:06,060
+Hmm, ja. USA er veldig viktig i bekjempelsen av korrupsjon internasjonalt.
+
+537
+01:37:09,210 --> 01:37:13,530
+Hvis man har noe som helst business å gjøre med USA, så kan man bli dømt i amerikanske domstoler.
+
+538
+01:37:15,970 --> 01:37:19,410
+Det betyr at de fleste norske store selskaper følger disse reglene.
+
+539
+01:37:20,930 --> 01:37:27,210
+Disse amerikanske. Dollar.
+
+540
+01:37:28,050 --> 01:37:35,970
+Det store spørsmålet er Hvordan kan et selskap organisere seg selv for å unngå at sine medarbeidere.
+
+541
+01:37:40,250 --> 01:37:45,930
+Sine selgere ikke bestikker utenlandske tjenestemenn? Så dette er på en måte litt ligner litt på den første.
+
+542
+01:37:47,450 --> 01:37:55,890
+Nei, forresten, dere hadde ikke hatt den. Enn å blande de to kursene. Dette ligner ikke på en tidligere eksamensøving.
+
+543
+01:37:58,890 --> 01:38:05,570
+Så diskutert sammen hvordan Man kan på en måte forsøke å unngå at at dette
+
+544
+01:38:05,850 --> 01:38:12,450
+skjer Og selvfølgelig vil jeg ha veldig mange forskjellige løsninger på dette,
+
+545
+01:38:13,490 --> 01:38:18,130
+og gjerne knyttet til økonomisk teori. Men dere trenger ikke gjøre det. Nå snakker jeg en del sammen om dette.
+
+546
+01:38:43,770 --> 01:40:44,970
+Og snart. Når vi dokumenterer litt ikke opererer i Romania, kan jeg anta at dette er egentlig den.
+
+547
+01:40:47,570 --> 01:40:49,130
+Uten at jeg kjenner Romania godt.
+
+548
+01:40:49,450 --> 01:40:56,810
+Det kan jo, men det kan jo være at det er umulig i Romania å få oss til å selge det til staten uten å begå korrupsjon.
+
+549
+01:40:59,130 --> 01:41:07,610
+Hvis det er sant, så er dette det eneste svaret. Det kan jo være at man trodde at.
+
+550
+01:41:08,050 --> 01:41:11,210
+Eller kanskje at. Det kan godt hende at det er mulig også.
+
+551
+01:41:12,290 --> 01:41:16,330
+Det er vanskelig å vite Hvilke land er man ikke hvor de opererer?
+
+552
+01:41:17,330 --> 01:41:23,450
+Hvor er det? Hvor er det det faktum at man har fått en kontrakt? Bevis på at det er korrupsjon eller ikke?
+
+553
+01:41:35,770 --> 01:41:40,930
+Ja, veldig fint at dere tenker på insentivene til selgeren.
+
+554
+01:41:43,090 --> 01:41:51,570
+Hmmm. Vi skal snakke litt om insentivene til selgerne. I dette tilfellet så hadde selgeren fikk enorme bonuser hvis han skaffet kontrakten også.
+
+555
+01:41:52,770 --> 01:41:58,810
+Hmmm. En mulig løsning kan være at hvis det viser seg at det er skaffet ved hjelp av korrupsjon,
+
+556
+01:41:59,210 --> 01:42:03,730
+så får man en må man kanskje trukket tilbake de bonusene eller noe.
+
+557
+01:42:07,370 --> 01:42:25,810
+Du kan fungere avhengig av hvor sannsynlig det er å bli oppdaget. Er oppfølging veldig bra?
+
+558
+01:42:32,690 --> 01:42:36,210
+Vi kommer til å komme til dette. Dette er en del av det vi skal snakke om.
+
+559
+01:42:41,010 --> 01:42:45,450
+Men. Du kommer til landet ved å ikke bruke dette.
+
+560
+01:42:48,730 --> 01:42:55,570
+Det er en del ting som som ikke har kommet opp enda, men men. Det er fordi vi ikke har en komplett forståelse av hvordan korrupsjonen fungerer enda.
+
+561
+01:42:56,730 --> 01:43:00,840
+Men dette er en god start. Vi kommer til å komme tilbake til dette i slutten av forelesningen.
+
+562
+01:43:06,800 --> 01:43:11,000
+Som jeg sa, kanskje den enkleste løsningen er å ikke operere i Romania. Sitat fra salgssjefen.
+
+563
+01:43:11,640 --> 01:43:16,320
+Å tro at et norsk selskap kunne vinne kontrakter i Romania uten å bruke uetiske metoder, er noe viktig.
+
+564
+01:43:17,320 --> 01:43:21,520
+Det kan godt hende at det er sant. Hmm.
+
+565
+01:43:24,280 --> 01:43:30,040
+Ja, jeg tror vi skal vente med dette til neste forelesning og snakke om dette spørsmålet.
+
+566
+01:43:31,200 --> 01:43:35,080
+For å forstå hvordan vi skal bekjempe korrupsjon, så må vi skjønne hvordan det fungerer.
+
+567
+01:43:36,480 --> 01:43:44,920
+Så vi skal først takle dette spørsmålet og forstå hvordan korrupsjonen fungerer, før vi går tilbake til spørsmålet om hvordan vi kan bekjempe det.
+
+568
+01:43:46,240 --> 01:43:46,880
+Og det tar vi neste uke.
+

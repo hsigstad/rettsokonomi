@@ -1,0 +1,127 @@
+#+TITLE: Eksamensøving
+#+SUBTITLE: Rettsøkonomi
+#+DATE: 
+#+AUTHOR: Henrik Sigstad
+#+OPTIONS: num:nil
+
+* COMMENT To do
+
+- Make sure very similar to exam
+
+* Retningslinjer for besvarelse av eksamen
+
+Det er din oppgave å vise at du har forstått kursmaterialet. Svar på
+spørsmålene på en måte som viser din forståelse:
+
+1. Bruk konkrete eksempler som er relevante for spørsmålet. (Hvis dine
+   eksempler er knyttet til den spesifikke saken som diskuteres i
+   spørsmålet, viser du at du ikke bare har memorert kursmaterialet,
+   men at du har forstått det).
+
+2. Det er en god idé å bruke konkrete numeriske eksempler for å
+   tydeliggjøre poengene dine.
+
+3. Bruk eksplisitt teorien som er diskutert i kurset i dine svar. For
+   eksempel, hvis svaret ditt baserer seg på nytte-kostnadsanalyse,
+   oppgi eksplisitt at du bruker nytte-kostnadsanalyse og forklar
+   hvorfor det er relevant.
+
+4. Oppgi eksplisitt forutsetningene bak analysen din. Hvis mulig,
+   oppgi også hvordan konklusjonene dine ville endres dersom
+   forutsetningene ikke holder.
+
+* Lakselus
+
+For å bekjempe problemene med lakselus i oppdrettsnæringen, som også påvirker villaksen, har norske myndigheter innført en regel som begrenser maksimalt antall lakselus per fisk i oppdrettsanlegg. Hvis grensene overskrides, kan oppdretteren bli pålagt å betale store bøter.
+
+Oppdrettsselskapet Havlaks AS vurderer å investere i et nytt, miljøvennlig avlusningssystem fra den nye leverandøren LuseTech AS. Teknologien lover å effektivt redusere lakselus uten bruk av kjemikalier, noe som kan hjelpe Havlaks med å unngå bøter. Havlaks har imidlertid begrenset informasjon om systemet, som er oppgitt å fungere best under spesifikke vann- og strømforhold. Selskapet er interessert, men usikre på om de kan stole på LuseTechs påstander om systemets effektivitet.
+
+1. (30 poeng). Havlaks AS vurderer å inkludere en klausul i kontrakten som gir LuseTech AS ansvar for å betale eventuelle bøter dersom systemet ikke leverer som lovet. Hvilke faktorer avgjør hvorvidt det vil være fornuftig å inkludere en slik klausul? Diskuter ved hjelp av økonomisk teori.
+
+# 2. (15 poneg). Hvordan påvirker risikoen for bøter fra myndighetene insentivene til Havlaks AS og LuseTech AS i kontraktsforhandlingene?
+
+2. (20 poeng). Hvilke andre klausuler kan inkluderes i kontrakten for å sikre at Havlaks AS føler seg trygge på at teknologien vil fungere som lovet? Forklar ved hjelp av økonomisk teori.
+
+3. (20 poeng). Det viser seg at det er behov for å tilpasse LuseTech sin teknologi til de spesifikke vann- og strømforholdene der Havlaks opererer. En leder i Havlaks foreslår at "for å styrke vår relasjon til LuseTech" burde de bistå LuseTech i denne utviklingen. I hvilken grad vil dette bidra til å styrke relasjonen? Forklar ved hjelp av økonomisk teori.
+
+4. (30 poeng). En ansatt i Havlaks AS har kritisert reguleringene og uttalt:
+   #+begin_quote
+   "Statlig regulering av lakselus er en dårlig idé. Vi har selv de sterkeste insentivene til å bekjempe lakselus fordi det direkte påvirker vår produksjon og økonomi. Reguleringer fører kun til økte kostnader og dårligere konkurranseevne i det globale markedet. Det vil dessuten være krevende for myndighetene å til enhver tid sørge for at reglene om maksimalt antall lakselus blir overholdt."
+   #+end_quote
+   Diskuter ved hjelp av økonomisk teori hvilke faktorer som avgjør hvorvidt en grense på maksimalt antall lakselus per fisk er en god idé.
+
+** COMMENT More questions
+*** Relations
+
+SUMMARY: Spesielle vannforhold som krever tilpasning av teknologien? Hmmm need to think here
+
+Opportunism: Nekte å betale bot
+
+Oppdrettsselskapet Havlaks AS vurderer å inngå et langsiktig samarbeid med teknologileverandøren LuseTech AS for å implementere et innovativt og kostnadseffektivt avlusningssystem. Prosjektet krever store startkostnader, inkludert investeringer i tilpasning av anlegg og teknologi. Havlaks er opptatt av å sikre et stabilt og gjensidig lønnsomt samarbeid over tid, men frykter at en av partene i fremtiden kan bli fristet til å utnytte den andre, for eksempel ved å:
+
+Havlaks AS: Bytte til en annen leverandør etter at LuseTech har gjort store investeringer.
+LuseTech AS: Heve prisene eller redusere kvaliteten på tjenestene etter at Havlaks har gjort seg avhengig av teknologien.
+Havlaks ønsker derfor å utforme en kontrakt som skaper sterke insentiver for begge parter til å opprettholde et samarbeid som gir langsiktig gevinst.
+
+Insentivstruktur
+
+Hvordan kan Havlaks AS og LuseTech AS utforme insentiver som reduserer risikoen for opportunistisk adferd fra begge sider?
+Gi konkrete eksempler på kontraktsklausuler eller mekanismer som kan balansere makt og risiko.
+
+Gjensidig avhengighet
+
+Diskuter hvordan investeringer fra begge parter kan skape gjensidig avhengighet og styrke insentivene for et langsiktig samarbeid.
+Hvilke utfordringer kan dette medføre, og hvordan kan disse håndteres i kontrakten?
+
+
+Fremtidig profitt og kortsiktige fristelser
+
+Hvordan kan partene skape en situasjon der fremtidig profitt fra samarbeidet overstiger kortsiktige gevinster ved å bryte kontrakten?
+Drøft hvordan kontrakten kan håndtere endrede markedsforhold som kan påvirke balansen i samarbeidet.
+Kontraktsbrudd og tvisteløsning
+
+Hvilke mekanismer kan inkluderes for å håndtere eventuelle kontraktsbrudd uten at samarbeidet bryter helt sammen?
+Diskuter fordeler og ulemper ved å bruke mekanismer som mekling, trinnvis eskalering av tvister, eller bonusordninger for konfliktfri drift.
+
+2. Insentivstruktur
+For å redusere risikoen for opportunisme kan kontrakten inkludere:
+
+Resultatbasert betaling: En del av LuseTechs betaling er avhengig av at systemet fungerer som forventet over tid.
+Exit-kostnader: Havlaks må betale en kompensasjon dersom de bytter leverandør uten grunn, mens LuseTech forplikter seg til å refundere en del av investeringen hvis teknologien svikter.
+
+3. Gjensidig avhengighet
+
+Ved å kreve at begge parter gjør investeringer som ikke kan overføres til andre samarbeid, skapes gjensidig avhengighet. For eksempel kan LuseTech forplikte seg til å levere oppgraderinger eksklusivt til Havlaks, mens Havlaks investerer i infrastruktur som kun støtter LuseTechs teknologi. Utfordringen er at slike bindinger kan hindre fleksibilitet dersom markedsforhold endrer seg.
+
+4. Fremtidig profitt og kortsiktige fristelser
+For å sikre at fremtidig profitt overstiger kortsiktige gevinster kan partene inkludere:
+
+Løpende ytelsesbonuser: Økonomiske belønninger for å opprettholde kvaliteten.
+Forlengelseklausuler: Automatiske forlengelser av kontrakten ved gode resultater, noe som skaper langsiktig stabilitet.
+Åpenhet om kostnader og marginer: For å unngå mistillit kan begge parter gi innsyn i økonomiske nøkkeltall.
+
+** COMMENT Svar fra ChatGPT
+
+#### **Spørsmål 1: Tilbud og etterspørsel**
+De nye reglene øker kostnadene for oppdrettere ved at de må investere i teknologiske løsninger eller redusere produksjonen dersom grensene overskrides. Dette fører til en **forskyvning av tilbudskurven til venstre**, noe som øker prisen på oppdrettslaks og reduserer volumet som selges i markedet. Forbrukerne kan møte høyere priser, mens eksportmarkedet kan påvirkes negativt dersom norsk laks blir mindre konkurransedyktig.
+
+#### **Spørsmål 3: Kontraktsrett**
+Oppdrettsselskaper bør inkludere klare klausuler i kontrakter med leverandører, som:
+- **Ytelsesgarantier**: Sikrer at avlusningsteknologi fungerer som spesifisert.
+- **Force majeure-klausuler**: Definerer ansvar ved uforutsette hendelser.
+- **Sanksjonsklausuler**: Spesifiserer kompensasjon ved forsinkelser eller mangler.
+
+#### **Spørsmål 5: Strafferett**
+Trusselen om bøter eller tap av konsesjon skaper sterke insentiver for overholdelse, spesielt dersom risikoen for å bli oppdaget er høy. Dersom straffen er for streng, kan det imidlertid skape ineffektivitet ved at oppdrettere overinvesterer i løsninger som gir liten miljøgevinst.
+
+---
+
+### **Hva lærer studentene?**
+Denne oppgaven kombinerer:
+- **Markedsanalyse**: Forstå hvordan reguleringer påvirker tilbud og etterspørsel.
+- **Rettøkonomi**: Analyser hvordan straff, insentiver og kontrakter påvirker næringens adferd.
+- **Praktisk tilnærming**: Involverer realistiske utfordringer fra en viktig norsk næring.
+- **Helhetlig perspektiv**: Integrerer miljøhensyn med økonomiske og juridiske analyser.
+
+Denne oppgaven gir studentene en mulighet til å anvende rettsøkonomisk teori på et aktuelt og praktisk tema innen norsk oppdrettsnæring.
+

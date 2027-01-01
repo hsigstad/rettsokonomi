@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksamensøving 9: Patenttroll · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<!-- Eksamensøving 9, Patenttroll (sivilprosess). Short in-class deck. Per oppgave:
+     ÉN slide med hele spørsmålet → ÉN fritekst-poll (spørsmålet, kort) → ÉN hint-slide
+     som bare NAVNGIR rammeverket de skal bruke. Ingen utregnede uttrykk (PV-kalkyle,
+     Nash-midtpunkt, forventet kostnad) — de ligger i oving9_solution.html, gated til
+     løsningsuka. Samme lette hint-stil som oving7/oving8.
+     Kilder: assignments/questions/patenttroll.org (+ _solution.org). Ingen figurer. -->
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Cover: full-bleed hero image (shared with the solution deck) + overlaid title card -->
+    <section class="cover" data-background-image="assets/oving9-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard">
+        <div class="course">Rettsøkonomi · Eksamensøving 9</div>
+        <h1>Patenttroll</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Case</h2>
+      <p>Den norske teknologibedriften <strong>TechNor AS</strong> utvider til USA. Kort tid etter oppstart mottar de et søksmålsvarsel fra <strong>IP Holdings</strong> — et kjent patenttroll — som påstår at TechNor har krenket et patent marginalt relatert til produktene deres.</p>
+      <p>Varselet krever en stor <strong>lisensavgift</strong>, ellers går IP Holdings til rettssak. TechNor tror de vil vinne en slik sak, men frykter kostnadene.</p>
+      <p>I USA betaler hver side sine egne saksomkostninger — uansett hvem som vinner.</p>
+    </section>
+
+    <section class="center">
+      <h2>Oppgave 1</h2>
+      <p class="big">TechNor mener trusselen ikke er troverdig og vurderer å ignorere varselet. Under hvilke forutsetninger har de rett?</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov10_ignorere"></div></section>
+
+    <section>
+      <h2>Hint</h2>
+      <ul>
+        <li>Når har IP Holdings insentiv til å gjøre alvor av trusselen?</li>
+        <li>Omdømme</li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <h2>Oppgave 2</h2>
+      <p class="big">TechNor vurderer i stedet et forlik der IP Holdings avstår fra søksmål mot et engangsbeløp. Hvilke faktorer avgjør størrelsen på beløpet?</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov10_forlik_faktorer"></div></section>
+
+    <section>
+      <h2>Hint</h2>
+      <ul>
+        <li>Nash-forhandlinger</li>
+        <li>Omdømme
+          <ul><li>Når og hvordan kan omdømmehensyn påvirke forhandlingen?</li></ul>
+        </li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <h2>Oppgave 3</h2>
+      <p class="big">Patenttroll er mindre utbredt i Norge enn i USA. Forklar hvorfor.</p>
+      <p style="margin-top:1.2em">To forhold du kan bruke: (i) i USA betaler hver part sine egne omkostninger, mens hovedregelen i Norge er at <strong>taper betaler</strong>; (ii) det er <strong>strengere krav til patenter</strong> i Norge.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov10_norge"></div></section>
+
+    <section>
+      <h2>Hint</h2>
+      <ul>
+        <li>Nash-forhandlinger
+          <ul><li>Vis hvordan de to forholdene påvirker partenes forhandlingsposisjoner og det sannsynlige forliksbeløpet.</li></ul>
+        </li>
+      </ul>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();   // adds the "Vis transkript" toggle when the deck has a transcript
+</script>
+</body>
+</html>

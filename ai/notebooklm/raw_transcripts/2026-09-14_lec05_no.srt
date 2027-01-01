@@ -1,0 +1,2062 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatisk tekstet av Autotekst med NB Whisper. Kan inneholde feil.]
+
+2
+00:00:18,678 --> 00:00:29,961
+I dag skal vi gjøre oss ferdig med hvitvasking og antihvitvasking. Vi 
+skal snakke ferdig de siste slidesene av dette. Så skal vi diskutere
+
+3
+00:00:30,741 --> 00:00:41,385
+øving fire, som handler også om hvitvasking. Så da kommer vi til å bli 
+ferdig med det temaet og begynne på et nytt.
+
+4
+00:00:44,607 --> 00:00:47,350
+For å minne dere på hva vi snakket om forrige gang. Vi snakket om
+
+5
+00:00:50,873 --> 00:00:55,738
+hvorfor bankene skal være de som har ansvaret for antihvitvasking.
+
+6
+00:00:58,638 --> 00:01:06,841
+Formålet er å bekjempe kriminalitet. Man vil jo tro at politiet eller 
+Økokrim hadde den oppgaven, men det er også bankene som har fått den
+
+7
+00:01:06,861 --> 00:01:15,844
+oppgaven. Og det er veldig mange i bankene som jobber med dette.
+
+8
+00:01:18,085 --> 00:01:30,207
+Konklusjonen vi kom fram til forrige forelesning, var at ... Bankene 
+får det kanskje fordi de allerede har kundekontakten. Og de følger opp
+
+9
+00:01:30,267 --> 00:01:40,327
+kundene og følger med på transaksjonene som en del av sin jobb. Og derfor 
+er det billigere og lettere for dem å gjøre det, som allerede har ... De må
+
+10
+00:01:40,387 --> 00:01:48,732
+tjene kundene sine pga. den forretningen de gjør. Sånn at det er lettere 
+for dem å forstå hva som er en mistenkelig transaksjon f.eks. De er
+
+11
+00:01:50,653 --> 00:02:00,839
+uansett tett på kundene sine, så det er billigere for samfunnet at 
+bankene gjør det enn at Økokrim skulle gjort det. Så selv om bankene
+
+12
+00:02:00,879 --> 00:02:05,842
+bruker ekstremt mye penger på dette, så ville det vært enda dyrere hvis 
+Økokrim skulle gjort det.
+
+13
+00:02:09,040 --> 00:02:19,965
+Men burde ikke bankene kompenseres for dette i det minste? Under dagens 
+modell så får de ingen kompensasjon fra staten for dette oppdraget.
+
+14
+00:02:24,547 --> 00:02:35,256
+Så for å svare på dette spørsmålet, så er det på en måte det naturlige 
+oppfølgingsspørsmålet. Hvem er det? I praksis som betaler for
+
+15
+00:02:35,676 --> 00:02:49,407
+bankenes antihvitvaskingsarbeid. Er det eierne av banken? Er det 
+kundene til banken? Er det de ansatte? Eller skattebetalerne? Hvis
+
+16
+00:02:49,447 --> 00:02:58,454
+svaret er det, skattebetalerne, så vil det ikke ha noe å si om man ... Hvis 
+de ender opp med å være skattebetalerne som betaler til slutt, så vil det
+
+17
+00:02:58,494 --> 00:03:01,137
+ikke ha så mye å si om de blir kompensert eller ikke.
+
+18
+00:03:04,019 --> 00:03:08,041
+Mens hvis det er bankens eiere, så kan man se for seg at bankene går 
+konkurs.
+
+19
+00:03:11,263 --> 00:03:21,229
+De går med underskudd, de må legge ned osv. At de ikke klarer seg. Fordi de 
+får den enorme oppgaven. Så snakk sammen hva dere tenker først. Så skal
+
+20
+00:03:21,249 --> 00:03:26,732
+vi bruke økonomisk teori til å tenke på hvem det er som ender opp med 
+regninga til slutt.
+
+21
+00:04:34,469 --> 00:04:41,512
+OK, veldig bra. Det er flertall for bankens kunder. Er det noen som vil 
+prøve å forklare hvorfor de tenker det?
+
+22
+00:04:58,803 --> 00:05:10,672
+Man kan tenke seg at bankene velter kostnaden over på kundene ved å ta 
+høyere gebyrer for å dekke dette. For det gikk jo meningen at banken
+
+23
+00:05:10,692 --> 00:05:13,294
+skulle få underskudd.
+
+24
+00:05:14,675 --> 00:05:18,738
+Er det noen som har noen innvendinger mot dette eller andre tanker?
+
+25
+00:05:36,468 --> 00:05:44,191
+Men
+
+26
+00:05:44,251 --> 00:05:56,576
+for å angripe det argumentet ... Hvis bankene bare kan reise gebyrene 
+for å dekke inn dette, hvorfor reiser ikke gebyrene uansett? Da kunne du
+
+27
+00:05:56,656 --> 00:05:57,256
+jo tjent mye mer.
+
+28
+00:06:08,513 --> 00:06:20,061
+Ja,
+
+29
+00:06:20,101 --> 00:06:26,426
+veldig bra. Veldig bra. Så hvorfor gjør ikke ... Så
+
+30
+00:06:26,466 --> 00:06:32,370
+dette er vel da et argument at man ikke kan reise gebyrene. Og ikke flytte 
+disse kostnadene over på kundene fordi de vil bare bytte dem til en annen
+
+31
+00:06:32,390 --> 00:06:32,510
+bank.
+
+32
+00:06:46,718 --> 00:06:47,538
+Er det flere tanker?
+
+33
+00:07:15,406 --> 00:07:26,910
+Veldig
+
+34
+00:07:26,930 --> 00:07:37,554
+bra. Det er det vi kommer til å snakke om. For å svare på dette må man tenke 
+hvordan markedet fungerer. Og vi har denne teorien. Veldig enkel teori
+
+35
+00:07:37,594 --> 00:07:42,576
+på markedet med dette krysset mellom tilbud og etterspørsel. Så det 
+skal vi absolutt bruke.
+
+36
+00:07:45,747 --> 00:07:56,813
+For å svare på mitt eget spørsmål her ... Kan de flytte denne 
+AML-kostnaden over på kundene hvis det gjør at de mister kunder?
+
+37
+00:08:00,428 --> 00:08:08,973
+Hvis det er bare de som får disse kostnadene, og ikke de andre bankene, så 
+kan vi ikke gjøre det. Men hvis de andre bankene også har denne
+
+38
+00:08:09,014 --> 00:08:20,501
+AML-kostnaden, så vil jo de også sannsynligvis øke prisene. Sånn at i 
+likevekt vil prisene for de andre bankene også gå opp. Sånn at kundene
+
+39
+00:08:20,561 --> 00:08:30,411
+ikke vil ha mulighet til å flytte til en annen bank. Så det er derfor det 
+kan være at bankens kunder tar det. Er det flere tanker?
+
+40
+00:08:55,306 --> 00:08:59,968
+Veldig
+
+41
+00:08:59,988 --> 00:09:02,169
+bra. Perfekt.
+
+42
+00:09:03,990 --> 00:09:14,034
+Så vi så på markedet for narkotika, f.eks. Så så vi på hvordan det å 
+bekjempe narkotika fører det til ... Hvem er det som betaler prisen, på
+
+43
+00:09:14,054 --> 00:09:18,276
+en måte? Det var ikke akkurat det samme spørsmålet, men vi så på om det 
+fører til forandring.
+
+44
+00:09:22,255 --> 00:09:33,938
+I pris på narkotika, eller bare mindre tilbud av narkotika. På samme 
+måte kan man tenke seg om dette vil føre til en dyrere pris på
+
+45
+00:09:33,978 --> 00:09:45,982
+banktjenester. Eller til mindre banktjenester som blir tilbudt i 
+samfunnet. Avhengig av hvordan vi, bankens kunder, responderer på en
+
+46
+00:09:46,042 --> 00:10:00,296
+økning i pris. Jeg skal vise dette etterpå. Hvis kundene på en måte må ha 
+banktjenester uansett, så vil det bare føre til en økning i pris. Hvis
+
+47
+00:10:00,436 --> 00:10:10,965
+kundene kanskje kjøper mindre banktjenester av en eller annen grunn, 
+hvis gebyrene går opp, så vil bankene bare bli mindre.
+
+48
+00:10:12,526 --> 00:10:14,187
+Men alle må jo ha pengene sine et sted.
+
+49
+00:10:17,352 --> 00:10:30,341
+OK. Så for å svare på et spørsmål sånn som dette ... Så dette kunne vært et 
+eksamensspørsmål på en måte. Hva skjer når man øker en kostnad? Hvem
+
+50
+00:10:30,361 --> 00:10:38,106
+ender opp med å betale? Dere kan få det spørsmålet i mange forskjellige 
+former. Og det narkotikamarkedets spørsmål er på en måte én versjon av
+
+51
+00:10:38,146 --> 00:10:47,853
+det. Når man har et marked og kostnadene øker ... F.eks. i 
+narkotikamarkedet at kostnadene ved å selge narkotika øker pga.
+
+52
+00:10:47,873 --> 00:10:55,878
+straff ... Hvordan er det det påvirker markedet? Og så kan vi anvende det 
+her på bankmarkedet.
+
+53
+00:10:59,981 --> 00:11:04,284
+Så her kan vi da se for oss mengden banktjenester som blir tilbudt.
+
+54
+00:11:07,910 --> 00:11:18,874
+Det er forskjellige typer tjenester bankene tilbyr. La oss bare tenke 
+på én mengde. Det er ikke bare at man sparer, man også investerer og sånn.
+
+55
+00:11:18,894 --> 00:11:22,696
+Og så er det
+
+56
+00:11:22,736 --> 00:11:30,879
+en eller annen pris. Som selvfølgelig er avhengig av hvilken tjeneste 
+det er. Men la oss tenke på én type tjenester for å gjøre det mer konkret.
+
+57
+00:11:37,238 --> 00:11:43,405
+Hvis prisene går opp, så vil bankene kunne tilby mer av disse 
+tjenestene. ...
+
+58
+00:11:50,294 --> 00:12:00,236
+fordi de kan utvide. Men kundene vil etterspørre færre, 
+sannsynligvis. Det er ikke sikkert at kundene vil etterspørre så mye
+
+59
+00:12:00,296 --> 00:12:08,157
+færre muligheter for å spare konto. Man må jo ha et sted å spare. Det er 
+ikke sikkert så mange velger å spare i madrassen.
+
+60
+00:12:11,358 --> 00:12:24,305
+Men man kan se for seg at en del kunder vil kjøpe færre av noen tjenester. 
+Hvis det blir høyere gebyrer. Ja ...
+
+61
+00:12:28,586 --> 00:12:32,826
+Vi skal komme tilbake til det med konsument- og produsentoverskudd
+
+62
+00:12:34,887 --> 00:12:45,109
+etterpå. Denne AML-kostnaden er en økt kostnad for bankene ved å tilby 
+banktjenester. For eksempel for hver person som har en sparekonto, må
+
+63
+00:12:45,129 --> 00:12:45,869
+de ta noen AML-kjeks.
+
+64
+00:12:51,455 --> 00:13:06,062
+Amerikostnader vil variere litt avhengig av type banktjeneste, men la 
+oss bare anta at dette er gitt én type tjeneste. Da vil de måtte kreve en
+
+65
+00:13:06,102 --> 00:13:21,089
+høyere pris for å tilby samme mengde. Og hva skjer med markedet da? Da vil 
+man få et nytt likevekt her. Hvor det er mindre banktjenester som blir
+
+66
+00:13:22,230 --> 00:13:24,312
+tilbudt, og en høyere pris.
+
+67
+00:13:30,993 --> 00:13:42,920
+For å svare på spørsmålet om hvem som betaler ... Da må vi begynne å tenke 
+på konsument- og produsentoverskuddet. For å gå tilbake her så ...
+
+68
+00:13:45,882 --> 00:13:59,411
+Så regner man ut produsentoverskudd. Det er den prisen. Gebyren de får, 
+minus hvor mye det kosta dem. Så denne tilbudskurven sier noe om hvor mye
+
+69
+00:13:59,431 --> 00:14:01,413
+det koster for bankene
+
+70
+00:14:04,055 --> 00:14:11,040
+å produsere banktjenestene. I starten er det billig, og så blir det 
+dyrere og dyrere. Jo mer de skal tilby av en eller annen grunn. Det er ikke
+
+71
+00:14:11,060 --> 00:14:20,606
+sikkert det er sånn, men ... Når det er tegnet sånn oppover, så blir det 
+dyrere og dyrere. For de å produsere mer tjenester. Det er ikke sikkert
+
+72
+00:14:20,626 --> 00:14:34,134
+at det er sånn. Men i hvert fall ... Profitten til banken blir da dette blå 
+området. Det er på en måte det som eierne av banken sitter igjen med. Det
+
+73
+00:14:35,535 --> 00:14:40,638
+er ikke sikkert de sitter igjen med så mye hvis denne her er veldig flat. 
+Da er det ikke så mye de sitter igjen med.
+
+74
+00:14:45,631 --> 00:14:54,739
+Konsumentene sitter også igjen, men dette er ... Etterspørselskurven 
+viser hvor mye de er villige til å betale. De første kundene er villige
+
+75
+00:14:54,899 --> 00:15:04,148
+til å betale mye. Men det koster ikke så mye, så de får et 
+konsumentoverskudd fordi de får disse banktjenestene til en lavere
+
+76
+00:15:04,428 --> 00:15:20,661
+pris enn det de verdsetter det for. Så det er det konsumentene sitter 
+igjen med etter denne handelen. Eller disse bankforholdene. Så sitter
+
+77
+00:15:20,681 --> 00:15:31,071
+både kundene og eierne igjen med et overskudd. Så for å se hvem som 
+betaler, må man se hvordan disse overskuddene forandrer seg når man har
+
+78
+00:15:31,091 --> 00:15:31,151
+AML.
+
+79
+00:15:34,552 --> 00:15:49,064
+Her ser vi at begge delene blir mindre. Generelt sett kan det være at både 
+eierne og bankens kunder må betale. Eierne får mindre profitt.
+
+80
+00:15:49,425 --> 00:15:53,568
+Konsumentene får mindre konsumentoverskudd fordi de må betale mer for 
+tjenestene.
+
+81
+00:16:00,691 --> 00:16:10,699
+Så hvilke av disse som krymper mest? Er avhengig av hvor bratte de 
+kurvene er. Elastisiteten.
+
+82
+00:16:14,141 --> 00:16:27,906
+Så for eksempel ... Hva hvis tilbudskurven er helt flat? Sånn at det for 
+bankene ikke koster mer med kunde nummer 1000 enn kunde nummer 100. Man
+
+83
+00:16:28,546 --> 00:16:38,229
+kan jo se for seg at banktjenester er det, og er det litt sånn? At det ikke 
+koster mer jo flere du må ... Jo flere kunder du har. Da vil konkurranse
+
+84
+00:16:38,269 --> 00:16:49,734
+mellom bankene føre til at bankene sitter igjen med null profitt. Fordi 
+de vil bare ... Hvis én bank har litt lavere pris, kan de stjele alle
+
+85
+00:16:49,754 --> 00:16:59,437
+kundene. Sånn at de vil konkurrere mellom seg og sørge for at eierne 
+sitter igjen med ingenting. I det tilfellet er det kun bankens kunder
+
+86
+00:16:59,737 --> 00:17:12,466
+dette går utover. Dette er et ekstremt tilfelle. Det kan være at eierne 
+sitter igjen med noe profitt som de vil gjøre hvis denne kurven er litt
+
+87
+00:17:12,486 --> 00:17:16,270
+bratt. Og da vil AML også gå utover bankens eiere.
+
+88
+00:17:21,100 --> 00:17:27,844
+Dette er akkurat det jeg sa. Eller dette er med et talleksempel.
+
+89
+00:17:30,725 --> 00:17:41,852
+Så anta at det koster 100 kr for banken å tilby konto til én kunde. 
+Konkurranse mellom bankene fører til at dette blir prisen. For hvis DNB
+
+90
+00:17:41,872 --> 00:17:45,113
+tar 102 kr, så har Nordea incentiv til å tilby 101.
+
+91
+00:17:47,932 --> 00:17:54,217
+Konkurranse mellom bankene vil føre til at prisen kommer ned mot 
+kostnaden.
+
+92
+00:17:57,199 --> 00:18:05,425
+Og når kostnaden øker, så vil jo dette bare bety at prisene må øke. Siden i 
+dette tilfellet, med perfekt konkurranse mellom bankene, så vil
+
+93
+00:18:06,966 --> 00:18:14,632
+prisen være lik kostnaden til å tilby en bankkonto. AML øker kostnadene 
+ved å tilby en bankkonto, så alle kostnadene går over til kundene.
+
+94
+00:18:17,648 --> 00:18:22,371
+Uten
+
+95
+00:18:22,391 --> 00:18:33,437
+at jeg vet nok om banksektoren til å vite hvor bratte disse kurvene er, 
+vil jeg tenke at i banksektoren er man kanskje nærmere dette.
+
+96
+00:18:33,798 --> 00:18:35,098
+Bankene har jo profitt, men ...
+
+97
+00:18:42,083 --> 00:18:44,004
+Veldig mange typer banktjenester er kanskje ...
+
+98
+00:18:48,142 --> 00:18:57,957
+Kostnadsstrukturen er sånn at å tilby bankkonto nummer 1000 koster 
+ikke så mye mer enn å tilby bankkonto nummer én, kanskje.
+
+99
+00:19:05,455 --> 00:19:19,306
+Så i hvert fall i praksis så tyder det på at kundene må betale en del av 
+AML-arbeidet. Og Danske Bank økte gebyrene sine pga. bl.a. AML.
+
+100
+00:19:29,570 --> 00:19:42,044
+Vi starta dette med å diskutere at det kanskje er et problem at bankene må 
+gjøre dette politioppdraget uten å få betalt for det. Mens i praksis er
+
+101
+00:19:42,064 --> 00:19:52,332
+det kundene som betaler, og siden de på en måte ... De fleste er kunder i en 
+bank, så det ville kanskje ikke ha så mye å si om i stedet skattebetalerne
+
+102
+00:19:52,352 --> 00:19:54,293
+skulle betalt bankene.
+
+103
+00:19:57,175 --> 00:20:07,081
+Så man kunne sett for seg at bankene fikk kompensasjon for det de gjør via 
+staten. Som da ville si at skattebetalerne betaler, men det ville
+
+104
+00:20:07,101 --> 00:20:12,805
+kanskje ikke vært så mye forskjell i praksis. I dette tilfellet så 
+betaler vi via gebyrene i banken.
+
+105
+00:20:16,229 --> 00:20:18,970
+Noen spørsmål? Kommentarer?
+
+106
+00:20:29,088 --> 00:20:38,196
+Vi skal ikke snakke så mye om dette temaet, men noe man kunne ha snakket 
+om, og som kunne vært en potensiell eksamensoppgave, ville vært å
+
+107
+00:20:39,117 --> 00:20:47,604
+diskutere incentivene til bankene. Vi har antatt at bankene er opptatt 
+av å bekjempe kriminalitet. I praksis så er bankene opptatt av å unngå
+
+108
+00:20:47,624 --> 00:20:49,926
+bøter fra Finanstilsynet.
+
+109
+00:20:53,270 --> 00:21:08,537
+Disse bøtene kan være enorme. I dette tilfellet fikk DNB 400 millioner i 
+bot for ikke å ha gjort grundig nok antihvitvaskingsarbeid.
+
+110
+00:21:11,545 --> 00:21:22,011
+Sånn at bankene tenker jo først og fremst på disse bøtene. Når de 
+utformer antihvitvaskingsarbeidet sitt. Og ikke først og fremst på å
+
+111
+00:21:22,031 --> 00:21:33,677
+bekjempe kriminalitet, som er det. Målet med antihvitvasking er jo å 
+bekjempe kriminalitet. Men bankene tenker jo på sin profitt. Og tenker
+
+112
+00:21:33,717 --> 00:21:43,243
+på å unngå bøter. Sånn at spørsmålet er om hvorvidt ... Disse 
+insentivene fører til at bankene gjør en god jobb i å bekjempe
+
+113
+00:21:43,263 --> 00:21:54,333
+kriminalitet. Og det er et tema vi ikke skal snakke om, men som ville vært 
+et interessant tema å diskutere. Og hvor mange mener at det bankene
+
+114
+00:21:54,353 --> 00:21:57,035
+gjør, ikke er den mest optimale måten å bekjempe kriminalitet på.
+
+115
+00:22:08,870 --> 00:22:19,532
+Da er vi ferdig med hvitvasking og AML. Vi har brukt økonomisk teori til å 
+forklare hvorfor hvitvasking er straffbart. Hvordan best straffe
+
+116
+00:22:19,552 --> 00:22:28,395
+hvitvasking? Bøter eller fengsel? Hvordan et effektivt 
+antihvitvaskingssystem fungerer, når man tenker på spillet mellom
+
+117
+00:22:28,435 --> 00:22:41,018
+hvitvasker og bank? Og vi har også diskutert i dag hvorfor banker har 
+ansvaret for AML, og hvorfor de ikke trenger å bli kompensert for det. Så
+
+118
+00:22:41,058 --> 00:22:51,921
+dette er et eksempel på en case hvor vi har brukt forskjellig type 
+økonomisk teori. På eksamen kan dere få en helt annen case hvor dere skal
+
+119
+00:22:51,941 --> 00:23:03,412
+bruke økonomisk teori. Så dere må ikke pugge hvitvasking og AML, men 
+dere må se på ... Dere må skjønne de generelle prinsippene vi har
+
+120
+00:23:03,512 --> 00:23:08,434
+anvendt. Sånn at dere klarer å anvende dem i en eksamensoppgave om 
+innsidehandel.
+
+121
+00:23:28,756 --> 00:23:38,619
+Ja. Jeg tror ... Nei, vi kommer ikke til å dekke det med død veksttap.
+
+122
+00:23:38,659 --> 00:23:53,043
+Det viktigste ved markedsteori som dere skal tenke på, er bare hvordan 
+blir mengder og pris påvirka av en eller annen politikk eller en eller
+
+123
+00:23:53,123 --> 00:23:54,763
+annen lov eller regulering.
+
+124
+00:24:02,337 --> 00:24:05,818
+Det med dødveksttap handler om det er effektivt eller ikke.
+
+125
+00:24:09,399 --> 00:24:15,721
+Veldig ofte trenger man ikke å tegne et triangel. For de som ikke vet hva 
+dødveksttap er, eller hvordan man gjør det ...
+
+126
+00:24:21,136 --> 00:24:31,804
+Mens for de som vet det, tegner man gjerne et triangel og viser hva dette 
+er tapet. Her er det tapet i effektivitet av en skatt eller subsidie
+
+127
+00:24:31,965 --> 00:24:49,385
+eller noe. Det er ikke så veldig viktig å tegne opp det. Men det vil jo være 
+ofte viktig å kunne diskutere om er dette effektivt eller ikke? Er dette
+
+128
+00:24:49,985 --> 00:24:50,766
+... I dette tilfellet er ...
+
+129
+00:24:57,620 --> 00:25:04,304
+Er AML-arbeidet til bankene effektivt? For akkurat det spørsmålet 
+trenger man mer enn denne figuren fordi man må tenke på om det er nyttig.
+
+130
+00:25:04,444 --> 00:25:13,349
+Bekjemper man kriminalitet osv.? Veldig ofte kan man ikke lese ut fra en 
+sånn graf om en politikk er effektiv eller ikke. Jeg vet ikke om det
+
+131
+00:25:13,369 --> 00:25:14,310
+svarte på spørsmålet. Mer spørsmål?
+
+132
+00:25:44,127 --> 00:25:55,714
+OK. Så da, for å gjøre oss helt ferdig med AML, så skal vi se på ... Skal dere 
+få mulighet til å diskutere eksamensøving fire? Som dere da får svaret
+
+133
+00:25:55,754 --> 00:26:04,919
+på neste uke. Grunnen til at jeg gjør dette i forelesning, er for å på en 
+måte ... Pass på at dere bruker muligheten til å tenke på disse
+
+134
+00:26:05,899 --> 00:26:21,707
+spørsmålene før dere får svaret. Så denne oppgaven handler om om 
+antihvitvaskingsarbeidet er verdt det. Det koster ekstremt mye på
+
+135
+00:26:21,747 --> 00:26:31,372
+verdensbasis. Og hvis da f.eks. Danske Bank, én av fem ansatte, jobber 
+med dette ... Veldig bra for dere som utdanner dere innen
+
+136
+00:26:32,812 --> 00:26:40,096
+forretningsjus. At det er veldig mange jobber innen hvitvasking. 
+Antihvitvasking. Men man kan spørre seg om det er verdt det.
+
+137
+00:26:44,776 --> 00:26:56,381
+Dere skal ikke komme til et svar ja eller nei, men dere skal diskutere 
+fram til hvilke faktorer som vil være viktige for svaret. For å kunne
+
+138
+00:26:56,521 --> 00:27:08,367
+svare på dette spørsmålet, hva burde man gå ut og måle i verden om f.eks. 
+forskjellige ting som kan være viktige for å svare på dette store
+
+139
+00:27:08,387 --> 00:27:18,796
+spørsmålet om det er verdt det. Så snakk sammen litt, og så skal jeg høre 
+litt hva dere tenker, og gi dere et hint.
+
+140
+00:28:12,442 --> 00:28:12,502
+Hø?
+
+141
+00:29:26,253 --> 00:29:35,457
+OK. Jeg tror jeg sendte en beskjed på Kanas at dere skal tenke på dette på 
+forhånd også, så jeg gir dere ikke så supermye tid til å snakke sammen.
+
+142
+00:29:38,959 --> 00:29:49,904
+Første spørsmål til dere er ... Alltid vil dere ha blitt spurt om å bruke 
+økonomisk teori. Så dere må alltid tenke hvilken teori skal vi bruke
+
+143
+00:29:49,924 --> 00:29:54,826
+her. Her kan dere svare mer enn én. Tror jeg. Håper jeg.
+
+144
+00:29:57,843 --> 00:30:00,089
+Hvis dere kan svare igjen, så svarer jeg bare
+
+145
+00:30:04,561 --> 00:30:06,467
+igjen. Dere kan godt diskutere før dere svarer.
+
+146
+00:30:40,216 --> 00:30:55,265
+Dere kunne bare svare ett her. Jeg skal fikse det til neste år. Veldig 
+bra. Nytt- og kostnadsanalyse er hovedteorien som dere må bruke. Dette
+
+147
+00:30:55,645 --> 00:31:01,549
+roper etter nytt- og kostnadsanalyse. Her får man til og med oppgitt 
+kostnadene.
+
+148
+00:31:02,909 --> 00:31:06,432
+Det vanskelige er å finne ut hvilke faktorer som avgjør nytten.
+
+149
+00:31:10,422 --> 00:31:23,461
+De andre teoriene her også, kan dere ... Dere burde bruke teori om 
+rasjonelle kriminelle. Hvis man ikke har en teori på ... Man må ha en
+
+150
+00:31:23,501 --> 00:31:25,242
+teori på hvorfor AIMEL fungerer.
+
+151
+00:31:27,983 --> 00:31:36,848
+Og hva som er poenget med det. Og for å tenke på det må man bruke ... Man må 
+tenke at de kriminelle er rasjonelle.
+
+152
+00:31:38,429 --> 00:31:40,870
+Man kan også bruke markedsteori og spillteori.
+
+153
+00:31:59,444 --> 00:32:10,272
+I denne oppgaven kunne man fått en A med å bare bruke 
+nyttekostnadsanalyse og teori om rasjonelle kriminelle. Ja.
+
+154
+00:32:15,396 --> 00:32:25,604
+Jeg tenker det. Men det er en fordel her fordi man kan ... Disse A og C kan gi 
+nye perspektiver som man ikke får via disse. Sånn at ...
+
+155
+00:32:29,363 --> 00:32:38,128
+Det gir noe ekstra. Men jeg tror man absolutt skulle fått en A. Uten å 
+nevne dem. Men det er bedre å nevne dem. For hvis man gjør det litt ... La
+
+156
+00:32:38,148 --> 00:32:41,050
+oss si man bruker disse, men man bruker dem ikke helt perfekt. Da gir det 
+positivt.
+
+157
+00:32:53,663 --> 00:33:08,535
+Ja. Og i dette tilfellet kan man bruke alle teoriene. Hvis man trekker på 
+en teori som ikke passer, så trekker den ned. Det er ikke sånn at jo flere
+
+158
+00:33:08,576 --> 00:33:17,903
+teorier, jo bedre. Man må finne de teoriene som passer. Så hvis man tar en 
+teori som ikke passer på dette problemet, og prøver å anvende det, så
+
+159
+00:33:18,564 --> 00:33:32,693
+tenker jeg at du ikke har forstått teorien. Og du klarer ikke å anvende 
+dem riktig. Sånn at ... Hvis du ikke vet hvordan denne teorien passer, så
+
+160
+00:33:32,753 --> 00:33:43,555
+er det best å ikke bruke den teorien. For enten så kan den ikke anvendes, 
+eller så har du skjønt det feil. Og da klarer du ikke å anvende den riktig.
+
+161
+00:33:44,776 --> 00:33:49,176
+Så vær forsiktig. Men hvis
+
+162
+00:33:50,897 --> 00:33:52,977
+du skjønner hvordan en teori passer, så bruk den.
+
+163
+00:33:56,405 --> 00:33:58,507
+Jeg vil gjerne høre litt hva dere tenker.
+
+164
+00:34:17,043 --> 00:34:27,769
+Jeg vil høre hva dere tenker generelt på dette spørsmålet. Noen ting 
+dere lurer på, eller noen ideer dere har til hvordan dere skal angripe
+
+165
+00:34:27,809 --> 00:34:33,753
+det. Hvis dere sitter fast, så vil jeg gjerne hjelpe dere litt på vei, 
+uten at jeg skal si svaret.
+
+166
+00:34:47,148 --> 00:34:49,330
+Absolutt. Sånn at ...
+
+167
+00:34:52,432 --> 00:35:00,839
+Ja, det er veldig mange som hvitvasker her fortsatt. Selv med AML er det 
+ekstremt mye hvitvasking som foregår. Men man kan se for seg at det ville
+
+168
+00:35:00,879 --> 00:35:03,862
+vært enda mer hvis det ikke hadde vært for hvitvasking.
+
+169
+00:35:26,669 --> 00:35:33,014
+Ja.
+
+170
+00:35:33,294 --> 00:35:40,920
+Veldig bra. Så uten A-mel er det sannsynligvis liten sjanse for å bli 
+tatt for hvitvasking. Med mindre man blir tatt for narkotika. Så
+
+171
+00:35:40,940 --> 00:35:50,328
+oppdager politiet at man har hvitvaska det. Og så får man litt ekstra 
+straff for det, men kun hvitvasking. Sannsynligvis veldig liten
+
+172
+00:35:50,348 --> 00:35:52,709
+sjanse for å bli oppdaga for hvis ikke man har A-mel.
+
+173
+00:35:57,247 --> 00:36:01,390
+Mere tanker? Eller eventuelt spørsmål til meg om hvordan dere skal 
+angripe dette?
+
+174
+00:36:27,841 --> 00:36:44,409
+Alle de nyttene og ... Alle nytter teller. Jo flere ... Altså, hvis det 
+har en nytte ... En nytte er at man kanskje beslaglegger inntektene til
+
+175
+00:36:44,449 --> 00:36:48,111
+de kriminelle. Så må man diskutere hvorfor det er nyttig.
+
+176
+00:36:49,832 --> 00:36:53,434
+Men hvis det er på en måte ... Det fører til at man får ...
+
+177
+00:36:56,849 --> 00:37:07,027
+At man får inn mer skatt? Så kan man telle det. Hvis man skal bruke 
+kost-nytte-analyse helt riktig, må man også telle at da må de som
+
+178
+00:37:07,047 --> 00:37:12,710
+betaler skatt, faktisk betale skatt. Men selvfølgelig er det en grunn 
+til at vi betaler skatt, som er fordi staten skal fungere og sånn, sånn at
+
+179
+00:37:12,730 --> 00:37:16,271
+nytten for staten er kanskje høyere enn det pengene er for de som betaler 
+skatt. Forhåpentligvis.
+
+180
+00:37:32,337 --> 00:37:39,643
+Man må tenke nytten ved ...
+
+181
+00:37:44,326 --> 00:37:55,535
+At man får inn skatt. Det er ikke verdien av det beløpet man får inn. 
+Staten tar inn. På samme måte som nytten ... Når vi så på tyveri, så er ikke
+
+182
+00:37:56,095 --> 00:38:03,213
+kostnaden ved tyveriet det beløpet som blir stjålet. Hvis man ved AML 
+unngår tyveri for 1 mrd., så er ikke nytten 1 mrd. Man må være litt
+
+183
+00:38:03,253 --> 00:38:04,793
+forsiktig med hvordan man regner det om til kroner.
+
+184
+00:38:27,248 --> 00:38:27,648
+Absolutt. ...
+
+185
+00:38:57,433 --> 00:38:58,693
+vil være viktig. Mer tanker eller spørsmål? Ideer?
+
+186
+00:39:32,673 --> 00:39:33,034
+Helt fra scratch.
+
+187
+00:39:48,198 --> 00:39:56,540
+Det kunne man trukket inn her. Det står ikke presist om alternativet til 
+Amel. Det burde det kanskje ha stått i en eksamensoppgave. Er
+
+188
+00:39:56,600 --> 00:40:10,804
+alternativet at Økokrim prøver å øke sin innsats i antihvitvasking? 
+Eller er alternativet at man bare gjør ingenting i stedet? Hvis det ikke
+
+189
+00:40:10,824 --> 00:40:19,948
+står i eksamensoppgaven hva alternativet er, så er det ... Greit å måtte 
+si at alternativet er at økokrim gjør det. Da vil jo det argumentet være
+
+190
+00:40:19,968 --> 00:40:21,449
+veldig viktig. Mer spørsmål?
+
+191
+00:40:41,067 --> 00:40:53,251
+Når dere svarer på dette, for å gi dere ett hint, så må dere huske på at i en 
+nyttekostnadsanalyse tar man med kun reelle kostnader og nytter.
+
+192
+00:40:53,271 --> 00:40:57,793
+Reduksjon i hvitvasking er ingen nytte i seg selv.
+
+193
+00:41:02,095 --> 00:41:12,673
+Mindre hvitvasking er nyttig fordi vi håper at det ... Betyr mindre 
+kriminalitet. Kriminaliteten som er kostbar for samfunnet. Så ikke
+
+194
+00:41:12,713 --> 00:41:14,235
+stopp med ... OK, ja.
+
+195
+00:41:17,097 --> 00:41:28,225
+AML kanskje stopper en del hvitvasking som ville ha skjedd hvis ikke. 
+Dere må knytte alt til de faktisk reelle kriminelle handlingene i
+
+196
+00:41:28,265 --> 00:41:29,667
+samfunnet som vi prøver å bekjempe via AML.
+
+197
+00:41:38,155 --> 00:41:40,636
+Skal bare se om jeg har et ... Nei, jeg har ikke mer hin til dere. Vi rekker 
+så vidt ...
+
+198
+00:41:59,013 --> 00:42:15,411
+Og dekke og diskutere eksamensøving tre. Hvorfor bevisgraden er 
+høyere i straffesaker enn i sivile saker. Hele svaret, som er skrevet
+
+199
+00:42:15,491 --> 00:42:18,735
+opp som en eksamensbesvarelse, ligger ute på nettsida.
+
+200
+00:42:22,233 --> 00:42:32,244
+Dette er et type spørsmål som krever nytte-kostnadsanalyse. Veldig 
+mange av spørsmålene på eksamen krever nytte-kostnadsanalyse. Her må
+
+201
+00:42:32,264 --> 00:42:45,229
+man tenke på nytten av en domfellelse opp mot kostnadene. Og nøkkelen er 
+at kostnadene ved straff i straffesaker er mye høyere enn i sivile
+
+202
+00:42:45,249 --> 00:42:53,393
+saker. For ofte i sivile saker er det en overføring, en erstatning, som 
+betales fra én person til en annen person i samfunnet. Det koster
+
+203
+00:42:53,433 --> 00:43:05,824
+samfunnet som helhet ingenting. Litt kanskje ved å samle inn 
+erstatningen eller overføre pengene. Men i straffesaker er straffen
+
+204
+00:43:05,884 --> 00:43:18,816
+ofte fengsel, som er ekstremt kostbart for samfunnet. Sånn at ... Det 
+betyr at for å straffe noen, så må nytten være mye høyere for at det skal
+
+205
+00:43:18,836 --> 00:43:28,440
+oppveie for kostnaden. Og nytten av en straff ... Hva er nytten av en 
+straff? Det er de incentivene de skaper i samfunnet for å følge loven.
+
+206
+00:43:33,383 --> 00:43:43,166
+Sånn at ... Den avskrekkende effekten er jo veldig mye høyere hvis man 
+faktisk dømmer en som er skyldig. ... sammenlignet med hvis man dømmer
+
+207
+00:43:43,186 --> 00:43:56,638
+en som var uskyldig. Derfor, i straffesaker, burde man måtte passe på at 
+man kun straffer de personene hvor nytten av straff er høyest mulig,
+
+208
+00:43:56,658 --> 00:44:05,082
+dvs. når den personen faktisk er skyldig. For hvis man i samfunnet 
+tenker at om man blir straffet eller ikke ... Eller det er veldig mange
+
+209
+00:44:05,102 --> 00:44:15,705
+som blir straffet som ikke har gjort det ... Da tenker man kanskje at da 
+kan jeg jo begå kriminalitet allikevel. Kanskje jeg uansett kommer i
+
+210
+00:44:15,725 --> 00:44:24,368
+fengsel eller osv. Så den avskrekkende effekten av en straff er høyest 
+når man er sikker på at personen er skyldig.
+
+211
+00:44:32,592 --> 00:44:45,874
+Mens kostnadene ved straff, eller ved erstatning i sivile saker, er 
+egentlig ingenting. Man har kun den nytten. Så da straffer man så lenge
+
+212
+00:44:45,894 --> 00:44:53,656
+man tror at det er mer enn 50 % sannsynlighet for at man er skyldig. Hvis 
+man straffer når det er mindre enn 50 % sannsynlighet for at man er
+
+213
+00:44:53,676 --> 00:44:59,057
+skyldig, så vil det ikke ha avskrekkende effekt lenger. Selv for sivile 
+saker.
+
+214
+00:45:03,794 --> 00:45:10,597
+Jeg har igjen to slides, og vi går bare ett minutt inn i pausen.
+
+215
+00:45:13,798 --> 00:45:20,320
+Interessant spørsmål som vi ikke skal diskutere nå. Men som man kan 
+diskutere. Eller la oss ta den diskusjonen etter pausen, egentlig. For
+
+216
+00:45:20,340 --> 00:45:23,001
+det er litt interessant. La oss ta pausen nå, og så møtes vi klokka 
+elleve.
+
+217
+01:00:30,637 --> 01:00:44,960
+OK. Så dette var da øving tre. Dere får se mitt fulle svar på nettsiden. 
+Hvor jeg har skrevet opp sånn som en A-besvarelse ville vært.
+
+218
+01:00:47,821 --> 01:00:53,322
+Den analysen som jeg nå presenterte dere, den veldig enkle 
+nyttekostnadsanalysen ...
+
+219
+01:00:54,562 --> 01:01:05,241
+Den foreslår på en måte at det burde være sånn at ... At det er en 
+sammenheng mellom beviskrav og kostnaden ved straff. Eller kostnaden
+
+220
+01:01:05,261 --> 01:01:10,422
+ved sanksjon. Også innad i straffesaker og sivile saker.
+
+221
+01:01:14,443 --> 01:01:27,817
+Så f.eks. innad i straffesaker så burde man hatt lavere beviskrav hvis 
+straffen er en bot enn hvis straffen er et fengsel. I sivile saker burde
+
+222
+01:01:27,837 --> 01:01:35,164
+man ha strengere beviskrav hvis straffen er noe annet enn en 
+erstatning, men noe som har en reell kostnad for samfunnet.
+
+223
+01:01:38,587 --> 01:01:39,508
+Ser vi dette i praksis?
+
+224
+01:01:42,871 --> 01:01:53,784
+Gjerne diskuter litt sammen og rekk opp hånda hvis dere har noen ... Om 
+dere mener at dere ser noen tendenser til dette eller ikke. Dere som er
+
+225
+01:01:53,824 --> 01:01:55,805
+mer eksperter på jussen enn det jeg er.
+
+226
+01:02:24,863 --> 01:02:29,588
+Er
+
+227
+01:02:29,628 --> 01:02:31,930
+det noen tanker på dette? Eller mener at det ikke er sånn.
+
+228
+01:02:49,045 --> 01:02:59,047
+Til en viss grad er det ikke sånn. F.eks. hvis vi snakker om hvitvasking. 
+I hvitvasking kan man både få bot eller fengsel, men beviskravet er ikke
+
+229
+01:02:59,107 --> 01:03:09,750
+høyere ... Det er ikke lavere for å få en bot enn for å få fengsel. Så til en 
+viss grad så følger ikke loven denne teorien.
+
+230
+01:03:12,491 --> 01:03:18,652
+Men man kan finne noen tendenser i den retningen. Er det noen som har noen 
+... ...
+
+231
+01:03:22,569 --> 01:03:23,229
+ideer eller ting dere tenker på.
+
+232
+01:04:06,451 --> 01:04:09,173
+Har du et eksempel på en type sivilsak? Eller noe du tenker på?
+
+233
+01:04:42,192 --> 01:04:48,694
+Det
+
+234
+01:04:48,754 --> 01:04:52,095
+blir jo veldig kostbart, den rettsprosessen på den måten.
+
+235
+01:04:57,176 --> 01:05:02,458
+Vi har her ikke tenkt på kostnadene ved selve rettssaken.
+
+236
+01:05:06,340 --> 01:05:14,684
+Hvordan kostnadene ved rettssaken kommer inn her, er ikke helt 
+åpenbart for meg. Vi tenker på kostnaden ved straffen. I dette
+
+237
+01:05:14,704 --> 01:05:19,466
+argumentet er det kostnaden ved straffen og ikke selve prosessen som
+
+238
+01:05:22,648 --> 01:05:31,112
+skal ha noe å si for beviskravet. Men man kan kanskje se for seg teorier 
+hvor kostnaden til selve prosessen også burde innvirke på
+
+239
+01:05:31,152 --> 01:05:31,732
+beviskravet.
+
+240
+01:05:35,568 --> 01:05:45,771
+F.eks. Det kan kanskje være en fordel å ha klare og tydelige bevis på hva 
+... Tydelige regler på hva som er nok bevis, for man slipper en del
+
+241
+01:05:45,811 --> 01:05:52,373
+kostbare prosesser. Det kunne man ha diskutert, men dette er noe litt 
+annet.
+
+242
+01:05:56,494 --> 01:05:59,455
+Er det flere tanker før jeg går til neste slide?
+
+243
+01:06:05,167 --> 01:06:10,330
+Dette er min tabell som jeg har satt sammen.
+
+244
+01:06:13,673 --> 01:06:21,738
+Det er en del ting som går litt midt imellom sivile saker og 
+straffesaker.
+
+245
+01:06:25,585 --> 01:06:39,915
+F.eks. en del sivile saker som er veldig inngripende. Miste førerkort. 
+Å miste førerkort er en annen type straff enn å måtte betale en bot. Fordi
+
+246
+01:06:40,375 --> 01:06:50,162
+bot er en overføring fra meg til staten. Hvis jeg mister førerkortet, så 
+tjener ikke staten noe på det. Bortsett fra hvis jeg er en skikkelig
+
+247
+01:06:50,182 --> 01:06:58,888
+dårlig sjåfør, så vil jo samfunnet være tjent med at jeg ikke har 
+førerkort. Men hvis man tenker på å miste førerkort som en straff, så vil
+
+248
+01:07:00,029 --> 01:07:10,016
+den straffen i seg selv ikke ha noen nytte. Og i en del sånne saker så er det 
+sivile saker, men bevisgrad er klar sannsynlighetsovervekt. Og ikke
+
+249
+01:07:10,616 --> 01:07:11,937
+vanlig sannsynlighetsovervekt.
+
+250
+01:07:15,856 --> 01:07:31,487
+Et annet eksempel er en del administrative straffer fra 
+konkurranseloven f.eks. Som på en måte nesten er straffesaker,
+
+251
+01:07:31,527 --> 01:07:48,414
+egentlig. Men hvor straffen er et gebyr fra Finanstilsynet f.eks. Så 
+har man litt lavere enn i vanlige straffesaker. Men det som er problemet
+
+252
+01:07:48,474 --> 01:07:51,455
+til teorien, er at i vanlige straffesaker så er bøter ...
+
+253
+01:07:54,276 --> 01:07:59,999
+Beviskravet er fortsatt utover rimelig tvil.
+
+254
+01:08:00,419 --> 01:08:08,663
+Sånn. Min konklusjon er at loven reflekterer til en viss grad økonomisk 
+teori. Og hvis jeg skulle foreslått å forandre loven, så ville jeg på en
+
+255
+01:08:08,703 --> 01:08:14,911
+måte ... Foreslått at man har lavere beviskrav for bøter i straff.
+
+256
+01:08:17,117 --> 01:08:17,699
+Er det noen som ...
+
+257
+01:08:20,538 --> 01:08:23,000
+Bare for å ta en kjapp diskusjon ... Er det noen som måtte ...
+
+258
+01:08:25,802 --> 01:08:34,970
+Vil argumentere mot meg på dette punktet? Altså, jeg mener ... Grunnen 
+til at jeg tenker at man kunne hatt et lavere beviskrav i straffesaker,
+
+259
+01:08:35,010 --> 01:08:39,654
+er at denne straffen er en bot, kun en overføring. Den er ikke noe kostbar 
+i det hele tatt. Så argumentet for ...
+
+260
+01:08:47,521 --> 01:08:58,765
+Høyt bevisgrad som blir utviklet. Gjelder egentlig i fengsel, hvor 
+straffen er veldig kostbar for samfunnet, sånn at man burde kun straffe
+
+261
+01:08:58,785 --> 01:09:09,129
+når den avskrekkende effekten er veldig høy. Mens når straffen er en 
+bot, så kunne man tenkt at man kunne hatt et slappere beviskrav. Og fått
+
+262
+01:09:09,909 --> 01:09:16,052
+høyere insentiver. For sannsynligheten for å bli tatt ville vært mye 
+høyere hvis beviskravet er lavere. Og da kanskje man kunne unngått en
+
+263
+01:09:16,092 --> 01:09:18,873
+del fengsel. Og at bot ville vært mer effektivt som insentiv.
+
+264
+01:09:24,612 --> 01:09:33,501
+Det er selvfølgelig stor sannsynlighet for at det er noe som denne 
+økonomiske teorien ikke fanger opp, som er viktig, som er grunnen til at
+
+265
+01:09:33,521 --> 01:09:40,569
+man har dette. Men jeg er interessert i å høre hva dere tenker om å ha 
+lavere beviskrav for bøter.
+
+266
+01:10:04,792 --> 01:10:09,317
+Ja.
+
+267
+01:10:09,357 --> 01:10:17,225
+Veldig bra. Så det at man får ting på rullebladet, det kan jo være veldig 
+kostbart for samfunnet. På en måte fordi man ikke får en jobb, eller
+
+268
+01:10:17,406 --> 01:10:24,730
+egentlig skulle man hatt en jobb, men man får ikke gjort den jobben. Det 
+kan være veldig kostbart for samfunnet. Man kunne sett for seg at for
+
+269
+01:10:24,750 --> 01:10:35,200
+bøter så får man ikke det på rullebladet. Eller for en viss type bøter. 
+F.eks. trafikkbøter så er det en del som ikke kommer på rullebladet. Man
+
+270
+01:10:35,240 --> 01:10:46,670
+kunne sett for seg at man fikk bot for hvitvasking, men det var ikke 
+utover en rimelig tvil, så man får det ikke på rullebladet.
+
+271
+01:10:51,805 --> 01:11:05,209
+Mer tanker? Det er garantert noe som jeg ikke forstår ved jusen, som får 
+meg til å tenke at loven er feil. Her. Så dere som har hatt mer jus enn meg,
+
+272
+01:11:05,229 --> 01:11:05,809
+kanskje ser en god grunn.
+
+273
+01:11:16,730 --> 01:11:18,371
+Og hvor man har høyere beviskrav. Eller?
+
+274
+01:11:47,341 --> 01:11:53,409
+Det
+
+275
+01:11:53,429 --> 01:11:57,614
+vil være nok et eksempel på mer inngripende sivile saker. Der har man 
+høyere beviskrav.
+
+276
+01:12:06,646 --> 01:12:17,458
+Så til en viss grad reflekterer loven denne teorien. Det store 
+spørsmålet er straffesaker hvor man kun har bøter. Hvorfor er
+
+277
+01:12:17,478 --> 01:12:26,567
+beviskravet så høyt? Hvis dere finner en god forklaring, vil jeg gjerne
+
+278
+01:12:28,129 --> 01:12:42,018
+høre det. Greit. Mer spørsmål? Dette er bare til ettertanke. Ofte så vil 
+vi se at loven og økonomisk teori sammenfaller, i dette tilfellet. Min
+
+279
+01:12:42,038 --> 01:12:54,173
+beste økonomiske teori på beviskrav passer ikke med loven akkurat på 
+bøter i strafferetten. Det kan hende at en annen økonom ... Jeg tror de
+
+280
+01:12:54,193 --> 01:13:04,463
+fleste økonomer vil måtte være enig med meg. Men det kan hende at man kan 
+finne økonomiske teorier som forklarer dette. Men det vil ikke alltid
+
+281
+01:13:04,503 --> 01:13:14,346
+være sånn at loven kan forklares med økonomisk teori. Det kan være andre 
+grunner, f.eks. historiske grunner. Straff. Veldig
+
+282
+01:13:14,446 --> 01:13:22,728
+ofte fengsel. Og da ga det mening å ha et veldig høyt beviskrav. Mens 
+bøter er blitt mer vanlig de senere årene, og så har ikke loven catcha
+
+283
+01:13:22,828 --> 01:13:23,108
+opp.
+
+284
+01:13:26,026 --> 01:13:33,531
+Det er ikke nødvendigvis sånn at loven alltid vil maksimere nytter i 
+samfunnet. Noen flere spørsmål før vi går over på et nytt tema?
+
+285
+01:13:53,448 --> 01:13:56,310
+OK. Så vi skal ha litt om kontraktsrett.
+
+286
+01:14:00,254 --> 01:14:13,044
+På masternivå, for de som skal ta master i USUC, så vil det være et 
+obligatorisk kurs, som jeg holder forhåpentligvis fortsatt, hvor vi
+
+287
+01:14:13,084 --> 01:14:24,892
+går veldig mye dypere inn i kontrakter. Her kommer vi til å gå litt mindre 
+dypt inn i det. Og vi skal spesielt snakke om ... Håndheving av
+
+288
+01:14:24,913 --> 01:14:41,286
+kontrakter i dette kurset. Og i masterkurset snakker vi mye mer om 
+utforming av gode kontrakter. Men vi skal også snakke litt om det her. Så
+
+289
+01:14:42,087 --> 01:14:47,451
+det er tre kapitler om kontrakter. Vi skal snakke om disse to første i 
+dag.
+
+290
+01:14:50,907 --> 01:15:04,854
+Denne casen kommer fra den fysiske pensumboka, men dere finner den også 
+i min bok. Så jeg har kopiert den casen. Marte vil kjøpe en ny seilbåt av en
+
+291
+01:15:04,894 --> 01:15:11,957
+produsent som er Peder. Peder krever at Marte betaler deler av beløpet 
+før han produserer båten.
+
+292
+01:15:16,287 --> 01:15:26,467
+Diskuter sammen. I dette tilfellet er det vanlig at man har en kontrakt. 
+Spørsmålet til dere er hvorfor. Hvorfor er det lurt å ha en kontrakt i
+
+293
+01:15:26,507 --> 01:15:27,409
+denne situasjonen her?
+
+294
+01:16:04,769 --> 01:16:19,702
+OK.
+
+295
+01:16:19,762 --> 01:16:33,521
+Det som har kommet opp her så langt, er på en måte nøkkelen. Man kan stole 
+på hverandre sånn at man vet at den andre parten gjør sin del. Skape
+
+296
+01:16:33,541 --> 01:16:40,771
+trygghet og forutsigbarhet. Veldig bra. Marte betaler forskudd før 
+båten er bygget.
+
+297
+01:16:44,273 --> 01:16:53,260
+Og hun trenger å stole på at Peder bygger båten og leverer båten. Hvis hun 
+ikke kan stole på at han gjør det, så vil hun sannsynligvis ikke være
+
+298
+01:16:53,280 --> 01:16:58,344
+villig til å betale
+
+299
+01:16:58,364 --> 01:16:58,484
+det
+
+300
+01:17:01,507 --> 01:17:09,633
+forskuddet. Og poenget med en kontrakt er jo da at hvis man bryter 
+avtalen, så kan man ta det til domstolen.
+
+301
+01:17:17,146 --> 01:17:25,498
+I praksis i Norge så er selv en muntlig avtale bindende. Men det er jo 
+greit å ha det skrevet ned, hva man blir enige om.
+
+302
+01:17:29,903 --> 01:17:35,965
+Så for å tenke på dette bruker vi veldig enkel spillteori.
+
+303
+01:17:38,946 --> 01:17:44,908
+Vi skal stort sett ... Dere har vel sett denne typen spill før?
+
+304
+01:17:47,629 --> 01:17:58,931
+Hvor kjøper, i dette tilfellet Marte, kan forskuttere eller ikke. 
+Selgeren, Peder, kan velge å bygge båten eller ikke bygge båten. Så her
+
+305
+01:17:58,951 --> 01:18:04,913
+er det mulighet for Peder å bare stikke de pengene i lomma og rømme 
+landet, eller å ikke levere båten.
+
+306
+01:18:10,234 --> 01:18:22,779
+Anta at de er blitt enige om at prisen skal være 130. Det koster 100 å bygge 
+båten. For Marte er båten verdt 150. Siden båten er verdt mer for Marte
+
+307
+01:18:22,859 --> 01:18:33,105
+enn det koster å bygge den, så er det mulig å få til en god handel her. Både 
+Marte kan tjene på det, og kanskje betale mindre enn 150. Og Peder kan
+
+308
+01:18:33,125 --> 01:18:38,668
+tjene på det, og få betalt mer enn 100. Så Peder sitter igjen med en 
+profitt. Og ved 130 så tjener Marte 20.
+
+309
+01:18:43,867 --> 01:18:51,214
+Fordi hun sitter igjen med noe som er mer verdifullt enn pengene hun 
+betalte. Og for Peder så er profitten 30.
+
+310
+01:18:57,179 --> 01:19:05,286
+Her skulle det stått halvparten på forskudd, så det skulle stått ... 
+Nei, vent litt. Det står vel kanskje ikke halvparten. La oss si 100 på
+
+311
+01:19:05,306 --> 01:19:05,667
+forskudd.
+
+312
+01:19:13,027 --> 01:19:28,120
+Og i dette spilltreet så ser man på en måte Marte sitt utfall først. Og så 
+Peder sitt. Hvilken rekkefølge dere gjør det på, har ikke så mye å si.
+
+313
+01:19:28,140 --> 01:19:36,987
+Hvis dere bruker et sånt spilltre. Dere trenger aldri å bruke spilltre i 
+eksamensbesvarelsene hvis dere syns det er forvirrende. Hvis dere
+
+314
+01:19:37,027 --> 01:19:47,497
+syns at dette er klargjørende, får dere det selv. Så bruk det veldig 
+gjerne på eksamen. Da må dere tegne det på et separat ark og ta bilde med
+
+315
+01:19:47,517 --> 01:19:59,202
+webkamera. For det er ikke så lett å tegne i voiceflow. Dere skal få 
+instruksjoner om hvordan dere gjør det seinere.
+
+316
+01:20:00,844 --> 01:20:09,530
+Og hvis dere setter opp et sånt spiltre, er det også lett for meg å skjønne 
+hvordan dere tenker. Hvilke antakelser dere har, og om dere bruker det
+
+317
+01:20:09,550 --> 01:20:24,359
+riktig. Men det er veldig mange måter å svare på eksamen på. Og så lenge 
+dere viser at dere forstår teorien, så har det ikke så mye å si. Hvis
+
+318
+01:20:25,800 --> 01:20:36,226
+Marte forskutterer og selgeren bygger, så tjener Marte 20 og Peder 30. 
+Men hvis Peder ikke bygger båten og stikker de 100 i lomma, så tjener han
+
+319
+01:20:36,726 --> 01:20:42,669
+100, og Marte taper 100. Problemet er at Peder har insentiver til å bare 
+gjøre det.
+
+320
+01:20:46,008 --> 01:20:58,878
+Og på grunn av det så vil Marte ... Hvis Marte forstår dette insentivet, 
+så vil hun da ikke forskuttere. Og de vil ende opp med ingen handel. Begge
+
+321
+01:20:58,898 --> 01:21:10,528
+ender opp med null. Så problemet, denne mangel på tillit mellom Marte og 
+Peder, fører til at man får null istedenfor denne gode handelen som man
+
+322
+01:21:10,568 --> 01:21:10,988
+kunne fått til.
+
+323
+01:21:16,079 --> 01:21:27,281
+I den fysiske boka så skriver de det på en annen måte. Som en sånn tabell i 
+såkalt normalform. Det er akkurat det samme som her. Jeg liker denne
+
+324
+01:21:27,321 --> 01:21:37,043
+formen litt bedre, for da ser man hvem som gjør
+
+325
+01:21:37,083 --> 01:21:41,884
+det først. På norsk sier man 'utvidet form'. På engelsk 'extensive 
+form'.
+
+326
+01:21:44,969 --> 01:21:55,634
+Jeg liker ofte å sette opp sånne spilltrær, for veldig ofte er det sånn at 
+én velger først, og så den andre velger etterpå. Det er veldig sjelden
+
+327
+01:21:55,674 --> 01:22:05,139
+sånn at man velger hva man skal gjøre samtidig, uten å vite hva den andre 
+gjør. I noen tilfeller er det sånn, og da kommer jeg til å bruke en sånn
+
+328
+01:22:05,179 --> 01:22:08,901
+tabell. I de tilfellene hvor man velger uten å vite hva den andre velger.
+
+329
+01:22:14,180 --> 01:22:28,032
+OK. Så hva er det en kontrakt gjør? En kontrakt ... Den vil beskrive hva 
+Peder lover å lage, hvilken båt Peder har lovt å lage, prisen osv. Så hvis
+
+330
+01:22:28,072 --> 01:22:37,720
+Peder da ikke bygger og har signert den kontrakten, så kan Marte saksøke 
+og få ... ...
+
+331
+01:22:41,163 --> 01:22:51,435
+og få erstatning. Typisk. Så vil hun da få erstatning etter den positive 
+kontraktsinteresse.
+
+332
+01:22:53,796 --> 01:23:04,339
+Det hun forventa å tjene på det. Så ikke bare erstatning for det hun har 
+betalt, men for verdien av den båten som hun håpa hun skulle få. Så i dette
+
+333
+01:23:04,379 --> 01:23:14,104
+tilfellet ville hun da få 20. Hun vil få erstatning på 150 hvis hun kunne 
+bevise at denne båten var verdt så mye for henne. Om det funker i praksis
+
+334
+01:23:14,124 --> 01:23:21,011
+eller ikke, det vet jeg ikke. Men poenget er at Marte
+
+335
+01:23:22,692 --> 01:23:33,842
+ville ha insentiv til å saksøke. Uansett hvor mye hun får. Om hun får bare 
+130, eller bare 100, så vil hun ha incentiv til å saksøke. Peder forstår
+
+336
+01:23:33,882 --> 01:23:46,364
+det. Hvis han ikke leverer båten, blir han saksøkt og ender opp med minus 
+20. Sånn at han ender opp med å bygge båten. Og siden Marte sitter med den
+
+337
+01:23:46,384 --> 01:24:02,930
+kontrakten, så kan hun stole på at Peder bygger båten, fordi hun vet hun 
+kan saksøke. Så da kan Marte trygt gi pengene sine til Peder. Og det er
+
+338
+01:24:02,970 --> 01:24:08,152
+den økonomiske teorien bak hvorfor vi har kontrakter. Veldig enkelt.
+
+339
+01:24:13,874 --> 01:24:24,543
+Den økonomiske teorien handler om at man ofte har en avtale, og man 
+trenger å stole på hverandre. Typisk er det en som må gjøre en
+
+340
+01:24:24,583 --> 01:24:34,531
+investering først, og den andre gir noe tilbake senere f.eks. I de 
+tilfellene trenger den første å stole på at den andre gjør det som er
+
+341
+01:24:34,551 --> 01:24:38,214
+lovet, for å få til disse typer handlene.
+
+342
+01:24:43,608 --> 01:24:49,073
+Veldig ofte når man har kontrakter, så er det sånne settinger hvor ... 
+Hvor man har ...
+
+343
+01:24:52,716 --> 01:25:02,124
+En person som først må gjøre noe, og den andre ... ... måtte gjøre sin del 
+av avtalen senere. Hvis man har en setting hvor man bare ... Når man
+
+344
+01:25:02,184 --> 01:25:10,330
+kjøper noe på butikken, så har man ikke en kontrakt. Man har 
+rettigheter, men man signerer ikke en kontrakt på samme måte. Fordi man
+
+345
+01:25:10,450 --> 01:25:22,380
+betaler og får varen med en gang. Sånn at det er mindre behov for en 
+eksplisitt kontrakt. Men hvis det viser seg at det man kjøpte, ikke var
+
+346
+01:25:22,400 --> 01:25:24,742
+det man trodde, så har man masse rettigheter allikevel.
+
+347
+01:25:31,702 --> 01:25:45,527
+OK. Så i dette tilfellet så var det bra å inngå en kontrakt. Å inngå en 
+avtale. Spørsmålet til dere er om det alltid er bra at folk inngår
+
+348
+01:25:45,587 --> 01:25:55,310
+avtaler. Er det sånn at vi alltid vil ha avtaler? I Norge har vi 
+kontraktsfrihet. Så det virker som vi alltid vil ha kontrakter, og at
+
+349
+01:25:55,430 --> 01:26:04,832
+folk skal inngå avtaler. Man har lov til å inngå de avtalene man vil. Men 
+diskuter om det kanskje er noen settinger hvor man ikke vil at folk skal
+
+350
+01:26:04,872 --> 01:26:09,975
+inngå avtaler med hverandre. Eventuelt om dere mener at det alltid er 
+bra.
+
+351
+01:27:05,948 --> 01:27:18,077
+La meg bare kommentere på det som er kommet opp så langt. Disse poengene 
+er egentlig ... Altså store ... Hvis det er store penger på spill, er det
+
+352
+01:27:18,157 --> 01:27:29,483
+lurere med en avtale. Og da ønsker man at folk skal inngå avtale. Det er et 
+veldig godt poeng. Jo mer som står på spill, jo viktigere ville det være å
+
+353
+01:27:29,563 --> 01:27:37,369
+ha en avtale. Det jeg egentlig er ute etter her, er om det er noen 
+settinger ... Jeg burde formulert meg annerledes. Det jeg egentlig er
+
+354
+01:27:37,409 --> 01:27:50,759
+ute etter, er settinger hvor man ikke ønsker avtaler. Så ett svar her er 
+at det alltid er bra at man har en avtale. Det er et mulig svar, men et annet
+
+355
+01:27:50,779 --> 01:27:55,934
+mulig svar er at det er bra med avtaler, bortsett fra i disse. Det er 
+tilfellet.
+
+356
+01:29:06,625 --> 01:29:22,949
+Er det noen som har en idé på mulige avtaler vi ikke ønsker? Eller type ... 
+La oss si noen kontrakter hvor ... Kanskje til og med man ikke burde
+
+357
+01:29:22,969 --> 01:29:24,769
+håndheve i domstolene, eller ...
+
+358
+01:29:28,490 --> 01:29:30,911
+Noen kontrakter som burde være ulovlige.
+
+359
+01:29:44,658 --> 01:29:59,129
+Som per nå, så er ikke det et problem. Absolutt. Men det er vel en god grunn 
+til at det ikke defineres som en avtale. Man kan jo uformelt sett si at man
+
+360
+01:29:59,149 --> 01:30:11,618
+har en avtale om å kjøpe et lager med hasj. Men den avtalen, hvis man ikke 
+får den varen, så kan man ikke gå til domstolene og si at ... Selv om man har
+
+361
+01:30:11,638 --> 01:30:22,106
+det skriftlig, så kan man ikke saksøke den andre parten for 
+kontraktsbrudd hvis man ikke fikk det partiet med hasj. Så det er et
+
+362
+01:30:22,206 --> 01:30:29,732
+eksempel på type avtaler som man kanskje ikke ønsker. Eller i hvert fall 
+ikke ønsker å hjelpe til med å håndheve. Er det flere typer avtaler man
+
+363
+01:30:29,772 --> 01:30:30,112
+ikke ønsker?
+
+364
+01:30:43,248 --> 01:30:45,309
+Kan du gjenta det? Ærbarhet. Jeg får stryke. Ja.
+
+365
+01:31:13,927 --> 01:31:25,894
+OK. Veldig bra. Sånn at det ... Ja. Man kan ... Avtaler som man har inngått 
+uten at man måtte ... Eller ... Avtaler man blir lurt inn i, man ikke
+
+366
+01:31:25,934 --> 01:31:30,917
+forstår konsekvensene av, og man blir lurt til å signere en avtale man 
+ikke skjønner, så er det kanskje avtaler man ikke ønsker. Veldig bra.
+
+367
+01:31:51,237 --> 01:31:58,644
+Veldig bra. Det er det som er nede her. Det
+
+368
+01:31:58,684 --> 01:32:11,141
+kan være, og det skal vi snakke om, at det å måtte utforme en kontrakt ... 
+Det har jo noen kostnader i seg selv. Man ønsker kanskje ikke at folk skal
+
+369
+01:32:11,201 --> 01:32:24,688
+inngå en kontrakt med la oss si partneren sin om når de skal hente i 
+barnehagen. Selv om man kunne gjort det. Så er det kanskje
+
+370
+01:32:24,748 --> 01:32:34,794
+forhåpentligvis at man ikke trenger en kontrakt i det tilfellet, hvis 
+man har en god relasjon til sin partner. Det er et godt eksempel og en
+
+371
+01:32:34,814 --> 01:32:42,359
+veldig fin anvendelse av økonomisk teori. Nyttekostnad. Det er jo noen 
+nytter ved å ha en kontrakt, men det er også kostnader knytta til det. Så
+
+372
+01:32:42,379 --> 01:32:48,723
+man vil ikke ha et samfunn hvor man oppfordrer til å ha kontrakter for 
+enhver type avtale. Når det ikke er nødvendig.
+
+373
+01:33:02,534 --> 01:33:02,614
+Ja.
+
+374
+01:33:10,448 --> 01:33:21,173
+Det er veldig godt poeng. Man kan vise til at man sendte denne meldinga på 
+Messenger til partneren sin om å hente, og det ble tommel opp, så har man
+
+375
+01:33:21,833 --> 01:33:35,179
+allerede en avtale etter norsk lov. Det er også et fint argument for den 
+definisjonen som vi har i Norge, på at man trenger ikke så veldig mye for å
+
+376
+01:33:35,199 --> 01:33:35,659
+inngå en avtale.
+
+377
+01:33:39,912 --> 01:33:41,453
+Var det en til? Som var direkte på nå?
+
+378
+01:33:46,018 --> 01:33:52,684
+Jeg lurer på om det er en som ikke vises her. Nei da, alle
+
+379
+01:33:52,724 --> 01:34:00,532
+er her. OK. Veldig bra. Nå skal jeg gi dere økonomisk teorien, som 
+egentlig bare ... Det er basically de tingene vi har allerede snakket
+
+380
+01:34:00,572 --> 01:34:02,954
+om. Veldig ofte er økonomisk teori veldig intuitiv.
+
+381
+01:34:07,250 --> 01:34:18,416
+Stort sett er avtaler bra. Hvorfor? Fordi de som signerer en avtale, 
+ikke ville signert det hvis ikke de kom bedre ut av det. Så lenge man
+
+382
+01:34:18,476 --> 01:34:29,141
+forstår det man signerer, vil man tro at rasjonelle personer vil 
+signere hvis dette gir dem en fordel. Og siden begge parter i en kontrakt
+
+383
+01:34:29,361 --> 01:34:43,128
+signerer, så vil det gi begge en fordel. Og så lenge denne avtalen ikke 
+går utover andre, Så burde man tillate dette. Enkelte avtaler, som å
+
+384
+01:34:43,168 --> 01:34:57,242
+avtale import av narkotika, vil ha potensielt negative konsekvenser 
+for andre. De typer avtaler burde man kanskje ikke håndheve. Hvis man
+
+385
+01:34:57,262 --> 01:35:10,825
+har avtaler som påvirker en tredjepart negativt ... La oss si at Kiwi og 
+Rema inngår en avtale om å holde prisen på melk høyt. Det ville vært en
+
+386
+01:35:10,865 --> 01:35:25,394
+ulovlig avtale, fordi det går utover tredjeparter. Man kan se for seg 
+veldig mange andre avtaler som da kan gå utover tredjeparter, som man
+
+387
+01:35:25,414 --> 01:35:35,630
+ikke ønsker. Men så lenge dette bare angår de personene som signerer 
+kontrakten, alle de som signerer kontrakten, vet hva de signerer, så
+
+388
+01:35:35,650 --> 01:35:38,112
+kan man anta at nytten
+
+389
+01:35:39,553 --> 01:35:45,438
+ved den kontrakten er høyere enn kostnaden. Og at alle de som signerer 
+kontrakten, får høyere nytte.
+
+390
+01:35:50,922 --> 01:36:00,244
+Sånn at denne veldig enkle økonomiske analysen ... Tilsier at avtaler 
+er bra så lenge de er inngått frivillig. Partene er opplyste og
+
+391
+01:36:00,285 --> 01:36:13,891
+rasjonelle. Og ingen tredjepart lider. Så det er noe dere kan bruke på 
+eksamen når det blir diskutert om denne type avtale burde være ...
+
+392
+01:36:14,268 --> 01:36:23,934
+Ulovlig? Eller burde man begrense kontraktsfriheten? I dette 
+tilfellet så kan man se på disse tingene. Er det noen grunn til å tenke at i
+
+393
+01:36:23,954 --> 01:36:30,878
+dette tilfellet så vil ikke de som signerer kontrakten, forstå hva de 
+signerer? Hvis det er tilfellet, ja, kanskje det er et godt argument for
+
+394
+01:36:30,959 --> 01:36:42,524
+å begrense kontraktsfriheten i det tilfellet. Eller er det fordi man 
+har tredjeparter her som ikke er en del av forhandlingene, som lider?
+
+395
+01:36:42,544 --> 01:36:51,988
+Det kan også være et argument for å begrense kontraktsfriheten. Og hvis 
+noen inngår en kontrakt med en pistol mot hodet, er det også en grunn til
+
+396
+01:36:52,028 --> 01:36:53,708
+at den kontrakten ikke burde være gyldig.
+
+397
+01:37:08,065 --> 01:37:14,670
+Nei.
+
+398
+01:37:15,071 --> 01:37:23,538
+Altså ... Ja, det er veldig godt ... Det vil ikke være ... Det burde ikke 
+være med her. Men la meg tenke litt hvordan dette passer inn.
+
+399
+01:37:39,571 --> 01:37:51,237
+Denne analysen ville tenkt litt sånn ... Sammenlignet med å ha ingen 
+kontrakt, så er det bra at faktisk noen vinner det anbudet. Fordi det er
+
+400
+01:37:51,277 --> 01:37:55,259
+fordelt for den som vinner anbudet, og fordelt for kommunen eller 
+staten.
+
+401
+01:37:58,341 --> 01:38:07,745
+Mens hvis man tenker at alternativet var at noen andre ville inngått en 
+kontrakt, så vil det være litt mer komplisert enn som så. Og da kan man
+
+402
+01:38:07,785 --> 01:38:19,592
+tenke at ja ... Kontrakter ... Hvis den som egentlig var den dårligste 
+til å gjøre oppdraget, fikk anbudet, så er det på en måte negativt. For
+
+403
+01:38:19,632 --> 01:38:23,956
+samfunnet, og heller noen andre burde fått det. I et 
+nytte-kostnadsperspektiv.
+
+404
+01:38:25,918 --> 01:38:33,664
+Så man kan også spørre seg om ... Ja, denne kontrakten sammenlignet med å 
+ikke ha en kontrakt er en forbedring for alle, men kanskje man kunne hatt
+
+405
+01:38:33,684 --> 01:38:46,392
+en annen kontrakt i stedet for, som ville måttet øke total nytte i 
+samfunnet. Det vil være et spørsmål som ikke inngår blant en, to og tre
+
+406
+01:38:46,412 --> 01:38:52,817
+her, men være et annet spørsmål, som også er et veldig interessant 
+spørsmål. Får man de avtalene mellom de partene som man ønsker i
+
+407
+01:38:52,837 --> 01:38:53,157
+samfunnet?
+
+408
+01:38:56,926 --> 01:39:16,040
+Som f.eks. i boligmarkedet får de som verdsetter boligen høyest, den 
+kjøpskontrakten til den boligen, på en måte. Det er et annet type
+
+409
+01:39:16,060 --> 01:39:19,803
+spørsmål enn om det er bra at man har avtaler eller ingen avtale. Veldig 
+godt poeng.
+
+410
+01:39:27,031 --> 01:39:30,555
+Så ...
+
+411
+01:39:32,176 --> 01:39:41,105
+I boka diskuterer vi noe som heter Koehls teoreme. Det høres ut som en 
+slags teori, men det er ikke nødvendigvis en teori om hvordan verden
+
+412
+01:39:41,205 --> 01:39:50,268
+fungerer, men hvordan verden ville ha fungert hvis ... 
+Transaksjonskostnadene er lik null. Det vil si ... Hvis det er veldig
+
+413
+01:39:50,328 --> 01:40:01,430
+enkelt å inngå avtaler med hverandre ... Så Kohs, som er en av 
+grunnleggerne til rettsøkonomi ... Kohs sier at hvis det hadde vært
+
+414
+01:40:01,770 --> 01:40:15,776
+veldig enkelt å inngå avtaler, så ville man sett for seg at man kunne 
+maksimert nytten i samfunnet og oppnådd et ... Dette teoremet antar jeg
+
+415
+01:40:17,497 --> 01:40:20,139
+at det er veldig enkelt å inngå avtaler.
+
+416
+01:40:23,275 --> 01:40:34,143
+Og at eiendomsrettighetene er veldefinerte. Sånn at man kan inngå 
+avtaler, selge og kjøpe alt i samfunnet. Så sier han at da vil man ha fått
+
+417
+01:40:34,283 --> 01:40:44,210
+et effektivt samfunn. Fordi hvis folk inngår kontrakter, så gjør det 
+dem bedre. Og her maksimerer man muligheten til å inngå kontrakter og
+
+418
+01:40:44,250 --> 01:40:45,011
+avtaler med hverandre.
+
+419
+01:40:48,503 --> 01:40:52,405
+Og i dette tilfellet
+
+420
+01:40:52,465 --> 01:41:01,788
+hvor alle eiendomsrettigheter er veldefinerte, så vil man ikke ha det 
+problemet at noen tredjeparter lider fordi de vil ha noen rettigheter.
+
+421
+01:41:02,409 --> 01:41:08,111
+Så man kan ikke bare påvirke noen tredjeparter negativt uten å få dem med 
+inn i kontrakten.
+
+422
+01:41:12,382 --> 01:41:23,007
+Dette er et av de mest kjente resultatene i rettsøkonomi. Det er et 
+veldig teoretisk resultat. Fordi i praksis er det høye
+
+423
+01:41:23,047 --> 01:41:35,834
+transaksjonskostnader ved å inngå kontrakter. Som gjør at dette ikke 
+vil holde i praksis. I praksis er det veldig kostbart å inngå
+
+424
+01:41:35,874 --> 01:41:49,004
+kontrakter. Sånn at man ikke oppnår det effektive resultatet som man 
+kanskje skulle håpe. Men i hvert fall ... Dette teoremet tilsier at man
+
+425
+01:41:49,464 --> 01:41:59,469
+burde prøve å fjerne alle hindringer til at folk skal inngå kontrakter. 
+Gjøre det så enkelt som mulig å inngå kontrakter med hverandre. For så
+
+426
+01:41:59,509 --> 01:42:07,432
+lenge eiendomsrettigheter er veldefinerte, så fører det til en 
+forbedring i samfunnet hvor alle parter kommer bedre ut av det.
+
+427
+01:42:10,381 --> 01:42:22,492
+Det er økonomiske argumenter for den generelle kontraktsfriheten vi 
+har. For alle mulige ... Alt som står i avtaleloven som gjør det enklere å
+
+428
+01:42:24,033 --> 01:42:37,851
+inngå kontrakter med hverandre. Så veldig mye i ... I avtaleretten kan 
+forklares ut fra et ønske om å gjøre det så enkelt som mulig å inngå
+
+429
+01:42:37,871 --> 01:42:49,718
+kontrakter. Og at det veldig mye ... Ikke hemme kontraktsfriheten. At 
+det veldig mye i avtaleretten er ting som på en måte er ... Ting man kan
+
+430
+01:42:49,798 --> 01:42:59,842
+avtale seg vekk fra. Men det er på en måte gode ... Hvis man ikke har 
+skrevet noe i kontrakten, så kan man ... Se på de ... Nå husker jeg ikke hva
+
+431
+01:42:59,882 --> 01:43:06,588
+det heter. Sånne ting som står i loven, men som man kan avtale seg vekk 
+fra. Er det noen som husker hva det heter? Ja, kanskje det. OK. Det er ikke
+
+432
+01:43:06,608 --> 01:43:06,829
+så mye å si.
+
+433
+01:43:21,526 --> 01:43:32,210
+Deklaratorisk, ja. Ja, deklaratorisk er det ... Så veldig mye er 
+deklaratorisk rett, som betyr at ... Hvis du har glemt å skrive det i
+
+434
+01:43:32,230 --> 01:43:48,337
+kontrakten din, så gjelder de reglene. Det gjør det enklere å skrive 
+kontrakter. Og at man hindrer at man ikke vet hvordan man skal tolke
+
+435
+01:43:49,198 --> 01:44:02,189
+kontrakter osv. Det gjør det enklere å inngå avtaler. Men man fjerner 
+ikke mulighetene til partene til å inngå nye klausuler. Og si at vi skal
+
+436
+01:44:02,289 --> 01:44:09,231
+ikke forholde oss til dette, vi skal gjøre noe annet. Dette
+
+437
+01:44:09,271 --> 01:44:17,657
+normative kålsteoremet forklarer ganske mye av det vi finner i 
+kontraktsretten.
+
+438
+01:44:17,717 --> 01:44:26,003
+Vi skal snakke neste uke om avtalevilkår, hvordan designer man gode 
+kontrakter?
+

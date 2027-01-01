@@ -1,0 +1,62 @@
+#+TITLE: M&A
+#+SUBTITLE: Eksempelsvar
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+Du er del av en rådgivningsgruppe som bistår eierne av Norsk Teknologi AS ved et forestående oppkjøp av bedriften, gjennomført som en M&A-transaksjon, der kjøperen GlobalTech Inc. er bekymret for flere risikoer: (1) fremtidige rettstvister om patentkrav, (2) fremtidig nedgang i etterspørselen, (3) at selskapskulturene er vanskelige å forene, (4) fremtidige skattekrav fra skatteplanlegging på grensen av det lovlige, og (5) fremtidige EU-regler som kan gjøre teknologien ulovlig.
+GlobalTech ønsker en klausul om garantier og erstatningsansvar (warranties and indemnities) der selgerne er ansvarlige om risikoene inntreffer, men selgerne er skeptiske og ber om råd. Hvilke av risikoene (om noen) bør selgerne ta erstatningsansvar for? Forklar ved hjelp av økonomisk teori.
+
+# SINGLE SOURCE: the book (når øvingen kobles inn) pulls the two blocks below
+# into its exam-question boxes via build/inject_oving.py, og studentsiden +
+# instruktør-cockpit rendrer dem som bokser. Hold sub-punkter som *bold lead-ins*
+# (ikke ** overskrifter), og unngå nøstede blokker inne i blokkene, så innholdet
+# er gyldig i bokas example-solution-blokk. (Sjekkes av build/lint_solutions.py.)
+
+#+begin_goodanswer
+Et godt svar bygger på teorien om transaksjonskostnader og asymmetrisk informasjon og på nytte-kostnadsanalyse – de optimale klausulene er de som maksimerer total nytte. Et sterkt svar skiller to grupper risikoer. For risikoer der selgeren vet mer enn kjøperen (skattekrav, patenttvister) reduserer garantier og erstatningsansvar informasjonsasymmetrien: uten dem diskonterer kjøperen prisen kraftig for ukjent risiko, mens ansvar gjør at kjøperen kan stole på informasjonen og betale mer – selgeren bør derfor ta ansvaret. For risikoer kjøperen selv kontrollerer (fremtidig etterspørsel, integrasjon/kultur, nye EU-regler) bør kjøperen ha ansvaret, fordi ansvar hos den parten som billigst kan påvirke risikoen gir riktige insentiver og høyere total nytte; prisen justeres så begge kommer bedre ut (en Pareto-forbedring). Det beste svaret bruker talleksempler og drøfter når informasjonsasymmetrien er stor nok til at selgeren likevel bør ta ansvaret for de kontrollerbare risikoene.
+#+end_goodanswer
+
+#+begin_examplesolution
+Et godt svar bør trekke på to teorier fra forelesning: (1) teorien om transaksjonskostnader og asymmetrisk informasjon, og (2) nytte-kostnadsanalyse – det er optimalt for begge parter å inkludere klausuler som maksimerer total nytte.
+
+*Asymmetrisk informasjon (skattekrav og patenttvister).* Selgeren vet mer om selskapet og dets historie enn kjøperen – for eksempel om skatteplanleggingen har vært ulovlig, og hvor lik teknologien er patenterte løsninger. Uten tilstrekkelige garantier har selgeren insentiv til å framstille sannsynligheten for skattekrav og patenttvister som svært lav. Siden kjøperen da ikke kan stole på informasjonen, vil hun sannsynligvis diskontere verdien av selskapet kraftig for å kompensere for ukjent risiko. Når garantier og erstatningsansvar inkluderes, reduseres dette insentivet, fordi selgeren holdes ansvarlig for informasjonen som oppgis; kjøperen kan da stole på den og betale en høyere pris. Du bør derfor rådgi selgerne til å gå med på erstatningsansvar for fremtidige skattesmeller og patenttvister som stammer fra tiden før oppkjøpet.
+
+Her er et talleksempel. Anta at kjøperen tror det er 50 % sannsynlig at selskapet får en skattesmell på 10 millioner, mens selgeren med stor sikkerhet vet om den kommer. Vet selgeren at det bare er 1 % sannsynlighet, lønner det seg å ta på seg erstatningsansvaret. Ansvaret koster selgeren i forventning
+
+\[ 0{,}01 \times 10 \textrm{ millioner} = 100\,000 \]
+
+mens kjøperen, som tror det er 50 % sannsynlighet, vil være villig til å betale
+
+\[ 0{,}5 \times 10 \textrm{ millioner} = 5 \textrm{ millioner} \]
+
+mer for selskapet. Det lønner seg derfor å ta på seg erstatningsansvaret.[fn::Hvis selgeren vet at sannsynligheten for skattesmell er /høyere/ enn det kjøperen tror, /kan/ det lønne seg å ikke ta på seg ansvaret. Men om selgeren ikke er villig til å ta det, bør kjøperen oppdatere sin sannsynlighet oppover – så man kan argumentere for at det lønner seg å ta på seg ansvaret også når selgeren vet at sannsynligheten er høy. *NB:* Et slikt resonnement forventes ikke på eksamen.]
+
+*Klausuler som maksimerer total nytte (kontrollerbare risikoer).* Det er optimalt at kjøperen har ansvaret for risikoer hun selv kan kontrollere:
+
+- Risiko 2 :: fremtidig nedgang i etterspørselen etter teknologien.
+- Risiko 3 :: at selskapskulturene er vanskelige å forene.
+- Risiko 5 :: fremtidige EU-regler som kan gjøre teknologien ulovlig.
+
+Her kan man bruke tilsvarende argument som i svaret på Oppgave 2b i Innlevering 2. Et godt svar setter opp en nytte-kostnadsanalyse og viser (gjerne med talleksempler) at total nytte maksimeres når kjøperen har ansvaret, og forklarer hvorfor dette er i begge parters interesse (en Pareto-forbedring).
+
+Eksempel på nytte-kostnadsanalyse for Risiko 2:
+
+| *Kostnad ved at kjøper har ansvaret* | *Nytte ved at kjøper har ansvaret* |
+|--------------------------------------+------------------------------------|
+| Kjøper bruker mer ressurser på å     | Nedgangen i etterspørsel blir      |
+| tilpasse teknologien til markedet    | mindre                             |
+
+Siden kjøperen både betaler kostnaden ved tilpasning og har nytten av mindre etterspørselsnedgang, velger hun den tilpasningen som maksimerer total nytte. Har selgeren ansvaret, betaler kjøperen kun kostnaden ved tilpasning uten å nyte godt av redusert nedgang (selgeren erstatter nedgangen uansett), så kjøperen tilpasser ikke teknologien, og de totale kostnadene øker.
+
+Et talleksempel: anta at en fremtidig etterspørselsnedgang reduserer profitten med 100 om kjøperen ikke tilpasser teknologien, og med kun 50 om hun gjør det. Tilpasningen koster 10. Total nytte ved å tilpasse er da 40, så det er Kaldor-Hicks-effektivt at kjøperen tilpasser. Men kjøperen vil ikke betale 10 for å tilpasse om selgeren har ansvaret for nedgangen (hun betaler da 10 uten å få noe igjen). Har kjøperen ansvaret, har hun insentiv til å tilpasse.
+
+I dette tilfellet er det Kaldor-Hicks-effektivt at kjøperen har ansvaret. Ved å justere prisen kan avtalen gjøres bedre for begge (en Pareto-forbedring). Anta at prisen ville vært 1000 om selgeren hadde ansvaret for etterspørselsnedgangen. Ved å overføre ansvaret til kjøperen og redusere prisen til 920 får begge det bedre:
+
+- Kjøper betaler \(920 + 50 + 10 = 980\) (inkludert 50 i etterspørselsnedgang og 10 i tilpasningskostnad) i stedet for 1000.
+- Selger får \(920\) i stedet for \(1000 - 100 = 900\) (der \(-100\) er erstatningen de må betale om de har ansvaret).
+
+Tilsvarende argumenter gjelder Risiko 3 og 5: kjøperen kontrollerer hvordan integrasjonen utføres og kan derfor billigst redusere Risiko 3, og kan modifisere teknologien for å tilpasse EU-regler og dermed billigst redusere Risiko 5. Selgeren har lite eller ingen kontroll over disse. Har selgeren erstatningsansvaret her, får kjøperen for svake insentiver til å tilpasse teknologien og gjennomføre integrasjonen kostnadseffektivt, og begge kommer dårligere ut.
+
+Et svar kan også diskutere om det foreligger asymmetrisk informasjon ved disse risikoene (selgeren kjenner for eksempel bedre sin egen kultur og teknologi), og i så fall hvilke faktorer som avgjør om informasjonen er «asymmetrisk nok» til at selgeren likevel bør ta ansvaret – til tross for at det svekker kjøperens insentiver til å tilpasse og integrere effektivt.
+#+end_examplesolution

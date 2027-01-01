@@ -1,0 +1,2433 @@
+1
+00:02:49,350 --> 00:02:52,790
+[Transcrição gerada automaticamente. Podem ter sido aplicadas edições para maior clareza.]
+Okay. Beklager at vi har nytt rom hver gang.
+
+2
+00:02:54,110 --> 00:03:01,600
+Det tok litt tid å sette opp dette. Vi skal fortsette med anti-hvitvasking i dag, og så skal vi etterpå.
+
+3
+00:03:04,400 --> 00:03:10,000
+Gå gjennom løsningen på den andre eksamens øvingen, og så skal vi diskutere den tredje,
+
+4
+00:03:11,320 --> 00:03:13,760
+og så får vi se om vi har tid til overs til å begynne på et nytt tema.
+
+5
+00:03:17,160 --> 00:03:21,000
+Så for å minne dere på hva vi gjorde forrige gang vi startet så vidt og diskutere dette spørsmålet.
+
+6
+00:03:22,520 --> 00:03:27,000
+Du jobber med AML i DNB og målet ditt er å bekjempe kriminalitet.
+
+7
+00:03:29,040 --> 00:03:34,400
+Dette er ikke det vanlige målet. Målet til noen som jobber med AML er å at DNB skal følge hvitvaskingsreglene.
+
+8
+00:03:36,200 --> 00:03:42,520
+Men hvitvaskingsreglene er der for å bekjempe kriminalitet, så dette er på en måte okay.
+
+9
+00:03:42,760 --> 00:03:46,320
+Hva hvis du faktisk prøver å gjøre det som er formålet med anti hvitvaskingsreglene?
+
+10
+00:03:49,040 --> 00:03:55,240
+Og vi vil jo da håpe at anti hvitvaskingsreglene er formet sånn at når du prøver å følge dem, så prøver du også å bekjempe kriminalitet.
+
+11
+00:03:57,440 --> 00:04:08,800
+Det er ikke nødvendigvis sånn, men la oss bare anta det. Og dere snakket om ting som for eksempel å følge med på mistenkelige transaksjoner.
+
+12
+00:04:11,200 --> 00:04:20,920
+Vi nevnte så vidt det med. At man må kjenne til sine kunder så man vet hva som er mistenkelig og ikke sant.
+
+13
+00:04:21,360 --> 00:04:25,800
+Typiske komponenter i AML er det som kalles New York Customer.
+
+14
+00:04:28,080 --> 00:04:35,480
+Finn ut Hvem er kunden din? Hva er det du forventer? Forventer du at denne kunden skal ha masse transaksjoner med utlandet?
+
+15
+00:04:36,000 --> 00:04:44,600
+Store beløp eller ikke? Hvis du, hvis de sier at de ikke forventer å få en stor og får en stor overføring som de skal sende videre til Hongkong,
+
+16
+00:04:44,960 --> 00:04:53,140
+så kanskje burde det burde det komme et rødt flagg i systemet hvis denne kunden faktisk har en sånn overføring.
+
+17
+00:04:55,260 --> 00:05:04,820
+Hmmm. Ja. En viktig del av AML i praksis er at det er ofte risikobasert.
+
+18
+00:05:05,580 --> 00:05:11,060
+Man finner ut hvor er det størst risiko, og så fokuserer man mest på de områdene hvor det er størst risiko for hvitvasking.
+
+19
+00:05:12,140 --> 00:05:19,620
+Og vi på en måte. Det sier seg selv kanskje hvorfor det gir mening, men vi skal også på en måte i dag diskutere økonomisk.
+
+20
+00:05:20,220 --> 00:05:26,900
+Hvorfor gjør man dette, og hva mener man med risiko? I hvert fall ut fra et økonomisk perspektiv.
+
+21
+00:05:31,500 --> 00:05:36,380
+Ja, jeg nevnte allerede dette. Dette er i hvitvaskingsloven.
+
+22
+00:05:39,820 --> 00:05:51,070
+Også. Så typisk for denne casen så ville David kanskje i onboarding med banken sagt at firmaet ikke skal motta store summer fra utlandet.
+
+23
+00:05:52,190 --> 00:05:57,030
+Når han da fikk 17 millioner fra Belgia. Så burde alarmen gå.
+
+24
+00:05:57,190 --> 00:06:06,630
+Og det gjorde den i Danske Bank, og de frøs midlene sånn at han ikke fikk mulighet til å overføre den videre til Hong Kong, selv om han prøvde.
+
+25
+00:06:08,550 --> 00:06:18,390
+Så i dette tilfellet fungerte AML systemet. Okay, så la oss snakke om mistenkelige transaksjoner.
+
+26
+00:06:20,230 --> 00:06:26,390
+Vi skal komme til økonomisk teori snart, men la oss bare diskutere litt uten økonomisk teori foreløpig.
+
+27
+00:06:28,390 --> 00:06:34,510
+Uttak av kontanter er gjerne sett på som mistenkelig. Hvorfor tenker dere at det er mistenkelig?
+
+28
+00:06:35,630 --> 00:06:39,550
+Eller hvis dere er enige, så dere kan diskutere litt sammen?
+
+29
+00:06:41,390 --> 00:06:45,150
+Enten svar inn her på pollen eller eller rekk opp hånda.
+
+30
+00:06:56,700 --> 00:07:02,180
+Du kan kjøpe de for utskrivningsklare pasienter som går.
+
+31
+00:07:04,940 --> 00:07:09,900
+Tilbake. Men det er.
+
+32
+00:07:21,060 --> 00:07:29,300
+Veldig få som ber om at folk skal slippe å tenke på det.
+
+33
+00:07:34,540 --> 00:07:36,900
+Vi må forresten ta dette muntlig for dere. Dere får.
+
+34
+00:07:37,420 --> 00:07:41,740
+Dere kommer ikke til å klare å logge inn på denne pollen nå, fordi problemet er at jeg er på laptopen min.
+
+35
+00:07:41,900 --> 00:07:46,540
+Har dette oppe samtidig sånn at det funker det ikke, så jeg fikser det til etter pausen.
+
+36
+00:07:55,740 --> 00:08:03,820
+Er det noen som vil fortelle meg hvorfor de tenker at kontanter er mistenkelig, og hvorfor det kan kan være et tegn på hvitvasking?
+
+37
+00:08:09,700 --> 00:08:13,660
+Ja, pengene kan ikke spores. Veldig bra.
+
+38
+00:08:15,620 --> 00:08:21,140
+Når man tar ut penger fra en bank, og så kanskje setter man det inn et annet sted, så er det umulig å spore pengene.
+
+39
+00:08:21,740 --> 00:08:28,140
+Så det er på en måte perfekt for hvitvaskere å bruke for å gjøre det umulig å følge pengene fra.
+
+40
+00:08:30,980 --> 00:08:33,340
+Den kriminelle handlingen og til de som står bak.
+
+41
+00:08:34,380 --> 00:08:40,100
+Sånn at i dette bedrageri bedrageriet så kan det tenkes at det i Hong Kong så ville de tatt ut kontanter,
+
+42
+00:08:40,660 --> 00:08:44,180
+og så flyttet det innsatte inn i en annen i en annen konto,
+
+43
+00:08:44,780 --> 00:08:50,870
+en annen bank i Hong Kong eller noe, for å gjøre det helt umulig for politiet å finne ut hvor pengene havnet.
+
+44
+00:08:58,230 --> 00:09:03,750
+Sånn for å tenke på hva som er mistenkelige transaksjoner, må man tenke på hvordan hvitvasking fungerer.
+
+45
+00:09:06,110 --> 00:09:12,550
+Kontanter er også på en måte. Det første steget er at man må plassere utbyttet inn i det finansielle systemet.
+
+46
+00:09:13,030 --> 00:09:20,670
+For dette bedrageri tilfellet så var ikke det via kontanter, men i noen tilfeller så kan det være via at at vi har kontanter,
+
+47
+00:09:21,070 --> 00:09:26,590
+at det kommer inn at du har tjent kontanter via narkotika, så skal du ha det inn på på en konto.
+
+48
+00:09:31,390 --> 00:09:37,110
+Sånn at en del transaksjoner kan være på en måte mistenkelig fordi det kan være en plassering av utbytte.
+
+49
+00:09:38,190 --> 00:09:46,220
+Det er ofte mye lettere å oppdage enn enn de andre. Og tilsløring, det er en måte alle de transaksjonene som gjør det umulig å følge pengene.
+
+50
+00:09:51,620 --> 00:09:57,300
+Integrering. Det er kanskje ikke så lett å oppdage på en måte, men det kan være hvis man liksom kjøper.
+
+51
+00:09:58,860 --> 00:10:04,940
+Man får kjøpt et. En eiendom til en billig pris kan være mistenkelig på en måte.
+
+52
+00:10:05,700 --> 00:10:12,860
+At det er en måte for de kriminelle å få pengene og få det til å se ut som man har på en måte tjent de pengene på en lovlig måte.
+
+53
+00:10:13,100 --> 00:10:20,180
+Man fikk et godt kjøp av en egen eiendom, eller man vant i lotto eller eller et eller annet.
+
+54
+00:10:20,940 --> 00:10:29,380
+En eller annen kilde til inntekt som kan være mistenkelig. Så det er mulig å kanskje spotte sånne transaksjoner?
+
+55
+00:10:36,220 --> 00:10:42,580
+Ja. Et annet mistenkelig transaksjon er for eksempel kjøp av diamanter eller kunstgjenstander.
+
+56
+00:10:45,460 --> 00:10:48,580
+Diskuter litt sammen hvorfor det er mistenkelig.
+
+57
+00:10:55,860 --> 00:11:02,540
+Om det brukes til samme. Problem.
+
+58
+00:11:04,100 --> 00:11:09,780
+Om. Du?
+
+59
+00:11:13,660 --> 00:11:17,180
+Skulle spørre. Deg selv.
+
+60
+00:11:22,180 --> 00:11:31,100
+Om det er. Okay, er det noen som vil ha noen som har en idé?
+
+61
+00:11:32,740 --> 00:11:39,460
+Ja, og så er det vanskelig å si at hvis jeg har vært såpass heldig.
+
+62
+00:11:41,220 --> 00:11:50,140
+Veldig bra. Så de koster mye penger, sånn at det er på en måte fordel å hvitvaske gjennom noe som er høy verdi per mengde.
+
+63
+00:11:51,900 --> 00:11:58,660
+Man kan også hvitvaske via bananer for eksempel, og det gjøres.
+
+64
+00:11:59,580 --> 00:12:07,340
+Det er noe som heter trade based, at man kjøper og selger bananer eller andre varer på tvers av av land til en lavere eller høy pris enn vanlig.
+
+65
+00:12:09,060 --> 00:12:18,380
+Men det som er fordelen med diamanter er at man kan bære med seg i lomma. Og man kan flytte det rundt på en måte som er vanskelig å oppdage.
+
+66
+00:12:19,540 --> 00:12:27,940
+Ja, det kan vel også brukes på lignende måte som kontanter som et betalingsmiddel som er kanskje enklere å spore kontanter,
+
+67
+00:12:28,540 --> 00:12:34,660
+men ikke enklere enn med diamantene. Eller ja, så diamanter.
+
+68
+00:12:35,660 --> 00:12:40,260
+Veldig mange diamanter er veldig like, så det er veldig vanskelig å vite hva Var det denne diamanten havnet videre?
+
+69
+00:12:41,380 --> 00:12:42,820
+Så litt på samme måte som kontanter,
+
+70
+00:12:43,260 --> 00:12:49,540
+at det at det kan være veldig vanskelig å spore hvor en diamant som man kjøpte eller solgte havner du havner til slutt.
+
+71
+00:12:51,220 --> 00:12:55,900
+Så det er ideelt for de kriminelle å bruke sånne type ting som gjør det vanskelig å spore pengene.
+
+72
+00:12:59,260 --> 00:13:06,060
+Det med kunstverk er litt mer interessant, fordi det på en måte et kunstverk er på en måte lett å spore, Men det er kanskje.
+
+73
+00:13:06,300 --> 00:13:08,700
+Men det er veldig godt poeng det med at det er vanskelig å verdsette.
+
+74
+00:13:09,100 --> 00:13:13,500
+På en måte så blir det lettere om man kan kjøpe eller selge kunst, og så tjener man penger på det.
+
+75
+00:13:13,620 --> 00:13:18,740
+Og så er det vanskelig å si om det er legitim inntekt. Eller er det en måte å skjule din inntekt fra kriminalitet på?
+
+76
+00:13:22,860 --> 00:13:27,260
+Så når man tenker på hva som er mistenkelig transaksjon, så må man tenke på hva er det hvitvaskerne prøver å oppnå?
+
+77
+00:13:29,100 --> 00:13:38,820
+Og hva er det på en måte som er ideelle transaksjoner for dem for å oppnå enten integrert plassering, tilsløring eller eller integrering.
+
+78
+00:13:44,340 --> 00:13:51,580
+En annen typisk mistenkelig transaksjon er en måte å overføre penger til land hvor det er mer bank hemmelighold,
+
+79
+00:13:52,900 --> 00:13:55,220
+hvor det er vanskeligere å følge pengene videre.
+
+80
+00:13:57,820 --> 00:14:04,020
+Som for eksempel Hong Kong er det er et sted hvor det er mulig, på en måte notorisk vanskelig å følge pengene videre.
+
+81
+00:14:07,420 --> 00:14:21,940
+Interessant at USA er på toppen her. En annen type mistenkelig transaksjon er transaksjoner som involverer såkalte stråselskap,
+
+82
+00:14:22,980 --> 00:14:29,300
+som er selskaper som ikke har noen aktivitet, men som på en måte bare eksisterer på papiret.
+
+83
+00:14:35,170 --> 00:14:38,970
+Hvorfor? Fordi man må jo på en måte sende pengene via noen kontoer.
+
+84
+00:14:39,530 --> 00:14:43,530
+Det er veldig enkelt å sette opp et sånt selskap i for eksempel.
+
+85
+00:14:46,410 --> 00:14:54,850
+I England for eksempel. Og så kan man da ha veldig mange sånne transaksjoner mellom sånne stråselskaper som gjør det vanskelig å følge videre.
+
+86
+00:14:57,930 --> 00:15:01,490
+David sitt selskap var et sånt stråselskap det.
+
+87
+00:15:01,690 --> 00:15:09,050
+Han hadde ikke noe aktivitet i det. Han ble bedt om å be ett av bakmennene om å opprette dette selskapet bare på grunn av hvitvaskingen.
+
+88
+00:15:10,330 --> 00:15:17,570
+Sannsynligvis. Det er veldig rart av en norsk lastebilsjåfør å ha et en bedrift registrert i England.
+
+89
+00:15:21,570 --> 00:15:28,450
+Hmm. Okay, Hmm.
+
+90
+00:15:35,210 --> 00:15:37,730
+Ja, vi har nevnt disse forskjellige.
+
+91
+00:15:39,930 --> 00:15:47,850
+For å skjønne hva som er mistenkelig, må man tenke på dette som et spill mellom hvitvaskkeren og håndheverne, og hva å tenke på?
+
+92
+00:15:48,250 --> 00:15:57,690
+Hva er det? Er det hvitvaskerne ønsker? Hmmm.
+
+93
+00:15:58,450 --> 00:16:02,090
+Og det som da gjør det interessant nå, og som hvor vi skal trekke inn økonomisk teori,
+
+94
+00:16:02,530 --> 00:16:07,050
+er at man skal tenke på interaksjonen mellom hvitvaskerne og AML systemene.
+
+95
+00:16:09,930 --> 00:16:15,530
+Så det er da kapittel 13I boka hvor man ser på hvor vi ser på generelt.
+
+96
+00:16:17,170 --> 00:16:26,130
+Hvordan er det man burde gjøre strategisk håndheving på en effektiv måte når de kriminelle responderer på håndheving?
+
+97
+00:16:27,610 --> 00:16:38,370
+Så her kommer vi til å bruke spillteori. Det kommer til å bli litt avansert, men vi skal ikke gå veldig dypt.
+
+98
+00:16:41,730 --> 00:16:50,970
+Okay, så de som er profesjonelle hvitvasker selvfølgelig vet hvordan AML systemene i bankene fungerer og prøver å omgå de.
+
+99
+00:16:52,330 --> 00:17:00,330
+Så når man tenker på hva som er et godt AML system eller ikke, så må man tenke på ikke bare hvordan er det hvitvasking foregår nå?
+
+100
+00:17:00,970 --> 00:17:02,410
+Men hvordan kommer hvitvaskingen til å foregå?
+
+101
+00:17:03,090 --> 00:17:09,610
+Gitt at man har dette AML systemet, sånn at hvis man tenker at at all hvitvasking foregår via kontanter,
+
+102
+00:17:10,090 --> 00:17:12,170
+kan man på en måte fokusere AML veldig mye på kontanter.
+
+103
+00:17:12,650 --> 00:17:17,530
+Men så flytter hvitvaskerne over til å bruke diamanter i stedet, og da har man ikke klart å ta de.
+
+104
+00:17:22,250 --> 00:17:30,940
+Så for eksempel anta at man har funnet ut at hvitvaskerne bruker mye stråselskaper til hvitvasking,
+
+105
+00:17:31,620 --> 00:17:36,260
+så bankene overvåker alle transaksjoner via stråselskaper.
+
+106
+00:17:38,820 --> 00:17:42,180
+Hva burde hvitvasker gjøre da? Selvfølgelig, de burde ikke bruke stråselskaper.
+
+107
+00:17:45,340 --> 00:17:54,980
+Men for eksempel å bruke og hvitvaske gjennom reelle selskaper som har en aktivitet hvor, hvor denne hvor disse transaksjonene kan virke plausible.
+
+108
+00:17:58,220 --> 00:18:06,980
+I denne rettssaken så har man fått noen meldinger fra denne bakmannen luka i hvitvaskingssystemet til
+
+109
+00:18:07,300 --> 00:18:14,140
+en norsk finansmann hvor han spør Har du noen bedrifter som du kontrollerer som har reell aktivitet?
+
+110
+00:18:15,940 --> 00:18:23,460
+Jeg kan åpne bedrifter stråselskaper hver dag, men jeg trenger noe som har en historie som har noen aktiviteter.
+
+111
+00:18:24,180 --> 00:18:29,810
+Det er ikke å si hva, men det må på en måte ha en en ekte historie som et ekte selskap,
+
+112
+00:18:30,410 --> 00:18:37,490
+sånn at de kan gjemme de transaksjonene de mistenkelige transaksjoner i i det selskapet, og få det til å se ut som en ekte, ekte transaksjon.
+
+113
+00:18:45,570 --> 00:18:48,810
+Og det var. Dette er en av de som da ble.
+
+114
+00:18:50,050 --> 00:18:56,410
+Denne luka fikk jeg fikk overtalt eller via mellommenn.
+
+115
+00:18:57,450 --> 00:19:03,210
+Fikk bruke dette selskapet som som drev med.
+
+116
+00:19:03,930 --> 00:19:11,130
+Dette var denne personen drev med et eiendomsselskap og så fikk de liksom laget noen fiktive fakturaer.
+
+117
+00:19:14,090 --> 00:19:21,170
+Hvor det så ut som dette. Det var noe kjøp eller salg av noe eiendommer eller eller oppussing av en eiendom eller noe hvor de da.
+
+118
+00:19:21,330 --> 00:19:28,300
+Pengene ble da betalt videre til noen selskaper som da ble kontrollert av andre deler av hvitvaskingsselskapet hvitvaskingsnettverket,
+
+119
+00:19:29,700 --> 00:19:48,140
+og det ser ut som en ekte transaksjon. Så der skjønner du at at det er på en måte hvor for å bekjempe hvitvasking potensielt kan være vanskelig.
+
+120
+00:19:51,060 --> 00:19:57,580
+Det kan være enkelt å spotte de veldig mistenkelig transaksjoner, som i tilfelle da David får 17 millioner fra Belgia inn på konto.
+
+121
+00:19:58,220 --> 00:20:01,860
+Men i dette tilfellet ville det være mye mer vanskelig å oppdage.
+
+122
+00:20:06,580 --> 00:20:13,420
+Men det som er interessant er at når hvitvaskerne hvitvasker gjennom reelle selskaper, er det typisk mye dyrere.
+
+123
+00:20:14,420 --> 00:20:21,220
+Så David, som hadde stråselskaper, ble tilbudt fem procent av fortjenesten av det som ble hvitvasket,
+
+124
+00:20:21,700 --> 00:20:26,480
+mens denne mangemillionær, den Pål som eide et ekte selskap ble tilbudt 25 procent.
+
+125
+00:20:28,000 --> 00:20:36,760
+Han fikk mye bedre betalt. Og det er jo litt interessant, fordi sannsynligheten for å bli oppdaget er mye større for David,
+
+126
+00:20:38,680 --> 00:20:44,320
+mens for Paul så gjemmer man dette inn i de ekte transaksjonene det er vanskelig å oppdage.
+
+127
+00:20:47,680 --> 00:20:57,720
+Så hvis man tenker på ren økonomisk teori, så skulle man tro at det ville vært billigere, siden her er det mindre sannsynlighet for å bli oppdaget.
+
+128
+00:21:02,920 --> 00:21:09,000
+Så hvorfor tenker dere at Paul ble tilbudt en mye større del av kaka enn David?
+
+129
+00:21:11,080 --> 00:21:19,600
+Den hvitvaskingen han driver med anses som grov hvitvasking. Begge deler er grov hvitvasking.
+
+130
+00:21:20,240 --> 00:21:23,440
+Fordi David mottok 17 millioner, Det er grov.
+
+131
+00:21:24,160 --> 00:21:31,640
+Det ble vel ansett som grov hvitvasking. Så det er ikke svaret.
+
+132
+00:21:31,960 --> 00:21:38,800
+Og her ser jeg det. Dette er på en måte ja, det kunne vært det, men jeg antar at at det er like store mengder ja.
+
+133
+00:21:39,800 --> 00:21:47,520
+Det var mange miljøvern folk. Når det foregår diagnostiseringsselskap så virker transaksjonene løst på mer naturlig.
+
+134
+00:21:48,840 --> 00:21:55,600
+Hmm ja ja, absolutt. Så det. Det vil jo på en måte gjøre at det er vanskeligere for bankene å oppdage sånn at.
+
+135
+00:21:57,160 --> 00:22:00,280
+Så det. Jeg skulle jo tro at. Eller.
+
+136
+00:22:01,480 --> 00:22:04,960
+Ja, okay, det er to sider her da. For det første så.
+
+137
+00:22:05,240 --> 00:22:12,840
+Eller man kunne tenke at siden det er vanskeligere å oppdage, så så er det mer verdt for de hvitvaskerne.
+
+138
+00:22:13,440 --> 00:22:17,440
+Fordi de vil jo gjerne at hvitvaskingen ikke skal bli oppdaget, så det er jo bra for de.
+
+139
+00:22:19,400 --> 00:22:26,880
+Men på den annen side hvis hvis man får de som tilbyr hvitvasking, hvis de kan tilby hvitvasking på en måte som gjør at det er umulig å bli oppdaget,
+
+140
+00:22:27,240 --> 00:22:31,760
+så så vil konkurranse mellom de som tilbyr hvitvasking føre til at prisen går ned mot null.
+
+141
+00:22:35,040 --> 00:22:44,400
+Sånn at sannsynligheten for å bli oppdaget? Vil nok, hvis man tenker på dette som et marked, ville presse prisene ned.
+
+142
+00:22:44,680 --> 00:22:50,880
+Hvis man har mindre sannsynlighet for å bli oppdaget fordi kostnaden ved å tilby hvitvasking går ned.
+
+143
+00:22:52,400 --> 00:23:09,920
+Hmmm ja. Men det er en økonomisk grunn til at eller det finnes argumenter for at Paul faktisk skal ha mer betalt, eller får mer betalt her likevel.
+
+144
+00:23:39,680 --> 00:23:45,840
+Tenk på. Ja, tenk at straffen for dette er fengsel.
+
+145
+00:23:48,080 --> 00:23:51,600
+De antar at hvitvaskingen er like grov, så de risikerer like mye i fengsel.
+
+146
+00:23:53,080 --> 00:23:57,160
+Sannsynligheten for å bli tatt er lavere for Pål enn for David. Hmm.
+
+147
+00:23:57,960 --> 00:24:21,330
+Men men. Antar at straffen er er fengsel. Okay, så det er en veldig god grunn til at Pål får etterbetalt, og nøkkelen er her.
+
+148
+00:24:21,490 --> 00:24:31,930
+Mangemillionær. Pål er allerede veldig rik, så for han er penger ikke verdt så mye.
+
+149
+00:24:34,290 --> 00:24:39,010
+Eller eventuelt på den andre side det å sitte i fengsel er veldig kostbart for ham, målt i penger.
+
+150
+00:24:41,330 --> 00:24:45,810
+David er desperat gjeldstyngetynget. Han trenger penger.
+
+151
+00:24:46,010 --> 00:24:57,290
+Desperat. Han er villig til å risikere fengsel for å kunne betale gjelda si, sånn at straffen kan være like høy i målt i fengsel.
+
+152
+00:24:57,890 --> 00:25:01,570
+Men for dem. Oversatt i kroner, så er det veldig forskjellig.
+
+153
+00:25:03,770 --> 00:25:06,690
+En som er veldig rik er villig til å betale veldig mye for å unngå å komme i fengsel.
+
+154
+00:25:08,010 --> 00:25:18,810
+Så for å ta denne lille risikoen for å bli tatt, så må Pål ha veldig bra betalt fordi for han er er fengsel veldig kostbart målt i penger.
+
+155
+00:25:22,210 --> 00:25:28,570
+For David er penger verdt veldig mye, for han er desperat etter penger, så han er villig til å ta det og ta risikoen.
+
+156
+00:25:33,090 --> 00:25:40,730
+Så det er sannsynligvis det er en grunn til at å hvitvaske gjennom reelle selskaper hvor de som eier disse reelle selskapene risikerer fengsel,
+
+157
+00:25:41,330 --> 00:25:45,370
+og de som eier disse selskapene vil jo gjerne allerede ha ganske god økonomi.
+
+158
+00:25:46,210 --> 00:25:48,490
+Kan det være risikofylt for dem?
+
+159
+00:25:49,450 --> 00:25:57,170
+Man kan se for seg folk som har reelle selskaper, men fortsatt er gjeldstynget eller desperate etter å få unngå konkurs og så videre,
+
+160
+00:25:57,690 --> 00:26:03,050
+hvor man kanskje kunne fått det billigere enn enn å gjøre det via Pål.
+
+161
+00:26:07,930 --> 00:26:13,330
+En annen grunn, selvfølgelig, for at det er dyrere å hvitvaske gjennom reelle selskaper, er at man må gjøre mye mer.
+
+162
+00:26:14,170 --> 00:26:24,720
+Man må på en måte lage disse fiktive fakturaene man sannsynligvis bruker litt mer tid på å tildekke det,
+
+163
+00:26:25,160 --> 00:26:29,760
+mens mens for disse enkeltmannsselskapene er det veldig vanskelig å skjule det uansett.
+
+164
+00:26:40,000 --> 00:26:51,000
+Så dette er det samme argumentet som jeg nettopp sa. Okay.
+
+165
+00:26:54,960 --> 00:26:58,200
+Så gitt dette, hvordan burde bankenes anmeld system være?
+
+166
+00:27:00,360 --> 00:27:11,760
+Dere får ikke svart her, men jeg kommer til å spørre om å rekke opp hånda. Så gitt dette burde bankene overvåke kun stråselskaper.
+
+167
+00:27:12,730 --> 00:27:17,130
+både hvor de overvåker mest stråselskaper, men også reelle selskaper.
+
+168
+00:27:17,570 --> 00:27:21,050
+Eller burde de overvåke like mye alle selskaper?
+
+169
+00:27:24,050 --> 00:27:27,930
+Eller eventuelt mestere eller selskaper? Eller bare reelle selskaper?
+
+170
+00:27:29,010 --> 00:27:34,210
+Snakk sammen. Og så vil jeg ta en håndsopprekning etterpå om hva hva dere stemmer for.
+
+171
+00:27:47,370 --> 00:27:52,170
+Og vi ligger. Helt ut.
+
+172
+00:28:10,280 --> 00:28:33,800
+Det er. Okay, hvor mange tenker kun stråselskaper?
+
+173
+00:28:36,840 --> 00:28:40,520
+Okay, Ingen. Hvor mange tenker.
+
+174
+00:28:41,840 --> 00:28:45,200
+Mest stråselskaper, men også reelle selskaper.
+
+175
+00:28:48,000 --> 00:28:53,000
+Noen. Og mange tenker like mye av alle selskaper. Ja, sånn.
+
+176
+00:28:53,880 --> 00:29:00,080
+Er det. Noen som tenker det eller er. Okay, så vi står egentlig mellom B eller C?
+
+177
+00:29:01,360 --> 00:29:06,240
+Hmm. Det er åpenbart at hvis man kun overvåker stråselskaper,
+
+178
+00:29:06,920 --> 00:29:11,670
+så vil all hvitvaskingen flyttes over til reelle selskaper og man ikke klarer å fange noen av hvitvaskerne.
+
+179
+00:29:13,830 --> 00:29:22,150
+Men det er interessant. Spørsmålet er hvordan man kjører på med like mye av alle selskaper, eller hvordan man fortsatt overvåker mest stråselskaper.
+
+180
+00:29:25,590 --> 00:29:40,590
+M.M.. Så. Vil jeg gjerne ha en diskusjon sammen, eller vil høre deres argumenter mellom disse to alternativene?
+
+181
+00:29:41,910 --> 00:29:45,590
+Har dere noen argumenter for ene eller den andre av de to?
+
+182
+00:29:58,430 --> 00:30:03,990
+Dere kan få lov til å snakke litt sammen. Siden vi vil ha opp noen gode argumenter her.
+
+183
+00:30:08,350 --> 00:30:14,950
+Da. Er det du som er i stand til å gjøre det?
+
+184
+00:30:21,630 --> 00:30:30,950
+Skikkelig? På dette området?
+
+185
+00:30:31,670 --> 00:30:37,910
+Men når det er sagt, så har vi rett og slett så er det rett og slett fordi jeg synes det er vanskelig.
+
+186
+00:30:42,350 --> 00:30:49,190
+Å si. Men det er ikke. Fordi det er så.
+
+187
+00:30:51,750 --> 00:30:56,230
+Vanskelig å vite. Okay, er det noen som har noe de vil dele?
+
+188
+00:30:58,270 --> 00:31:17,110
+Jeg kommer til å vente til noen har noe. Noen argumenter. Ja til innkjøpspris på papir kan vise seg mer enn 650 gram i forhold til oppvarming.
+
+189
+00:31:17,990 --> 00:31:22,550
+Veldig mange kabelselskaper. Veldig bra.
+
+190
+00:31:22,870 --> 00:31:26,670
+Så en grunn til at de som holder mot mest stråselskaper at det kan være billigere.
+
+191
+00:31:27,790 --> 00:31:31,070
+Det kan være billigere å undersøke de.
+
+192
+00:31:31,550 --> 00:31:36,750
+Mindre komplisert enn at hvis man tenker på en nytte kostnadsanalyse og å tenke på liksom.
+
+193
+00:31:37,830 --> 00:31:41,510
+La oss anta at nytten ved å undersøke et selskap er like høy.
+
+194
+00:31:41,790 --> 00:31:48,710
+På en måte så burde man undersøke mest der hvor kostnaden er er lavest.
+
+195
+00:31:53,070 --> 00:32:13,470
+Er det noen som har noen andre argumenter eller motargumenter? Ja, hvis man undersøker med stråselskaper så vil jo også hvitvaskerne få det med seg.
+
+196
+00:32:13,710 --> 00:32:18,990
+Antagelig etter hvert. Og da vil jo sannsynligheten for å bli tatt ved å hvitvaske gjennom reelt selskap synke,
+
+197
+00:32:19,470 --> 00:32:22,590
+som vil føre som vil skifte virksomhetene over mot reelle selskaper.
+
+198
+00:32:23,430 --> 00:32:31,430
+Så det kan jo være et argument for å gjøre det like mye i begge og da veldig bra, sånn at det er på en måte billigst å undersøke de strå selskapene.
+
+199
+00:32:31,950 --> 00:32:37,630
+Men hvis det ikke er noe hvitvasking der i det hele tatt fordi hvitvaskerne skjønner at nå har bankene veldig fokus på stråselskaper,
+
+200
+00:32:38,310 --> 00:32:42,230
+så man flytter vi hvitvaskingen over et annet sted, så vil det ikke ha noe nytte.
+
+201
+00:32:44,590 --> 00:32:50,830
+Det er på en måte det er argumenter for at man ikke burde burde gjøre a Man må.
+
+202
+00:32:51,990 --> 00:33:01,710
+Man burde også undersøke reelle selskaper, hvis ikke så vil man på en måte ikke klare å ta hvitvaskingen.
+
+203
+00:33:06,520 --> 00:33:09,200
+Og spørsmålet er da Er dette argumentet så sterkt at man burde faktisk.
+
+204
+00:33:12,640 --> 00:33:18,960
+Undersøke like mye de reelle selskapene som de ikke reelle, eller som de stråselskapene?
+
+205
+00:33:21,360 --> 00:33:26,200
+Ja, er det ikke da det var sånn at hvis du uansett overvåker like mye alle selskap,
+
+206
+00:33:26,800 --> 00:33:33,000
+så vil de fleste uansett bruke språkkunnskap siden det er en billigere metode å bruke.
+
+207
+00:33:34,240 --> 00:33:38,440
+Veldig bra. Så hvis man hvis man gjør dette to.
+
+208
+00:33:38,680 --> 00:33:40,200
+Man overvåker alle selskaper like mye.
+
+209
+00:33:40,360 --> 00:33:47,360
+La oss si man gjør det sånn at for hvitvaskerne så er det like høy sannsynlighet for å bli oppdaget uansett hva man gjør.
+
+210
+00:33:48,600 --> 00:33:53,160
+Da vil hvitvaskerne velge det som er billigst for dem, det vil si bruke stråselskap.
+
+211
+00:33:54,560 --> 00:34:00,910
+Det er billigere for dem, både fordi de som i dette tilfellet de betaler mindre til de som eier et selskap.
+
+212
+00:34:01,230 --> 00:34:10,190
+De kan finne noen som er desperate etter penger til å eie de små selskapene, og det er sannsynligvis lettere å finne og bare komme i kontakt med noen.
+
+213
+00:34:12,790 --> 00:34:17,310
+Fordi man må jo ha tillit til dem som man hvitvasker sammen med.
+
+214
+00:34:20,710 --> 00:34:23,230
+Det er et argument for mest stråselskaper.
+
+215
+00:34:24,510 --> 00:34:35,390
+Likevel, fordi hvis man gjør sannsynligheten lik for de kriminelle, uansett hvilket type selskap, så vil all hvitvaskingen skje via stråselskap.
+
+216
+00:34:39,710 --> 00:34:44,990
+Flere banker. Ja.
+
+217
+00:34:45,550 --> 00:34:54,230
+Er det enkelt? Er på en måte grunnlag for at det er enklere å oppdage hvitvasking i et stråselskap enn i privat sektor?
+
+218
+00:34:55,270 --> 00:35:00,950
+Ja, det er det sannsynligvis også sånn at ja, Hvis det på en måte er enklere å oppdage.
+
+219
+00:35:02,990 --> 00:35:06,270
+Hvitvasking i stråselskaper er like mye alle selskaper.
+
+220
+00:35:07,030 --> 00:35:12,190
+Kan man ikke da også argumentere for at det fortsatt kan være attraktivt å gjøre hvitvasking gjennom reelle selskaper?
+
+221
+00:35:13,270 --> 00:35:18,030
+Fordi når det er like mye undersøkelser på begge, så vil det fortsatt være vanskeligere å bli oppdaget.
+
+222
+00:35:19,430 --> 00:35:22,630
+Så da kan man kanskje likevel være villig til å betale for det.
+
+223
+00:35:23,950 --> 00:35:27,830
+Veldig bra. Så spørsmålet mitt Det må jeg like mye av selv. Alle selskaper på en måte.
+
+224
+00:35:28,510 --> 00:35:36,310
+Hva? Hva mener jeg med det? Mener jeg at de bruker like mye om de like bruker like mye ressurser på alle typer selskaper.
+
+225
+00:35:37,470 --> 00:35:44,390
+Hvis man mener det, så vil det sannsynligvis føre til at sannsynligheten for bli oppdaget ved stråselskap er mye høyere,
+
+226
+00:35:44,670 --> 00:35:49,310
+fordi man trenger å bruke mye mindre effort for å undersøke for å for å oppdage.
+
+227
+00:35:52,630 --> 00:35:59,910
+Så. Det kunne nesten vært et argument for at man burde bruke mer.
+
+228
+00:36:04,150 --> 00:36:10,070
+Fokus eller ressurser på de reelle selskapene fordi det er såpass enkelt å ta de store selskapene.
+
+229
+00:36:10,590 --> 00:36:23,070
+Men man trenger ikke å bruke så mye ressurser på det. Det jeg kommer til å mene i de neste slidesene med like mye,
+
+230
+00:36:23,270 --> 00:36:28,190
+betyr at man gjør det sånn at sannsynligheten for å bli tatt er like høy i de for hvitvaskerne.
+
+231
+00:36:28,950 --> 00:36:34,670
+Men, men, det er kanskje ikke den den mest riktige tolkningen av like mye.
+
+232
+00:36:38,990 --> 00:36:40,270
+Eller bra? Noen flere tanker?
+
+233
+00:36:42,510 --> 00:36:48,670
+Ja, ja ja, det går litt på det du sa nå, men hvis er det ikke sånn at hvis sannsynligheten for å bli tatt med begge er 50 procent,
+
+234
+00:36:49,670 --> 00:36:56,340
+så vil sannsynligheten for å ta hvitvaskere generelt være høyest mulig Og ikke sant?
+
+235
+00:36:57,780 --> 00:37:01,860
+Det kommer vel kanskje an på øyet å få, men liksom sannsynligheten for å bli gal.
+
+236
+00:37:04,740 --> 00:37:09,580
+Hvis sannsynligheten for å bli tatt er 50 procent uansett, da blir blir det 50 procent sannsynlighet å bli tatt av på hvitvaskerne.
+
+237
+00:37:13,060 --> 00:37:18,180
+Men da kan man. Men man kan jo gjøre bedre enn det. Kommer jeg til å fortelle?
+
+238
+00:37:18,660 --> 00:37:24,460
+Man kan, man kan øke sans,
+
+239
+00:37:25,020 --> 00:37:35,820
+eller man kan øke sannsynligheten for å bli tatt i stråselskaper og redusere sannsynligheten for å bli tatt i reelle selskaper,
+
+240
+00:37:36,340 --> 00:37:40,300
+og da øker totalt sannsynligheten for å ta dem.
+
+241
+00:37:41,140 --> 00:37:48,420
+Fordi hvis man tar 50 50 procent sannsynlighet å bli tatt, da vil all hvitvaskingen foregå gjennom stråselskaper fordi det er billigst for dem.
+
+242
+00:37:49,260 --> 00:37:52,460
+Så det er på en måte alle de ressursene man brukte på å overvåke de reelle selskapene.
+
+243
+00:37:52,980 --> 00:37:56,420
+Det er bortkastet fordi man finner ikke noe hvitvasking der i det hele tatt.
+
+244
+00:37:56,860 --> 00:38:00,740
+Så da burde man øke sannsynligheten for å bli tatt ved bruk av stråselskap.
+
+245
+00:38:04,900 --> 00:38:09,220
+Og man kan. Og jeg kommer til å vise dere at man kan øke sannsynligheten for å bli tatt hvis forhold
+
+246
+00:38:09,500 --> 00:38:14,260
+slektskap helt til de kriminelle på en måte er helt indifferent mellom hvordan de hvitvasker,
+
+247
+00:38:15,500 --> 00:38:24,060
+og da har du man nådd det optimale. Så mitt svar er mest fra selskaper,
+
+248
+00:38:24,580 --> 00:38:33,060
+men det er under tolkningen at like mye alle selskaper betyr lik sannsynlighet for å bli tatt ved alle selskaper, og ikke lik ressursbruk.
+
+249
+00:38:38,700 --> 00:38:48,100
+Så her trenger vi spillteori. Spillteori. Det trenger man når man har settinger hvor hvor det er flere aktører som interagerer og
+
+250
+00:38:48,500 --> 00:38:54,460
+hvordan jeg oppfører meg er avhengig av hvordan de andre oppfører seg og vice versa.
+
+251
+00:38:54,780 --> 00:39:03,020
+Da trenger man spillteori til å klare å tenke på sånne settinger. Ja, jeg lurer på det med å bruke reelt selskap som straffereaksjoner.
+
+252
+00:39:04,620 --> 00:39:14,580
+Da får du strengere straff hvis du har brukt et reelt selskap, fordi det er vanskeligere å oppdage, siden det var en av de punktene du snakket om.
+
+253
+00:39:14,860 --> 00:39:19,340
+Vær så god! Ja, det det vil man sannsynligvis.
+
+254
+00:39:19,820 --> 00:39:24,980
+Hva det vil være. Etter loven vil det være atskillig høyere enn en.
+
+255
+00:39:25,620 --> 00:39:30,180
+Nå snakker du om skatteunndragelser, men jeg vet ikke om det er et sånt punkt for hvitvasking i loven.
+
+256
+00:39:30,900 --> 00:39:35,700
+Men man kunne jo anta at det var et at man kunne hatt et lignende punkt i hvitvaskingslovgivning.
+
+257
+00:39:36,540 --> 00:39:42,460
+Hvis du hvitvaske på en måte som er vanskeligere å oppdage, så er det høyere straff. Jeg vet ikke om det er sånn i praksis, men sånn var det da i.
+
+258
+00:39:42,820 --> 00:39:50,460
+Ved skatteunndragelse. Mmm.
+
+259
+00:39:55,260 --> 00:40:03,220
+Ja. Det er ikke helt åpenbart at man ville hatt til hvitvasking.
+
+260
+00:40:03,900 --> 00:40:09,460
+For vi må huske på at poenget med hvitvasking er å gjøre det kostbart for hvitvaskerne å hvitvaske det,
+
+261
+00:40:09,540 --> 00:40:11,140
+eller for kostbart for de kriminelle å hvitvaske.
+
+262
+00:40:11,540 --> 00:40:20,740
+Og hvis de gjør det på en veldig komplisert måte, så er også det bra, fordi det gjør at de beholder mindre av profitten, sånn at.
+
+263
+00:40:23,460 --> 00:40:24,980
+Hvis man gjør det på en måte som er vanskelig å oppdage,
+
+264
+00:40:26,580 --> 00:40:31,700
+men det koster veldig mye å gjøre det på den måten, så sitter de fortsatt igjen med lite av profitten.
+
+265
+00:40:33,380 --> 00:40:39,820
+Så det er ikke helt åpenbart at man burde ha høyere straff hvis de hvitvasker på en vanskeligere måte.
+
+266
+00:40:42,460 --> 00:40:51,540
+Ja, det ville du sagt at det kriteriet ville vært brukt blant annet i hvitvasking, eller er det uklart hvilke kriterier?
+
+267
+00:40:52,500 --> 00:40:59,260
+Det er ikke alle, ja, alle de som får det bedre kunne kompensert de som taper.
+
+268
+00:41:00,060 --> 00:41:04,500
+Da har man fortsatt i pluss selv om man har fått. Ja, altså, man ville jo tenkt at.
+
+269
+00:41:05,780 --> 00:41:09,460
+Eller alt det vi snakker om her kommer vi til å anvende kaller riks eller nytte kostnadsanalyse.
+
+270
+00:41:10,540 --> 00:41:16,260
+Og vi kommer til å tenke at stort sett så er loven Veldig ofte så vil loven være
+
+271
+00:41:16,420 --> 00:41:20,060
+designet på en måte som gjør at det maksimerer nytten å redusere kostnaden i samfunnet.
+
+272
+00:41:21,620 --> 00:41:26,940
+Det vil selvfølgelig ikke alltid være tilfelle, men ofte er det en god grunn til at loven er som den er.
+
+273
+00:41:33,500 --> 00:41:40,380
+Mmm, okay. Sånn i dette tilfellet så er det best å sette opp spillet på denne måten i en sånn tabell.
+
+274
+00:41:45,060 --> 00:41:52,820
+Her har vi. Hvitvaskeren kan velge, bruke stråselskap eller bruke reelle selskap til hvitvaskingen.
+
+275
+00:41:54,180 --> 00:42:00,300
+Banken kan velge å overvåke stråselskap eller overvåke andre selskap, Og de kan.
+
+276
+00:42:03,900 --> 00:42:07,740
+De kan randomisere i dette tilfellet. Så for å tenke på dette, så må vi tenke.
+
+277
+00:42:08,380 --> 00:42:12,820
+Man kan ikke tenke på at banken bare overvåker stråselskap eller bare andre selskap.
+
+278
+00:42:13,700 --> 00:42:17,460
+Det vil ikke være en god strategi. Så banken burde her.
+
+279
+00:42:18,540 --> 00:42:25,380
+Randomisere. Hvitvaskkeren må ikke vite hvilke selskap som blir overvåket.
+
+280
+00:42:27,060 --> 00:42:34,060
+Hvis de vet det, så kan de bare hvitvaske gjennom de som de vet at det ikke blir overvåket. Hmmm.
+
+281
+00:42:35,580 --> 00:42:42,940
+Disse tallene her betyr det første tallet. Betyr hvitvaskeren sin sitt utfall?
+
+282
+00:42:44,460 --> 00:42:48,100
+Hvis de bruker stråselskap og banken overvåker stråselskap, så blir de tatt.
+
+283
+00:42:48,260 --> 00:42:55,100
+Da får de -1. Men hvis hvis banken overvåker stråselskap og de hvitvasker gjennom andre selskap,
+
+284
+00:42:55,460 --> 00:43:02,260
+så får de igjen la oss si 1 million, eller man skal være her blir de tatt så de får et annet negativt.
+
+285
+00:43:04,860 --> 00:43:09,700
+Det har antatt her er at. Hvis hvitvasker bruker.
+
+286
+00:43:14,660 --> 00:43:21,780
+Stråselskap og banken overvåker andre selskap, så tjener de mer på det fordi de må betale mindre.
+
+287
+00:43:22,940 --> 00:43:28,820
+Eller dette er de kriminelle da. La oss si de kriminelle tjener mer på å hvitvaske gjennom stråselskap.
+
+288
+00:43:30,660 --> 00:43:34,620
+Hvis det ikke blir tatt fordi det er billigere, så da får de to istedenfor en.
+
+289
+00:43:35,980 --> 00:43:43,980
+Det optimale for de kriminelle vil være at banken overvåker reelle selskaper, og de kan da gjøre hvitvaske på den billige måten.
+
+290
+00:43:47,300 --> 00:43:56,020
+Men selvfølgelig, det verste for hvitvaskerne er at de må bruke andre selskaper som er dyrt, og så blir de tatt, så da får de -2.
+
+291
+00:44:05,420 --> 00:44:09,220
+Okay, så anta nå at banken.
+
+292
+00:44:11,980 --> 00:44:21,780
+Hmmm. Hvis banken overvåker et selskap så så blir RL eller hvis banken overvåker.
+
+293
+00:44:27,060 --> 00:44:31,340
+Et en type selskap, så antar vi at sannsynligheten for å bli tatt er like høy.
+
+294
+00:44:34,300 --> 00:44:40,460
+Dette er kanskje ikke sant, fordi hvis man bruker like mye ressurser på hver type selskap,
+
+295
+00:44:40,860 --> 00:44:46,250
+så vil sannsynligheten å bli tatt sikkert være mye høyere i stråselskap, gitt det poenget som som kom her i stad.
+
+296
+00:44:46,490 --> 00:44:48,730
+Det er et veldig godt poeng som jeg ikke har tatt med her.
+
+297
+00:44:50,810 --> 00:44:57,970
+Men anta at banken gjør det sånn at at det er 50 procent sannsynlighet, eller at de mikser mellom disse strategiene.
+
+298
+00:44:59,090 --> 00:45:04,730
+Det gjør det sånn at sannsynligheten for å bli tatt er like høy uansett hva hvitvasker gjør.
+
+299
+00:45:07,370 --> 00:45:11,730
+Og hva hvitvasker skal gjøre da? I Hva er den optimale strategien til hvitvask da?
+
+300
+00:45:11,850 --> 00:45:15,490
+Det skal vi diskutere etter pausen, så sees vi om et kvarter.
+
+301
+00:59:15,480 --> 01:00:04,840
+Det. Er det?
+
+302
+01:00:05,760 --> 01:00:14,050
+Så. Det jeg argumenterte med er at det er sannsynligvis en dårlig idé for banken å kunne overvåke en av selskapene,
+
+303
+01:00:14,650 --> 01:00:21,330
+for da vil hvitvasker velge det motsatte. Men det som er interessant er hvis banken bruker da.
+
+304
+01:00:22,450 --> 01:00:30,330
+La oss si de gjør det sånn at sannsynligheten har blitt tatt er like høy i stråselskaper og andre selskaper.
+
+305
+01:00:32,850 --> 01:00:37,530
+Og i spillteori så kalles dette en blandet strategi at man på en måte ikke bare bruker en strategi, men man blander.
+
+306
+01:00:44,770 --> 01:00:48,170
+Sånn at her kan man si 50 procent av hver måte for å.
+
+307
+01:00:48,930 --> 01:00:53,930
+Dere trenger ikke å gjøre denne matematikken hvis dere ikke vil på eksamen.
+
+308
+01:00:56,010 --> 01:01:04,170
+Jeg bare viser hvordan man på en måte matematisk kan sette det opp. Det dere trenger på eksamen er å kunne kunne bruke disse samme argumentene.
+
+309
+01:01:04,970 --> 01:01:09,170
+Om dere setter opp et spill, en tabell eller ikke.
+
+310
+01:01:09,610 --> 01:01:13,920
+Det har ikke så mye å si så lenge dere viser at dere skjønner logikken i dette, og det gjør jeg.
+
+311
+01:01:14,040 --> 01:01:18,120
+Kommer til de samme de konklusjonene på en måte som på en måte er.
+
+312
+01:01:20,880 --> 01:01:26,840
+Som er logisk korrekt og at dere bruker ting teoretisk korrekt.
+
+313
+01:01:27,200 --> 01:01:30,680
+Om dere bruker finner på tall eller om dere ikke bruker tall.
+
+314
+01:01:31,120 --> 01:01:34,600
+Det har ikke så mye å si så lenge dere klarer å vise at dere forstår logikken.
+
+315
+01:01:37,240 --> 01:01:39,600
+Så her vil banken bruke 50 procent på hver.
+
+316
+01:01:40,240 --> 01:01:50,880
+Så kan man i dette tilfellet anta sannsynligheten for å bli tatt er 50 procent på for eksempel på på hver type selskap,
+
+317
+01:01:52,680 --> 01:01:57,880
+og så kan man da regne sammen 50 procent sannsynlighet for å bli tatt ved for.
+
+318
+01:01:58,240 --> 01:02:06,480
+For de hvitvaskerne er det 50. Med hvitvasking via stråselskap er det 50 procent sannsynlighet, 35 -1 og 50 procent sannsynlighet for at de får to.
+
+319
+01:02:09,160 --> 01:02:19,190
+Hvis dere bruker andre selskaper det 50 procent synlighet for at de får beholde en og 50 procent, selv etter at de mister to.
+
+320
+01:02:20,870 --> 01:02:28,830
+Hmmm, det skulle vel kanskje. Lure på om dette kanskje er feil?
+
+321
+01:02:31,790 --> 01:02:39,310
+Ja, okay, det er riktig. Det er riktig fordi når de hvitvasker via stråselskap og ikke blir tatt,
+
+322
+01:02:39,470 --> 01:02:46,030
+så beholdes, så har de beholder de to fordi det er billigere hvis de her får de en.
+
+323
+01:02:46,470 --> 01:02:50,150
+Og hvis de blir tatt så blir de straffet og de betaler den ekstra kostnaden.
+
+324
+01:02:54,070 --> 01:03:01,510
+Så da ser dere når vi regner sammen dette, så ser vi at det lønner seg for hvitvasker å bruke stråselskap.
+
+325
+01:03:02,310 --> 01:03:07,390
+Da får de i forventning noll komma fem fordi sannsynligheten for å bli tatt er det samme.
+
+326
+01:03:07,830 --> 01:03:11,520
+Men det er billigere å bruke stråselskap sånn at det lønner seg for dem,
+
+327
+01:03:11,760 --> 01:03:16,600
+fordi å bruke stråselskap når sannsynligheten for å bli tatt er like mye for hver type selskap.
+
+328
+01:03:19,840 --> 01:03:26,400
+Dette betyr at banken da burde øke sannsynligheten for å bli tatt ved stråselskap.
+
+329
+01:03:27,160 --> 01:03:32,480
+Dette er ikke en optimal AML, de burde øke sannsynligheten for å bli tatt.
+
+330
+01:03:34,960 --> 01:03:38,520
+I de typer hvitvaskingsmetodene som er billigere for hvitvaskerne.
+
+331
+01:03:43,640 --> 01:03:51,920
+Hmmm. Ja. Dette er bare det poenget at selvfølgelig, de burde ikke bare følge en strategi.
+
+332
+01:03:52,280 --> 01:03:55,920
+Det er det samme som i stein, saks, papir. Hvis du alltid tar saks så taper du alltid.
+
+333
+01:03:57,160 --> 01:04:02,880
+Hvis AML systemene bare overvåker stråselskaper, så taper de alltid.
+
+334
+01:04:03,160 --> 01:04:09,200
+De må mikse på samme måte som i stein, saks, papir og mikser man i stein, saks, papir er det optimalt å mikse.
+
+335
+01:04:10,200 --> 01:04:12,800
+30 procent sannsynlighet for stein, papir og saks.
+
+336
+01:04:13,400 --> 01:04:19,920
+I dette tilfellet så vil det ikke være optimalt nødvendigvis å mikse med like stor sannsynlighet for hver type.
+
+337
+01:04:25,880 --> 01:04:33,360
+Transaksjon. Så man kan vise at det optimale er å gjøre sånn at sannsynlighet for å bli tatt
+
+338
+01:04:33,560 --> 01:04:38,840
+er 67 procent eller 2/3 i stråselskapene og en tredjedel ved andre selskap.
+
+339
+01:04:43,040 --> 01:04:51,040
+For da gjør man det. Da gjør man det sånn at for hvitvaskingen så er det like ulønnsomt å hvitvaske på begge måtene.
+
+340
+01:04:52,000 --> 01:05:02,840
+Noen spørsmål? Nei. Fordi når man gjør matematikken så får man null på begge hvitvaskker.
+
+341
+01:05:04,640 --> 01:05:09,360
+Det vil fortsette å hvitvaske, og det er i dette tilfellet så gir det null i profitt, så kanskje de ikke vil gjøre det.
+
+342
+01:05:09,800 --> 01:05:17,520
+Men sannsynligvis i praksis så vil det være positivt. Men poenget er å gjøre det like ulønnsomt å hvitvaske gjennom begge metodene.
+
+343
+01:05:19,800 --> 01:05:35,840
+Men er det praktisk og? Det regner jeg meg frem til, Men dere skal få slippe å regne det på eksamen.
+
+344
+01:05:36,680 --> 01:05:41,800
+Dette er på en måte altså det er enkel matematikk, men det er ikke noe poeng at dere skal lære dere å gjøre det.
+
+345
+01:05:42,680 --> 01:05:46,240
+Det er altså. Det er veldig enkelt.
+
+346
+01:05:46,560 --> 01:05:55,800
+Man må på en måte. Det er en ligning med en ukjent ukjent r er hvor mye man vet man legger på stråselskap.
+
+347
+01:05:57,000 --> 01:06:00,640
+Kall det be, og så må man gjøre sånn at dette skal være lik dette.
+
+348
+01:06:01,920 --> 01:06:12,240
+Men dere trenger ikke å gjøre det på eksamen, men dere må skjønne at logikken er at man man justerer sannsynligheten på de forskjellige typer selskap,
+
+349
+01:06:12,640 --> 01:06:22,000
+sånn at sannsynligheten for at forventet verdi for hvitvaskeren fra å hvitvaske via stråselskap eller andre selskap er like mye.
+
+350
+01:06:24,320 --> 01:06:25,080
+Og hvorfor er det optimalt?
+
+351
+01:06:25,680 --> 01:06:33,560
+Jo, fordi hvis det hadde vært sånn at hvitvaskerne det var billigere å hvitvaske via stråselskap i sannsynlighet for å ha blitt tatt,
+
+352
+01:06:34,080 --> 01:06:40,800
+så ville alle hvitvaskerne bruke det, og da vil det være bortkastet alt det man bruker på å undersøke reelle selskaper.
+
+353
+01:06:44,760 --> 01:06:55,800
+Så da burde man. Man øker sannsynligheten for å bli tatt i stråselskap og redusere i andre selskap, fordi man vil jo ikke kaste bort ressurser.
+
+354
+01:06:57,600 --> 01:07:03,960
+Så hvis man er i en situasjon hvor det er en strategi som lønner seg alltid for hvitvaskerne, så vil.
+
+355
+01:07:04,720 --> 01:07:09,600
+Hvis man tenker at hvis årsakene er rasjonelle, så vil de kjøre all hvitvaskingen via den kanalen,
+
+356
+01:07:10,720 --> 01:07:18,520
+og all overvåkning i andre kanaler vil være bortkastet. Selvfølgelig, hvis man kun overvåker den kanalen, så vil de flytte seg et annet sted,
+
+357
+01:07:19,320 --> 01:07:28,840
+sånn at man må kalibrere AML systemet, sånn at for hvitvaskerne så er alle mulige måter å hvitvaske på like kostbare da.
+
+358
+01:07:29,600 --> 01:07:34,520
+Og da må man ta høyde for både sannsynligheten for å bli tatt for hvitvasker og hvor mye det faktisk koster,
+
+359
+01:07:35,920 --> 01:07:49,200
+hvor mye de må betale i hvitvaskerne og så videre. Ja, har den i dette tilfellet noe å si om hvitvask?
+
+360
+01:07:49,680 --> 01:07:54,640
+Er risikoen nøytral eller ikke? Eller er det uavhengig av det? Så det blir en.
+
+361
+01:07:55,560 --> 01:07:59,240
+Det vil være uavhengig av om hvitvaskerne er risikonøytrale eller ikke.
+
+362
+01:07:59,800 --> 01:08:06,150
+Det Poenget er at man må gjøre det sånn at hvitvaskerne er indifferente mellom alle mulige måter å hvitvaske på.
+
+363
+01:08:06,790 --> 01:08:17,710
+Men hvis de er forskjellige risikopreferanser og sånt, så vil du på en måte noen hvordan sannsynligheten for å bli tatt påvirker dem sin
+
+364
+01:08:18,070 --> 01:08:23,910
+nytte vil jo da være avhengig av hvor risikoenøytrale eller risikoaverse de er,
+
+365
+01:08:24,670 --> 01:08:30,390
+sånn at her har vi antatt at de er risiko nøytrale.
+
+366
+01:08:30,950 --> 01:08:34,590
+Men hvis de hadde vært risikoaverse så ville det på en måte man kan.
+
+367
+01:08:34,910 --> 01:08:40,190
+Da hadde man ikke bare plusset sammen dette, da hadde det vært litt annerledes.
+
+368
+01:08:41,910 --> 01:08:47,710
+Dere skal ikke gjøre matematikken på det, men man kunne jo diskutert det hvis man, hvis man ville.
+
+369
+01:08:51,390 --> 01:09:05,700
+Mer spørsmål. Okay, så for å sjekke om dere skjønte dette så skal vi nå ta en annen.
+
+370
+01:09:09,060 --> 01:09:12,860
+Et annet spørsmål. Spørsmål om store og små beløp.
+
+371
+01:09:19,100 --> 01:09:22,900
+Anta at bankene rapporterer alle transaksjoner over $ 10 000.
+
+372
+01:09:27,660 --> 01:09:33,860
+De ser ekstra nøye på transaksjoner hvis de er over et visst nivå, eller eller de rapporterer det til Økokrim eller et eller annet.
+
+373
+01:09:36,900 --> 01:09:38,260
+Dere trenger ikke å diskutere veldig mye av dette,
+
+374
+01:09:38,460 --> 01:09:49,940
+men med en optimal strategi for hvitvask Da vil jo gjerne være og bruke transaksjoner på $ 9 999 for eksempel for å omgå dette.
+
+375
+01:09:51,660 --> 01:09:55,180
+Hmmm. Det kalles smurfing.
+
+376
+01:09:57,100 --> 01:10:05,780
+Man deler opp pengene i mindre beløp for å gjøre det vanskeligere for AML systemene å avdekke det og omgå sånne grenser.
+
+377
+01:10:06,540 --> 01:10:07,700
+Så at dette er jeg vet ikke.
+
+378
+01:10:07,820 --> 01:10:15,900
+Dette er noe kryptert krypto transaksjoner, og så ser man for eksempel her på 9999, så er det veldig mange transaksjoner på akkurat det.
+
+379
+01:10:18,700 --> 01:10:23,620
+Fordi det er en grense der om at beløp over 10 000 skal rapporteres.
+
+380
+01:10:27,900 --> 01:10:34,900
+Så dette er et klassisk problem. Det interessante spørsmålet er hvordan bankene hvor det responderer på dette problemet.
+
+381
+01:10:37,140 --> 01:10:44,900
+Nå skal dere ha mulighet til å svare på den ballen, men si ifra hvis det ikke funker, så diskuter sammen og så svar på dette spørsmålet.
+
+382
+01:10:46,100 --> 01:10:53,380
+Burde de overvåke kun de store transaksjonene? Mest av de store, men noen av de små eller alle transaksjoner like mye?
+
+383
+01:10:53,540 --> 01:11:02,780
+Og så videre. Det går fortsatt ikke å få med seg starten.
+
+384
+01:11:03,900 --> 01:11:11,260
+Okay? Dere kan snakke sammen, så tar vi rekker opp hånda igjen.
+
+385
+01:11:11,780 --> 01:11:43,140
+Nå skal jeg prøve å fikse det mens dere snakker. Det er slett ikke alle kan være til stede.
+
+386
+01:11:44,620 --> 01:11:50,380
+Nå er det på tide å snakke om serien eller TV.
+
+387
+01:12:08,340 --> 01:12:11,460
+Okay, jeg beklager, jeg får ikke dette til å funke, men da tar vi håndsopprekning igjen.
+
+388
+01:12:12,980 --> 01:12:19,020
+Hvor mange tenker kun store transaksjoner? Og mange tenker mest store transaksjoner.
+
+389
+01:12:21,420 --> 01:12:29,340
+Okay, en god del. Alle transaksjoner like mye. Okay, så de som stemte.
+
+390
+01:12:29,940 --> 01:12:36,820
+Stemmer på B. Jeg tipper ingen stemmer dere, Og det er da det jeg også tenker er riktig svar.
+
+391
+01:12:38,340 --> 01:12:44,820
+Akkurat samme logikk for å overvåke stråselskaper versus reelle selskaper.
+
+392
+01:12:49,940 --> 01:12:54,700
+Grunnen til dette er at. for hvitvaskere så er det billigere.
+
+393
+01:12:55,180 --> 01:13:00,020
+Det er enklere hvis de kan hvitvaske gjennom store beløp enn gjennom småbeløp hvis de må splitte det opp.
+
+394
+01:13:00,180 --> 01:13:03,540
+Det er mer kostbart for dem, og de må organisere det på en eller annen måte.
+
+395
+01:13:04,340 --> 01:13:09,140
+Altså, det er. Det er verre for de å organisere det på den måten.
+
+396
+01:13:11,740 --> 01:13:22,180
+Sånn at. Transaksjoner med høyere verdier burde overvåkes mer, selv om man vet at at de kriminelle vil prøve å omgå dette.
+
+397
+01:13:24,740 --> 01:13:27,780
+Men lave verdier må også overvåkes, sånn at de.
+
+398
+01:13:28,220 --> 01:13:35,860
+Det er ingen måter å omgå det på, og hvor mye man overvåker de høye verdiene sammenlignet med de små,
+
+399
+01:13:36,060 --> 01:13:43,220
+vil være avhengig av hvor stor kostnadsforskjellene er for de kriminelle ved å hvitvaske via høye beløp versus små beløp.
+
+400
+01:13:44,820 --> 01:13:52,260
+Så hvis man, hvis man overvåker store beløp så mye at all hvitvasking foregår via småbeløp.
+
+401
+01:13:52,780 --> 01:13:56,860
+Da har man. Overvåker man for mye? De store. Hvis man.
+
+402
+01:14:00,740 --> 01:14:07,620
+Vil. Hvis det viser seg at. I praksis så er all hvitvasking nesten foregår via store beløp, da overvåker man for lite de høye beløpene,
+
+403
+01:14:08,700 --> 01:14:14,980
+sånn at man kan på en måte se for seg at man kan se hvordan hvordan de hvitvaskerne responderer og
+
+404
+01:14:15,220 --> 01:14:19,940
+klarer å kalibrere dette nivået på en måte som gjør at at det er umulig for hvitvaskerne å slippe unna.
+
+405
+01:14:20,420 --> 01:14:26,060
+Eller det vil si at det blir like kostbart for hvitvaskerne å hvitvaske uansett metode.
+
+406
+01:14:32,020 --> 01:14:37,540
+Og det kan man måtte tenke på vil være et generelt prinsipp ved AML,
+
+407
+01:14:37,860 --> 01:14:45,700
+eller burde være at man man alltid går etter den den metoden som er den billigste.
+
+408
+01:14:46,260 --> 01:14:51,790
+Men man må alltid øke sannsynligheten for å bli tatt i de metodene som hvitvaskerne faktisk bruker.
+
+409
+01:14:53,590 --> 01:14:56,310
+Men ikke gå all inn og glemme de andre.
+
+410
+01:14:56,950 --> 01:15:05,990
+For da vil hvitvaskerne bare flytte seg til de andre, så man kan kalibrere et slikt system og sørge for at hvitvaskerne ikke har noen vei å gå.
+
+411
+01:15:07,510 --> 01:15:15,270
+Og selvfølgelig, hvis hvitvaskings hvitvaskkeren har en mulighet til å hvitvaske som ikke blir oppdaget, så er hele AML systemet bortkastet.
+
+412
+01:15:17,990 --> 01:15:27,990
+Sånn at man burde sikre at at AML systemene i et land er så vanntette at det ikke finnes noen hull hvor man klarer det eller ikke det.
+
+413
+01:15:28,550 --> 01:15:32,750
+Det vet jeg ikke, for det finnes veldig mange måter å hvitvaske på.
+
+414
+01:15:33,710 --> 01:15:48,430
+Måter som på måter som ikke går via bankene, ikke sant? Dette er da konklusjoner om hva er en optimal og et optimalt avmeld system.
+
+415
+01:15:48,750 --> 01:15:58,670
+Ikke la noen typer transaksjoner være helt uten overvåking, men ha mest kontroll der hvor hvitvasking er billigst og enklest for hvitvaskerne.
+
+416
+01:16:04,870 --> 01:16:09,710
+Eller de transaksjonene som hvitvaskerne av forskjellige grunner ville foretrekke.
+
+417
+01:16:14,030 --> 01:16:25,390
+Hvis det ikke hadde vært for aml. Dette er både en anvendelse av kapittel 13 teorien på aml.
+
+418
+01:16:26,590 --> 01:16:35,150
+På eksamen så kan dere bli spurt om å om en annen type setting, for eksempel hva er optimal revisjon,
+
+419
+01:16:36,630 --> 01:16:42,790
+og så skal dere kunne skjønne at det skal bruke den samme teorien og diskutere optimal revisjon,
+
+420
+01:16:45,170 --> 01:16:50,570
+Sånn at hvis dere tenker litt gammal, så skjønner dere hvordan dere kan overføre dette til revisjon.
+
+421
+01:16:56,170 --> 01:17:00,690
+Revisorer prøver å oppdage bedragerier eller feil i regnskapene.
+
+422
+01:17:02,210 --> 01:17:07,770
+De som ønsker å begå bedragerier vil prøve å gjøre bedrageriene på en måte som gjør
+
+423
+01:17:07,930 --> 01:17:12,650
+det vanskelig for revisorene å oppdage at revisorene må tenke på sannsynligheten for,
+
+424
+01:17:13,170 --> 01:17:22,490
+eller de må overvåke. Forskjellige transaksjoner med forskjellige sannsynlighet, sånn at det gjør det vanskelig for bedragerne å slippe unna.
+
+425
+01:17:24,930 --> 01:17:28,810
+Det er et eksempel. Det kan være veldig mange andre eksempler hvor man anvender denne samme teorien.
+
+426
+01:17:30,010 --> 01:17:37,410
+På eksamen kommer dere ikke til å få AML, men dere kommer til å kan komme til å få en annen type case hvor dere må skjønne at her kan jeg bruke denne.
+
+427
+01:17:38,130 --> 01:17:46,770
+Dette dette rammeverket. Noen spørsmål.
+
+428
+01:17:53,570 --> 01:18:02,130
+Okay, så nå skal vi snakke om en. Et litt annet spørsmål knyttet til hva en et godt AML system er.
+
+429
+01:18:06,450 --> 01:18:13,410
+Og det er en den risikobaserte tilnærmingen. Dette er det som står i hvitvaskingsloven.
+
+430
+01:18:16,770 --> 01:18:26,170
+Man skal ha risikobaserte tiltak. Man må ha en vurdering av risiko for hvitvasking i forskjellige områder, som for eksempel en bank holder på med.
+
+431
+01:18:26,330 --> 01:18:36,490
+Hvor er risikoen høyest? Så står det på en måte hva man hva dette skal inneholde, men det står på en måte ikke.
+
+432
+01:18:38,770 --> 01:18:50,300
+Det står ikke veldig tydelig hva risiko er. Men det er et viktig poeng i hvitvaskingsloven, og det gjennomsyrer hele hvitvaskingsloven.
+
+433
+01:18:51,100 --> 01:19:01,260
+Men det står ikke. Det står aldri hva risiko er. Så diskuter sammen dette spørsmålet.
+
+434
+01:19:02,900 --> 01:19:06,740
+Hvilken transaksjon tenker du at man burde sjekke først?
+
+435
+01:19:07,660 --> 01:19:13,140
+En transaksjon som med 50 procent sannsynlighet er hvitvasking, eller en transaksjon som med ti procent sannsynlighet er hvitvasking?
+
+436
+01:19:18,020 --> 01:19:27,540
+Ja, dere trenger kanskje ikke å diskutere dette. De fleste vil sannsynligvis tenke at 50 procent sannsynlighet er den man burde sjekke først.
+
+437
+01:19:28,020 --> 01:19:33,140
+Der er det høyest risiko, ikke sant? Så i dette tilfellet så er det veldig enkelt å svare på, på en måte.
+
+438
+01:19:33,580 --> 01:19:36,580
+Det er veldig lett å forstå hvorfor man skal ha en risikobasert tilnærming.
+
+439
+01:19:38,100 --> 01:19:45,340
+Man ønsker å ramme hvitvaskerne og ta hvitvaskerne på bordet. Undersøke de hvitvask de transaksjonene hvor sannsynligheten for hvitvasking er høyest.
+
+440
+01:19:49,500 --> 01:19:54,700
+Jeg spør om det er under forutsetning at det er lik payoff for den som undersøker begge.
+
+441
+01:19:55,700 --> 01:20:03,900
+Ja, absolutt. Så det kan jo være at det er billigere for bankene å sjekke transaksjon B, og da kanskje man burde gjøre det i stedet.
+
+442
+01:20:06,700 --> 01:20:13,700
+I hvert fall ut fra økonomisk teori. Hva hvitvaskingsloven sier om det det, det vet jeg ikke.
+
+443
+01:20:17,340 --> 01:20:22,420
+Veldig. Ja, så må det.
+
+444
+01:20:22,900 --> 01:20:25,020
+Økonomisk teori. Det er veldig enkelt på en måte.
+
+445
+01:20:26,780 --> 01:20:32,420
+Hvis man sjekker denne transaksjonen A, så straffer man hvitvaskerne med 50 procent sannsynlighet man på man.
+
+446
+01:20:33,420 --> 01:20:40,090
+Man gir dem en kostnad. Mens for BS er det en sannsynlighet mye lavere.
+
+447
+01:20:40,650 --> 01:20:45,650
+Men at hvis man ønsker å øke kostnadene. For hvitvaskerne, så er det bedre å sjekke de.
+
+448
+01:20:48,210 --> 01:20:49,450
+Transaksjonene hvor det er høyest sannsynlighet,
+
+449
+01:20:50,690 --> 01:20:59,450
+og det er på en måte litt den samme konklusjonen som vi vi fikk via dette spillet med blandet strategier, at hvis man,
+
+450
+01:20:59,770 --> 01:21:03,290
+hvis hvitvaskerne har størst sannsynlighet for å operere via stråselskaper,
+
+451
+01:21:03,930 --> 01:21:14,610
+da må man burde man sjekke de mer inntil kanskje sannsynligheten for hvitvasking er like høy, eller på tvers av transaksjoner.
+
+452
+01:21:17,290 --> 01:21:21,530
+Men da under den antakelsen at kostnaden ved å sjekke er like høy.
+
+453
+01:21:24,090 --> 01:21:27,450
+Så dette er på en måte så langt veldig enkelt. Men hva med dette spørsmålet?
+
+454
+01:21:29,450 --> 01:21:31,490
+Det er et innskudd av kontanter på 100 kr,
+
+455
+01:21:32,210 --> 01:21:40,570
+som med 50 procent sannsynlighet er hvitvasking og et salg av en eiendom for 10 millioner som med ti procent sannsynlighet er hvitvasking.
+
+456
+01:21:41,410 --> 01:21:48,930
+Så her ser du. Dette er en veldig høy sannsynlighet for at det er hvitvasking, mens her er beløpet veldig høyt.
+
+457
+01:21:50,410 --> 01:21:53,650
+Hva er det som på en måte har størst risiko for hvitvasking?
+
+458
+01:21:54,210 --> 01:22:02,850
+Hvor er det både. Bankene burde fokusere arbeidet sitt, og her kan dere anta for enkelhets skyld at det er like enkelt like billig å sjekke de,
+
+459
+01:22:04,050 --> 01:22:09,210
+snakke litt sammen og så skal jeg ha en håndsopprekning om hva dere tenker har høyest risiko.
+
+460
+01:22:09,770 --> 01:22:17,210
+Og dette er viktig fordi det påvirker hvordan vi burde tolke dette risikoordet i hvitvaskingsloven som ikke egentlig er definert.
+
+461
+01:22:40,210 --> 01:22:57,210
+Det var ikke. Så mye igjen.
+
+462
+01:23:01,490 --> 01:23:07,130
+Okay, hvor mange tenker a? Man burde sjekke A først.
+
+463
+01:23:09,210 --> 01:23:20,250
+Hvor mange tenker B? Okay. Veldig bra. Så selv om sannsynligheten for at dette er hvitvasking er mye lavere i B, så er det på en måte.
+
+464
+01:23:23,210 --> 01:23:26,770
+Det at beløpet er så stort gjør at man burde sjekke det først.
+
+465
+01:23:28,370 --> 01:23:31,850
+Intuisjonen er riktig, og økonomisk teori kommer til å fortelle oss at det er også riktig.
+
+466
+01:23:34,490 --> 01:23:40,050
+Sånn at risiko for sannsynlighet er ikke bare sannsynlig eller burde ikke bare være sannsynligheten for at noe er hvitvasking.
+
+467
+01:23:42,050 --> 01:23:48,050
+Beløpet burde også ha noe å si. Så her er mitt mulige svar.
+
+468
+01:23:48,370 --> 01:23:55,970
+Hvis man tenker på det man ønsker med AML, er å å påføre kostnader til hvitvaskingsnettverkene.
+
+469
+01:23:58,090 --> 01:24:07,330
+Hvis man. La oss si man tenker kun på at beløpet inndras da, for eksempel hvis man sjekker denne med 100 kr.
+
+470
+01:24:08,490 --> 01:24:09,930
+50 procent sannsynlighet for at hvitvasking.
+
+471
+01:24:10,410 --> 01:24:21,050
+Da får man inndratt 50 kr, mens i dette tilfellet, hvis det er 10 millioner ganger ti procent sannsynlighet,
+
+472
+01:24:21,570 --> 01:24:32,010
+så får man i forventet verdi beslaglagt 1 million fra hvitvaskingsnettverket, som er mye større kostnad for for de som driver med hvitvasking.
+
+473
+01:24:35,290 --> 01:24:42,130
+Sånn at transaksjon B er den man burde sjekke først, og man burde anse den som høyest risiko altså.
+
+474
+01:24:43,050 --> 01:24:47,130
+Hvitvaskingsreglene sier at man skal sjekke de med høyest risiko først.
+
+475
+01:24:50,050 --> 01:24:53,610
+Dette betyr at vi burde tolke risikobegrepet i hvitvaskingsloven som.
+
+476
+01:24:56,530 --> 01:24:58,770
+Beløp. Ganger sannsynlighet, ikke bare sannsynlighet.
+
+477
+01:25:02,010 --> 01:25:09,250
+Hvis man ser da for eksempel på DNB sin strategi AML strategier, så tenker de akkurat på denne måten.
+
+478
+01:25:09,530 --> 01:25:20,050
+De ganger sannsynlighet for at noe er hvitvasking med konsekvens, eller altså beløp, og så gir de en score som er litt sånn faktisk.
+
+479
+01:25:21,170 --> 01:25:26,050
+Man ganger sammen hvis konsekvensene er tre og sannsynligheten er fire høyest.
+
+480
+01:25:26,410 --> 01:25:38,970
+Er det tolv er score, altså de faktisk ganger sammen sannsynlighet og og beløp eller konsekvens som er det som økonomisk teori vil tilsi.
+
+481
+01:25:39,370 --> 01:25:45,450
+Men det er ikke noe i hvitvaskingsloven hvor det står at man skal gange sammen beløp og sannsynlighet.
+
+482
+01:25:46,530 --> 01:25:56,330
+Så dette er noe som DNB har enten funnet ut selv eller eller lest det opp på eller tenker er naturlig, og det er konsistent med økonomisk teori.
+
+483
+01:26:07,850 --> 01:26:19,530
+Noen spørsmål. Så dette eksempelet må det vise seg at i en del tilfeller så kan det være juridiske begrep som ikke er veldefinerte,
+
+484
+01:26:20,850 --> 01:26:29,760
+og man kan bruke økonomisk teori til å forstå hva man mener eller hva man burde mene og hvordan loven burde tolkes, selvfølgelig.
+
+485
+01:26:30,200 --> 01:26:33,200
+Dere kan være uenige i den tolkningen. Men, men.
+
+486
+01:26:33,400 --> 01:26:45,320
+I dette tilfellet er i hvert fall DNB enige i den tolkningen. Hmmm, vi skal snakke.
+
+487
+01:26:45,760 --> 01:26:47,960
+Det er ikke sikkert vi rekker å gå gjennom alle de øvingene vi skal.
+
+488
+01:26:48,200 --> 01:26:56,240
+Jeg tenker det er bedre at vi rekker å gå gjennom og bli ferdig med AML, sånn at vi begynner på et nytt tema neste uke,
+
+489
+01:26:57,480 --> 01:27:01,680
+sånn at vi fullfører dette, og så ser vi om vi har tid til øvingene i dag.
+
+490
+01:27:03,800 --> 01:27:12,240
+Dette er et annet spørsmål om AML som er helt urelatert, men som er et interessant spørsmål om man kan bruke økonomisk teori.
+
+491
+01:27:14,400 --> 01:27:25,810
+Og det handler da om prisen på AML. Dette er sitat fra en avisartikkel hvor hver femte ansatte i Danske Bank jobber mot hvitvasking.
+
+492
+01:27:27,370 --> 01:27:31,690
+Bankene bruker enorme summer på AML.
+
+493
+01:27:36,850 --> 01:27:42,170
+Hvorfor skal bankene betale dette? AML.
+
+494
+01:27:43,570 --> 01:27:45,210
+Poenget med AML er å forhindre kriminalitet.
+
+495
+01:27:46,570 --> 01:27:57,450
+Man skulle tro at det var politiets oppgave eller Økokrim, mens bankene har fått dette oppdraget, og de får ikke engang betalt for det fra staten.
+
+496
+01:27:58,690 --> 01:28:05,450
+Så hvorfor gir det mening at bankene skal gjøre dette AML arbeidet som egentlig er kriminalitetsbekjempelse?
+
+497
+01:28:07,410 --> 01:28:10,690
+Og hvorfor skal de betale for det selv uten noen form for kompensasjon?
+
+498
+01:28:11,890 --> 01:28:16,530
+Så diskutert sammen, og så vil de ta vekk en diskusjon felles etterpå.
+
+499
+01:28:30,120 --> 01:28:44,120
+Det har blitt. Til. Det beste for alle som bruker det.
+
+500
+01:28:45,400 --> 01:28:48,520
+Vi har. Det.
+
+501
+01:28:52,680 --> 01:29:03,440
+For tiden. Det får du ikke bli fortrolig med.
+
+502
+01:29:04,480 --> 01:29:09,960
+Det er det jo på en måte. Du blir med. Så mye fint. Jeg trøster.
+
+503
+01:29:13,360 --> 01:29:18,200
+Meg selv om det ikke er slik at du blir.
+
+504
+01:29:20,520 --> 01:29:32,280
+Liggende på. Er det noen som vil dele tankene sine?
+
+505
+01:29:36,240 --> 01:29:36,240
+Først.
+
+506
+01:29:36,800 --> 01:29:44,200
+Det er jo fordi de gjør på en måte samfunnets tjeneste av å drive shopping for deg, men samtidig at hvis de kanskje får betalt, så får de kanskje.
+
+507
+01:29:46,880 --> 01:29:50,720
+Større insentiver for å gjøre en bedre jobb med det arbeidet, kanskje.
+
+508
+01:29:56,320 --> 01:29:59,520
+De gjør på en måte samfunnet en tjeneste, og de får ikke betalt for det.
+
+509
+01:29:59,680 --> 01:30:02,800
+Så man skulle tenke at de burde få betalt for å gjøre en bedre jobb.
+
+510
+01:30:03,480 --> 01:30:08,600
+Veldig godt. Poeng Hadde de kanskje ikke mening at de ikke får betalt?
+
+511
+01:30:09,040 --> 01:30:13,960
+I dette tilfellet er det i hvert fall argumentet. Så vil jeg se om noen andre tenker noe annerledes.
+
+512
+01:30:23,280 --> 01:30:28,720
+Ja, hvitvasking skjer jo i kanskje de største bankene i Norden,
+
+513
+01:30:29,000 --> 01:30:34,600
+og det er vel de som jobber i banken som har mest kunnskap om kundene til behandlingsstedet.
+
+514
+01:30:35,960 --> 01:30:41,560
+Det er nok ganske, veldig bra, sånn at hvis.
+
+515
+01:30:47,280 --> 01:30:52,200
+De som jobber i bank de allerede på en måte må kjenne til kundene sine på en måte av andre grunner,
+
+516
+01:30:53,520 --> 01:30:58,640
+sånn at det det er på en måte effektivt at de også gjør hvitvasking.
+
+517
+01:30:59,200 --> 01:31:01,640
+Anti hvitvaskingsarbeidet. Hadde vært vært litt.
+
+518
+01:31:02,800 --> 01:31:06,880
+Hvis Økokrim skulle gjort det, så måtte de på en måte hatt et separat system for å bli kjent med kundene,
+
+519
+01:31:09,200 --> 01:31:13,280
+sånn at det at man at banken gjør det, gjør at at man kanskje sparer kostnader.
+
+520
+01:31:15,360 --> 01:31:34,840
+Ja, bortsett fra. Ja, altså, bankene gjør jo driver med AML for å unngå bøter fra Finanstilsynet og og eventuelt å bli involvert selv i hvitvasking.
+
+521
+01:31:37,240 --> 01:31:46,440
+Men men de. Men hovedinsentivene til bankene er at de får enorme bøter fra Finanstilsynet hvis de ikke gjør det på en god måte.
+
+522
+01:31:47,880 --> 01:31:51,800
+Så det på en måte hvorfor de gjør det på en måte. Og det er kanskje svaret på det.
+
+523
+01:31:52,480 --> 01:32:00,960
+Altså, istedenfor å få betalt for jobben de gjør, så får du en straff hvis du ikke gjør det, sånn at de gjør en tjeneste for samfunnet.
+
+524
+01:32:01,360 --> 01:32:09,200
+Og hvis de ikke gjør det, så får du en straff. Jeg tenkte jo på det kan jo også påvirke på en måte tilliten som konsumenter har til bankene,
+
+525
+01:32:09,600 --> 01:32:13,160
+sånn at hvis en bank utfører omfattende og har mer kontroll,
+
+526
+01:32:13,960 --> 01:32:22,920
+så kan jo det på en måte tilsi at banken leverer kvalitative ytelser som gjør at flere konsumenter vil velge dem fremfor andre banker.
+
+527
+01:32:25,560 --> 01:32:31,280
+Ja, kanskje ha på en måte litt luksus preferanser eller ønsker det.
+
+528
+01:32:32,520 --> 01:32:36,680
+Ja, det kan jo være at konsumentene ønsker en bank av en eller annen grunn driver med AML.
+
+529
+01:32:40,080 --> 01:32:47,120
+Det er ikke åpenbart hvorfor man vil det. For meg fordi det betyr ikke at man selv blir.
+
+530
+01:32:49,120 --> 01:32:54,400
+Eller det kan jo være på en måte. Hvis banken hjelper deg med å ikke bli involvert i hvitvasking, for eksempel.
+
+531
+01:32:57,120 --> 01:33:00,600
+Hvis man kan. Man kan kanskje se for seg noe sånt.
+
+532
+01:33:01,840 --> 01:33:05,320
+Hvorfor man som konsument ikke vil ville hatt det.
+
+533
+01:33:08,360 --> 01:33:11,400
+At man kanskje ufrivillig blir med på hvitvasking uten å vite det.
+
+534
+01:33:11,480 --> 01:33:16,110
+Og banken hjelper deg til å unngå det, og at du unngår straff eller et eller annet. Men jeg tenker.
+
+535
+01:33:24,310 --> 01:33:27,590
+Jeg kan komme med mitt. Mitt argument og mitt argument er egentlig det.
+
+536
+01:33:27,910 --> 01:33:29,230
+Det ene argumentet at det sikkert er billigere,
+
+537
+01:33:29,950 --> 01:33:35,670
+at bankene gjør det fordi de allerede følger med på kundene sine og følger med på transaksjoner uansett.
+
+538
+01:33:36,870 --> 01:33:42,830
+Så det er på en måte billigere for samfunnet at bankene gjør det enn at Økokrim skulle gjort det.
+
+539
+01:33:43,630 --> 01:33:48,830
+Selvfølgelig, Det er ekstremt kostbart for bankene, men kanskje det ville vært enda mer kostbart hvis Økokrim skulle gjort den samme jobben?
+
+540
+01:33:50,230 --> 01:33:57,590
+Økokrim. Man kunne jo på en måte utvide Økokrim på en måte, og hatt bare et veldig stort Økokrim til å følge med på alle transaksjonene i Norge.
+
+541
+01:34:00,510 --> 01:34:05,790
+Men det er kanskje billigere av bankene å gjøre det, og det er kanskje derfor man endte opp med at bankene gjør den jobben.
+
+542
+01:34:06,470 --> 01:34:15,950
+Så hvis man tenker på en kost nytte analyse i samfunnet, så vil vel kanskje Man konkluderer med at det er billig og at man kan gjøre det.
+
+543
+01:34:19,830 --> 01:34:27,470
+Men hvorfor skal det ikke få kompensasjon? I nytte kostnadsanalyse så teller man både nytte og kostnader.
+
+544
+01:34:28,310 --> 01:34:35,790
+Og så sier man at nytten er hele kostnaden. Men det er noen vinner og tapere i dette tilfellet, så det blir ikke bankene kompensert for dette.
+
+545
+01:34:39,190 --> 01:34:45,030
+Så burde det ikke egentlig kompenseres? Jeg skal bare sjekke hvor mye jeg har igjen her.
+
+546
+01:34:46,750 --> 01:34:53,590
+Okay, jeg tror jeg har lyst til å snakke om dette neste uke, sånn at vi rekker å diskutere så vidt.
+
+547
+01:34:54,470 --> 01:35:00,550
+Vi kommer uansett ikke til å bli helt ferdig. Så jeg vil heller at vi skal diskutere bittelitt.
+
+548
+01:35:02,030 --> 01:35:20,990
+Øving tre. Så kom han med å sjekke inn her.
+
+549
+01:35:33,550 --> 01:35:42,710
+Hmm. Veldig rart.
+
+550
+01:35:50,150 --> 01:35:53,870
+Okay, så denne øvingen handler om strafferett.
+
+551
+01:35:54,470 --> 01:35:59,070
+Den handler om beviskrav. Jeg synes det er veldig kul oppgave,
+
+552
+01:35:59,350 --> 01:36:08,990
+fordi den viser at man kan bruke økonomisk teori til å diskutere noe som man skulle tenke var kun juss som hvor hvor det nivået på bevis ligge.
+
+553
+01:36:10,030 --> 01:36:13,950
+Så i straffesaker så er det jo kjent at man har et veldig strengt beviskrav.
+
+554
+01:36:14,910 --> 01:36:18,750
+Det må bevises utover enhver rimelig tvil at du er skyldig for at du skal kunne bli straffet.
+
+555
+01:36:19,790 --> 01:36:27,870
+I sivile saker er kriteriet sannsynlighetsovervekt. Det er mye lavere kriterier for å bli dømt i en sivil sak enn i en straffesak.
+
+556
+01:36:29,430 --> 01:36:34,310
+Spørsmålet her er Hvordan kan man bruke økonomisk teori til å forklare hvorfor det er sånn?
+
+557
+01:36:37,670 --> 01:36:42,870
+Så snakk sammen. Jeg tipper dere kan sikkert ikke svare her, men snakk sammen hva dere tenker så langt.
+
+558
+01:36:43,630 --> 01:36:47,150
+Og så skal vi ha en liten diskusjon felles hvor jeg skal gi dere et hint.
+
+559
+01:37:21,790 --> 01:37:43,110
+Og det var det beste. Du kan gjøre.
+
+560
+01:37:43,510 --> 01:37:52,550
+For det første kan du være. Sikker på at du er ikke.
+
+561
+01:37:55,270 --> 01:38:01,670
+Bare mye bedre. I stedet for å finne ut hvor det kommer til å være.
+
+562
+01:38:04,230 --> 01:38:08,030
+Okay? Det skal vi ta litt sammen.
+
+563
+01:38:08,350 --> 01:38:11,310
+Er det noen som har noen ideer om hvordan man kan angripe dette spørsmålet?
+
+564
+01:38:13,430 --> 01:38:16,230
+Og det er det selvfølgelig Vil at dere skal bruke økonomisk teori, men hvis dere ikke har.
+
+565
+01:38:16,590 --> 01:38:22,950
+Hvis dere heller har en magefølelse om hvorfor det er sånn som ikke dere vet hvordan dere knytter til økonomisk teori, så kan dere også si det.
+
+566
+01:38:30,750 --> 01:38:35,190
+Ja, eller du har nevnt at det å så selve frihetsberøvelsen er vanskelig i seg selv,
+
+567
+01:38:35,870 --> 01:38:44,310
+så hvis du da skal bli utsatt for det, så bør eller bør det være helt klart at du har gjort det du har gjort.
+
+568
+01:38:46,390 --> 01:38:50,990
+Okay, veldig bra. Så. Jeg skal så.
+
+569
+01:38:51,630 --> 01:39:01,670
+Så poenget er at frihetsberøvelse på en måte det å sitte i fengsel som ofte er straffen i straffesaker er veldig kostbart.
+
+570
+01:39:07,710 --> 01:39:14,230
+Hmmm. Det kommer til å være en viktig del av mitt svar også.
+
+571
+01:39:14,550 --> 01:39:31,950
+Så veldig bra. Hmmm. Flere tanker. Og spørsmål som bare det å finne svarene på det kan hjelpe meg veldig bra.
+
+572
+01:39:32,510 --> 01:39:36,750
+Så det er som dere husker at alt som vi har snakket om at fengsel er kostbart.
+
+573
+01:39:37,510 --> 01:39:44,830
+Ikke bare fordi man må drive fengsler, men også fordi de som sitter inne med og må sitte inne og de får ikke jobbet og så videre.
+
+574
+01:39:47,830 --> 01:39:56,030
+Mens i sivile saker så tar jeg gjerne straffen en en erstatning som også er kostbart for den som må betale erstatning.
+
+575
+01:39:56,870 --> 01:40:08,400
+Men dere må tenke på hva. Men det er et veldig viktig poeng at at fengsel er redd koster mye mer for samfunnet.
+
+576
+01:40:09,400 --> 01:40:16,680
+Var det en flere poenger? Okay.
+
+577
+01:40:23,520 --> 01:40:27,440
+Jeg skal ikke gi så veldig mye mer hit, for nå er vi allerede kommet inn på et viktig hint.
+
+578
+01:40:28,080 --> 01:40:31,160
+Det kommer til å være en del av fortellingen deres.
+
+579
+01:40:33,680 --> 01:40:40,120
+Og i det andre det som jeg skal gi er er at dere må bruke nytte kostnadsanalyse.
+
+580
+01:40:41,360 --> 01:40:45,080
+Så for sånne type spørsmål så må dere alltid bruke nytte kostnadsanalyse,
+
+581
+01:40:47,920 --> 01:40:58,800
+og dere må forklare hvorfor de gir høyere total nytte i samfunnet og ha et høyt beviskrav i straffesaker sammenlignet med et lavere krav,
+
+582
+01:41:00,520 --> 01:41:06,590
+og at for sivilsaker så er det optimalt for samfunnet å ha et et mindre strengt beviskrav.
+
+583
+01:41:09,470 --> 01:41:12,550
+Så dere må klare å sette det opp i en eller annen slags nyttekostnadsformat.
+
+584
+01:41:17,950 --> 01:41:25,790
+Veldig bra. Vi har en tre og et halvt minutt, så jeg skal bruke dem på å.
+
+585
+01:41:30,030 --> 01:41:33,350
+Kjapt gå over denne løsningen på eksamensøving.
+
+586
+01:41:34,110 --> 01:41:43,670
+To Om skatteunndragelse. Hvorfor bor det et stort beløp og unndragelser som er vanskelig å oppdage fører til økt straff?
+
+587
+01:41:44,030 --> 01:41:50,990
+Hvorfor? Hvorfor fører det til at det anses som grovt, forklarer Vieta.
+
+588
+01:41:51,270 --> 01:42:01,220
+Økonomisk teori. Og for å svare på dette så må dere bruke da teorien om rasjonelle kriminelle og nytte kostnadsanalyse.
+
+589
+01:42:04,380 --> 01:42:06,020
+Man tenker at de som unndratt skatt er rasjonelle.
+
+590
+01:42:07,260 --> 01:42:16,060
+De gjør det hvis spart skatt ganget med sannsynlighet for å ikke bli tatt, er høyere enn straffen hvis man blir tatt.
+
+591
+01:42:16,380 --> 01:42:25,780
+Ganget med sannsynligheten for å bli tatt. Og på en måte selve poenget med hvorfor sannsynligheten for å bli oppdaget.
+
+592
+01:42:27,180 --> 01:42:32,020
+Hvis sannsynlighet for å bli oppdaget er lav, så må man ha en høyere straff for å bli avskrekket.
+
+593
+01:42:33,260 --> 01:42:40,060
+Og det er nettopp den logikken som jeg håper at de fleste innså som som forklarer hvorfor,
+
+594
+01:42:40,660 --> 01:42:47,300
+i noen tilfeller lav sannsynlighet for å bli tatt burde føre til en høyere straff, fordi hvis sannsynligheten for å bli tatt er lav.
+
+595
+01:42:50,700 --> 01:42:54,300
+Vil ikke en straff avskrekke like mye.
+
+596
+01:42:55,100 --> 01:43:04,820
+Så man må ha en strengere straff for å hindre folk i å begå type kriminalitet eller lovbrudd hvor sannsynligheten for å bli tatt er lav.
+
+597
+01:43:09,260 --> 01:43:12,740
+Det er mange måter å sette dette opp på. Jeg har valgt å bruke et eksempel.
+
+598
+01:43:16,500 --> 01:43:23,900
+Hvor som viser dette med metall. Det er veldig fint på eksamen og å sette opp noen tall eksempler, for da viser dere at at dere har forstått det.
+
+599
+01:43:27,340 --> 01:43:36,020
+Hmm ja selvfølgelig samme logikk. Dette er ikke noe dere trenger å skrive på eksamen, men men, man har jo samme logikk logikk mange andre steder,
+
+600
+01:43:36,380 --> 01:43:43,460
+at hvis sannsynligheten for å bli tatt på på bussen for å ikke betale billett er lav, så må man ha en høyere må ruter ha en høyere bot.
+
+601
+01:43:47,900 --> 01:43:51,340
+Høyere straff er akkurat samme idé.
+
+602
+01:43:52,540 --> 01:44:02,940
+Enklere kanskje å forstå at hvis man Unndrar et større beløp, må man ha et høyere straff for å for å bli avskrekket fordi gevinsten er mye høyere.
+
+603
+01:44:08,500 --> 01:44:13,900
+Så dette var en veldig enkel anvendelse av modellen på for rasjonelle kriminelle.
+
+604
+01:44:16,700 --> 01:44:21,020
+Jeg brukte ikke kost nytte analyse her faktisk, men det kunne man gjort hvis man ville.
+
+605
+01:44:22,620 --> 01:44:31,900
+Så dere finner hele mitt svar på på nettsiden. Det er det jeg skal legge ut her.
+
+606
+01:44:34,900 --> 01:44:37,700
+Her. Så det er et veldig kort svar.
+
+607
+01:44:37,980 --> 01:44:42,980
+Man trenger ikke å skrive mye på dette, fordi dette er ikke så Det er ikke så krevende å vise at man har forstått det.
+
+608
+01:44:44,860 --> 01:44:50,540
+Alright! Neste uke så skal vi snakke oss ferdig om AML og skal vi begynne å snakke om kontrakter?
+

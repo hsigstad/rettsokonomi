@@ -1,0 +1,24 @@
+#+TITLE: Patenttroll
+#+SUBTITLE: Sivilprosess
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+En norsk teknologibedrift, *TechNor AS*, utvider til USA og mottar kort tid etter et
+varsel om søksmål fra *IP Holdings*, et selskap kjent som et «patenttroll». IP Holdings
+påstår at TechNor har krenket et patent, og krever en stor lisensavgift for å avstå fra
+søksmål. TechNor mener det er sannsynlig at de vil vinne en rettssak, men frykter
+kostnadene. (I USA betaler hver part sine egne saksomkostninger uansett utfall; i Norge
+er hovedregelen at taper betaler begge parters omkostninger.)
+
+*(a)* TechNor mener trusselen om søksmål ikke er troverdig og vurderer å ignorere
+varselet. Under hvilke forutsetninger har de rett? Bruk økonomisk teori.
+
+*(b)* TechNor vurderer alternativt å inngå et forlik der IP Holdings avstår fra søksmål
+mot et engangsbeløp. Hvilke faktorer avgjør størrelsen på forliksbeløpet TechNor
+sannsynligvis kan forhandle seg fram til? Bruk økonomisk teori.
+
+*(c)* Patenttroll er mindre utbredt i Norge enn i USA. Forklar hvorfor, ved hjelp av
+økonomisk teori. To forhold du kan bruke: (i) i USA betaler hver part sine egne
+omkostninger, mens taper betaler i Norge, og (ii) det er strengere krav til patenter i
+Norge.

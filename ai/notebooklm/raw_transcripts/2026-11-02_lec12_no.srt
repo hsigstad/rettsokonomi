@@ -1,0 +1,2173 @@
+1
+00:01:08,030 --> 00:01:13,870
+[Transcrição gerada automaticamente. Podem ter sido aplicadas edições para maior clareza.]
+Men hvis jeg kommer til å snakke om det. Og du er ikke sånn, så starter det.
+
+2
+00:01:15,150 --> 00:01:20,910
+Du er velkommen til forelesning. Nå skal vi snakke om. Mitt.
+
+3
+00:01:21,430 --> 00:01:28,510
+Min løsning på eksamensøving ni. Og så skal vi snakke ferdig om casen Minoritetsvern i aksjeselskaper.
+
+4
+00:01:32,630 --> 00:01:45,070
+M.M. For å minne dere på denne casen. Dette handler om patent troll hvor en norsk teknologibedrift utvider til USA.
+
+5
+00:01:45,510 --> 00:01:54,670
+Og så får de dette varselet. Søksmålsvarsler fra et kjent patentroll at om en ikke betaler denne lisensavgiften, så kommer de til å saksøke.
+
+6
+00:01:59,720 --> 00:02:04,680
+Det første spørsmålet er om denne trusselen er troverdig. Kan de bare ignorere den eller?
+
+7
+00:02:05,120 --> 00:02:14,760
+Eller kommer de til å saksøke hvis de ikke gjør noe? Med det?
+
+8
+00:02:15,360 --> 00:02:33,560
+Dette var feil. Hmmm.
+
+9
+00:02:35,360 --> 00:02:43,160
+Først så analysere dette uten å tenke på omdømmeeffekter. Jeg kommer til å tenke på om det ble effekt etterpå, fordi det er potensielt viktig.
+
+10
+00:02:46,360 --> 00:02:53,400
+Hvis man kun ser på i denne saken for å vurdere om dette er en troverdig trussel,
+
+11
+00:02:53,720 --> 00:03:00,920
+så må man se på om er dette en lønnsom rettssak for ike Handlings og faktisk gjennomføre.
+
+12
+00:03:03,400 --> 00:03:06,840
+For å se på det, må man se på hva er sannsynlighet for at de kommer til å finne p.
+
+13
+00:03:08,000 --> 00:03:09,600
+Hva er verdien av å vinne ved.
+
+14
+00:03:12,280 --> 00:03:20,400
+Å se det opp mot advokatkostnadene til iPhix, og hvor kostbart vil det være for dem å føre denne saken sammenlignet med hvor mye de kan vinne,
+
+15
+00:03:21,840 --> 00:03:28,120
+hvis det de kan vinne i forventning er høyere enn det det koster å føre saken, så vil denne trusselen være troverdig,
+
+16
+00:03:30,360 --> 00:03:38,840
+sånn at TEK Nor må vurdere om er sannsynligheten for at IFPI holdning faktisk vinner saken stor nok,
+
+17
+00:03:40,320 --> 00:03:47,640
+og er det de kan vinne av høy nok verdi, sånn at det kan forsvare at de faktisk er villig til å bruke penger på advokater?
+
+18
+00:03:51,480 --> 00:03:59,650
+Og dette er i USA sånn at om man i USA så betaler man sine egne saksomkostninger uansett om man vinner eller ikke.
+
+19
+00:04:00,570 --> 00:04:10,050
+Hvis dette hadde vært i Norge, så vil måtte man ha hatt en minusP ganget med dette, pluss Equinor sine saksomkostninger.
+
+20
+00:04:16,010 --> 00:04:22,730
+Så dette gir oss allerede disse tre faktorene for som avgjør om denne trusselen er troverdig.
+
+21
+00:04:30,530 --> 00:04:40,170
+Men man burde tenke på omdømmeeffekter. Dette patenttrollet ville ha nytte av et omdømme om å gjennomføre disse truslene,
+
+22
+00:04:42,010 --> 00:04:45,010
+fordi hvis de har et omdømme om dette, så vil folk være mer villig til å betale.
+
+23
+00:04:46,090 --> 00:04:52,100
+Så det kan være at de, selv om de vil tape penger på å føre denne rettssaken,
+
+24
+00:04:53,580 --> 00:04:58,500
+så kan det være verdt det for det, fordi det opprettholder et omdømme om å faktisk gjennomføre disse truslene,
+
+25
+00:04:59,300 --> 00:05:10,260
+sånn at fremtidige ofre for dette patenttrollet er villig til å betale fordi de kan se på hva de har gjort før,
+
+26
+00:05:10,420 --> 00:05:15,340
+og si at ja, hver gang det kommer en sånn trusselbrev, så har de faktisk gjennomført det.
+
+27
+00:05:15,460 --> 00:05:18,540
+Hvis med mindre den andre siden har betalt.
+
+28
+00:05:22,100 --> 00:05:27,620
+For å diskutere om omdømmet kan fungere her eller ikke, så er det viktig å tenke på hva er det som er offentlig informasjon?
+
+29
+00:05:31,620 --> 00:05:38,460
+Fordi hvis dette søksmålsvarselet ikke er gjort offentlig eller ingen vet om dette varselet,
+
+30
+00:05:38,860 --> 00:05:43,260
+så vil det ikke gi dem et omdømmetap og ikke gjennomføre den trusselen.
+
+31
+00:05:44,580 --> 00:05:50,430
+Ingen kommer til å vite at de sendte ut dette søksmålsvarselet og ikke gjennomførte trusselen.
+
+32
+00:05:52,990 --> 00:05:58,390
+Sånn at jeg får å tenke på om omdømme faktisk gir insentiver, så må man tenke på hva er det som er.
+
+33
+00:06:01,190 --> 00:06:06,350
+Informasjon som andre fremtidige ofre for dette patenttrollet kommer til å få vite om eller ikke.
+
+34
+00:06:07,550 --> 00:06:13,790
+Selvfølgelig, de vil alltid vite om at det er verdt et søksmål, men de vil ikke nødvendigvis få vite om at det har vært en trussel om søksmål,
+
+35
+00:06:14,270 --> 00:06:21,710
+men at det ikke skjedde noe, eller at det var trusler om søksmål og det ble et forlik og hvor høyt det forliket ble.
+
+36
+00:06:25,590 --> 00:06:29,790
+Men det kan jo være at at disse forskjellige patentofrene, de deler informasjon med hverandre,
+
+37
+00:06:31,670 --> 00:06:37,950
+at det finnes en eller annen mekanisme her som gjør at denne typen informasjon om disse søksmåls versjonene,
+
+38
+00:06:38,470 --> 00:06:44,270
+det det spres sånn at man vet på en måte,
+
+39
+00:06:44,550 --> 00:06:51,710
+så vil det måtte være en fordel for disse patentofrene å dele informasjon om hvilken av disse truslene er reelle eller ikke.
+
+40
+00:06:53,150 --> 00:06:57,950
+Men med en gang man begynner å dele informasjon, så gir man også omdømmeinsentiver til å faktisk gjennomføre truslene.
+
+41
+00:07:01,110 --> 00:07:06,950
+Sånn at for å diskutere dette var et godt svar på dette, så må man diskutere de rene.
+
+42
+00:07:10,630 --> 00:07:18,710
+Insentivene, pengeinsentivene, men også omdømmeinsentivene, og da gjerne, men helst med en diskusjon om hva når.
+
+43
+00:07:20,950 --> 00:07:24,550
+Hva skal til for at disse omdømme insentivene skal fungere?
+
+44
+00:07:30,390 --> 00:07:46,230
+Spørsmål til oppgave en. Oppgave to handler om Hvor høyt kan man anta at det vil være et naturlig forlik man kan forhandle seg frem til?
+
+45
+00:07:47,710 --> 00:07:50,350
+Og her er det alltid Nash forhandlinger som vi skal bruke.
+
+46
+00:07:55,270 --> 00:08:06,630
+Hvis vi ser bort fra omdømme kostnader igjen, så er er det ganske enkelt å se på RP holdning sin verdi av saken, hva de kan forvente å vinne i saken.
+
+47
+00:08:08,470 --> 00:08:14,190
+Det er det laveste forliksbeløpet som HP Holding er villig til å motta.
+
+48
+00:08:18,310 --> 00:08:25,830
+Og så må man også se på sine kostnader ved saken. Så hva er det høyeste forliksbeløpet som Telenor er villig til å betale?
+
+49
+00:08:27,070 --> 00:08:33,870
+Nash forhandlinger antar at de møtes på midten, så de møtes midt mellom disse to verdiene.
+
+50
+00:08:34,670 --> 00:08:38,190
+Telenor sine kostnader ved saken er sannsynlighet for at de taper.
+
+51
+00:08:39,390 --> 00:08:44,830
+Da vet de med hvor mye de må betale, pluss advokatkostnadene, sånn at.
+
+52
+00:08:48,750 --> 00:08:53,070
+Hvis man da legger sammen disse to og deler på to, så ser man at.
+
+53
+00:08:55,950 --> 00:08:59,190
+Forliket ifølge Nash forhandlinger vil være dette.
+
+54
+00:09:03,230 --> 00:09:07,910
+Så da har man allerede fire faktorer. Det er alltid når dere.
+
+55
+00:09:08,190 --> 00:09:13,830
+Når vi spør om faktor, hvilke faktorer avgjør det? Så må man liste opp disse faktorene og hvordan dette er og hvordan de påvirker.
+
+56
+00:09:20,510 --> 00:09:30,550
+Sannsynligheten for at de vinner er høyere. Så vil man forvente at forliket vil være høyere sammen med verdien av dette kravet.
+
+57
+00:09:32,510 --> 00:09:39,430
+Hvis Telenor sine saksomkostninger er høyere, så vil det svekke Telenor sin sin forhandlingsposisjon,
+
+58
+00:09:40,990 --> 00:09:44,370
+fordi kostnaden ved en rettsak vil være veldig høy for Technor,
+
+59
+00:09:44,770 --> 00:09:51,210
+så de er villige til å betale mer i et forlik, og det vil gjøre at Nash forhandlingsløsningen vil bli høyere,
+
+60
+00:09:51,650 --> 00:09:53,050
+at man ender opp med å betale et høyere forlik.
+
+61
+00:09:55,050 --> 00:10:05,690
+På den annen side, hvis IP Holdings sine saksomkostninger er veldig høye, så betyr det at trusselpunktet til IPDings er lavere.
+
+62
+00:10:06,650 --> 00:10:09,890
+De vil være villig til å akseptere et lavere forlik.
+
+63
+00:10:18,090 --> 00:10:23,690
+Så da har man disse fire faktorene. I tillegg så burde man igjen diskutere omdømme.
+
+64
+00:10:26,770 --> 00:10:34,210
+Vi har allerede diskutert IP Holding sine omdømme insentiver. De har insentiver til å ha et omdømme om å være gjøre alvor av disse truslene,
+
+65
+00:10:35,050 --> 00:10:42,600
+sånn at man kan for eksempel se for seg at hvis de gjennomfører rettssaken, så får de en ekstra Bonus som er omdømme.
+
+66
+00:10:45,640 --> 00:10:57,400
+Omdømme er verdien av å faktisk gjennomføre en retur. Det vil da føre til at forliket vil bli høyere i disse forhandlingene.
+
+67
+00:11:00,360 --> 00:11:05,920
+Motsatt så kan man også tenke seg at Technor har et ønske om et omdømme i når de møter sånne patenttroll,
+
+68
+00:11:06,560 --> 00:11:14,240
+og ikke være et lett bytte for andre patenttroll, sånn at det kan være at Technor også har et omdømme insentiv her, som kan da gå i andre retninger.
+
+69
+00:11:22,640 --> 00:11:28,720
+Så kan man gjerne diskutere Når er det for eksempel Technor har omdømmeinsentiver?
+
+70
+00:11:30,480 --> 00:11:34,480
+Det kan være typisk hvis de har jo flere typer teknologi.
+
+71
+00:11:35,040 --> 00:11:36,320
+Hvis de er veldig mange forskjellige typer teknologier,
+
+72
+00:11:36,840 --> 00:11:43,940
+så kan det være viktigere for Telenor å skaffe seg et omdømme om ikke å være et lett bytte for patenttroll, som for eksempel Google.
+
+73
+00:11:44,420 --> 00:11:48,300
+De går aldri med på forlik med patentene. Trond.
+
+74
+00:11:48,580 --> 00:11:54,060
+De tar alltid hele saken ut, nettopp for å ikke være et lett bytte for slike patentroll.
+
+75
+00:11:57,340 --> 00:12:07,340
+Vi i Google har veldig mye forskjellig teknologi, så de har ikke ønske om å ha et rykte om å inngå forlik med enhver som prøver å true med søksmål.
+
+76
+00:12:15,180 --> 00:12:25,420
+Hmmm. Så når vi snakker om omdømme på eksamen, så er det fint å bruke disse.
+
+77
+00:12:25,740 --> 00:12:31,260
+Vi har tre eller fire, men det er egentlig tre punkter som vi pleier å trekke på.
+
+78
+00:12:31,620 --> 00:12:38,620
+Hvorvidt er det folk får vite om dette? Hvis andre ikke får vite om det, så har man ikke noe omdømmer til.
+
+79
+00:12:45,820 --> 00:12:52,300
+Punkt to er ikke så ofte ikke så. Enkelt og så viktig.
+
+80
+00:12:52,660 --> 00:12:55,860
+Men i dette tilfellet så er på en måte. Technor er en ny bedrift i USA.
+
+81
+00:12:56,340 --> 00:13:03,220
+Kanskje det er viktigere for dem å vise at det ikke er et lett bytte, enn noen som allerede har et har et omdømme.
+
+82
+00:13:04,980 --> 00:13:12,100
+En. Hvor viktig er dette omdømmet for partene?
+
+83
+00:13:13,180 --> 00:13:19,700
+For IP Holdings er det åpenbart at omdømme er veldig viktig. Det er selve business modellen å ha et omdømme om å gjøre alvor av disse truslene.
+
+84
+00:13:20,740 --> 00:13:26,340
+For Technor kan det være avhengig av for eksempel hvor mye teknologier for denne type teknologi de har,
+
+85
+00:13:26,820 --> 00:13:30,820
+eller hvor ofte de ser for seg at de kommer til å møte patentroll i fremtiden.
+
+86
+00:13:37,260 --> 00:13:49,060
+Spørsmål. Oppgave tre er valg av oppgaven om hvorfor patentråd er mindre utbredt i Norge enn i USA.
+
+87
+00:13:54,700 --> 00:13:59,540
+Og da var det hint om at regelen om at taper betaler i Norge kan være relevant,
+
+88
+00:14:00,420 --> 00:14:04,100
+og kanskje også at det er strengere patentkrav til patenter inn i Norge,
+
+89
+00:14:04,700 --> 00:14:09,100
+og at det er mindre sannsynlighet for at i Norge har man disse veldig vage patentene.
+
+90
+00:14:09,780 --> 00:14:19,180
+Som en måte er det er veldig usikkert om du rammes av dem eller ikke. Det mest interessante er at Apple betaler.
+
+91
+00:14:21,060 --> 00:14:29,300
+Hmmm. Ja, det er egentlig litt å se på dette vi, ved å se på på en måte.
+
+92
+00:14:29,500 --> 00:14:35,860
+Hva er forhandlingsposisjonen? Hvordan påvirker disse to tingene forhandlingsposisjonen til Telenor.
+
+93
+00:14:38,700 --> 00:14:50,620
+Telenor er aldri mer villig til å betale mer i et forlik enn i Norge, enn sannsynligheten til å vinne en ganget med kostnaden ved å vinne det dit.
+
+94
+00:14:54,460 --> 00:15:02,620
+Det er kostnaden ved at vi vinner rettsaken. I Norge er kostnadene ved å vinne null fordi motparten betaler dine advokatkostnader.
+
+95
+00:15:03,660 --> 00:15:09,060
+I USA må du betale dine egne saksomkostninger uansett, så selv om du vinner så koster det penger.
+
+96
+00:15:10,300 --> 00:15:15,460
+Så selv om Patentrollet har en sak som mest sannsynlig får for at de vinner er null,
+
+97
+00:15:15,700 --> 00:15:19,300
+så kan det fortsatt være kostbart å forsvare seg selv om man vet man vinner.
+
+98
+00:15:20,540 --> 00:15:24,660
+Mens i Norge hvis man vinner så så får man tilbakebetalt advokatkostnadene.
+
+99
+00:15:26,900 --> 00:15:33,060
+Hmmm. Så selvfølgelig sannsynligheten for at du taper rettssaken ganget med kostnaden ved å tape.
+
+100
+00:15:36,200 --> 00:15:42,280
+Hvis enten sannsynligheten for at patentrollet vinner, eller hvis sannsynligheten for at patentrollet vinner er veldig.
+
+101
+00:15:46,400 --> 00:15:51,320
+Der. Sannsynligheten for at Technor vinner er veldig høy, og kostnadene ved å vinne er null, så vil på en måte.
+
+102
+00:15:52,160 --> 00:16:00,120
+Denne trusselen måtte ikke være noe. Det vil ikke være noe skremmende i det hele tatt å få et sånt søksmål trussel i Norge.
+
+103
+00:16:01,840 --> 00:16:06,600
+Og kanskje det at man har strengere patent krav i Norge, gjør at man kan være tryggere på at man kommer til å vinne.
+
+104
+00:16:10,920 --> 00:16:17,840
+Sånn at både det at sannsynligheten kanskje i Norge for at man vinner mot et patent troll er høyere, og at hvis man vinner så betaler man ingenting.
+
+105
+00:16:19,400 --> 00:16:23,040
+Gjør at. Telenor vil.
+
+106
+00:16:25,680 --> 00:16:27,880
+Ikke være villig til å betale veldig mye i et forlik,
+
+107
+00:16:28,840 --> 00:16:36,360
+så hele business modellen til et patent troll vil ikke fungere så godt i Norge, spesielt fordi taper betaler.
+
+108
+00:16:38,160 --> 00:16:50,200
+Man kan også se på Patentrollet sin side, så vil de også svekke forhandlingsposisjonen til patentrollene fordi de må ende opp.
+
+109
+00:16:50,360 --> 00:16:52,960
+Hvis de gjennomfører en trussel, så må de betale ikke bare sine egne saksomkostninger,
+
+110
+00:16:53,680 --> 00:17:01,200
+men også motpartens syn på at det ville være mindre sannsynlig for at en slik trussel vil være troverdig.
+
+111
+00:17:02,960 --> 00:17:11,880
+Og det vil også være veldig kostbart å måtte gjennomføre disse truslene for å opprettholde det omdømmet og å faktisk gjennomføre det.
+
+112
+00:17:19,600 --> 00:17:28,200
+Man kan sette opp dette med et talleksempel og vise hvordan Nash forhandlingene påvirkes av.
+
+113
+00:17:29,800 --> 00:17:41,270
+Her er det regelen om menn som betaler. I Norge vil IPR Holding sin verdi av søksmålet gå ned fordi med sannsynlighet.
+
+114
+00:17:44,150 --> 00:17:50,310
+I dette tilfellet 80 procent, må du betale begge siders saksomkostninger i USA, så må de betale sine egne som er ti.
+
+115
+00:17:51,870 --> 00:17:57,390
+Etter disse antagelsene. 80 procent ganger 20 er 16.
+
+116
+00:17:57,750 --> 00:18:03,470
+Så det er det er høyere enn det. Det koster det mer. Så forhandlingsposisjonen til IFPI Holding som går ned.
+
+117
+00:18:06,990 --> 00:18:13,390
+Telenor sine kostnader ved å forsvare seg er lavere, sånn at de får styrket forhandlingsposisjon sammenlignet med.
+
+118
+00:18:16,670 --> 00:18:20,110
+I USA, hvor trusselbunken er 30 og ti.
+
+119
+00:18:21,950 --> 00:18:31,800
+Så Nash løsningen er 20 midt imellom, så vil dette flyttes Nedover, både fordi forhandlingsposisjonen til IP og Din går ned,
+
+120
+00:18:32,360 --> 00:18:40,200
+og forhandlingsposisjonen til Telenor styrkes, sånn at begge disse to tallene går ned sånn at midtpunktet går også ned.
+
+121
+00:18:43,480 --> 00:18:55,640
+En En Optimal 111 A-nivå. Svaret på dette vil gjerne vise dette med akkurat hvordan Nash forhandlingene forhandlingsløsningen påvirkes.
+
+122
+00:18:59,360 --> 00:19:06,520
+Men intuisjonen. For å forstå intuisjonen så trenger man ikke å sette opp dette med tall.
+
+123
+00:19:14,560 --> 00:19:44,160
+Spørsmål. Okay, la oss gå tilbake til casen om minoritetsvern i aksjeselskaper.
+
+124
+00:19:45,720 --> 00:19:50,120
+I denne casen. Så. Er du en.
+
+125
+00:19:51,120 --> 00:19:57,000
+Dere er rådgivere til en investor som har blitt tilbudt en investeringsmulighet med Kjell Inge Røkke.
+
+126
+00:19:59,320 --> 00:20:13,960
+Vi bruker denne casen. Fra 2009, hvor Røkke ble beskyldt for å ha stjålet penger fra sine medaksjonærer som en motivasjon uten å.
+
+127
+00:20:17,640 --> 00:20:21,640
+Uten å si noe om han gjorde det eller ikke.
+
+128
+00:20:22,400 --> 00:20:27,460
+Jeg kjenner ikke saken godt nok til å kunne si om dette var dette er riktig eller ikke, men.
+
+129
+00:20:31,660 --> 00:20:39,460
+Din klient er. Fristet av denne muligheten, men er bekymret for at Røkke kanskje kan.
+
+130
+00:20:42,180 --> 00:20:46,860
+Tappe dette selskapet til fordel for de selskapene hvor han eier en større prosentandel.
+
+131
+00:20:51,180 --> 00:21:02,700
+På spørsmålet her var om. Din klient rett til å saksøke Røkke hvis han gjør dette, er nok til å skape en en trygghet.
+
+132
+00:21:09,740 --> 00:21:21,740
+Dere diskuterte. Hva dere tenkte forrige gang, Så nå skal jeg komme med mitt eget svar som jeg allerede har begynt å snakke om.
+
+133
+00:21:21,860 --> 00:21:26,570
+Forrige var. det. Sånn at.
+
+134
+00:21:27,170 --> 00:21:31,210
+Problemet med det er selvfølgelig bra at man har muligheten til å saksøke,
+
+135
+00:21:33,370 --> 00:21:40,730
+men i dette tilfellet så vil ikke muligheten til å saksøke i seg selv gi Røkke insentiver til å avstå fra å tappe
+
+136
+00:21:41,010 --> 00:21:49,010
+selskapet hvis han kan la oss tappe 1 million eller tjene 1 million ved å tappe selskapet for 10 millioner.
+
+137
+00:21:55,730 --> 00:22:00,730
+Og dette ikke blir oppdaget med 100 procent sannsynlighet. La oss si det bare 99 procent sannsynlig at dette blir oppdaget.
+
+138
+00:22:03,570 --> 00:22:07,530
+Og at det at det er bevis for dette. Hmmm.
+
+139
+00:22:09,530 --> 00:22:15,010
+Hvis det blir oppdaget. Så kan man anta at de kan komme frem til et forlik.
+
+140
+00:22:15,810 --> 00:22:20,290
+Typisk et forlik som er lavere enn det han faktisk skylder, La oss si 800 000.
+
+141
+00:22:23,310 --> 00:22:24,670
+Sånn at han kan stikke av med 1 million.
+
+142
+00:22:26,990 --> 00:22:35,030
+Konsekvensen er at ved 90 procent sannsynlighet må man betale 800 000, sånn at han vil da tjene på å tappe dette selskapet.
+
+143
+00:22:35,750 --> 00:22:39,990
+Selv om din klient har rett til å saksøke han og vinner med 90 procent sannsynlighet.
+
+144
+00:22:47,590 --> 00:22:54,110
+Sånn at hvis ikke Røkke har andre insentiver, for eksempel omdømme insentiver til å ikke tappe selskaper,
+
+145
+00:22:54,750 --> 00:22:58,750
+så gir det ikke rett til å saksøke i seg selv en nok trygghet.
+
+146
+00:23:02,150 --> 00:23:09,470
+Med mindre du tror at det er 100 procent sannsynlighet at dette blir oppdaget, og du kan bevise det foran en lobby.
+
+147
+00:23:12,590 --> 00:23:21,820
+Selvfølgelig. Konsekvensene hennes ved at dette skjer vil være lavere enn hvis en ikke har mulighet til å saksøke fordi hun kan få erstatning.
+
+148
+00:23:24,100 --> 00:23:29,300
+La oss si 8000I1 forlik. Med 90 procent sannsynlighet.
+
+149
+00:23:46,940 --> 00:23:57,140
+Så dette er bare en oppsummering av det jeg allerede har sagt. Så kollegaen har rett.
+
+150
+00:23:58,300 --> 00:24:03,020
+Kun hvis denne tappingen alltid blir oppdaget, og hvis det blir oppdaget,
+
+151
+00:24:03,380 --> 00:24:07,300
+så klarer klienten din å forhandle seg frem til en full erstatning i et forlik.
+
+152
+00:24:10,380 --> 00:24:18,600
+Vi har diskutert allerede at. At de aller fleste konflikter ender i et forlik, Og ikke må.
+
+153
+00:24:18,760 --> 00:24:22,080
+Taket må gå hele veien til retten, og hvis man hadde gjort det,
+
+154
+00:24:22,200 --> 00:24:25,200
+så hadde man i hvert fall brukt opp sannsynligvis veldig mye penger til advokatkostnader.
+
+155
+00:24:27,800 --> 00:24:32,920
+Sånn at et forlik er sannsynligvis til fordel også for din klient.
+
+156
+00:24:37,840 --> 00:24:43,640
+Men for at dette skal gi Røkke insentiver til å ikke begå denne tappingen, så må.
+
+157
+00:24:46,200 --> 00:24:49,680
+Dette forliket være like høyt som den millionen som man stakk av med.
+
+158
+00:24:49,880 --> 00:25:00,200
+Hvis ikke så tjener han på det, ikke sant? Okay?
+
+159
+00:25:04,240 --> 00:25:15,240
+Så vi har nå diskutert oss frem til at retten til å saksøke ikke gir nok insentiver for at Røkke ikke taper selskapet.
+
+160
+00:25:17,080 --> 00:25:26,600
+dette Spørsmålet er handler om Hvilke faktorer er det som påvirker hvor effektivt søksmål er,
+
+161
+00:25:27,760 --> 00:25:31,360
+sånn at det at de ikke gir nok insentiver betyr ikke at det ikke gir noen insentiver.
+
+162
+00:25:32,640 --> 00:25:40,000
+Her er spørsmålet Hvilke faktorer er det som påvirker hvor høye disse insentivene fra søksmål muligheten er?
+
+163
+00:25:41,560 --> 00:25:46,400
+Så diskuter sammen, sett dere sammen med noen og og diskuter.
+
+164
+00:25:47,280 --> 00:25:53,200
+Hvilke faktorer er det som påvirker hvor effektiv denne søksmålstrusselen faktisk er?
+
+165
+00:25:56,800 --> 00:26:05,000
+Vi skal bruke litt tid på dette. Så anbefaler å sette dere sammen med noen så dere har noen å snakke med.
+
+166
+00:26:05,720 --> 00:26:10,440
+Du kommer til å kunne snakke med sidemannen en god del.
+
+167
+00:26:40,720 --> 00:26:44,240
+Ja. Jeg.
+
+168
+00:27:02,600 --> 00:27:43,880
+Synes det er. Hvis.
+
+169
+00:28:20,850 --> 00:28:27,330
+Som er det. Beste du finner.
+
+170
+00:28:27,690 --> 00:28:33,330
+Solskinn igjen er det. Det er så godt det kan være mulig.
+
+171
+00:28:36,250 --> 00:28:41,810
+Å tolke det du husker. Jeg.
+
+172
+00:29:08,490 --> 00:29:14,410
+Tror Veldig sterkt. Rekk opp hånda hvis dere har noe forslag.
+
+173
+00:29:15,050 --> 00:29:50,250
+Dere trenger ikke å skrive det inn. Som et svar, så her er sikkert en 08:10 faktorer.
+
+174
+00:29:52,010 --> 00:31:06,860
+Jeg forventer en god del faktorer. Da blir det å kommentere på det som har kommet opp.
+
+175
+00:31:09,500 --> 00:31:13,100
+Sannsynligheten for å bli oppdaget. En åpenbar faktor.
+
+176
+00:31:16,780 --> 00:31:22,340
+Gevinsten er lik tapet. Her er jeg litt usikker på hva det betyr, men man kan.
+
+177
+00:31:25,340 --> 00:31:31,540
+Det kan være at det betyr. Om. Forliket man kan oppnå.
+
+178
+00:31:33,700 --> 00:31:37,180
+Hvordan det samsvarer med tapet på en måte.
+
+179
+00:31:38,300 --> 00:31:48,580
+Hvis Røkke stjeler 1 million og det får det ikke man oppnår er 500 null, så er det et større skille mellom mellom det.
+
+180
+00:31:52,140 --> 00:32:00,740
+Klienten i taper og del oppnår forlik. Spørsmålet er da Hvilke faktorer er det som påvirker dette forliket?
+
+181
+00:32:01,300 --> 00:32:06,670
+Både og. Da må dere tenke på Forliksforhandlingene var på en måte hvilke.
+
+182
+00:32:07,990 --> 00:32:11,950
+Hvilken posisjon vil din klient være i forliksforhandlinger med Kjell Inge Røkke?
+
+183
+00:32:13,390 --> 00:32:17,310
+Så dere må tenke på om dette spørsmålet handler om egentlig.
+
+184
+00:32:21,710 --> 00:32:24,270
+Hva vil være en sannsynlig forlik og hvordan?
+
+185
+00:32:25,310 --> 00:32:34,790
+Hvilke faktorer påvirker denne mulige forliks forhandlingen etter at dette har skjedd og det er blitt oppdaget?
+
+186
+00:32:42,630 --> 00:32:46,070
+Saksomkostninger er veldig fint.
+
+187
+00:32:52,790 --> 00:32:59,270
+Det er ikke åpenbart hvilken retning saksomkostninger går. For det første saksomkostninger er på en måte okay.
+
+188
+00:32:59,510 --> 00:33:02,480
+Det er skremmende. For Røkke må det at han må betale saksomkostninger, så det kan.
+
+189
+00:33:03,840 --> 00:33:12,320
+Det kan føre til at Røkke betaler mer i et forlik som gjør at faktisk denne trusselen om søksmål er mer effektiv,
+
+190
+00:33:12,720 --> 00:33:17,600
+fordi søksmål er mer skremmende for for Røkke.
+
+191
+00:33:18,000 --> 00:33:23,480
+Det koster veldig mye penger, men det koster også penger for din klient å faktisk gjennomføre den trusselen.
+
+192
+00:33:25,800 --> 00:33:34,600
+Sånn at hvis vi koster visst saksomkostningene er veldig høye, så kan det være at din klient ikke er villig til å faktisk gjennomføre den trusselen.
+
+193
+00:33:40,080 --> 00:33:50,880
+Eventuelt at hun er risikoavers og på en måte selv om taper betaler, så kan det være at hun ikke er villig til å gå til sak,
+
+194
+00:33:51,040 --> 00:33:55,880
+fordi hun kan risikere å tape og betale enorme summer i saksomkostninger.
+
+195
+00:34:01,720 --> 00:34:05,040
+Der kommer det allerede inn en faktor som er på en måte hvor risikoavers er intelligent.
+
+196
+00:34:07,560 --> 00:34:15,240
+Røkke sannsynligvis veldig risikonøytral fordi han har veldig mye penger å tape og betaler 200 millioner i saksomkostninger.
+
+197
+00:34:16,120 --> 00:34:19,560
+Er på en måte lommepenger for han. Det er ikke sikkert det.
+
+198
+00:34:19,800 --> 00:34:35,480
+Det er derfor rimelighet. Hvor troverdig truslene er er veldig bra poeng.
+
+199
+00:34:35,760 --> 00:34:39,920
+Og så er det selvfølgelig å komme fram til hvilke faktorer er det som påvirker om denne trusselen er troverdig?
+
+200
+00:34:41,120 --> 00:34:46,120
+Så alltid den type spørsmål der man er ute etter de underliggende faktorene.
+
+201
+00:34:49,720 --> 00:34:53,760
+Sånn at hvor troverdig truslene er, er på en måte det er en faktor.
+
+202
+00:34:54,080 --> 00:34:59,080
+Men den kan forklares av flere andre faktorer. Så at det så vidt det er mulig å mulig,
+
+203
+00:34:59,450 --> 00:35:10,490
+prøv å gradere dypere ved å finne de mer underliggende faktorene som da påvirker, men mye bedre enn å ikke skrive det.
+
+204
+00:35:23,810 --> 00:35:28,570
+Er det mer ideer for her kommer vel inn mitt svar.
+
+205
+00:35:38,410 --> 00:35:42,970
+Okay, så bare generelt at dette kunne vært en.
+
+206
+00:35:43,370 --> 00:35:53,890
+Dette hadde vært en fin eksamensoppgave. Generelt når dere svarer på dette, bruk eksplisitt den økonomiske teorien om sivilprosess.
+
+207
+00:35:59,480 --> 00:36:05,840
+Når det er spørsmål om hvilke faktorer, så er det på en måte. Du får flere poeng jo flere faktorer du nevner.
+
+208
+00:36:06,680 --> 00:36:12,640
+Så lenge det er riktig. Selvfølgelig, hvis vi nevner en faktor og ikke, og den faktoren ikke gir mening, så får du trekk.
+
+209
+00:36:13,000 --> 00:36:16,240
+Men gitt at det er riktig, hva har du fått?
+
+210
+00:36:16,640 --> 00:36:22,200
+Du får mer poeng jo flere faktorer du klarer å komme med som gir mening.
+
+211
+00:36:29,160 --> 00:36:38,480
+Og så må du selvfølgelig knytte de faktorene til teorien. Det holder ikke å si at disse faktorene påvirker uten å forklare hvorfor og
+
+212
+00:36:38,640 --> 00:36:45,760
+hvordan det for eksempel påvirker Nash forhandlingene eller og og så videre.
+
+213
+00:36:51,160 --> 00:36:54,800
+Så i mitt svar, så vil jeg først måtte finne ut Når er det.
+
+214
+00:36:56,970 --> 00:36:59,490
+Muligens trusselen om å saksøke faktisk vil være troverdig.
+
+215
+00:37:01,050 --> 00:37:10,370
+Hvis den ikke er troverdig, så vil du på en måte muligheten til søksmål ikke gi Røkke noen insentiver, fordi han tenker at hvis jeg stikker,
+
+216
+00:37:10,970 --> 00:37:16,050
+hvis jeg taper dette selskapet for de pengene, så kanskje noen truer med å saksøke, men de gjennomfører det ikke.
+
+217
+00:37:21,290 --> 00:37:25,450
+Det andre punktet er. Gitt at trusselen er troverdig.
+
+218
+00:37:25,890 --> 00:37:33,330
+Hva er sannsynlige utfall i en forliksforhandling? Hva er det som påvirker forhandlingsposisjonen her?
+
+219
+00:37:36,010 --> 00:37:44,010
+Og det tredje punktet er gitt. Gitt dette. Og en sannsynlighet for at det blir oppdaget og så videre.
+
+220
+00:37:44,930 --> 00:37:53,660
+Når er det Røkke har insentiver? Når er det Røkke har høyere eller lavere insentiver til å faktisk gjennomføre denne tappingen.
+
+221
+00:37:59,300 --> 00:38:08,340
+Okay, vi skal knytte dette til en pågående sak som kanskje noen kjenner til, som er Solstad Offshore saken.
+
+222
+00:38:08,900 --> 00:38:12,540
+Hvor? Da må vi jo bare se om her på neste side.
+
+223
+00:38:12,780 --> 00:38:29,940
+Så. Ja, de eier diverse sånne skip som jeg tror er til å til å bore etter olje, uten at jeg kjenner til dette området.
+
+224
+00:38:33,060 --> 00:38:46,660
+Dette selskapet hadde blant annet Aker, som er Røkke sitt selskap, som eier Kistefos, som er Christen Sveaas sitt selskap og så videre som eiere.
+
+225
+00:38:49,300 --> 00:38:56,030
+Dette selskapet hadde store problemer. Med gjeld.
+
+226
+00:38:57,150 --> 00:39:04,390
+Klarte ikke å ha det mer gjeld enn enn det de hadde mulighet til å betale, sånn at noe måtte skje.
+
+227
+00:39:06,870 --> 00:39:17,470
+Røkke foreslo at han kunne skyte inn ny kapital. Dette uten at jeg kan alle detaljene.
+
+228
+00:39:18,030 --> 00:39:29,190
+Dette ble foreslått gjort via et nytt selskap som da skulle komme inn som eier, hvor Aker vil eie en tredjedel av dette nye selskapet.
+
+229
+00:39:36,270 --> 00:39:48,190
+Problemet, ifølge Christen Sveaas, var at han og de andre aksjeeierne i Solstad Offshore ikke ble tilbudt å være med på dette nye morselskapet.
+
+230
+00:40:04,260 --> 00:40:09,620
+Så uten at vi skal gå altfor mye i detalj. Det ser ut som meningen ned er at.
+
+231
+00:40:12,900 --> 00:40:15,900
+En del av de 35 av 43 skipene.
+
+232
+00:40:18,980 --> 00:40:26,540
+Går over i et nytt selskap, som er dette nye selskapet hvor Svenstad ikke får vært med,
+
+233
+00:40:27,700 --> 00:40:32,620
+og han mener at dette er de beste skipene og at de overføres til dette nye selskapet til for lav pris.
+
+234
+00:40:40,220 --> 00:40:43,540
+Så dette er på en måte det Christen Sveaas mener her, at.
+
+235
+00:40:46,140 --> 00:40:51,990
+Røkke stjeler fra de han og de andre minoritetseierne i Solstad Offshore.
+
+236
+00:40:59,830 --> 00:41:02,910
+Og han mener at dette er snakk om enorme beløp som han.
+
+237
+00:41:06,390 --> 00:41:13,350
+Som Røkke stikker unna med. Og han truer med søksmål.
+
+238
+00:41:15,430 --> 00:41:27,270
+Dette er i 2023. Spørsmålet er da Er dette en troverdig trussel?
+
+239
+00:41:29,830 --> 00:41:38,150
+Disse søksmålene. Dette søksmålet ville koste enorme summer og komme tilbake hvor mye det faktisk koster.
+
+240
+00:41:38,590 --> 00:41:47,550
+Men her er på en måte et eksempel fra en tilsvarende sak hvor saksomkostningene gikk på 3 millioner.
+
+241
+00:41:52,430 --> 00:41:56,870
+Sånn at det er ikke nødvendigvis at denne type trusselen er troverdig.
+
+242
+00:42:03,590 --> 00:42:06,950
+Hmmm. Baker mener at dette.
+
+243
+00:42:09,830 --> 00:42:11,670
+Ikke er en troverdig trussel.
+
+244
+00:42:13,310 --> 00:42:19,830
+Vi lar oss ikke skremme, men vi mener at dette søksmålet vil være grunnløs og at han kommer til å tape og at han ikke kommer til å gjennomføre dette.
+
+245
+00:42:31,710 --> 00:42:35,910
+Så la oss ta dette tilbake til vår case. Så nå er din klient på en måte Christen Sveaas.
+
+246
+00:42:39,310 --> 00:42:47,440
+Klienten har påført et tap på. La oss anta at at Røkke sannsynligvis har tappet selskapet for 10 millioner, påført et tap på 1 million.
+
+247
+00:42:48,520 --> 00:42:54,040
+Sannsynligheten for å vinne for din klient er antas å være 70 procent.
+
+248
+00:42:55,200 --> 00:43:00,040
+Bevisene er ikke okay. Kostnadene ved rettssak er en halv million.
+
+249
+00:43:01,760 --> 00:43:09,720
+Bor du saksøke eller ikke, er denne trusselen om søksmål i dette tilfellet troverdig.
+
+250
+00:43:47,440 --> 00:43:54,600
+Det er på en måte enkel matematikk som dere burde være klare på eksamen, men det er veldig fint.
+
+251
+00:43:55,200 --> 00:44:05,120
+Dere er tvunget til å sette opp sånne tall eksempler på eksamen, men det er anbefalt, og da burde dere klare å regne ut sånne regnestykker.
+
+252
+00:44:16,920 --> 00:44:22,120
+Veldig bra! Riktig svar. Vi skal diskutere hvorfor dette er riktig.
+
+253
+00:44:24,840 --> 01:00:14,330
+Etter pausa så vi sees nok elleve. Og så dere svarte riktig på denne oppgaven.
+
+254
+01:00:15,570 --> 01:00:21,050
+I dette tilfellet, med disse tallene, burde klienten saksøke hvis hun er risiko nøytral.
+
+255
+01:00:24,450 --> 01:00:28,490
+Du kan vinne 1 million med 70 procent sannsynlighet.
+
+256
+01:00:29,050 --> 01:00:32,330
+Det er 700 000 med 30 procent sannsynlighet.
+
+257
+01:00:32,850 --> 01:00:43,210
+Må betale saksomkostningene på en annen million. Det hun kan tjene i forventning er høyere enn det hun må betale i forventning i sakskostnader.
+
+258
+01:00:44,850 --> 01:00:52,570
+Men selvfølgelig, hun risikerer å få null og måtte betale en halv million i saksomkostninger med 30 procent sannsynlighet.
+
+259
+01:00:53,090 --> 01:00:57,770
+Så hvis hun er risikoavers nok, så vil hun ikke velge å gjøre det.
+
+260
+01:01:08,170 --> 01:01:10,010
+For at denne trusselen ikke skal være når det er troverdig.
+
+261
+01:01:10,530 --> 01:01:18,730
+Så nå Kan det for eksempel være at det Røkke tapper er en lavere sum, sånn at verdien av å vinne er lavere.
+
+262
+01:01:19,530 --> 01:01:25,170
+Sannsynligvis, hvis summen er lavere, så vil kanskje saksomkostningene være lavere også, sånn at.
+
+263
+01:01:26,690 --> 01:01:36,090
+Men hvis saksomkostningene er de samme og summen går ned, så vil incentivene til å faktisk gjennomføre denne trusselen om om å saksøke gå ned.
+
+264
+01:01:37,970 --> 01:01:43,770
+Så der ser man at Røkke kanskje er insentiver til å stikke unna litt, men ikke så mye fordi hvis han bare stikker unna,
+
+265
+01:01:44,730 --> 01:01:49,890
+stikker unna med litt, så vil ikke denne trusselen om å være så troverdig som hvis han skulle begynne å lyve.
+
+266
+01:01:53,810 --> 01:01:57,810
+Så veldig sannsynligheten for å vinne hvis den er er lavere.
+
+267
+01:01:58,250 --> 01:02:02,210
+Hvis det er 30 procent sannsynlighet for å vinne, så vil ikke touchskjerm være troverdig lenger.
+
+268
+01:02:03,330 --> 01:02:08,010
+Heller at advokatkostnadene kostnadene er høyere, la oss si 3 millioner.
+
+269
+01:02:10,210 --> 01:02:13,420
+Da vil du det ikke lønne seg for henne å gjennomføre trussel.
+
+270
+01:02:16,820 --> 01:02:30,980
+Og punkt fire. Her kunne det vært risikoaversjon. Og et punkt nummer fem kunne vært omvendt.
+
+271
+01:02:34,260 --> 01:02:40,020
+Det kan være at din klient, selv om hun vil, vet hun vil tape på rettssaken, har insentiv til å faktisk gjennomføre,
+
+272
+01:02:40,620 --> 01:02:47,860
+fordi da skjønner andre at her går det ikke an å bare tappe selskapet for penger og slippe unna med det.
+
+273
+01:02:48,740 --> 01:02:52,860
+Sånn at hvis hun er minoritetsaksjonær i andre selskaper også, eller planlegger å være der,
+
+274
+01:02:52,980 --> 01:02:59,140
+så kanskje hun trenger et omdømme om å faktisk være villig til å gjennomføre disse truslene selv når hun taper på det.
+
+275
+01:03:02,540 --> 01:03:16,340
+Det vil være troverdig hvis. Det at det skjer tapping og vil måtte være blir offentlig kjent.
+
+276
+01:03:17,500 --> 01:03:24,020
+Det vil bli offentlig kjent av at det har skjedd en tapping av hennes verdier, uten at hun har saksøkt.
+
+277
+01:03:25,620 --> 01:03:29,100
+Hvis ingen vet om at denne tappingen har skjedd, så vil ikke det.
+
+278
+01:03:29,540 --> 01:03:38,340
+Så vil kunne ha jeg noen så mye insentiver til å faktisk gjennomføre søksmålet, fordi ingen merker at hun faktisk ikke gjør alvor av denne trusselen.
+
+279
+01:03:38,980 --> 01:03:46,540
+Men hvis hun går offentlig ut med et trussel om søksmål for å prøve å få frem et forlik, og så trekker hun seg senere.
+
+280
+01:03:48,180 --> 01:03:58,140
+Da vil folk tenke at disse truslene er ikke troverdige, sånn at det avhenger av om det at hun ikke saksøker,
+
+281
+01:03:58,780 --> 01:04:04,300
+om det blir offentlig informasjon eller ikke, så vil omdømmeinsentivene ha noe å si.
+
+282
+01:04:07,020 --> 01:04:15,380
+Du kan selvfølgelig. Hvorvidt omdømme er viktig for henne har også noe å si for om disse omdømme initiativene er der.
+
+283
+01:04:15,860 --> 01:04:20,580
+Har du noe insentiv noen grunn til å til å ville ha et slikt omdømme?
+
+284
+01:04:27,500 --> 01:04:33,100
+Christen Sveaas har etter det jeg forstår et omdømme om å faktisk gjøre alvor ut av disse søksmål truslene.
+
+285
+01:04:36,140 --> 01:04:44,700
+Her ser dere noen av. Noen av søksmålene hvor Seas har gjort alvor av truslene.
+
+286
+01:04:46,900 --> 01:04:51,340
+Og det kan jo på en måte være viktig for Christen Sveaas å ha dette ryktet.
+
+287
+01:04:55,020 --> 01:04:59,900
+Da vet man at han prøver ikke å lure unna penger fra fra ham.
+
+288
+01:05:03,700 --> 01:05:09,830
+Så i dette i dette tilfellet så viste det seg at trusselen var troverdig.
+
+289
+01:05:15,230 --> 01:05:23,470
+De klarte ikke å komme fram til et forlik, kanskje fordi Acer, siden de ikke trodde at det kom til å faktisk gjøre dette.
+
+290
+01:05:23,790 --> 01:05:25,990
+Men eller hvorfor?
+
+291
+01:05:26,590 --> 01:05:34,750
+Hvorfor de ikke kom frem til et forlik, det vet vi ikke, men i hvert fall, det ble ikke et forlik, og Christen Sveaas gjorde alvor av denne trusselen.
+
+292
+01:05:36,630 --> 01:05:43,310
+Dette er i mai 2024. Denne saken har nå nettopp vært oppe i tingretten.
+
+293
+01:05:44,990 --> 01:05:49,990
+Eller nettopp den var. Den kom opp i år 2000 2026.
+
+294
+01:05:52,230 --> 01:05:55,470
+Så jeg skal fortelle dere utfallet hvis jeg ikke vet det. Til slutt.
+
+295
+01:06:04,310 --> 01:06:14,630
+Okay. I dette tilfellet ble det ikke et forlik, men man kunne jo sett for seg at de hadde klart å forhandle seg frem til et forlik.
+
+296
+01:06:17,510 --> 01:06:27,150
+Vi har allerede diskutert dette en god del, så dette er på en måte litt for å sjekke om dere faktisk fulgte med, men jeg diskuterte det i stad.
+
+297
+01:06:28,950 --> 01:06:33,790
+Skriv ned så mange faktorer som mulig som dere tenker avgjør størrelsen på dette forliket.
+
+298
+01:06:38,150 --> 01:06:50,790
+Og gjerne diskutere med naboen. Dette er veldig eksamensrelevant.
+
+299
+01:06:53,630 --> 01:06:58,110
+Det er veldig nyttig at vi bruker tid på at dere faktisk tenker selv på disse oppgavene.
+
+300
+01:07:37,640 --> 01:07:45,040
+Jeg synes det er ganske smart. Det.
+
+301
+01:07:47,040 --> 01:07:56,280
+Etter det er ferdig. Det er veldig bra det som har kommet opp så langt.
+
+302
+01:07:56,720 --> 01:08:02,200
+Saksomkostninger. Sannsynligheten for å vinne og tape kommer opp noen ganger.
+
+303
+01:08:06,200 --> 01:08:10,600
+Det er egentlig bare to ting som har kommet opp hit. Kommet opp så langt jeg trenger.
+
+304
+01:08:11,040 --> 01:08:16,160
+Jeg vil ha flere enn det, men saksomkostninger og sannsynligheten for å vinne er veldig viktig.
+
+305
+01:08:36,280 --> 01:08:43,240
+Så bra så erstatningsbeløpet. Selvfølgelig er det også viktig. Hvor mye hvis man vinner?
+
+306
+01:08:43,560 --> 01:08:46,880
+Hvor mye er det Røkke må betale i erstatning til hver av oss?
+
+307
+01:08:49,800 --> 01:08:54,200
+Det har veldig stor betydning. Omdømme Veldig bra.
+
+308
+01:08:55,640 --> 01:09:06,730
+Det vil være noe som Sannsynligvis vil det ha betydning i i forliksforhandlinger, og her kan man tenke på omdømme på begge sider.
+
+309
+01:09:10,250 --> 01:09:16,890
+Noe er veldig bra. Tålmodighet. Dette er en av de tingene som vi diskuterte i forrige uke.
+
+310
+01:09:18,010 --> 01:09:22,890
+Den som er mer tålmodig har ofte en en fordel i forhandlinger.
+
+311
+01:09:29,210 --> 01:09:34,770
+Hvis Christen Sveaas er desperat etter å få penger umiddelbart og ikke er villig
+
+312
+01:09:35,010 --> 01:09:40,050
+til å bruke to tre år på å gjennomføre rettssaken før han får erstatningen,
+
+313
+01:09:41,050 --> 01:09:48,010
+så har han en svakere forhandlingsposisjon. Og veldig bra.
+
+314
+01:09:49,410 --> 01:09:54,370
+Hvilke faktorer påvirker om faktisk omdømme og omdømme er en faktor?
+
+315
+01:09:54,930 --> 01:09:59,740
+Men det er faktorer som påvirker hvorvidt omdømmeeffekter er store.
+
+316
+01:10:02,900 --> 01:10:10,620
+Ute etter betaling? Det er det på en måte. Her kan man se for seg at.
+
+317
+01:10:10,740 --> 01:10:15,020
+Eller det er kanskje ikke en faktor i seg selv, men det kan være på en måte hvor.
+
+318
+01:10:17,620 --> 01:10:21,180
+Hvor lang tid vil denne rettssaken ta?
+
+319
+01:10:22,140 --> 01:10:31,820
+Kan det være en faktor som da påvirker? Påvirker forhandlingsposisjonen din fordi sidene kanskje er forskjellige?
+
+320
+01:10:32,260 --> 01:10:37,500
+Tålmodighet. Veldig bra.
+
+321
+01:10:40,180 --> 01:10:43,980
+Okay, dette var en veldig fin visste det. Det er noen flere ting som jeg kommer til å nevne, men men.
+
+322
+01:10:44,420 --> 01:10:56,330
+Men dette dekker det aller meste. Okay, så.
+
+323
+01:11:01,770 --> 01:11:08,250
+Ble Nash forhandlinger, så vil det som har noe å si er. Og dere, hva er Røkke sin kostnader ved rettssak?
+
+324
+01:11:09,490 --> 01:11:17,930
+Fordi det er det det høyeste som Røkke er villig til å betale i et forlik.
+
+325
+01:11:19,570 --> 01:11:27,010
+Og hva er din klients verdi av en rettssak? Det er den laveste hun er villig til å akseptere, og det får de ikke.
+
+326
+01:11:28,450 --> 01:11:33,650
+Så spørsmålet er hva er det som påvirker disse to trusselpunktene, disse to forhandlingsposisjonene?
+
+327
+01:11:37,410 --> 01:11:40,690
+Og da er det ting som både ting som sannsynligheter å vinne osv.
+
+328
+01:11:41,090 --> 01:11:44,370
+Men også mer subjektive ting som tålmodighet, risikoaversjon,
+
+329
+01:11:46,130 --> 01:11:55,820
+omdømme og så videre påvirker Røkke sin subjektive kostnad ved den rettssaken og de klients subjektive verdier av rettssaken.
+
+330
+01:12:02,460 --> 01:12:06,620
+Hvis vi ser bort fra omdømme, risiko, variasjon og så videre, så er det ganske enkelt.
+
+331
+01:12:08,180 --> 01:12:17,860
+Røkke sin kostnad ved rettssaken er 1 million ganger 70 procent, pluss en annen million i saksomkostninger med 70 procent sannsynlighet.
+
+332
+01:12:19,820 --> 01:12:26,020
+Din klients verdi av rettssaken er 1 million i erstatning med 70 procent sannsynlighet,
+
+333
+01:12:26,580 --> 01:12:32,460
+men med 50 procent sannsynlighet må hun 01:30 procent sannsynlighet, må han betale en halv million i saksomkostninger.
+
+334
+01:12:34,060 --> 01:12:37,060
+Så hennes verdi av rettssaken er noll komma 05:55, altså 550 millioner.
+
+335
+01:12:39,180 --> 01:12:40,180
+Nei 150 null.
+
+336
+01:12:43,820 --> 01:12:53,980
+Og midt imellom disse to trusselpunktene finner man noll komma åtte, som er da det forliket som Nash forhandlinger tilsier at man ender opp på,
+
+337
+01:12:55,700 --> 01:13:06,580
+og da ser man hvordan alle disse tallene som sannsynlighet for å vinne erstatningsbeløpet og saksomkostningene påvirker da forhandlingene.
+
+338
+01:13:10,700 --> 01:13:14,900
+Om hvordan saksomkostninger påvirker forhandlingsposisjonene.
+
+339
+01:13:15,940 --> 01:13:27,740
+Det er viktig å forstå. Under en regel om at taper betaler, så vil høyere saksomkostninger.
+
+340
+01:13:34,220 --> 01:13:39,060
+Øke forhandlingsstyrke Forhandlingsposisjonen til den som har høyest sannsynlighet for å vinne,
+
+341
+01:13:40,980 --> 01:13:44,260
+fordi den som har høyest sannsynlighet, det som har lavest sannsynlighet for å vinne,
+
+342
+01:13:44,500 --> 01:13:47,060
+er den som med høyest sannsynlighet må betale de saksomkostningene,
+
+343
+01:13:48,740 --> 01:13:56,430
+sånn at høyere Saksomkostninger påvirker forhandlingsposisjoner i disfavør av den som sannsynligvis kommer til å tape.
+
+344
+01:13:58,230 --> 01:14:01,150
+Dette gjelder hvis partene er risiko nøytrale.
+
+345
+01:14:02,510 --> 01:14:08,710
+Hvis partene er risikoaverse eller hvis en av sidene er risikoavers, så kan det være at høyere saksomkostninger.
+
+346
+01:14:13,230 --> 01:14:13,510
+Eller høy.
+
+347
+01:14:14,630 --> 01:14:24,750
+Hvis en av sidene er skulle ha vært, så vil høyere saksomkostninger føre til at den som er mindre risikovers vil få en sterkere forhandlingsposisjon.
+
+348
+01:14:29,070 --> 01:14:33,350
+Fordi disse saksomkostningene byr på en måte de innebærer en stor risiko,
+
+349
+01:14:33,670 --> 01:14:39,030
+der det er en risiko for at du må ende opp med å vinne null, og må betale en kjempestor advokatregning,
+
+350
+01:14:41,030 --> 01:14:48,230
+sånn at saksomkostningene De har en tendens til å styrke forhandlingsposisjonen til dem som kommer til å vinne,
+
+351
+01:14:48,470 --> 01:14:56,400
+men også til den som har lavest risikoaversjon. I vårt tilfelle.
+
+352
+01:14:59,480 --> 01:15:03,360
+Røkke har veldig mye ting på gang.
+
+353
+01:15:03,600 --> 01:15:06,920
+Han klarer å diversifisere risikoen sin på tvers av veldig mange prosjekter.
+
+354
+01:15:07,320 --> 01:15:11,400
+Dette er bare en ting, sånn at man vinner eller taper i en rettssak.
+
+355
+01:15:11,760 --> 01:15:18,840
+Det er ikke så mye å si. Selv om dette er store summer. Så Røkke vil være ganske risikonøytral sammenlignet med noen andre som går inn
+
+356
+01:15:18,960 --> 01:15:24,160
+i en rettssak hvor man kan risikere å betale 10 millioner i advokatkostnader.
+
+357
+01:15:29,720 --> 01:15:32,040
+Så det høye saksomkostninger i dette tilfellet?
+
+358
+01:15:34,840 --> 01:15:42,400
+Det er ikke åpenbart hvilken retning det går, selv om din klient har større enn ti procent sannsynlighet for å vinne.
+
+359
+01:15:48,600 --> 01:15:55,400
+Så i tillegg til disse faktorene som sannsynlighet for å vinne saksomkostningene og erstatningsbeløpet,
+
+360
+01:15:57,680 --> 01:16:06,560
+så burde man i denne type oppgave diskutere de mer subjektive verdiene som eller preferansene som tålmodighet måtte være.
+
+361
+01:16:10,520 --> 01:16:18,640
+Hva er verdien av å få 1 million i forlik nå, sammenlignet med 1 million med renter om tre år?
+
+362
+01:16:18,920 --> 01:16:22,160
+Er du desperat etter penger eller ikke? Det påvirker forhandlingsposisjonene.
+
+363
+01:16:24,040 --> 01:16:29,000
+Risikopreferanser har jeg allerede nevnt, og omdømmeffekter har vi også snakket en god del om.
+
+364
+01:16:31,160 --> 01:16:34,960
+I tillegg kan det være andre kostnader som psykisk stress og så videre,
+
+365
+01:16:36,240 --> 01:16:41,760
+som synes det er veldig ubehagelig å stå i en rettssak, så svekker det din forhandlingsposisjon i forliksforhandlinger.
+
+366
+01:16:44,920 --> 01:16:56,160
+I hvert fall hvis den andre parten forstår det. Så når vi snakker om forliksforhandlinger, så er det ganske mange faktorer som dere kan trekke på.
+
+367
+01:16:58,560 --> 01:17:05,240
+Og i en eksamensoppgave så kan det være på en måte at noen av disse faktorene må.
+
+368
+01:17:05,400 --> 01:17:07,920
+Det er på en måte vil være viktig å diskutere på en måte.
+
+369
+01:17:08,080 --> 01:17:15,280
+Det er veldig klart at omdømmet har noe å si i denne oppgaven, og da burde man der omdømme en del kanskje ha på en måte risikopreferanser.
+
+370
+01:17:16,360 --> 01:17:20,280
+Jeg måtte åpenbart at en side er mer risiko nøytral enn den andre da.
+
+371
+01:17:20,480 --> 01:17:29,040
+Kanskje burde man snakke mer om det og så videre. Man kan også selvfølgelig på eksamen bare liste opp alle disse tingene og si at det påvirker,
+
+372
+01:17:30,600 --> 01:17:35,280
+men det er bedre hvis man klarer å lese eksamensoppgavene og forstå på en måte,
+
+373
+01:17:35,440 --> 01:17:40,560
+og klarer å knytte det opp til eksamensoppgaven, istedenfor å bare hoste opp en lang liste med faktorer.
+
+374
+01:17:41,600 --> 01:17:50,210
+Altså hvis dere, hvis dere klarer å se i eksamensoppgavene Her er på en måte omdømmeeffekter noe å si, og denne siden har omdømmeinsentivene.
+
+375
+01:17:51,770 --> 01:17:59,450
+I den andre siden er det ikke. For eksempel så er det et sterkere svar enn å bare si at omdømme og risiko preferanser har noe å si.
+
+376
+01:18:07,730 --> 01:18:18,210
+Ja. Hmmm. Vi har allerede diskutert en tilsvarende type slide i i forrige forelesning.
+
+377
+01:18:20,970 --> 01:18:28,770
+Så poenget her er at alle disse subjektive referansene har noe å si for den subjektive kostnaden til rettssaken for Røkke.
+
+378
+01:18:30,010 --> 01:18:37,490
+Hvis han ønsker et rykte som tøff, så kanskje koster han ikke så mye å faktisk ta rettssaken,
+
+379
+01:18:37,970 --> 01:18:42,770
+fordi det gir han et rykte om å ikke være et lett bytte for de som Jeg prøver å saksøke han.
+
+380
+01:18:45,090 --> 01:18:50,170
+Hvis han kanskje liker risiko. Kanskje en god beskrivelse av Røkke at han liker å ta risiko.
+
+381
+01:18:51,490 --> 01:18:58,250
+Det vil styrke hans forhandlingsposisjon. Fordi kanskje han liker rettssaker?
+
+382
+01:18:58,930 --> 01:19:02,010
+Det er på en måte han ikke gjør ting som er risikoen.
+
+383
+01:19:02,570 --> 01:19:05,930
+Han er ikke redd for å ta risiko risiko, men kamerat.
+
+384
+01:19:06,810 --> 01:19:10,570
+For ham så fremstår ikke en rettssak hvor han kan tape eller vinner 20 millioner.
+
+385
+01:19:12,410 --> 01:19:16,490
+Så veldig skremmende. Kanskje attraktiv, ikke sant?
+
+386
+01:19:20,490 --> 01:19:26,250
+Så disse tingene påvirker den subjektive kostnaden ved søksmål og derfor forhandlingsposisjonen.
+
+387
+01:19:29,490 --> 01:19:34,530
+Og på samme måte for din klient er hun utålmodig.
+
+388
+01:19:35,130 --> 01:19:44,300
+Trenger du penger nå, eller er du villig til å Å vente i to tre år påvirker hennes forhandlingsposisjon.
+
+389
+01:19:50,780 --> 01:20:00,340
+Hun kan også selvfølgelig ha omdømmeinsentiver, og ønske å ha et rykte som noen som faktisk ikke er villig til å gå med på et lavt forlik.
+
+390
+01:20:02,980 --> 01:20:10,980
+For å vise til andre at her er det ikke mulig å slippe unna med med et lavt forliksbeløp er man uten.
+
+391
+01:20:13,820 --> 01:20:17,420
+Så vi kan hele tiden bruke det rykte til til å.
+
+392
+01:20:20,140 --> 01:20:36,820
+Få til gode forlik. Så her er min liste med faktorer.
+
+393
+01:20:42,500 --> 01:20:48,300
+Man kan legge til enda flere, men som dere ser er veldig mange faktorer som kan påvirke disse forliksplankene.
+
+394
+01:20:57,060 --> 01:21:02,700
+Så er spørsmålet da Hvilke faktorer er det som påvirker Røkke sine insentiver til å.
+
+395
+01:21:06,220 --> 01:21:09,260
+Ikke begå denne tappingen? Hmmm.
+
+396
+01:21:11,700 --> 01:21:20,300
+Så da er det selvfølgelig om hennes trussel om søksmål faktisk er troverdig, gitt at den er troverdig.
+
+397
+01:21:22,340 --> 01:21:27,420
+Hva vil være den? Sannsynlige utfallet av forliksforhandlinger,
+
+398
+01:21:29,700 --> 01:21:36,840
+og hva er sannsynligheten for at det blir oppdaget i første rekke hvis sannsynligheten for at det blir oppdaget er rundt ti procent.
+
+399
+01:21:38,960 --> 01:21:41,200
+Så vil Røkke ha lave insentiver til likebehandling.
+
+400
+01:21:43,560 --> 01:21:48,640
+Hvis sannsynligheten er veldig høy, så vil han ha høye insentiver, men sannsynligheten for å bli oppdaget,
+
+401
+01:21:48,920 --> 01:21:55,400
+det er ikke den eneste faktoren som påvirker, da den andre faktoren er på en måte hva må han betale hvis de blir oppdaget?
+
+402
+01:21:56,480 --> 01:21:59,600
+Hva er det forliket som man er på en måte kommer til å klare å oppnå?
+
+403
+01:22:01,200 --> 01:22:07,160
+Og det er alle disse punktene som påvirker forhandlingsposisjonen i det.
+
+404
+01:22:07,280 --> 01:22:14,880
+Forlik har da betydning for Røkke sine insentiver til å faktisk likebehandle i første rekke.
+
+405
+01:22:16,240 --> 01:22:18,680
+Hvis det var sånn at for å tenke på Røkke sine insentiver,
+
+406
+01:22:19,160 --> 01:22:23,680
+så må man tenke på hvordan er det forhandlingsposisjoner i forliksforhandlinger vil komme til å være?
+
+407
+01:22:24,960 --> 01:22:30,000
+Har de en klient kommer til å ha et veldig svakt svar forhandlingsposisjon i en forliksforhandling.
+
+408
+01:22:30,800 --> 01:22:35,790
+Så kanskje hun kan stole mindre på Røkke fordi Røkke kanskje tenker at.
+
+409
+01:22:38,270 --> 01:22:43,230
+Hvis jeg tapper dette selskapet for for en viss andel, så kanskje hun truer med søksmål.
+
+410
+01:22:43,670 --> 01:22:46,550
+Men jeg kommer til å ha veldig sterke kort i den forhandlingsposisjonen,
+
+411
+01:22:47,510 --> 01:22:55,230
+fordi jeg vet hun er risikoavers eller så jeg kan på en måte presse frem et lavt forlik og slippe unna.
+
+412
+01:23:00,750 --> 01:23:09,510
+Okay, så nå har vi diskutert de insentivene som retten til å saksøke gir,
+
+413
+01:23:11,430 --> 01:23:15,350
+men det kan være andre faktorer som kan gi Røkke insentiver til å likebehandle.
+
+414
+01:23:16,630 --> 01:23:25,830
+Sånn at vi har allerede bevist at trusselen om søksmål i seg selv vil aldri være, nesten aldri, være nok til å gi Røkke insentiver til likebehandling,
+
+415
+01:23:27,910 --> 01:23:34,530
+fordi sannsynligheten for å bli oppdaget er under 100 procent, og hvis det blir oppdaget, kan han slippe unna med å betale et forlik som er under det.
+
+416
+01:23:35,810 --> 01:23:46,450
+Alt i alt, sånn at du for at likebehandling skal fungere, så må det være noen andre faktorer som gir Røkke insentiver til å faktisk likebehandle.
+
+417
+01:23:47,850 --> 01:23:55,730
+Så snakk sammen hva disse. Hvilke faktorer som kan kanskje gi Røkke likevel insentiver til å likebehandle.
+
+418
+01:24:33,040 --> 01:24:36,320
+Okay, det er veldig bra. Dette var de to tingene vi var ute etter.
+
+419
+01:24:37,400 --> 01:24:45,720
+Enten har noen sett på sliden eller det er noe du måtte ha fylt med veldig godt. Røkke kan ha omdømme insentiver til å faktisk likebehandle.
+
+420
+01:24:49,480 --> 01:24:59,280
+Hvis han ikke behandler med aksjonærene sine godt, så vil han ha problemer med å få investorer med på laget i fremtidige prosjekter,
+
+421
+01:25:00,120 --> 01:25:06,600
+fordi de er redd for at han skal stikke unna det. Verdiene. Det andre.
+
+422
+01:25:09,240 --> 01:25:14,960
+Han kan bry seg om relasjoner til enkeltinvestorer hvis han.
+
+423
+01:25:15,360 --> 01:25:20,520
+Hvis relasjonen mellom Røkke og din klient er sterk og verdifull for Røkke.
+
+424
+01:25:21,360 --> 01:25:25,200
+Kanskje han har mindre insentiver til å faktisk lure din klient?
+
+425
+01:25:32,210 --> 01:25:35,810
+Så det var ikke dette. Her var det omdømme og relasjonelle kontrakter veldig bra.
+
+426
+01:25:46,090 --> 01:25:52,570
+Okay, så for å for å vise at omdømmet er reelt i praksis.
+
+427
+01:25:55,130 --> 01:25:56,970
+Så her er det en interessant artikkel.
+
+428
+01:26:00,450 --> 01:26:08,890
+I DN som på en måte knyttet opp til denne Solstad saken, hvor han hvor de står at nå har han holdt seg i skinnet i 15 år, og kan.
+
+429
+01:26:09,530 --> 01:26:12,010
+Nå kan han ødelegge alt i denne Solstad saken,
+
+430
+01:26:12,370 --> 01:26:21,730
+sånn at akkurat denne Solstad saken kunne påvirke Røkke sin mulighet til å få med seg minoritetsaksjonærer i fremtiden?
+
+431
+01:26:22,330 --> 01:26:25,930
+Er det på en måte? Denne artikkelen diskuterer.
+
+432
+01:26:27,770 --> 01:26:36,210
+Hmmm. Jeg skal lese dette fordi på en måte interessant jeg.
+
+433
+01:26:36,490 --> 01:26:42,410
+Jeg kan lese det høyt. De siste 1415 årene har Acer skjerpet seg betydelig, og hvordan Acer behandler sine medaksjonærer.
+
+434
+01:26:44,050 --> 01:26:51,570
+Årsaken er selvfølgelig at dette lønner seg på Acer. Og spesielt Røkke som eier 68 procent av Acer.
+
+435
+01:26:52,850 --> 01:27:04,130
+Og ideen her er at så lenge man behandler med aksjonærene godt, så vil han klare å få med seg minoritets investorer senere.
+
+436
+01:27:05,130 --> 01:27:05,930
+I hvert fall, det er min tolkning.
+
+437
+01:27:07,410 --> 01:27:13,330
+Acer aksjen og alle andre aksjer Røkke har hatt kontrollerende innflytelse over, slet i mange år med en egen Røkke rabatt.
+
+438
+01:27:14,170 --> 01:27:17,210
+Investorene krevde en betydelig rabatt for å investere sammen med Røkke,
+
+439
+01:27:17,450 --> 01:27:24,770
+ganske enkelt fordi han måtte ta høyde for at transaksjoner der hvor Røkke mer eller mindre systematisk kom bedre ut enn medaksjonærer.
+
+440
+01:27:25,810 --> 01:27:36,170
+Så dette er på en måte den 2009 historien. Som kanskje henger igjen, som gjorde at etter dette så var folk.
+
+441
+01:27:38,850 --> 01:27:45,210
+Ville folk ikke investere sammen med Røkke fordi de var redd for at noe tilsvarende kunne skje?
+
+442
+01:27:46,530 --> 01:28:01,490
+Det betyr at Røkke kan gi. Når Røkke skulle måtte få inn ny kapital på en måte han, måtte han selge det på bilsalg på en måte til investorene.
+
+443
+01:28:02,090 --> 01:28:04,970
+Du var villig til å betale mindre enn det aksjene egentlig var verdt.
+
+444
+01:28:08,850 --> 01:28:17,290
+Aker er blitt mye bedre til å håndtere minoritetsaksjonærs interesser, og de har holdt seg i skinnet i snart 15 år, ifølge denne.
+
+445
+01:28:19,890 --> 01:28:29,180
+Artikkelen. Og så er spørsmålet Hvorfor vil Acer ta sjansen på å ødelegge sin standing i kapitalmarkedene på denne måten?
+
+446
+01:28:30,660 --> 01:28:37,540
+Hos oss er det mye penger å tjene. På oppgangen i supply markedet generelt og Solstad Offshore Offshore spesielt.
+
+447
+01:28:38,420 --> 01:28:45,980
+Det er det verdt. Dette er på en måte et rent omdømmeargument. Er det på en måte verdt det og stikke unna?
+
+448
+01:28:49,100 --> 01:28:57,300
+Og tappe dette selskapet? Ja, det er mye penger å tjene på å tappe det, men han ødelegger kanskje ryktet sitt til å behandle med det aksjonær i båten.
+
+449
+01:28:57,580 --> 01:29:06,220
+Og det ryktet kan sannsynligvis være verdt veldig mye, fordi det er det som gir Røkke muligheten til å få med seg minoritetsaksjonærer i fremtiden.
+
+450
+01:29:18,460 --> 01:29:22,990
+Og så er spørsmålet Når er det? Røkke vil faktisk bry seg om sitt omdømme? For å tenke på når er det.
+
+451
+01:29:23,230 --> 01:29:33,990
+Disse omdømmeinsentivene fungerer eller ikke? Så igjen vil spørsmålet om om dette vil være bli offentlig kjent eller ikke ha noe å si.
+
+452
+01:29:34,110 --> 01:29:37,390
+Selvfølgelig, hvis det hvis ingen oppdager det, så vil han ikke få en omdømmekostnad.
+
+453
+01:29:41,070 --> 01:29:42,470
+Og dette påvirker hans omdømme mye,
+
+454
+01:29:42,630 --> 01:29:49,870
+sånn at i dette tilfellet så er det argumentert for at han har bygd seg opp et sterkt omdømme i løpet av de forrige 15 årene,
+
+455
+01:29:51,670 --> 01:29:54,710
+at hvis han gjør dette, kan omdømme falle veldig mye.
+
+456
+01:29:55,110 --> 01:30:02,110
+Hvis han allerede hadde et veldig dårlig omdømme, så vil ikke det påvirke hånden hans så mye, ikke sant?
+
+457
+01:30:03,070 --> 01:30:12,270
+Så i dette tilfellet så kan man argumentere for at at siden han har holdt seg i skinnet i 15 år, så vil dette kunne påvirke omdømme hans veldig mye.
+
+458
+01:30:14,870 --> 01:30:16,830
+Det tredje punktet er om omdømme er viktig for ham.
+
+459
+01:30:17,550 --> 01:30:21,800
+Det kan være at dette er noe man tenker at i fremtiden kommer jeg ikke til å trenge disse minoritetsaksjonærene.
+
+460
+01:30:23,440 --> 01:30:41,640
+Da vil ikke det omdømme ha noe å si for handlingen. I tillegg til omdømmet må man tenke på relasjoner som noe separat.
+
+461
+01:30:43,960 --> 01:30:49,200
+Relasjoner handler om både verdien av denne type relasjonen til din klient.
+
+462
+01:30:49,880 --> 01:30:57,480
+Er det noe spesielt med denne relasjonen mellom Røkke og din klient som gjør at Røkke kommer til å behandle din klient bedre enn andre?
+
+463
+01:30:58,320 --> 01:31:05,160
+Ser Røkke verdien i denne relasjonen? Kanskje en litt sånn Røkke behandler?
+
+464
+01:31:09,680 --> 01:31:14,040
+Bjørn Rune Gjelsten veldig godt, men ikke andre som medaksjonærer.
+
+465
+01:31:14,840 --> 01:31:23,630
+Fordi deres relasjon var på en måte veldig sterkt og viktig, og de hadde mye mulige forretninger i fremtiden,
+
+466
+01:31:24,190 --> 01:31:30,070
+sånn at han hadde insentiver til å behandle visse investorer godt, men ikke nødvendigvis nye klienter.
+
+467
+01:31:31,270 --> 01:31:35,350
+Så det for å tenke på om man kan stole på Røkke i dette tilfellet.
+
+468
+01:31:35,710 --> 01:31:45,390
+Man tenker på han. Røkke På en måte ser Røkke verdien i denne relasjonen. I dette tilfellet så må du se Røkke lite.
+
+469
+01:31:45,990 --> 01:31:55,430
+Liten verdi i en god relasjon til Sveaas. Veldig morsomt sitat til DN hvor han sier Jeg får gjøre det som er ansvarlig og riktig for Aker.
+
+470
+01:31:56,710 --> 01:32:01,830
+Og hva kristens med oss ved oss eller hva han heter bryr meg ikke om vi vanker ikke i noe felles miljø.
+
+471
+01:32:02,110 --> 01:32:03,590
+Vi har møtt hverandre to ganger de siste ti årene,
+
+472
+01:32:04,110 --> 01:32:09,270
+noe det tydeligvis her På en måte var ikke verdien av en god relasjon til Christen Sveaas veldig viktig.
+
+473
+01:32:14,390 --> 01:32:22,720
+QQQ okay, Anta at din klient inngår i dette samarbeidet.
+
+474
+01:32:24,000 --> 01:32:27,520
+Hun tenker at hun føler seg trygg nok.
+
+475
+01:32:31,400 --> 01:32:39,080
+Hun ønsker å inngå i dette. Spørsmålet er hva kan hun gjøre for å kunne stole mer og at denne type tapping ikke skjer?
+
+476
+01:32:39,800 --> 01:32:45,360
+Er det noe hun kan gjøre, kan hun sette opp dette samarbeidet på en eller annen måte som gjør at hun føler seg tryggere,
+
+477
+01:32:46,000 --> 01:32:54,960
+At hennes interesser vil være mer bevart? Så snakk sammen og senere komme med gode ideer om hvordan.
+
+478
+01:32:55,280 --> 01:32:58,360
+Hun kan da sikre seg selv for å hindre at.
+
+479
+01:33:01,120 --> 01:33:59,480
+At hun blir lurt. Så det er ikke bare meg.
+
+480
+01:33:59,720 --> 01:34:03,520
+Er veldig rart at jeg. Først.
+
+481
+01:34:07,920 --> 01:34:17,530
+Kan si det. Det blir ikke hyggelig. Han gjør det i kveld, så.
+
+482
+01:35:08,890 --> 01:35:15,090
+Jeg vet ikke. Så. Veldig bra klausuler.
+
+483
+01:35:16,330 --> 01:35:19,810
+Gjerne spesifiser hvilke klausuler hun kan.
+
+484
+01:35:23,130 --> 01:35:29,970
+Sånn at en normal. Når hun inngår dette samarbeidet, så kan de skrive en egen aksjonæravtale hvor de har en del klausuler.
+
+485
+01:35:32,410 --> 01:35:35,650
+Gjerne komme med ideer om hva som burde stå i de klausulene.
+
+486
+01:35:38,850 --> 01:35:44,690
+For å sikre henne. Blant annet.
+
+487
+01:35:46,050 --> 01:35:51,890
+Dette kan være en av de klausulene, eller vi kan på en måte legge inn flere klausuler som sikrer at hun faktisk.
+
+488
+01:35:56,330 --> 01:36:05,490
+Klarer å oppdage denne type tapping hvis det skjer. Dette er også veldig godt poeng.
+
+489
+01:36:09,530 --> 01:36:15,870
+Du kan si at. du kan gjøre på en måte definisjonen av hva som er lov og ikke lov.
+
+490
+01:36:16,110 --> 01:36:28,070
+Veldig tydelig. For eksempel, hvis noen eiendeler av selskapet skal selges videre til et relatert selskap som Røkke kontrollerer,
+
+491
+01:36:28,710 --> 01:36:35,590
+så må det på en måte må prisen være denne markedsprisen, eller det må være akkurat denne prisen.
+
+492
+01:36:36,110 --> 01:36:39,110
+Det er veldig enkelt å oppdage om det ble brukt en annen pris.
+
+493
+01:36:39,990 --> 01:36:48,310
+Hvis det ikke står i avtalen hva som er en god pris eller ikke, så kan det være lettere å gå rett på å si at ja,
+
+494
+01:36:48,510 --> 01:36:54,670
+men vi fulgte denne prisindeksen, og så velger han en indeks som tjener han.
+
+495
+01:36:57,190 --> 01:37:00,470
+Sånn at. Jo mer tydelig.
+
+496
+01:37:00,990 --> 01:37:01,670
+Dette er på en måte,
+
+497
+01:37:02,430 --> 01:37:09,230
+hvis man legger inn en klausul som gjør det veldig tydelig for en dommer å forstå at her har du på en måte denne klausulen blitt brutt,
+
+498
+01:37:09,470 --> 01:37:22,910
+som vil være lettere og mindre. Det vil påvirke ikke bare muligheten hennes for å få erstatning, men insentivene til Røkke for å ikke gjøre dette.
+
+499
+01:37:27,310 --> 01:37:39,030
+Okay, så veldig bra. Jeg er der når jeg kommer med min liste.
+
+500
+01:37:41,030 --> 01:37:42,470
+Dette er et typisk spørsmål, hvor på en måte.
+
+501
+01:37:43,870 --> 01:37:49,110
+Jeg ville kanskje ikke gitt dette på eksamen akkurat dette på en måte uten at dere vet liksom dette på en måte.
+
+502
+01:37:50,710 --> 01:37:55,790
+Antar at dere vet hva er vanlige klausuler i disse kontraktene og så videre.
+
+503
+01:37:56,630 --> 01:38:07,870
+Et mer. Reelt eksamens spørsmål vil være Burde man inkludere denne klausulen for eksempel Eller ikke.
+
+504
+01:38:09,710 --> 01:38:15,470
+Da har vi videre brukt teorien om effektive kontrakter som vi allerede har brukt tidligere.
+
+505
+01:38:24,150 --> 01:38:28,390
+Så vi kan legge til klausuler som på en måte gjør øker sannsynligheten for at vi faktisk oppdager det.
+
+506
+01:38:29,830 --> 01:38:33,830
+Innsynsrett, styreplass og så videre.
+
+507
+01:38:39,950 --> 01:38:43,430
+En tredjepartsvurdering av interne transaksjoner kan være på en måte.
+
+508
+01:38:44,830 --> 01:38:49,110
+Det kan på en måte være også en regel som sier at man må følge.
+
+509
+01:38:50,070 --> 01:38:59,910
+Man må bruke en nøytral tredjepart til å verdsette. Som gjør det også lettere å oppdage hvis dette ikke blir holdt.
+
+510
+01:39:00,590 --> 01:39:05,150
+Det er veldig åpenbart hvis man ikke har brukt denne nøytrale tredjeparten til å til å avgjøre.
+
+511
+01:39:07,200 --> 01:39:11,880
+Vær til å iverksette ting som skal overføres innad i Røkke sitt konsern.
+
+512
+01:39:18,240 --> 01:39:26,080
+Man kan også se for seg ting som gjør øker sannsynligheten for at hun gjennomfører en trussel, som for eksempel voldgift,
+
+513
+01:39:26,600 --> 01:39:29,480
+kanskje kan redusere advokat kostnadene ved å gå til sak,
+
+514
+01:39:30,640 --> 01:39:37,960
+sånn at hvis hun er bekymret for at en rettssak vil koste veldig mye, kanskje vi kan spesifisere type.
+
+515
+01:39:43,000 --> 01:39:49,080
+En type instans som vil være billigere enn enn å ta det hele veien gjennom rettssystemet.
+
+516
+01:39:52,760 --> 01:39:57,960
+Kan også se for seg at man legger inn noen ekstra straff eller veteran.
+
+517
+01:39:58,320 --> 01:40:02,840
+Det er ikke så vanlig å gjøre, men man kunne jo sett for at man la inn i aksjonæravtalen en eller annen ekstra straff.
+
+518
+01:40:05,400 --> 01:40:20,200
+Hvis dette skjer da Røkke må betale. Ja, dette er også ting som ingen andre ting kan gjøre i praksis.
+
+519
+01:40:21,440 --> 01:40:23,600
+Krever vetorett for transaksjoner.
+
+520
+01:40:27,400 --> 01:40:35,320
+Du kan selvfølgelig også kreve, eller hun kan kreve at du får en rabatt på aksjene for å kompensere for denne risikoen, ikke sant?
+
+521
+01:40:40,520 --> 01:40:45,040
+Okay, så nå er vi ferdig med denne casen. Oppsummert.
+
+522
+01:40:45,760 --> 01:40:51,840
+Vi har brukt økonomisk teori til å diskutere. For det første hvorfor er har man denne regelen om likebehandling?
+
+523
+01:40:57,000 --> 01:41:06,010
+Dette handler ikke om sivilprosess, men dette. Dette er en typisk spørsmål som dere kan få fordi dere skal kunne bruke nytte
+
+524
+01:41:06,210 --> 01:41:13,810
+kostnadsanalyse til å analysere et hvilke som helst spørsmål nesten av denne naturen.
+
+525
+01:41:14,290 --> 01:41:17,490
+Hvorfor er noe ulovlig sånn som dere analyserte?
+
+526
+01:41:18,050 --> 01:41:21,130
+Hvorfor er tyveri ulovlig? Hmmm.
+
+527
+01:41:21,650 --> 01:41:27,610
+Dette er vel det er veldig likt spørsmål som det spørsmålet. Vi har diskutert.
+
+528
+01:41:28,490 --> 01:41:37,650
+Når er det trusler om søksmål er troverdige? Ved å bruke denne økonomiske teorien og hvilke faktorer som påvirker et eventuelt forlik.
+
+529
+01:41:41,490 --> 01:41:46,650
+Og vi har brukt disse to punktene til å diskutere. Når er det denne?
+
+530
+01:41:46,970 --> 01:41:52,170
+Majoritetsaksjonær har insentiver. Til å likebehandle.
+
+531
+01:41:56,850 --> 01:42:03,340
+Alle disse spørsmålene, bortsett fra kanskje sex, som jeg ville formulert på en litt annen måte.
+
+532
+01:42:03,860 --> 01:42:13,740
+Men men, de andre kunne. Kunne vært gode eksamensoppgaver, men på eksamen kan dere få en helt annen type case,
+
+533
+01:42:14,460 --> 01:42:22,980
+men med en case hvor sivilprosess kan være en del en del av det, og da skal dere kunne bruke dette rammeverket til til å svare på.
+
+534
+01:42:28,380 --> 01:42:32,740
+Denne rettssaken. Bare for å oppsummere hva som skjedde i den rettssaken så langt.
+
+535
+01:42:37,100 --> 01:42:44,580
+Rettsforhandlingene startet, Rettsmøtene startet i oktober i fjor, og Røkke vant.
+
+536
+01:42:48,100 --> 01:42:56,420
+Egentlig på alle punkter. Jeg kjenner ikke, jeg har ikke lest dommen, og jeg er heller ikke kompetanse nok til å kommentere på den.
+
+537
+01:42:56,540 --> 01:43:06,420
+Men i hvert fall han vant, og Sveaas tapte og må betale 180 millioner i saksomkostninger, som er en av de.
+
+538
+01:43:09,100 --> 01:43:15,500
+Dyreste rettssakene i norsk historie. Men det er ikke over enda.
+
+539
+01:43:15,820 --> 01:43:25,820
+Sveaas anker denne til lagmannsretten, så vi får se om Sveaas tilslutt vinner eller om jeg faktisk rokker.
+
+540
+01:43:29,660 --> 01:43:32,820
+Ifølge dommen er det på en måte da Røkke ikke med godt eller.
+
+541
+01:43:35,340 --> 01:43:41,420
+Ikke har røket. Ikke da. Stjålet fra medaksjonærer, ifølge dommen.
+
+542
+01:43:42,020 --> 01:43:46,580
+Så han er frikjent fra dette, denne beskyldningen.
+
+543
+01:43:49,260 --> 01:43:51,940
+Okay, da sees vi i neste uke. Da skal vi snakke om advokatfirmaet.
+

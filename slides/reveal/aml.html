@@ -1,0 +1,479 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Antihvitvasking (AML) · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- Ported 2026-08-11 from lectures/03-aml/2aml.tex ("Antihvitvasking (AML)").
+     Content unchanged (org COMMENT frames excluded). Five Mentimeter slots with
+     explicit options → live polls (aml_selskaper, aml_smurfing, aml_sjekk_forst,
+     aml_risiko, aml_hvem_betaler); open-ended Mentis/Diskusjon → question slides.
+     Game-theory + tax-incidence .pdf figures converted to PNG in assets/. Legal
+     quotes as blockquotes; \pause → fragments. See deck-authoring.md. -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Rettsøkonomi · Antihvitvasking</div>
+      <h1>Antihvitvasking (AML)</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+    </section>
+
+    <!-- ===== Du jobber med AML i DNB med mål om å bekjempe kriminalitet. Hva gjør du? (free-text poll) ===== -->
+    <section><div class="pollmount" data-poll="aml_hva_gjor_du"></div></section>
+
+    <section>
+      <h2>Typiske komponenter i AML</h2>
+      <ol>
+        <li>Know Your Customer (KYC) / Kundetiltak</li>
+        <li>Overvåke transaksjoner
+          <ul><li>Rapportere og stoppe mistenkelige transaksjoner</li></ul>
+        </li>
+        <li>Risikobasert tilnærming</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Kundetiltak / KYC</h2>
+      <p>Ved etablering av kundeforhold:</p>
+      <ol>
+        <li>Bekrefte kundens identitet</li>
+        <li>Innhente «opplysninger om kundeforholdets formål»</li>
+      </ol>
+      <p class="src">Hvitvaskingsloven § 9–23</p>
+    </section>
+
+    <section>
+      <h2>Kundetiltak og mistenkelige transaksjoner</h2>
+      <img src="assets/lastebil.jpg" alt="Lastebilsjåfør" style="max-height:260px">
+      <ul>
+        <li>Under KYC hadde David sagt firmaet ikke skulle motta store summer fra utlandet</li>
+        <li>17,1 millioner overført fra Belgia førte til at alarmen gikk i Danske Banks AML-system</li>
+      </ul>
+    </section>
+
+    <!-- ===== Mistenkelige transaksjoner ===== -->
+    <section class="center"><h2>Mistenkelige transaksjoner</h2></section>
+
+    <section><div class="pollmount" data-poll="aml_kontanter"></div></section>
+
+    <section>
+      <h2>Hvitvaskingens tre faser</h2>
+      <ol>
+        <li>Plassering<ul><li>utbyttet blir plassert på David's konto</li></ul></li>
+        <li>Tilsløring<ul><li>utbyttet sendes videre i et kompleks nettverk av transaksjoner</li></ul></li>
+        <li>Integrering<ul><li>utbyttet føres tilbake til svindlerne i form at tilsynelatende legitim inntekt</li></ul></li>
+      </ol>
+    </section>
+
+    <section><div class="pollmount" data-poll="aml_diamanter"></div></section>
+
+    <section>
+      <h2>Land med bankhemmelighold</h2>
+      <figure class="img-omitted" data-file="secrecy.png" aria-label="Bankhemmelighold"><figcaption>Bilde utelatt i åpen versjon · <a href="https://fsi.taxjustice.net/">Figur: Tax Justice Network (FSI 2022)</a></figcaption><!--teach:img <img src="assets/secrecy.png" alt="Bankhemmelighold" style="max-height:500px"> --></figure>
+      <p>David forsøkte å sende pengene videre til Hong Kong. I praksis ville det vært vanskelig å følge pengene videre derfra.</p>
+      <p class="src">Figur: Tax Justice Network (FSI 2022)</p>
+    </section>
+
+    <section>
+      <h2>Stråselskap: David sitt transport-selskap</h2>
+      <figure class="img-omitted" data-file="norberg_filing_history.png" aria-label="Filing history"><figcaption>Bilde utelatt i åpen versjon · Kilde: Companies House (UK)</figcaption><!--teach:img <img src="assets/norberg_filing_history.png" alt="Filing history">
+      <p class="src">Kilde: Companies House (UK)</p> --></figure>
+      <ul>
+        <li>Opprettet i 2019</li>
+        <li>Ingen rapportert aktivitet (dormant company)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Mistenkelige transaksjoner</h2>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0 46px;font-size:1.1em">
+        <div>
+          <p>Transaksjoner egnet for <strong>plassering</strong>:</p>
+          <ol><li>Innskudd av kontanter</li></ol>
+          <p>Transaksjoner egnet for <strong>tilsløring</strong>:</p>
+          <ol>
+            <li>Uttak/innskudd av kontanter</li>
+            <li>Kjøp/salg av diamanter, klokker, …</li>
+            <li>Transaksjon til/fra land med bankhemmelighold</li>
+            <li>Raske transaksjoner inn og ut av konto</li>
+          </ol>
+        </div>
+        <div>
+          <p>Transaksjoner som unngår AML:</p>
+          <ol>
+            <li>Transaksjoner til land/banker med svake AML-systemer</li>
+            <li>Kryptovaluta</li>
+          </ol>
+          <p>Transaksjoner som gjør hvitvaskingen billig/enkel:</p>
+          <ol>
+            <li>Store summer</li>
+            <li>Bruk av stråselskaper</li>
+          </ol>
+          <p>Uvanlige transaksjoner</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Spillet mellom hvitvasking og AML ===== -->
+    <section class="center"><h2>Spillet mellom hvitvasking og AML</h2></section>
+
+    <section>
+      <h2>Spillet mellom hvitvasking og AML</h2>
+      <figure class="img-omitted" data-file="grimstad.png" aria-label="Erling Grimstad"><figcaption>Bilde utelatt i åpen versjon · <a href="https://www.nrk.no/norge/bekymret-for-norske-forhold-etter-ny-brennpunkt-dokumentar-1.16900374">Faksimile: NRK</a></figcaption><!--teach:img <img src="assets/grimstad.png" alt="Erling Grimstad" style="max-height:240px"> --></figure>
+      <blockquote>Profesjonelle hvitvaskere er mennesker som vet hvordan systemet vårt fungerer, hvilke krav som gjelder, og hvordan kontrolltiltak kan omgås</blockquote>
+      <p class="src">Erling Grimstad (NRK)</p>
+    </section>
+
+    <section class="center">
+      <p class="big">Anta at banken overvåker alle transaksjoner via stråselskaper</p>
+      <p>Hva burde hvitvasker gjøre?</p>
+    </section>
+
+    <section>
+      <h2>Hvitvasking gjennom reelle selskaper</h2>
+      <blockquote>«Do you have any companies that you control? They got to be companies with substance, not just little because I can open companies all day. You understand, companies with a bit of history, it does not really matter – Norwegian, Danish, British, it can be anything, do you understand, anything basically that you have control of.»</blockquote>
+      <p class="src">WhatsApp-melding fra Luka til norsk finansmann</p>
+    </section>
+
+    <section>
+      <figure class="img-omitted" data-file="jonsson_fa.png" aria-label="Finansavisen-oppslag"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Finansavisen</figcaption><!--teach:img <img src="assets/jonsson_fa.png" alt="Finansavisen-oppslag">
+      <p class="src">Finansavisen</p> --></figure>
+    </section>
+
+    <section>
+      <h2>Fiktive fakturaer</h2>
+      <figure class="img-omitted" data-file="fiktiv_faktura.png" aria-label="Fiktiv faktura"><figcaption>Bilde utelatt i åpen versjon</figcaption><!--teach:img <img src="assets/fiktiv_faktura.png" alt="Fiktiv faktura" style="max-height:240px"> --></figure>
+      <blockquote>When it comes to invoices for larger amounts, we have to come up with something credible. […] The transfer can, for example, be a loan to invest in real estate.</blockquote>
+      <p class="src">Melding fra Pål til Luka</p>
+    </section>
+
+    <section>
+      <h2>Hvitvasking gjennom reelle selskaper er dyrere</h2>
+      <ul>
+        <li>Lastebilsjåføren David fikk 5%</li>
+        <li>Mangemillionæren Pål ble tilbudt 25%</li>
+      </ul>
+      <p>Selv om sannsynligheten for å bli oppdaget er større for David</p>
+      <p><strong>Hvorfor?</strong></p>
+    </section>
+
+    <section>
+      <h2>Et mulig svar</h2>
+      <ul>
+        <li>David er gjeldstynget og trenger desperat penger
+          <ul><li>Er villig til å risikere fengsel for 850,000</li></ul>
+        </li>
+        <li>Pål har allerede mye penger
+          <ul><li>Trenger bedre betalt for å risikere fengsel</li></ul>
+        </li>
+      </ul>
+      <p>Med andre ord: Kostnaden ved å gå i fengsel <strong>målt i kroner</strong> er lavere for David</p>
+    </section>
+
+    <!-- ===== Hvordan burde bankens AML-system være? ===== -->
+    <section class="center"><h2>Hvordan burde bankens AML-system være?</h2></section>
+
+    <section><div class="pollmount" data-poll="aml_selskaper"></div></section>
+
+    <section>
+      <h2>Diskusjon</h2>
+      <p>Hvilke selskaper burde banken overvåke?</p>
+      <ol>
+        <li>Mest stråselskaper</li>
+        <li>Like mye alle selskaper</li>
+      </ol>
+    </section>
+
+    <!-- ===== Svar: Mest stråselskaper · Spillteori (Grunnlag) ===== -->
+    <section class="center"><h2>Svar: Mest stråselskaper</h2></section>
+    <section class="center">
+      <h2>Spillteori</h2>
+      <p class="caption muted">Kursboka: <a href="../book.html#spillteori"><em>Kapittel 7: Spillteori</em></a></p>
+    </section>
+
+    <section>
+      <h2>Spillet mellom hvitvasking og AML</h2>
+      <img src="assets/aml_ml_game.png" alt="Spillmatrise hvitvasking–AML">
+      <p class="src">{−1, 1} = {hvitvaskers utfall, bankens utfall}</p>
+    </section>
+
+    <section>
+      <h2>Overvåke alle selskaper like mye</h2>
+      <img src="assets/aml_ml_game.png" alt="Spillmatrise" style="max-height:320px">
+      <p>Hva hvis banken bruker halvparten av ressursene til å overvåke stråselskap og resten på andre selskap? (Dette kalles en <em>blandet strategi</em> i spillteori)</p>
+    </section>
+
+    <section>
+      <h2>Blandet strategi</h2>
+      <img src="assets/aml_ml_mixed.png" alt="Blandet strategi" style="max-height:440px">
+    </section>
+
+    <section>
+      <h2>Overvåke alle selskaper like mye</h2>
+      <img src="assets/aml_ml_game.png" alt="Spillmatrise" style="max-height:260px">
+      <p>Hva hvis banken bruker halvparten av ressursene til å overvåke stråselskap og resten på andre selskap? (<em>blandet strategi</em>)</p>
+      <img src="assets/aml_ml_mixed2.png" alt="Blandet strategi" style="max-height:240px">
+    </section>
+
+    <section>
+      <h2>Overvåke alle selskaper like mye</h2>
+      <img src="assets/aml_ml_mixed2.png" alt="Blandet strategi" style="max-height:300px">
+      <p>Hvitvasker vil bruke stråselskap siden det er billigst og faren for å bli oppdaget er den samme</p>
+      <p>Banken får −0.5 (bedre enn −1)</p>
+    </section>
+
+    <section>
+      <h2>Samme type spill som stein saks papir</h2>
+      <img src="assets/rock_scissor.png" alt="Stein saks papir" style="max-height:340px">
+      <p>Ikke optimalt å alltid velge saks…</p>
+    </section>
+
+    <section><h2>Optimal overvåking</h2><img src="assets/aml_ml_mixed3.png" alt="Optimal overvåking"></section>
+    <section><h2>Optimal overvåking</h2><img src="assets/aml_ml_mixed4.png" alt="Optimal overvåking"></section>
+
+    <section>
+      <h2>Optimal overvåking</h2>
+      <img src="assets/aml_ml_mixed4.png" alt="Optimal overvåking" style="max-height:300px">
+      <ul>
+        <li>Optimalt å overvåke stråselskap mer siden de er billigere for hvitvasker</li>
+        <li>Hvitvaskere er her likegyldig mellom å bruke stråselskap og vanlige selskap</li>
+      </ul>
+    </section>
+
+    <!-- ===== Store beløp ===== -->
+    <section class="center"><h2>Store beløp</h2></section>
+
+    <section><div class="pollmount" data-poll="aml_smurf_strategi"></div></section>
+
+    <section>
+      <h2>Smurfing</h2>
+      <p>= dele opp store pengebeløp i mindre beløp for å unngå rapporteringsgrenser</p>
+      <p>Uvanlig mange transaksjoner rett under grensa:</p>
+      <figure class="img-omitted" data-file="bunching.png" aria-label="Bunching under grensa"><figcaption>Bilde utelatt i åpen versjon</figcaption><!--teach:img <img src="assets/bunching.png" alt="Bunching under grensa" style="max-height:320px">
+      <p class="src">Chainalysis 2024</p> --></figure>
+    </section>
+
+    <!-- ===== Hvordan burde banken respondere på smurfing? ===== -->
+    <section class="center"><h2>Hvordan burde banken respondere på smurfing?</h2></section>
+
+    <section><div class="pollmount" data-poll="aml_smurfing"></div></section>
+
+    <!-- ===== Svar: Mest store transaksjoner ===== -->
+    <section class="center"><h2>Svar: Mest store transaksjoner</h2></section>
+
+    <section>
+      <h2>Optimal respons på smurfing</h2>
+      <ul>
+        <li>Det er billigere for hvitvasker å «vaske» ved hjelp av større transaksjoner</li>
+        <li>Transaksjoner med høyere verdier bør derfor overvåkes mer</li>
+        <li>Men lave verdier burde også overvåkes for å unngå at AML omgås via smurfing</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Optimal overvåking</h2>
+      <ol>
+        <li>Ikke la noe noen type transaksjoner være helt uten AML
+          <ul><li>Har banken ett produkt uten AML vil hvitvaskere bruke dette produktet</li></ul>
+        </li>
+        <li>Ha mest kontroll av transaksjoner som er billigest/enklest for hvitvaskere å bruke
+          <ul>
+            <li>Bruk av stråselskaper</li>
+            <li>Kontanter</li>
+            <li>Transaksjoner til/fra land med bankhemmelighold</li>
+            <li>…</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== Risikobasert tilnærming ===== -->
+    <section class="center"><h2>Risikobasert tilnærming</h2></section>
+
+    <section>
+      <h2>Risikovurdering</h2>
+      <blockquote>
+        <strong>§ 6. Risikobaserte tiltak</strong><br>
+        Rapporteringspliktige skal ved anvendelsen av denne loven legge til grunn vurderinger av risiko for hvitvasking og terrorfinansiering.<br><br>
+        <strong>§ 7. Virksomhetsinnrettet risikovurdering</strong><br>
+        […] Ved risikovurderingen […] skal den rapporteringspliktige blant annet ta i betraktning
+        a. egen virksomhet […] b. virksomhetens produkter, tjenester og kundeforhold c. type kunder og kundegrupper d. geografiske forhold
+      </blockquote>
+      <p class="src">Hvitvaskingsloven</p>
+    </section>
+
+    <section>
+      <h2>Risikobaserte tiltak</h2>
+      <blockquote>(1) Rapporteringspliktige skal gjennomføre kundetiltak […] og løpende oppfølging […] <strong>på grunnlag av en vurdering av risiko</strong> for hvitvasking […]</blockquote>
+      <p class="src">Hvitvaskingsloven § 9</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="aml_sjekk_forst"></div></section>
+
+    <section>
+      <h2>Svar: A</h2>
+      <ul>
+        <li>Målet med AML er å gjøre hvitvasking kostbart
+          <ul>
+            <li>Sjekk av A straffer en hvitvasker med 50% sannsynlighet</li>
+            <li>Sjekk av B straffer en hvitvasker med 10% sannsynlighet</li>
+          </ul>
+        </li>
+        <li>Sjekk av A øker kostnaden for hvitvaskere mest</li>
+      </ul>
+    </section>
+
+    <!-- ===== Hva er risiko? ===== -->
+    <section class="center"><h2>Hva er risiko?</h2></section>
+
+    <section><div class="pollmount" data-poll="aml_risiko"></div></section>
+
+    <section>
+      <h2>Et mulig svar</h2>
+      <ul>
+        <li>Målet med AML er å gjøre hvitvasking kostbart</li>
+        <li>Forventet verdi som kan inndras fra hvitvaskere:
+          <ul>
+            <li>A: NOK 100 × 50% = NOK 50</li>
+            <li>B: NOK 10 mill × 10% = NOK 1 mill</li>
+          </ul>
+        </li>
+        <li>Sjekk av B øker kostnaden for hvitvaskere mest</li>
+        <li>Transaksjon B burde derfor anses som med høyest «risiko»</li>
+      </ul>
+      <p style="font-size:.85em">NB: Kostnaden ved å sjekke transaksjonene burde også telle</p>
+    </section>
+
+    <section>
+      <h2>Risiko = sannsynlighet × konsekvens</h2>
+      <figure class="img-omitted" data-file="dnb_risiko.png" aria-label="DNBs risikovurdering"><figcaption>Bilde utelatt i åpen versjon · Kilde: DNB (AML-dokument)</figcaption><!--teach:img <img src="assets/dnb_risiko.png" alt="DNBs risikovurdering" style="max-height:580px">
+      <p class="src">DNBs Risikovurdering</p> --></figure>
+    </section>
+
+    <!-- ===== Prisen for AML ===== -->
+    <section class="center"><h2>Prisen for AML</h2></section>
+
+    <section>
+      <figure class="img-omitted" data-file="aml_dyrt.png" aria-label="AML er dyrt"><figcaption>Bilde utelatt i åpen versjon</figcaption><!--teach:img <img src="assets/aml_dyrt.png" alt="AML er dyrt">
+      <p class="src">Finanswatch 2022</p> --></figure>
+    </section>
+
+    <section><div class="pollmount" data-poll="aml_hvorfor_bank"></div></section>
+
+    <section>
+      <h2>Mulig svar</h2>
+      <ul>
+        <li>Siden bankene allerede har kundekontakt etc er det billigere at bankene gjør det enn at Økokrim gjør det</li>
+        <li>En nytte-kostnadsanalyse vil derfor konkludere med at det er best at bankene har ansvaret</li>
+      </ul>
+    </section>
+
+    <!-- ===== Men burde ikke bankene kompenseres for arbeidet? ===== -->
+    <section class="center"><h2>Men burde ikke bankene kompenseres for arbeidet?</h2></section>
+
+    <section><div class="pollmount" data-poll="aml_hvem_betaler"></div></section>
+
+    <section><h2>Markedet for banktjenester</h2><svg viewBox="0 0 720 400" role="img" aria-label="Markedet for banktjenester: konsumentoverskudd (rødt) over likevektsprisen og produsentoverskudd (blått) under, ved likevekt (M₁, P₁)" style="width:64%;max-width:760px;height:auto;font-family:inherit;font-size:18px"><defs><marker id="f1ax" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs><line x1="95" y1="345" x2="95" y2="55" stroke="#555" stroke-width="2.4" marker-end="url(#f1ax)"/><line x1="95" y1="345" x2="660" y2="345" stroke="#555" stroke-width="2.4" marker-end="url(#f1ax)"/><text x="89" y="51" text-anchor="end" fill="#555">Pris</text><text x="656" y="371" text-anchor="end" fill="#555">Mengde</text><path d="M95.0,209.8 L95.0,93.7 L358.8,209.8 Z" fill="#d1495b" fill-opacity="0.2" stroke="none"/><path d="M95.0,209.8 L95.0,332.5 L358.8,209.8 Z" fill="#3676c4" fill-opacity="0.2" stroke="none"/><line x1="122.0" y1="105.6" x2="554.8" y2="296.0" stroke="#d1495b" stroke-width="3"/><text x="562.8" y="302.0" fill="#d1495b" font-weight="700">E</text><line x1="138.3" y1="312.4" x2="571.1" y2="111.1" stroke="#3676c4" stroke-width="3"/><text x="579.1" y="111.1" fill="#3676c4" font-weight="700">T</text><g stroke="#9a9a9a" stroke-width="1.4" stroke-dasharray="4 4"><line x1="95" y1="209.8" x2="358.8" y2="209.8"/><line x1="358.8" y1="209.8" x2="358.8" y2="345"/></g><circle cx="358.8" cy="209.8" r="5" fill="#222"/><text x="87" y="214.8" text-anchor="end" fill="#333" font-size="16">P₁</text><text x="358.8" y="367.0" text-anchor="middle" fill="#333" font-size="16">M₁</text></svg></section>
+    <section><h2>Markedet for banktjenester</h2><img src="assets/incidence-2.png" alt="Skatteincidens"></section>
+    <section><h2>Markedet for banktjenester</h2><img src="assets/incidence-0.png" alt="Skatteincidens"></section>
+    <section><h2>Markedet for banktjenester</h2><img src="assets/incidence-1.png" alt="Skatteincidens"></section>
+    <section><h2>Markedet for banktjenester</h2><img src="assets/incidence-3.png" alt="Skatteincidens"></section>
+
+    <section>
+      <h2>Markedet for banktjenester</h2>
+      <ul>
+        <li>Hvem som betaler avhenger av:
+          <ul>
+            <li>Tilbudselastisiteten</li>
+            <li>Etterspørselsesalstisiteten</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section><h2>Konstant marginalkostnad</h2><img src="assets/incidence-4.png" alt="Konstant marginalkostnad"></section>
+
+    <section>
+      <h2>Konstant marginalkostnad</h2>
+      <ul>
+        <li>Anta det koster 100 kr for banken å tilby konto til en kunde</li>
+        <li>Konkurranse mellom bankene gjør at prisen blir 100 kr
+          <ul><li>Om DNB tar 102 kr har Nordea insentiv tilby for 101 kr osv</li></ul>
+        </li>
+        <li>Prisen settes lik kostnaden</li>
+        <li>Om kostnaden øker til 150 kr pga AML øker prisen til 150 kr</li>
+        <li>AML-kostnadene veltes over på kundene</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Kundene betaler</h2>
+      <blockquote>«I fjor innførte Danske Bank et årlig gebyr på 5000 kroner for storkunder. Grunnen de oppga til kundene var veksten i regulatoriske krav og dokumentasjonskrav, herunder AML»</blockquote>
+      <p class="src">BankShift</p>
+    </section>
+
+    <!-- ===== Bankenes insentiver ===== -->
+    <section class="center"><h2>Bankenes insentiver</h2></section>
+
+    <section><h2>Bankenes insentiver</h2><figure class="img-omitted" data-file="dnb_bot.png" aria-label="DNB-bot"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Dagens Næringsliv (DN)</figcaption><!--teach:img <img src="assets/dnb_bot.png" alt="DNB-bot"> --></figure><p class="src">Faksimile: Dagens Næringsliv (DN)</p></section>
+
+    <section>
+      <h2>Bankenes insentiver</h2>
+      <blockquote>I frykt for å bli bøtelagt er bankenes arbeid med anti-hvitvask i stor grad innrettet på å redusere risikoen for å bli bøtelagt, fremfor å forebygge og avdekke hvitvasking.</blockquote>
+      <p class="src">Andreas P. Engstrand (DN)</p>
+    </section>
+
+    <section>
+      <h2>Oppsummering: Hvitvasking og AML</h2>
+      <p>Vi har sett at økonomisk teori kan brukes til å forklare</p>
+      <ol>
+        <li>hvorfor hvitvasking er straffbart</li>
+        <li>hvordan hvitvasking straffes</li>
+        <li>hva som er effektiv anti-hvitvask</li>
+        <li>hvorfor banker (og andre rapporteringspliktige) har fått ansvaret for AML</li>
+        <li>hvorfor disse ikke trenger å bli kompensert for AML-arbeidet.</li>
+      </ol>
+      <p>Vi har brukt:</p>
+      <ul>
+        <li>nytte-kostnadanalyse</li>
+        <li>markedsteori</li>
+        <li>spillteori</li>
+        <li>den økonomiske teorien om kriminalitet</li>
+      </ul>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();   // adds the "Vis transkript" toggle when the deck has a transcript
+</script>
+</body>
+</html>

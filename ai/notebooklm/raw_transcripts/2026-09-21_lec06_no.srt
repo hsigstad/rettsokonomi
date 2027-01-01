@@ -1,0 +1,2589 @@
+1
+00:00:45,070 --> 00:00:53,630
+[Transcrição gerada automaticamente. Podem ter sido aplicadas edições para maior clareza.]
+Jeg vil ikke komme til forelesning. I dag skal vi begynne med å gå gjennom denne fjerde eksamens øvingen, og så skal vi fortsette med kontraktsrett.
+
+2
+00:00:55,390 --> 00:01:01,390
+Så bare sånn at dere alle vet Hvor dere finner det fulle eksemplaret.
+
+3
+00:01:03,390 --> 00:01:06,990
+Nå går dere inn på nettsiden, og så kan du trykke på Eksempel svar.
+
+4
+00:01:08,270 --> 00:01:12,030
+Her finner jeg det. Mitt svar som er på en måte en besvarelse.
+
+5
+00:01:15,270 --> 00:01:19,910
+Jeg skal bare kjapt gå gjennom det, så leser dere det selv.
+
+6
+00:01:21,310 --> 00:01:32,230
+Hmmm. Så spørsmålet i eksamensøving fire var om all alle ressursene som bankene bruker på AML er verdt det.
+
+7
+00:01:33,190 --> 00:01:38,270
+Det er et veldig viktig spørsmål, og vi får ikke svaret på det fordi det avhenger av ting vi ikke kan måle.
+
+8
+00:01:38,630 --> 00:01:42,550
+Men spørsmålet er hvilke faktorer er det som påvirker om det er verdt det eller ikke?
+
+9
+00:01:50,070 --> 00:01:56,830
+Og da var det en nytte kostnadsanalyse som dere skulle bruke, og se om nytten er høyere kostnader Hmmm.
+
+10
+00:01:57,990 --> 00:02:08,990
+Og viktig at nytten ved AML er ikke mindre hvitvasking, men mindre kriminalitet og færre kostnader forbundet med den originale kriminaliteten.
+
+11
+00:02:10,910 --> 00:02:16,630
+Hvitvaskingen i seg selv er ikke noe veldig kostbar, det er kun en overføring av penger, men kostbar kost.
+
+12
+00:02:18,950 --> 00:02:24,630
+Selve kostnadene ved hvitvaskingen går egentlig nesten på kostnadene ved AML,
+
+13
+00:02:25,030 --> 00:02:30,750
+fordi siden man har AML så blir det vanskeligere for de kriminelle å hvitvaske.
+
+14
+00:02:31,190 --> 00:02:33,670
+De må bruke mye ressurser på det. Det er en kostnad for samfunnet.
+
+15
+00:02:37,590 --> 00:02:41,950
+Selvfølgelig, om man ikke hadde hatt AML så måtte vi brukt noe penger på hvitvasking, men mye mindre.
+
+16
+00:02:42,910 --> 00:02:46,070
+Så vi regner alltid med kostnadene å vitne til de kriminelle også,
+
+17
+00:02:46,790 --> 00:02:52,990
+sånn at kostnadene ved mer avansert hvitvasking for å omgå AML systemet, det er en netto kostnad for samfunnet.
+
+18
+00:02:53,910 --> 00:03:00,470
+De personene som driver med hvitvasking. De kunne ha gjort noe annet mer nyttig enn å drive med hvitvasking,
+
+19
+00:03:01,510 --> 00:03:08,390
+så det er en kostnad hvis det eneste han gjør er at at de kriminelle må bruke mye penger på å og ressurser på hvitvasking,
+
+20
+00:03:08,870 --> 00:03:16,150
+men ikke den originale kriminaliteten går ned, så er det. Så er det ikke verdt det.
+
+21
+00:03:20,870 --> 00:03:26,310
+Det store spørsmålet er hvor mye kriminaliteten går ned. Og spørsmål.
+
+22
+00:03:27,230 --> 00:03:30,990
+Det er ikke hvor mye, men hvilke faktorer er det som avgjør hvor mye?
+
+23
+00:03:31,230 --> 00:03:33,190
+Og da må man bruke økonomisk teori.
+
+24
+00:03:35,630 --> 00:03:41,630
+Og for å tenke på hvordan det påvirker den originale kriminaliteten, så må dere tenke på hvordan AML påvirker prisen på hvitvasking,
+
+25
+00:03:43,630 --> 00:03:48,510
+altså hvor dyrt det blir for de kriminelle å hvitvaske,
+
+26
+00:03:48,950 --> 00:03:54,480
+og man kan også ta med alt for mye har med å gjøre at de originale kriminelle blir tatt i en større grad.
+
+27
+00:03:57,160 --> 00:04:03,800
+For alle disse tingene påvirker hvor mye profitt som de kriminelle sitter igjen med.
+
+28
+00:04:04,560 --> 00:04:11,120
+Så hvis disse kostnadene er høye, så vil man håpe at kriminaliteten går ned fordi en del kriminalitet ikke lenger blir lønnsomt,
+
+29
+00:04:12,240 --> 00:04:17,280
+og man sparer de sosiale kostnadene knyttet til den kriminaliteten som ikke lenger blir begått.
+
+30
+00:04:20,560 --> 00:04:30,880
+Så for å. For å tenke på hvor mye har mer, øker kostnadene på hvitvasking, så må man bruke teorien om rasjonelle kriminelle.
+
+31
+00:04:34,280 --> 00:04:39,560
+I dette tilfellet på på hvitvaskene. Ideen er at hvitvaskerne.
+
+32
+00:04:42,880 --> 00:04:43,400
+De må jo ha betalt.
+
+33
+00:04:46,600 --> 00:04:55,710
+Hvis det er straffbart for å bli oppdaget, og hvis hvitvasking er straffbart og AML gjør at det øker sannsynligheten for at hvitvaskene blir tatt.
+
+34
+00:04:56,350 --> 00:05:00,150
+Så vil de måtte kreve en høyere pris for det.
+
+35
+00:05:01,910 --> 00:05:08,630
+I mitt besvarelse har jeg på en måte et tallleksempel. Det er veldig lurt å ha sånne talleksempler for å vise at dere skjønner det.
+
+36
+00:05:08,750 --> 00:05:12,390
+Vi skal ikke gå gjennom dette dette her. Hmmm.
+
+37
+00:05:21,550 --> 00:05:28,150
+Så spørsmålet er etter disse kostnadene som hvor mye man må betale hvitvaskingen av, avhengig av hvor mye risiko hvitvaskingen tar,
+
+38
+00:05:28,430 --> 00:05:38,550
+og også hvor mye ressurser i hvitvasker en må bruke på å omgå AML, sånn at kostnadene ved det å gjøre hvitvaskingen er mer komplisert,
+
+39
+00:05:39,430 --> 00:05:45,670
+og dyr er på en måte kan jo også føre til at det blir redusert kriminalitet fordi de kriminelle sitter igjen med mindre,
+
+40
+00:05:47,470 --> 00:05:54,900
+sånn at det på en måte er det bra, men man må også regne det som en kostnad, på samme måte som det at de kriminelle sitter i fengsel.
+
+41
+00:05:55,180 --> 00:05:58,820
+Det er en kostnad for samfunnet, selv om vi ønsker straffen.
+
+42
+00:06:06,780 --> 00:06:10,900
+Ja, så de faktorene etter mitt svar som påvirker hvor mye av mer øke prisen på
+
+43
+00:06:11,020 --> 00:06:14,900
+hvitvasking er hvor mye av eller øker sjansen for at hvitvask kunne bli tatt?
+
+44
+00:06:15,700 --> 00:06:25,700
+Hvis hvitvaskerne klarer å omgå AML systemene og å unngå å bli tatt, så ville de på en måte risikoen for hvitvaskerne ikke være så veldig høy.
+
+45
+00:06:26,700 --> 00:06:30,420
+Så dette om denne sannsynligheten går opp eller ikke,
+
+46
+00:06:30,620 --> 00:06:36,700
+avhengig av hvor vanlig dette arbeidet systemet er, selvfølgelig hva straffen for hvitvasking er.
+
+47
+00:06:39,780 --> 00:06:44,940
+Og hvor mye ressurser hvitvasking må bruke på å omgå. En av de mest spennende.
+
+48
+00:06:48,100 --> 00:06:52,940
+Den siste poenget er at når man tenker på de sosiale kostnadene til kriminaliteten,
+
+49
+00:06:53,540 --> 00:06:57,500
+så er det greit å kommentere på at det er ikke sånn som vi så i øving en.
+
+50
+00:06:58,380 --> 00:06:59,380
+Et tyveri på 100 null.
+
+51
+00:07:00,540 --> 00:07:10,540
+Kostnaden for samfunnet er 100 null, så man må ideelt klare å regne om de kriminelle handlingene som man unngår til de sosiale kostnadene i samfunnet.
+
+52
+00:07:11,260 --> 00:07:17,980
+Det er selvsagt veldig vanskelig å gjøre i praksis, men det betyr ikke at man bare skal si okay, kostnaden er 100 null for det.
+
+53
+00:07:23,100 --> 00:07:27,220
+Er det noen spørsmål? Var det?
+
+54
+00:07:27,820 --> 00:07:30,260
+Leser du veldig detaljene selv? Og hvis det er noen som må.
+
+55
+00:07:30,580 --> 00:07:36,100
+Men hvis noen hadde noen andre ting som ikke jeg har nevnt og lurer på om det er riktig eller ikke, kan jeg gjerne spørre.
+
+56
+00:07:43,180 --> 00:07:47,350
+Hvis jeg har skrevet egne svar så kan dere lime inn i Notebook.
+
+57
+00:07:48,110 --> 00:07:52,110
+LM For å få tilbakemeldinger. Og svaret det er selvfølgelig generert.
+
+58
+00:07:53,390 --> 00:07:58,550
+Så. Det er ingen garanti for at alle kommentarene er helt preferert.
+
+59
+00:07:59,030 --> 00:08:03,870
+Men men, ofte er det ganske greit. Bedre enn å ikke få noen kommentar.
+
+60
+00:08:06,510 --> 00:08:11,150
+Hvis dere får kommentarer på en notebook eller en som dere lurer på om er riktig eller ikke, så kan dere gjerne spørre det ut.
+
+61
+00:08:16,470 --> 00:08:23,910
+Hmmm ja. Ja, det siste poenget er at spørsmålet er satt opp på en eller annen måte på en måte,
+
+62
+00:08:24,150 --> 00:08:33,670
+for å prøve å lure dere at jeg hadde fortsatt hvitvasket selv med anmeldelse av hvitvaskes det for så så mye, ergo er det mislykket.
+
+63
+00:08:36,030 --> 00:08:40,710
+Den konklusjonen følger ikke, fordi for det første så kan det være at hvitvaskingen er der mye mer.
+
+64
+00:08:41,390 --> 00:08:52,140
+Hvis det ikke hadde vært for hammer. Og for det andre så Sværvirkningene av AML er også via kostnaden ved hvitvasking,
+
+65
+00:08:52,580 --> 00:08:59,620
+så du kan ha at kostnadene ved hvitvasking har blitt høyere, og det er forhåpentligvis for mindre kriminalitet.
+
+66
+00:09:10,020 --> 00:09:13,460
+Okay, hvis det ikke er noen spørsmål om det, så skal jeg gå over til kontraktsrett.
+
+67
+00:09:16,580 --> 00:09:21,740
+Dette er da økonomisk analyse av kontraktsrett, ikke ikke kontraktsrett i seg selv.
+
+68
+00:09:25,260 --> 00:09:30,540
+Vi har kommet et stykke på vei. Vi skal nå snakke om avtalevilkår.
+
+69
+00:09:31,420 --> 00:09:35,700
+Hvordan designer man gode kontrakter? Det er et veldig nyttig.
+
+70
+00:09:37,500 --> 00:09:40,020
+I hvert fall tenker jeg at det vil være en nyttig, nyttig ting.
+
+71
+00:09:42,620 --> 00:09:50,270
+For det første så er det, er det alltid et spørsmål hvor økonomisk teori passer veldig godt til å analysere.
+
+72
+00:09:51,430 --> 00:09:53,710
+For det andre er det kanskje noe som en del som kommer borti,
+
+73
+00:09:54,190 --> 00:09:57,790
+at man sitter med noen kontrakter og tenker at dette skal vi inkludere i denne klausulen eller ikke.
+
+74
+00:09:58,310 --> 00:10:03,390
+Så at denne delen handler om å tenke på hva er gode klausuler i en kontrakt?
+
+75
+00:10:10,070 --> 00:10:13,510
+Hvis dere husker denne casen med Marthe og Peder?
+
+76
+00:10:14,950 --> 00:10:19,230
+Marthe kjøper en seilbåt av Peder. Dette er et veldig enkelt spørsmål.
+
+77
+00:10:19,590 --> 00:10:23,430
+Dette handler om kontraktsvilkår. Hvilke klausuler har man i kontrakten?
+
+78
+00:10:24,630 --> 00:10:31,510
+Spørsmålet er veldig enkelt. Bonde Marte hentet denne båten i Kristiansand hvor Peder har bygget den.
+
+79
+00:10:31,910 --> 00:10:35,830
+Eller burde Peder frakte den til Oslo? Selvfølgelig.
+
+80
+00:10:37,110 --> 00:10:44,180
+Og om det er hvem det er eller ikke, kan jo avhenge av del faktorer, sånn at når dere svarer her så.
+
+81
+00:10:45,500 --> 00:10:50,980
+Dere må ikke velge, men dere kan skrive litt om Marthe hvor du henter vis fordi sannsynligvis er det sånn og sånn.
+
+82
+00:10:51,180 --> 00:10:54,700
+Eller det vil avhenge av noen faktorer. Hva som er best.
+
+83
+00:10:55,540 --> 00:11:03,260
+Så diskuter dette sammen og og prøv å tenke hva Hva ville vært en god klausul i denne posten?
+
+84
+00:11:11,660 --> 00:11:18,460
+Dere kan tenke på Hvis dere ønsker å ta et perspektiv, så tenk at dere er Marthe eller eller nei, vent litt, tenk at dere er Peder.
+
+85
+00:11:18,700 --> 00:11:22,180
+Er kanskje mest naturlig at Peder skriver i kontrakten er den som kommer med førsteutkastet.
+
+86
+00:11:22,780 --> 00:11:31,620
+Tenk at dere er Peder og skal skrive dette utkastet til en kontrakt. Hva vil du legge inn i kontrakten om levering eller ikke?
+
+87
+00:11:32,580 --> 00:11:42,780
+Vær så god! Så det kan jo være.
+
+88
+00:11:48,740 --> 00:11:55,460
+At det er vanskelig å gjøre noe. Med det.
+
+89
+00:11:58,140 --> 00:12:01,260
+Fordi da kan man finne ut om det fortsatt.
+
+90
+00:12:06,900 --> 00:12:14,220
+Er samme dag som går til neste år, så blir det det to ganger.
+
+91
+00:12:16,380 --> 00:12:24,980
+Eller? Hvis vi skal bevise det så er det ikke lenger.
+
+92
+00:12:27,740 --> 00:12:31,180
+Så det er sånn det er.
+
+93
+00:12:34,620 --> 00:12:39,140
+På meg. Jeg. Jeg skjønner hva du mener.
+
+94
+00:12:39,540 --> 00:12:47,260
+Ja, jeg vet jeg leste med dere pensum. Nå skal jeg gi deg hele tiden.
+
+95
+00:12:47,580 --> 00:12:52,020
+De første par timene spiller ingen rolle, men på scenen som er laget for spørsmål.
+
+96
+00:12:53,180 --> 00:12:58,780
+Du må jobbe i noen timer. Det er helt greit. Men da snakker vi om at du vet ingenting.
+
+97
+00:13:00,020 --> 00:13:03,180
+Takk for det. Bare for å kommentere det som allerede har kommet opp.
+
+98
+00:13:03,380 --> 00:13:07,740
+Dette er en fin start, men gjerne skrive. Hvorfor tenker dere at det er mest effektivt?
+
+99
+00:13:08,940 --> 00:13:19,340
+Hva er det som gjør at det er best? Hvis dere, Hvis det er ledig eller. Står det en ressurs så er det allerede kommet opp en time.
+
+100
+00:13:19,660 --> 00:13:25,060
+Et godt eksempel. Dersom du ikke vet om det.
+
+101
+00:13:44,260 --> 00:13:48,260
+Hmmm. Dette er et fint poeng. Jeg vet ikke hvordan det vil være i praksis.
+
+102
+00:13:48,580 --> 00:13:55,580
+Man kan jo se for seg at hvis Marte skal hente, så er det på en måte. Da tar hun den risikoen når hun tar over risikoen når hun.
+
+103
+00:13:55,900 --> 00:14:02,380
+Når hun da tar i mot båten i Kristiansand. Så hvis det skjer noe på veien til Oslo, så er det Marthe sitt problem.
+
+104
+00:14:05,060 --> 00:14:08,340
+Men hvis man ikke hadde hatt det, så ville det vært hvis hvis man hadde hatt Marthe henter den.
+
+105
+00:14:08,900 --> 00:14:14,020
+Men bedre er fortsatt ansvaret. Hvis det skjer noe på veien så ville det vært et problem.
+
+106
+00:14:14,620 --> 00:14:18,660
+En problematisk klausul, og vi skal snakke litt om det senere i dag.
+
+107
+00:14:19,820 --> 00:14:24,260
+Hvem som måtte bære risikoen for forskjellige ulykker. Da er det ting som skjer.
+
+108
+00:14:27,140 --> 00:14:33,100
+Hmmm. Dette poenget her. Er veldig fint.
+
+109
+00:14:33,540 --> 00:14:38,050
+Marte kan hente hva? Anta at man kan hente varen for 1 000 kr. For det første.
+
+110
+00:14:39,210 --> 00:14:42,490
+Eller ja, la meg kommentere på dette.
+
+111
+00:14:42,850 --> 00:14:46,850
+Anta at hun kan hente varen for 1 000 kr. Peder kan levere for 5000.
+
+112
+00:14:48,130 --> 00:14:52,250
+Derfor burde Marte hente varen fordi det vil gi størst nytteverdi. Dette er veldig fint.
+
+113
+00:14:55,370 --> 00:14:58,610
+Hva er poenget? Hva betyr dette? Du kan hente varen for 1 000 kr.
+
+114
+00:15:01,370 --> 00:15:05,610
+Sannsynligvis må det bety at for hennes hun har vært villig til å gjøre det for 1 000 kr,
+
+115
+00:15:07,130 --> 00:15:10,170
+men hun får ikke betalt for å gjøre det nødvendigvis i kontrakten.
+
+116
+00:15:10,650 --> 00:15:14,970
+Men det koster den ikke så mye å hente den på.
+
+117
+00:15:15,170 --> 00:15:23,290
+Peder. Kanskje han det. Hvis han skal kjøre hele veien til Oslo, så må han stoppe alt arbeidet sitt.
+
+118
+00:15:23,610 --> 00:15:29,850
+Det koster ham veldig mye å ta fri fra jobb, men kanskje Marte gjerne kunne tenkt seg en tur til Kristiansand uansett.
+
+119
+00:15:31,570 --> 00:15:35,370
+Kanskje hun har fri? At det ikke er fullt så kostbart for Marte og hensyn.
+
+120
+00:15:37,850 --> 00:15:47,810
+Dette er veldig, veldig fint. La meg komme med et en kommentar på det.
+
+121
+00:15:58,690 --> 00:16:08,250
+Så det er på en måte. Det er kanskje ikke åpenbart at Peder vil måtte ønske dette, siden da slipper Peder de 5000, Men er det åpen?
+
+122
+00:16:08,730 --> 00:16:15,490
+Vil også Marthe ønske denne klausulen, eller ville hun ønske at Peders skal leveres hvis dette er antagonisme?
+
+123
+00:16:19,890 --> 00:16:23,370
+Altså, for henne er det billigere å hente den, men det er fortsatt 1 000 kr.
+
+124
+00:16:24,250 --> 00:16:28,690
+På en måte ville det ikke vært bedre for Marthe at Peder leverte den.
+
+125
+00:16:37,210 --> 00:16:45,330
+Nå spurte jeg dere å være bedre, ikke sant? Så vet jeg fortsatt riktig, Men spørsmålet er Vil Marthe gå med på denne klausulen at hun skal hente?
+
+126
+00:16:50,770 --> 00:16:56,850
+Det kommer jo an på kostnadsfordelingen om hun betaler, enten hun må betale for frakten eller hente den.
+
+127
+00:16:57,530 --> 00:17:05,010
+Da er det jo på en måte vil en rasjonell Marte da mest sannsynlig hente i det tilfellet der.
+
+128
+00:17:05,410 --> 00:17:10,450
+Vi vet egentlig ikke om. Kanskje litt an på oss og hvordan hun verdsetter tid opp mot penger.
+
+129
+00:17:10,770 --> 00:17:19,410
+Men men. For det er jo et tidsaspekt her som ikke er inkludert der, at det tar tid å kjøre til Kristiansand å hente det også.
+
+130
+00:17:19,850 --> 00:17:25,130
+Og det kan jo ha jo også en på en måte en negativ nytte for henne å kjøre og hente det også.
+
+131
+00:17:26,370 --> 00:17:32,180
+Veldig bra at spørsmålet er hva som er blitt det siste først spørsmålet Hva er inkludert i de 1 000 kr?
+
+132
+00:17:33,060 --> 00:17:41,140
+Ideelt sett burde de denne kostnaden da ta med den tidskostnaden også, at det er hennes bruk av tid.
+
+133
+00:17:42,180 --> 00:17:46,980
+Det vil sannsynligvis være mer enn 1 000 kr, kanskje med mindre hun koser seg veldig på turen,
+
+134
+00:17:49,020 --> 00:17:54,100
+eller skal til Kristiansand for å besøke Dyreparken eller et eller annet før hun uansett skal dit.
+
+135
+00:17:57,660 --> 00:18:03,420
+For det første poenget så er det veldig riktig at man må tenke på hvordan vil dette påvirke prisen?
+
+136
+00:18:03,860 --> 00:18:07,460
+Altså, hvis smarte henter det, så vil hun slippe å betale.
+
+137
+00:18:08,340 --> 00:18:12,700
+Da vil hun sannsynlig få en bedre pris over noe fordi hun slipper å betale for det.
+
+138
+00:18:13,060 --> 00:18:18,980
+Kompenserer bedre på frakten. Og her, siden det koster PD 5000 å.
+
+139
+00:18:21,660 --> 00:18:29,210
+Frakte den til Oslo, så vil måtte han da ønske å legge til minst 5000 for å være villig til å ta på seg det.
+
+140
+00:18:30,650 --> 00:18:36,490
+Marthe ville ikke ønske det, fordi da vil hun heller ønske at hun henter dem og slippe å betale de 5000 i fraktkostnader.
+
+141
+00:18:38,690 --> 00:18:39,410
+Så poenget her er at.
+
+142
+00:18:43,490 --> 00:18:52,690
+Siden det er billigst for Marthe å hente, så burde begge være ønsket den klausulen fordi det gir seg størst nytteverdi med denne avtalen.
+
+143
+00:18:53,770 --> 00:19:01,850
+Man prøver å finne klausuler som gjør at den totale nytte nytten av avtalen blir høyest mulig,
+
+144
+00:19:02,090 --> 00:19:08,370
+og så kan man finne prisen etterpå som gjør at begge foretrekker den avtalen fremfor en alternativ.
+
+145
+00:19:09,370 --> 00:19:15,210
+Alternativet er at Peder leverer uansett hva prisen ville vært ved at Peder leverer.
+
+146
+00:19:16,130 --> 00:19:19,770
+Så ville man kunne finne en bedre kontrakt som er bedre for begge parter.
+
+147
+00:19:20,610 --> 00:19:26,210
+Hvor Marthe hevder et annet alternativ som kanskje ikke er fullt så tradisjonelt, er jo at.
+
+148
+00:19:26,690 --> 00:19:29,730
+Man kan også tenke seg at Peder kunne kompensert Marte for å slippe å levere.
+
+149
+00:19:30,290 --> 00:19:37,170
+Det er en annen variant av en avtaleklausul, kanskje, som kunne etterlevd det samme formålet.
+
+150
+00:19:37,730 --> 00:19:40,810
+Da ville jeg tenkt. Vil du ikke det?
+
+151
+00:19:41,330 --> 00:19:48,010
+Ja, altså hvordan? Akkurat hvordan man skriver det i kontrakten og skriver det som at det er en fraktkostnad som man slipper å betale,
+
+152
+00:19:48,370 --> 00:19:54,490
+eller at Marte kompenserer Peder for å slippe å levere det.
+
+153
+00:19:55,610 --> 00:19:59,770
+Det ville være på en måte det samme sett i mine øyne i hvert fall.
+
+154
+00:20:03,730 --> 00:20:13,650
+Er det mer kommentarer på dette? Det vi har gjort her er en veldig enkel kost nytte analyse.
+
+155
+00:20:14,130 --> 00:20:20,170
+Vi måtte se på kostnadene ved at Marte henter og sammenligner med kostnadene ved at Peder leverer,
+
+156
+00:20:20,570 --> 00:20:22,770
+og har funnet ut at det er billigst at Marte henter.
+
+157
+00:20:24,130 --> 00:20:34,490
+Dette fører til at alle nytten ved denne avtalen blir høyere, så man kan justere prisen sånn at begge sider får det bedre.
+
+158
+00:20:35,730 --> 00:20:40,850
+Derfor burde de begge være enige om denne klausulen. I denne kontrakten burde det stå at.
+
+159
+00:20:43,810 --> 00:20:49,450
+Dette er et veldig generelt prinsipp som dere skal kunne anvende på eksamen i en hvilken som helst kontrakt.
+
+160
+00:20:50,850 --> 00:20:56,450
+Dere kan få et spørsmål på eksamen. Burde man inkludere denne eller denne klausulen eller ikke?
+
+161
+00:20:57,570 --> 00:21:01,770
+Så skal dere tenke Hva er det som øker total nytte i denne kontrakten?
+
+162
+00:21:04,690 --> 00:21:10,650
+Og konklusjonen? Hvor det da være at den klausulen som øker verdiskapningen til kontrakten burde være det?
+
+163
+00:21:11,330 --> 00:21:17,250
+Begge sider burde være enige om. Hmmm.
+
+164
+00:21:18,170 --> 00:21:22,410
+Vi skal se et eksempel til. Senere.
+
+165
+00:21:27,770 --> 00:21:35,090
+Dette er mine tall. Hmm, ja, bare for å gjøre det helt klart og tydelig.
+
+166
+00:21:36,090 --> 00:21:47,810
+Anta at hvis Peder leverer. Så betaler Marte båten 1 000 kr eller 1 000 kr 1000 MT Ikke 1 million.
+
+167
+00:21:49,090 --> 00:21:54,690
+Hmmm. For er i mitt mindretall.
+
+168
+00:21:55,130 --> 00:21:58,290
+Så koster det 200 for Peder å levere og 100 for Marthe å hente.
+
+169
+00:22:00,650 --> 00:22:05,770
+Når kostnaden er tusen inkludert frakt så sitter Peder igjen med 800.
+
+170
+00:22:07,530 --> 00:22:11,090
+Marthe betaler tusen i stedet for denne kontrakten.
+
+171
+00:22:11,530 --> 00:22:18,890
+Så kunne de lagt inn en klausul om at Marthe henter og senket prisen til 850 for båten.
+
+172
+00:22:20,610 --> 00:22:28,610
+Da vil Peder få 850. Han slipper da denne kostnaden på 200 ved levering, så han sitter igjen med 850.
+
+173
+00:22:29,290 --> 00:22:34,210
+Det er høyere enn 800. Martin betaler 950. Betaler mindre enn tusen.
+
+174
+00:22:36,690 --> 00:22:41,130
+Begge parter foretrekker kontrakt to hvor Martin henter.
+
+175
+00:22:42,210 --> 00:22:45,930
+Dette var akkurat det samme som jeg sa i stad, Men bare for å gjenta det.
+
+176
+00:22:52,530 --> 00:23:00,570
+Så implikasjonen da, for hvordan vi kan tenke om kontrakter er at stort sett så vil begge parter
+
+177
+00:23:01,650 --> 00:23:07,130
+ønske en kontrakt som øker total nytte av en kontrakt som er kalorikseffektiv,
+
+178
+00:23:09,730 --> 00:23:12,890
+og en klausul burde inkluderes i kontrakten om de den gir mer nytte enn kostnadene.
+
+179
+00:23:15,730 --> 00:23:19,090
+Og partene kan samarbeide om å skrive en effektiv kontrakt.
+
+180
+00:23:19,900 --> 00:23:25,020
+Man skal ikke tenke på det. Å designe en kontrakt som noe man alltid må ha, må man sloss om hver eneste klausul.
+
+181
+00:23:27,820 --> 00:23:31,140
+Etter denne teorien så er det kun prisen som partene vil være uenige om.
+
+182
+00:23:31,580 --> 00:23:35,220
+Alle andre klausuler i kontrakten kan de samarbeide om å finne ut Hva er den beste løsningen?
+
+183
+00:23:35,620 --> 00:23:45,100
+Hva er det som vil skape mest verdi i dette forholdet? I praksis så kan det være at at man blir hvis man.
+
+184
+00:23:46,980 --> 00:23:55,060
+Dette er en veldig enkel økonomisk teori. Hvis man legger til noe om informasjonsproblemer og sånt, så kan det være at man på en måte.
+
+185
+00:23:58,460 --> 00:24:03,140
+Kan ende opp med å diskutere noen klausuler for å prøve å signalisere noen informasjon man har, Eller et eller annet,
+
+186
+00:24:03,380 --> 00:24:10,140
+Kan man kanskje se for seg mer kompliserte økonomiske modeller hvor dette ikke er sant, men med veldig ofte så.
+
+187
+00:24:11,060 --> 00:24:15,660
+Så tenk så er dette et godt utgangspunkt om at stort sett vil man være enige om alt unntatt prisen,
+
+188
+00:24:16,780 --> 00:24:20,770
+og man kan måtte sette seg sammen og samarbeide om å lage en god kontakt.
+
+189
+00:24:27,650 --> 00:24:34,170
+Vi kommer tilbake etter at jeg har gått gjennom dette, så skal vi diskutere øving fem.
+
+190
+00:24:35,930 --> 00:24:42,770
+Som da er en anmeldelse av dette. Nå.
+
+191
+00:24:42,970 --> 00:24:50,010
+La oss nå snakke litt om transaksjonskostnader, som er et annet tema som vil være viktig framover.
+
+192
+00:24:53,250 --> 00:24:56,610
+Så dette handler om transaksjonskostnader.
+
+193
+00:24:57,770 --> 00:25:08,490
+Kan kan være forskjellige ting. Men det er kostnader knyttet til til å få til en transaksjon som et eksempel her.
+
+194
+00:25:09,490 --> 00:25:15,130
+Denne selgeren prøver å selge deg Denne bilen sier den er så god som ny.
+
+195
+00:25:17,440 --> 00:25:20,960
+Hmmm. Vil du kjøpe bilen? Ville du kjøpt denne bilen?
+
+196
+00:25:22,040 --> 00:25:28,880
+Hmm. Du trenger ikke å diskutere det her, men bare du ville dere.
+
+197
+00:25:31,400 --> 00:25:37,160
+Kjøpt bilen av denne denne typen? Siden han sier det.
+
+198
+00:25:37,440 --> 00:25:46,600
+Den er så god som ny. Hmm ja, sannsynligvis ikke det.
+
+199
+00:25:46,960 --> 00:25:51,360
+Det er ikke sikkert du stoler på at den faktisk tilstanden er sånn som han sier.
+
+200
+00:25:52,640 --> 00:26:02,280
+Det er et veldig klassisk problem, og det gjør at en del handler som kanskje burde ha skjedd ikke skjer fordi man ikke stoler på hverandre.
+
+201
+00:26:02,680 --> 00:26:08,640
+Man sitter på forskjellig informasjon, og man tenker at man holder på å bli lurt, og man vil ikke kjøpe bilen.
+
+202
+00:26:08,920 --> 00:26:12,640
+Men kanskje egentlig er det en veldig god bil. Hmmm.
+
+203
+00:26:13,480 --> 00:26:17,530
+Så denne selgeren har egentlig et problem. Kjøperne stoler ikke på ham.
+
+204
+00:26:18,490 --> 00:26:25,610
+Hva kan han gjøre for å overbevise deg om at bilen faktisk er så god som han sier som den er?
+
+205
+00:26:26,130 --> 00:26:30,330
+Så hva kan selgeren gjøre for å få til en en handel allikevel?
+
+206
+00:26:30,890 --> 00:26:43,170
+Diskuter litt sammen. To.
+
+207
+00:26:45,610 --> 00:26:52,650
+Hvis det ikke er en garanti for å få den typen hvordan.
+
+208
+00:27:02,090 --> 00:27:05,690
+Kan du gjøre om på ting?
+
+209
+00:27:07,490 --> 00:27:11,690
+Vil du ikke få? Nei.
+
+210
+00:27:13,040 --> 00:27:16,680
+Okay, veldig bra. Så har vi allerede fått opp ting her som jeg var ute etter.
+
+211
+00:27:18,040 --> 00:27:24,320
+Garanti. Man på en måte skriver garanti. Det vil si, man skriver i kontrakten at dette er tilstanden.
+
+212
+00:27:24,840 --> 00:27:35,320
+Jeg garanterer at motoren fungerer på en måte, det vil si hvis den ikke fungerer når man snakker for eksempel.
+
+213
+00:27:37,120 --> 00:27:40,240
+Hmmm. De andre.
+
+214
+00:27:41,640 --> 00:27:47,840
+Man har også generelt. Beskyttelse som konsument hvis man kjøper noe man tror da.
+
+215
+00:27:48,120 --> 00:27:53,800
+Hvis man kjøper noe man man skulle tro fungerte og har god grunn til å tro at alt skulle fungere,
+
+216
+00:27:54,080 --> 00:27:57,200
+og så fungerer det ikke, så har man en del rettigheter, selv om det ikke står i kontrakten.
+
+217
+00:27:59,880 --> 00:28:03,400
+De andre. Den andre løsningen er Er dette godkjenninger? Sertifisering?
+
+218
+00:28:05,080 --> 00:28:15,170
+Hmmm. Så typisk. Bruktbilselgere i Norge vil få en sertifisering av de bilene fra en uavhengig tredjepart som da.
+
+219
+00:28:16,650 --> 00:28:23,610
+Hvordan fungerer dette? Skal vi se om.
+
+220
+00:28:26,450 --> 00:28:32,690
+Det fungerer fordi folk stoler på NAF. Og hvis NAF har sagt at bilen er i orden, så stoler man på det.
+
+221
+00:28:35,290 --> 00:28:42,450
+Hvis NAF ikke hadde vært til å stole på, så ville det ikke vært noe poeng å få det sertifisert hos NAV.
+
+222
+00:28:42,650 --> 00:28:46,450
+Så de er insentiver til å faktisk sjekke bilen ordentlig.
+
+223
+00:28:50,090 --> 00:28:56,890
+Og det fungerer, fordi dette er på en måte en en tredjepart som som begge parter stoler på.
+
+224
+00:28:58,450 --> 00:29:03,330
+Problemet er at dette koster jo selvfølgelig noe, og dette er på en måte en av de tingene som vi kaller for transaksjonskostnader.
+
+225
+00:29:05,530 --> 00:29:12,490
+Så transaksjonskostnader er alle mulige kostnader som som må til for å få til en andel.
+
+226
+00:29:13,170 --> 00:29:18,090
+Det kan være på en måte forhandlingskostnader man står og på en måte forhandler seg fram til en pris.
+
+227
+00:29:18,250 --> 00:29:22,330
+Det er også en kostnad. Man bruker tid. Det kan være sånne type kostnader.
+
+228
+00:29:25,570 --> 00:29:30,690
+Veldig mange kostnader knyttet til til handel som gjør at kanskje ikke alle handler skjer.
+
+229
+00:29:31,210 --> 00:29:38,210
+Og det er hvis du har en bil som ikke er så mye, så er det kanskje verdt å selge den en gang fordi denne nattesten koster.
+
+230
+00:29:41,850 --> 00:29:51,570
+La oss si 20 procent av det vil bli levert. Sånn at disse transaksjonskostnadene er noe vi skal.
+
+231
+00:29:54,250 --> 00:30:03,810
+Kan noen ganger snakke om. Så dette.
+
+232
+00:30:04,210 --> 00:30:16,480
+Dette er noe av den andre jussen som dere sikkert kjenner til. Det siste må det generelle temaet om kontrakter er forhandlinger.
+
+233
+00:30:17,000 --> 00:30:21,600
+Vi skal ikke gå veldig dypt inn i dette, men vi må ha en enkelt teori på forhandlinger.
+
+234
+00:30:23,560 --> 00:30:29,160
+Vi har nå kommet fram til at når man skriver kontrakten, så vil man stort sett være enige om alle klausulene bortsett fra prisen.
+
+235
+00:30:30,520 --> 00:30:33,760
+Spørsmålet er hvordan kommer man frem til prisen ved forhandlinger?
+
+236
+00:30:37,800 --> 00:30:42,680
+Her skulle det vært noe mer. Informasjon.
+
+237
+00:30:50,880 --> 00:30:59,680
+Okay, jeg kan fortelle dere hva som skulle ha stått her. Her skulle det stått at for selgeren av denne bilen så er bilen verdt 200 000.
+
+238
+00:31:01,800 --> 00:31:12,930
+For kjøperen så er bilen verdt 250 000, så her er det mulig å få til en handel hvor begge sider kommer bedre ut.
+
+239
+00:31:14,370 --> 00:31:19,490
+For eksempel, hvis man kjøper den for 220 0 kr, så vil selgeren tjene 20 null på salget,
+
+240
+00:31:20,290 --> 00:31:31,010
+og den som kjøper den vil tjene 30 null, men får en bil som er verdt 250 null for den kjøperen for 220 null.
+
+241
+00:31:33,770 --> 00:31:38,330
+Så spørsmålet er hva tror dere vi kommer til å bli enige om?
+
+242
+00:31:39,690 --> 00:31:45,290
+Det var på en måte naturlig, eller hva? Hva tenker dere vil være naturlig at de kanskje kommer til å.
+
+243
+00:31:48,770 --> 00:31:51,410
+Kjøpe en klarer å presse prisen ned til 200 null kanskje? Eller?
+
+244
+00:31:52,850 --> 00:32:01,250
+Eller selgeren klarer å holde prisen på en måte helt opp til 250 000 eller noe i midten.
+
+245
+00:32:01,490 --> 00:32:07,080
+Eller hva tenker dere? Dere kan snakke bittelitt sammen. Jeg tror det er viktig at.
+
+246
+00:32:10,480 --> 00:32:14,520
+Du får høre om hvor redd jobben er for risiko.
+
+247
+00:32:25,880 --> 00:32:32,440
+Jeg liker å være. 25.
+
+248
+00:32:34,240 --> 00:32:38,400
+Det er vanskelig å komme tilbake. Det er veldig vanskelig.
+
+249
+00:32:39,040 --> 00:32:42,760
+Personlig. Synes.
+
+250
+00:32:50,160 --> 00:32:53,600
+Jeg. Det er helt.
+
+251
+00:32:57,440 --> 00:33:07,040
+Greit. Okay, det er Stort sett i midten et eller annet sted i midten.
+
+252
+00:33:07,920 --> 00:33:12,960
+Noen tenker, eller kanskje en tenker. 200 null.
+
+253
+00:33:14,840 --> 00:33:16,360
+Mange tenker i midten. Vi skal ikke.
+
+254
+00:33:17,520 --> 00:33:27,880
+Vi har ikke egentlig veldig god grunn til å tørre å velge noe fremfor noe annet, der alle disse prisene er priser som hvor begge ville vært fornøyd.
+
+255
+00:33:28,320 --> 00:33:29,000
+Det er veldig vanskelig å.
+
+256
+00:33:31,720 --> 00:33:41,120
+Si at man ender opp her eller her eller der, men det er naturlig å anta at man ender opp i midten, og det er det vi kommer til å anta i dette kurset,
+
+257
+00:33:41,400 --> 00:33:49,520
+Sånn at når dere har forhandlinger, når det er snakk om forhandlinger, så antar jeg at man ender opp i midten og i midten mellom av i midten mellom.
+
+258
+00:33:52,360 --> 00:33:58,200
+Fine outside options eller best det beste alternativet man har.
+
+259
+00:33:58,320 --> 00:34:01,790
+Det beste alternativet til selgeren er å beholde bilen. Det er 200 000.
+
+260
+00:34:02,750 --> 00:34:08,630
+Det beste alternativet til kjøperen er å ikke kjøpe noe, men vil.
+
+261
+00:34:09,350 --> 00:34:14,230
+Hvis jeg ikke har misforstått, ville ikke alle priser mellom 200 250 null være en Pareto forbedring?
+
+262
+00:34:15,430 --> 00:34:18,710
+Absolutt, men alt utenfor det? Jeg vil ikke ha bruk for det vil ikke.
+
+263
+00:34:18,950 --> 00:34:22,350
+Så kjøperen ville ikke vært villig til å betale 260 000 for det.
+
+264
+00:34:26,510 --> 00:34:29,150
+Selgeren ville ikke vært villig til å selge for under 100 null.
+
+265
+00:34:30,790 --> 00:34:41,310
+Så problemet er at alle disse prisene mellom 202 hundre null kunne fungert for begge, så det er ikke egentlig åpenbart hvor man ender opp.
+
+266
+00:34:41,430 --> 00:34:46,150
+Men vi kommer til å anta at man ender opp ca i midten.
+
+267
+00:34:47,870 --> 00:34:52,150
+Det kommer til å gjøre at gjøre at at når vi har sånne forhandlingssituasjoner, at vi kan på en måte forutsi.
+
+268
+00:34:55,030 --> 00:34:55,830
+Hvor de ender opp og hvorfor.
+
+269
+00:34:56,110 --> 00:35:06,950
+Dette er på en måte hvorfor det fortsatt gir kommer til å gi oss prediksjoner, er at disse punktene her 200 null og 150 000 kan du variere.
+
+270
+00:35:07,750 --> 00:35:14,990
+Så hvis selgeren har muligheten til å selge bilen til noen andre for 220 null,
+
+271
+00:35:15,230 --> 00:35:20,870
+så vil jo hans forhandlingspunkt flytte seg og han kan klare å få til den bedre liv.
+
+272
+00:35:23,070 --> 00:35:26,510
+Dette rammeverket vil da ha med seg på en måte.
+
+273
+00:35:26,750 --> 00:35:36,870
+Alt vil inkludere den ideen om at forhandlingspunktene kan flytte seg og forhandlingsmakten kan flytte seg sånn at man.
+
+274
+00:35:37,470 --> 00:35:39,510
+Og det vil da påvirke den prisen man ender opp med.
+
+275
+00:35:40,670 --> 00:35:47,430
+Og når man sier at ja, det ender opp i midten, så vil på en måte om forhandlingspunktet til selger eller kjøper flytte seg,
+
+276
+00:35:47,590 --> 00:35:51,510
+så ville vi ha sett prisen flytte seg, noe som er naturlig å se for seg.
+
+277
+00:35:55,790 --> 00:35:59,670
+Så dette er John Nash sin forhandlingsløsning. Det er ikke.
+
+278
+00:36:00,230 --> 00:36:04,470
+Dette er en teori om at man møtes på midten. Det er ikke.
+
+279
+00:36:06,790 --> 00:36:15,390
+Det er egentlig bare en antagelse. John Nash er berømt matematiker som fikk Nobelprisen i økonomi.
+
+280
+00:36:18,830 --> 00:36:28,990
+Blant annet mest kjent for utviklingen av spillteori. Men også kjent for dette er forhandlings denne forhandlingsløsningen man hadde kanskje.
+
+281
+00:36:29,190 --> 00:36:35,950
+Man får vel kanskje ikke Nobelpris bare av å si at man møtes på midten, men det er litt dypere enn dette.
+
+282
+00:36:36,350 --> 00:36:48,110
+Men. Det siste punktet som vi skal snakke om er asymmetrisk informasjon i forhandlinger.
+
+283
+00:36:49,230 --> 00:37:01,120
+I dette tilfellet så antok vi at at man vet begge vet hva som er på en måte de forandringspunktene til til den andre siden.
+
+284
+00:37:02,080 --> 00:37:08,640
+Men man kan jo selvfølgelig prøve å bløffe og si at jeg har ikke vunnet noe mer enn 150 null,
+
+285
+00:37:08,960 --> 00:37:17,440
+så bare prøve å på en måte si at dette er det laveste det høyeste er villig til å by.
+
+286
+00:37:18,560 --> 00:37:22,600
+Selgeren kan på sin side prøve å bløffe og si jeg selger den ikke for under 300 null.
+
+287
+00:37:23,880 --> 00:37:29,120
+Resultatet kan være at man ender opp med å ikke få noe behov, eller at man bruker veldig lang tid på å.
+
+288
+00:37:32,440 --> 00:37:38,880
+Diskutere seg frem og tilbake, og på en måte man ender opp med å ikke få til få til en avtale selv om det kunne vært mulig.
+
+289
+00:37:40,520 --> 00:37:44,000
+Sånn at asymmetrisk informasjon at man ikke.
+
+290
+00:37:44,640 --> 00:37:51,120
+Man vet ikke hva som er forhandlingspunktet til den andre siden, kan føre til at en del avtaler ikke blir inngått.
+
+291
+00:37:52,720 --> 00:37:56,920
+Det er også noe vi skal vi skal bruke når vi skal se på snakke om sivilprosess.
+
+292
+00:37:59,000 --> 00:38:02,440
+Senere. Kan jeg spørre om noe?
+
+293
+00:38:02,960 --> 00:38:06,360
+Hvis det i det forrige eksemplet det er 225 null eksempelet?
+
+294
+00:38:07,240 --> 00:38:15,720
+Hvis det hadde vært symmetrisk informasjon, eller hvis det er full symmetrisk informasjon og de ikke blir inngått en kontrakt på 02:25,
+
+295
+00:38:16,600 --> 00:38:22,720
+vil det da en av partene eller begge være irrasjonelle. Hvis det er symmetrisk informasjon?
+
+296
+00:38:23,200 --> 00:38:28,720
+Altså ja, eller kanskje man tror at man klarer å.
+
+297
+00:38:28,840 --> 00:38:32,280
+Man kan jo liksom se for seg at man prøver å presse prisen opp eller ned allikevel, og på en måte si.
+
+298
+00:38:34,920 --> 00:38:42,800
+Man prøver å presse prisen til en, men det er jo litt irrasjonelt å måtte da ende opp med å bare si nei.
+
+299
+00:38:43,040 --> 00:38:52,150
+Da vil jeg ikke kjøpe det allikevel på en måte. Hvis vi da har selgeren tilbyr den og 225 null det siste Siste tilbudet.
+
+300
+00:38:52,550 --> 00:39:01,510
+Og så stikker du bare av liksom. Det virker jo litt irrasjonelt, men det kan jo være rasjonelt å stå der og forhandle en god stund før du,
+
+301
+00:39:03,710 --> 00:39:11,350
+la oss si typisk hvem som kan vinne i en sånn type Forhandlinger er det som har mest tid til å stå på og å diskutere prisen,
+
+302
+00:39:12,750 --> 00:39:21,470
+sånn at hvis man tenker at min tid er mer verdt, mindre enn den andres tid måtte være å drøye tiden og kanskje få en bedre tid.
+
+303
+00:39:23,110 --> 00:39:30,590
+Det kunne jo vært rasjonelt å på en måte. Selv om man da vet hvor.
+
+304
+00:39:31,230 --> 00:39:35,750
+Hva er det? Den laveste høyeste prisen som den andre kan gi skal gå for?
+
+305
+00:39:37,030 --> 00:39:41,830
+Men hvis man vet hvor kostbar hverandres tid er, så vil man bare bli enige om med en gang.
+
+306
+00:39:43,430 --> 00:39:49,590
+Ideelt altså, hvis man vet at jeg vet at okay, du har veldig god tid til å stå her og prute på den bilen.
+
+307
+00:39:51,840 --> 00:39:55,280
+Jeg vet du kommer til å klare å presse prisen min hit.
+
+308
+00:39:56,480 --> 00:39:59,680
+Da gir jeg den prisen med en gang, så vi slipper å stå her å diskutere.
+
+309
+00:40:01,560 --> 00:40:04,640
+I praksis vet man ikke hvor lenge folk er villig til å stå og diskutere.
+
+310
+00:40:05,200 --> 00:40:11,560
+Nå kan man stå og diskutere dette i lang tid, og det er jo en av kostnadene lavere enn en transaksjonskostnadene.
+
+311
+00:40:15,640 --> 00:40:19,120
+Som er knyttet til asymmetrisk informasjon, men ikke asymmetrisk.
+
+312
+00:40:19,720 --> 00:40:23,440
+Informasjon om om disse punktene.
+
+313
+00:40:27,480 --> 00:40:35,840
+La oss eller høyeste prisen man er villig til å gå for, men, men asymmetrisk informasjon om verdsettelsen av tid og.
+
+314
+00:40:39,120 --> 00:40:45,280
+Flere spørsmål. Okay.
+
+315
+00:40:48,470 --> 00:40:53,470
+Dette er kanskje litt tullete eksempel, men man kunne jo sett for seg at man tillot forhandlinger på Rema 1000.
+
+316
+00:40:56,150 --> 00:41:04,710
+Fordi typisk det man selger er koster. Jo mindre for at Rema skal tjene på det, så koster det jo mindre for Rema å kjøpe inn.
+
+317
+00:41:04,950 --> 00:41:10,870
+La oss si en pose potetgull, kanskje på 30 kr, og så selger de det for 40, og de tjener ti på det.
+
+318
+00:41:10,990 --> 00:41:16,470
+Men hvis en type her da ikke er villig til å betale 40, men egentlig kunne tenkt seg å kjøpe det på 36,
+
+319
+00:41:16,950 --> 00:41:21,830
+så går det jo etter hvert mulighet til å få til en del her. Rema tjener fortsatt.
+
+320
+00:41:25,070 --> 00:41:29,190
+Da sier man selger det på 33, og så tjener jo Rema fortsatt 3 kr på det.
+
+321
+00:41:29,710 --> 00:41:33,150
+Så hvorfor er det ikke? Hvorfor skjer ikke dette?
+
+322
+00:41:33,470 --> 00:41:38,950
+Hvorfor kan man ikke prute på Rema? Gjerne snakke sammen.
+
+323
+00:41:57,830 --> 00:42:03,910
+Det vil være. Trist.
+
+324
+00:42:09,630 --> 00:42:14,070
+Fordi det er noe annet. Da er det. Okay.
+
+325
+00:42:14,870 --> 00:42:18,510
+Her er det kommet opp noen ting her. Jeg vet ikke hva.
+
+326
+00:42:23,310 --> 00:42:26,870
+Jeg tviler på at det er noe i loven som forbyr.
+
+327
+00:42:27,110 --> 00:42:33,190
+Man kan jo prute på sportsbutikken eller i enkelte butikker kan man prute på eller prøve å få til en deal.
+
+328
+00:42:34,150 --> 00:42:37,230
+Man kan ikke gjøre det, typisk i matvarebutikker. Eller jeg tror ikke i hvert fall.
+
+329
+00:42:37,390 --> 00:42:44,630
+Jeg har ikke peiling. Hmm. Jeg tror svaret er kanskje mer dette, at det ville vært veldig ineffektivt hvis alle kunder skulle stå der og prute.
+
+330
+00:42:44,910 --> 00:42:52,720
+Det ville vært enorme køer på Rema. Hvor man skal stå der og prøve og forhandle på hver eneste ting man kjøper.
+
+331
+00:42:54,960 --> 00:43:04,200
+Og som jeg nevnte, typisk forhandlinger for å liksom. Forhandlinger vil typisk være å se hvem som har best tid, sånn at en.
+
+332
+00:43:05,280 --> 00:43:12,120
+Forhandlinger vil typisk dra ut i tid, så man skjønner hvor lenge jeg ville stå her og diskutere prisen på den potetgullposen.
+
+333
+00:43:14,480 --> 00:43:20,360
+Fordi hvis man på en måte lar alle få en lavere pris, bare hvis de sier det er villig til å ja,
+
+334
+00:43:20,880 --> 00:43:24,520
+at de bare er villig til å betale 36, så kan man like godt sette ned prisen til 36.
+
+335
+00:43:27,400 --> 00:43:33,600
+Sånn at man må ha en mulighet for å. Vite om.
+
+336
+00:43:33,720 --> 00:43:36,600
+Er du faktisk sånn at du bare er villig til å kjøpe den for 36,
+
+337
+00:43:37,120 --> 00:43:46,100
+så må man la kundene stå der og forhandle og se hvor lenge de er villig til å stå der, sånn at det ville vært fullt inn enorme køer på Rema.
+
+338
+00:43:49,740 --> 00:44:00,300
+Dette er da en transaksjonskostnad. I dette tilfellet så er det på en måte handler som burde ha funnet sted, som ikke finner sted,
+
+339
+00:44:00,540 --> 00:44:04,220
+fordi det er noen som kanskje verdsetter den potetgullposen til 36 og ikke til 40.
+
+340
+00:44:06,620 --> 00:44:12,500
+Sånn at det er i praksis en kostnad for samfunnet at en del handel ikke finner sted på grunn av disse transaksjonskostnadene.
+
+341
+00:44:14,460 --> 00:44:18,220
+I dette tilfellet er det sannsynligvis veldig lite i denne kostnaden, men.
+
+342
+00:44:20,740 --> 00:44:29,460
+Poenget er at. Transaksjonskostnader kan føre til at at gode handler ikke finner sted og kan bli en kostnad i samfunnet.
+
+343
+00:44:33,300 --> 00:44:38,340
+Dette er da veldig berømt. En av de mest kjente på det.
+
+344
+00:44:39,620 --> 00:44:42,940
+Ja, dette er på en måte et veldig teoretisk resultat.
+
+345
+00:44:46,020 --> 00:44:54,980
+Men det er på en måte et av de mest kjente kjente teoriene i rettsøkonomi som har kommet fra Ronald Cashm, hvor han da skrev at ja,
+
+346
+00:44:55,220 --> 00:44:58,900
+hvis alle rettigheter er veldefinerte og transaksjonskostnadene er lik null,
+
+347
+00:44:59,780 --> 00:45:03,300
+så ville partene kunne forhandle seg fram til et Pareto effektivt resultat.
+
+348
+00:45:06,060 --> 00:45:11,860
+Egentlig. Det KS mener er at det er transaksjonskostnadene som er på en måte problemet.
+
+349
+00:45:12,900 --> 00:45:18,420
+Veldig ofte er det transaksjonskostnader som gjør at man ikke får til gode handler som man egentlig burde ha kommet fram til.
+
+350
+00:45:19,260 --> 00:45:26,780
+Så det betyr at for å studere hvordan man kan effektivisere økonomien, så må man tenke på disse transaksjonskostnadene.
+
+351
+00:45:29,380 --> 01:00:55,170
+Vi skal snakke litt mer om det. Etter pausen. Fra Portugal.
+
+352
+01:00:56,210 --> 01:01:06,890
+Okay, så. Vi snakket om koseteoremet som sier at hvis det er to antagelser.
+
+353
+01:01:07,810 --> 01:01:13,490
+Det ene er at rettighetene er veldefinerte og at man kan se og kjøpe ting.
+
+354
+01:01:15,330 --> 01:01:23,810
+Det skulle stått omsettelig her, og transaksjonskostnadene er lik null, så vil få det ned i økonomien.
+
+355
+01:01:24,370 --> 01:01:31,650
+Vi ville ikke klare å frambringe et effektivt resultat, fordi hvis det er mulig å handler å gjøre, så vil folk unngå de handlene.
+
+356
+01:01:32,090 --> 01:01:35,890
+Og vi vi vet at man vil gjøre at hvis man.
+
+357
+01:01:36,210 --> 01:01:45,450
+Hvis man vet hva man signerer. Og gjør det frivillig, så kommer man bedre ut av det enn uten en handel.
+
+358
+01:01:46,370 --> 01:02:02,530
+Sånn at jeg. Handler er gode avtaler er gode, men transaksjonskostnadene kan komme i veien og på en måte.
+
+359
+01:02:04,610 --> 01:02:13,290
+Implikasjonen av dette er at loven hvor det gjøres sånn at det er enkelt å inngå avtaler med hverandre og enkelt å håndheve dem.
+
+360
+01:02:14,370 --> 01:02:18,450
+Hvis man ser på avtaleovgivning i Norge og i andre land,
+
+361
+01:02:18,650 --> 01:02:25,210
+så er det på en måte mye som tilsier at at lovgivningen er skrevet på en måte som gjør det enkelt å inngå avtaler.
+
+362
+01:02:26,650 --> 01:02:30,410
+For eksempel i Norge så er det ikke noe formkrav for hvordan avtaler inngås.
+
+363
+01:02:32,890 --> 01:02:34,650
+Det er ikke veldig kostbart å skrive en kontrakt.
+
+364
+01:02:39,210 --> 01:02:48,130
+Man har masse sånn deklarerte i bakgrunnslovgivning som gjør at det er enkelt å tolke kontrakter, og hvis man ikke har skrevet inn i kontraktene sine,
+
+365
+01:02:48,410 --> 01:02:57,490
+så så er det på en måte en del gode klausuler som finnes der ute, som er default klausuler og så videre.
+
+366
+01:02:58,090 --> 01:03:04,170
+Så veldig mye i avtaleretten er på en måte bygget på en måte som skal gjøre det enkelt,
+
+367
+01:03:04,690 --> 01:03:12,530
+så enkelt som mulig å inngå kontrakter med hverandre for å redusere transaksjonskostnader, men det vil være umulig å redusere de komplett.
+
+368
+01:03:19,290 --> 01:03:25,690
+Så oppsummering så langt om kontraktsrett. Vi har sett hvordan håndhevelse av private avtaler kan føre til økonomisk effektivitet.
+
+369
+01:03:28,610 --> 01:03:32,970
+Hvis man ikke kan stole på hverandre. Så er det en del handler som ikke vil finne sted.
+
+370
+01:03:33,250 --> 01:03:36,570
+For eksempel Peder og Marthe.
+
+371
+01:03:37,090 --> 01:03:41,610
+Situasjonen. Hvis Marthe ikke stole på at Peder kommer til å bygge båten, så kanskje ikke det skjer.
+
+372
+01:03:44,970 --> 01:03:53,170
+Det andre punktet vi har sett på er avtalevilkår hvor partene vil være enige om hva en god kontrakt er.
+
+373
+01:03:53,370 --> 01:03:58,010
+En god kontrakt er den som skaper mest verdi, og de vil være uenige om prisen.
+
+374
+01:03:58,330 --> 01:04:02,730
+Og vi har diskutert hvordan vi skal tenke på forhandlinger om prisen.
+
+375
+01:04:06,610 --> 01:04:12,520
+Vi har diskutert disse transaksjonskostnadene, som veldig ofte er på grunn av informasjonsproblemer som gjør at en delhandler ikke finner sted.
+
+376
+01:04:14,080 --> 01:04:15,080
+Det siste punktet er at kontraktsretten,
+
+377
+01:04:16,680 --> 01:04:26,360
+altså retten hvor du sørger for at håndhevelsen av avtaler er enkelt og billig, og for å redusere disse kostnadene.
+
+378
+01:04:30,200 --> 01:04:36,080
+Så neste tema kommer til å være hva kontrakter ikke kan håndheves.
+
+379
+01:04:36,640 --> 01:04:41,760
+Så dette er på en måte neste tema. Men før vi går over på det så skal vi diskutere.
+
+380
+01:04:44,800 --> 01:04:51,560
+Øving fem. Så dette er en anvendelse av det som dere nettopp lærte,
+
+381
+01:04:51,880 --> 01:04:56,200
+så jeg ba dere ikke om å jobbe med dette på forhånd før litt basert på denne før i dag, fordi dere hadde ikke.
+
+382
+01:04:58,000 --> 01:05:01,320
+Vi hadde ikke dekket det dere trenger enda. Men nå har dere det.
+
+383
+01:05:04,760 --> 01:05:08,680
+Dette denne. Dette handler om hvordan man skriver gode kontrakter.
+
+384
+01:05:10,800 --> 01:05:13,120
+Casen er såkalt bearboat charter.
+
+385
+01:05:14,120 --> 01:05:27,400
+Det er et skip som leies ut uten mannskap eller utstyr, så man leier et helt skip og man man må stå for bemanningen selv og driften.
+
+386
+01:05:30,480 --> 01:05:35,080
+Så spørsmålet er hvordan lager man en god kontrakt i denne settingen?
+
+387
+01:05:36,680 --> 01:05:48,120
+Og du er nå rådgiver i dette selskapet som vurderer å inngå et sånn leie av et sånt av et tankskip fra et rederi.
+
+388
+01:05:51,000 --> 01:06:01,400
+Og det første spørsmålet er. At sjefen din tenker at det ville vært lurt å inkludere en klausul som gjør at rederiet,
+
+389
+01:06:02,080 --> 01:06:05,090
+altså eieren av skipet, har ansvaret for vedlikeholdet av skipet.
+
+390
+01:06:09,690 --> 01:06:18,930
+Er dette en god idé eller ikke? Hva vil du svare sjefen? Og viktigst av alt, foreta en økonomisk analyse, Knytte dette opp til den økonomiske teorien.
+
+391
+01:06:20,730 --> 01:06:23,770
+Så snakk sammen om dette. Jeg kommer ikke til å gi dere fullt svar.
+
+392
+01:06:24,130 --> 01:06:28,650
+I dag vil jeg gi dere muligheten til å skrive opp et fylke svar selv til neste uke.
+
+393
+01:06:28,890 --> 01:06:33,850
+Men snakk sammen litt om dette, og så skal vi diskutere litt sammen uten at jeg gir dere hele svaret.
+
+394
+01:07:54,480 --> 01:07:58,160
+Dette ville være en typisk eksamensoppgave som dere alle.
+
+395
+01:07:58,480 --> 01:08:02,600
+Alle disse eksamensordningene er på en måte reelle eksamensoppgaver som dere kunne ha fått.
+
+396
+01:08:05,680 --> 01:08:11,840
+Det dere kan bli bedt om på eksamen, er å diskutere en hvilken som helst klausul i en hvilke som helst kontrakt, og kunne si noe fornuftig om det.
+
+397
+01:08:12,000 --> 01:08:13,720
+Bruk ved bruk av økonomisk teori.
+
+398
+01:08:15,080 --> 01:08:19,480
+Dette er da første gangen dere møter et sånt type spørsmål, så det er på en måte ikke rart hvis dere sitter litt fast.
+
+399
+01:08:20,640 --> 01:08:29,160
+Men dette er på en måte det der. Derfor er det veldig viktig å bruke tid på å på en måte øve dere på denne type oppgaver.
+
+400
+01:08:29,440 --> 01:08:33,160
+Så derfor bruker vi lærer eller bruker litt tid på å tenke på dette.
+
+401
+01:08:44,640 --> 01:08:48,280
+Tenk tilbake på den klausulen med bedre og Marthe om hvem som burde frakte.
+
+402
+01:08:51,640 --> 01:08:56,640
+Skip Frakte denne seilbåten. Det er på en måte en tilsvarende type oppgave.
+
+403
+01:08:56,960 --> 01:09:01,170
+Dette er vanskeligere enn den oppgaven, men dere må tenke på samme måte.
+
+404
+01:09:32,450 --> 01:10:56,600
+Veldig gjerne. Stangklang. Hvem har noe de tenker så veldig om de.
+
+405
+01:10:58,480 --> 01:11:03,840
+Hmmm. Noen magefølelse på dette, eller?
+
+406
+01:11:04,240 --> 01:11:10,120
+Eller eventuelt en idé om hvordan dere kan få frem et spørsmål?
+
+407
+01:11:20,800 --> 01:11:26,680
+Altså. Det var jo litt det du snakket om i stad der og med Marthe og sånn at det er
+
+408
+01:11:26,800 --> 01:11:32,040
+kanskje billigere for leietakerne selv å sørge for drift og vedlikehold og sånn.
+
+409
+01:11:32,480 --> 01:11:36,000
+Sånn at for å ha en. Hva heter det?
+
+410
+01:11:36,120 --> 01:11:41,440
+Kaller Hicks effektiv allokering eller ja plassering så burde de.
+
+411
+01:11:42,200 --> 01:11:50,200
+Så burde kanskje leietakere stå for det sånn sett, uavhengig av om de egentlig får kompensasjon for det eller ikke i henhold til EconomicSKRITERie da.
+
+412
+01:11:51,000 --> 01:11:55,320
+Så det er en nytte kostnadsanalyse kan man jo foreta her. sånn sett, for det er vel en anvendelse av det kriteriet.
+
+413
+01:11:57,600 --> 01:12:03,880
+Det er veldig bra, så dere må tenke på nytte kostnadsanalyse på denne her.
+
+414
+01:12:04,880 --> 01:12:13,840
+Det er viktig spor, og det er også mitt hint at jeg tenker på hva som øker den totale nytten av denne kontrakten.
+
+415
+01:12:14,600 --> 01:12:17,840
+Altså hva er det? Øker den totale verdiskapning eller reduserer de totale kostnadene?
+
+416
+01:12:18,480 --> 01:12:25,160
+I dette tilfellet er det på en måte. Tenk på kostnader ved vedlikehold, for eksempel, sånn at man kan få det til en kontrakt.
+
+417
+01:12:27,960 --> 01:12:32,440
+Som som da øker total nytte. Og så kan man da justere prisen.
+
+418
+01:12:32,960 --> 01:12:40,840
+Leieprisen ved dette tankskipet man selvfølgelig for å kompensere for hvem det er som tar vedlikeholdet, får en bedre del på.
+
+419
+01:12:46,240 --> 01:12:49,960
+Er det mer? Spørsmål eller tanker?
+
+420
+01:12:59,990 --> 01:13:07,150
+Skal gi dere et hint til, og det at dere måtte tenke på det den er, er litt mer komplisert fordi man også må tenke på incentiver.
+
+421
+01:13:08,310 --> 01:13:14,990
+Så ikke tenk bare på rene kostnadene ved vedlikehold, men også tenk på insentivene til å drive vedlikehold på en god måte.
+
+422
+01:13:28,110 --> 01:13:34,310
+Er det noe mer spørsmål eller? Jeg kommer ikke til å si noe mer. Med mindre dere har noen veldig konkrete spørsmål eller eller tanker,
+
+423
+01:13:34,590 --> 01:13:45,270
+eller det jeg vil at dere skal gir dere noen hint, sånn at dere kan jobbe med den uten å uten å komme med svaret.
+
+424
+01:13:47,790 --> 01:14:03,230
+Så ser jeg på den. Marte og Peder. Eksempelet. Pek på hvordan jeg kan overføre det til denne settingen, og tenk også på insentiver i Marte og Peder.
+
+425
+01:14:04,030 --> 01:14:13,030
+Case en så hadde man ikke noe med insentiver, men her er det også kan være viktig å tenke på insentivene til å faktisk gjennomføre et godt vilkår.
+
+426
+01:14:20,910 --> 01:14:28,670
+Det er altså en oppgave to her. Hvem bor du?
+
+427
+01:14:28,790 --> 01:14:41,270
+Betaler for ulykker. Du kan det skje en del ulykker når man leier dette skipet?
+
+428
+01:14:42,630 --> 01:14:47,070
+Det kan være ekstremt kostbare. I praksis så har man jo forsikringer og sånt, men.
+
+429
+01:14:50,110 --> 01:14:54,110
+Jeg kan. Vi skal ikke snakke så mye om forsikring.
+
+430
+01:14:54,630 --> 01:15:02,510
+Jeg kan tenke at man ikke har forsikring eller på en annen måte at dere kan trenge å tenke så mye på at man har forsikring,
+
+431
+01:15:04,390 --> 01:15:13,270
+men det kan komplisere det litt. Det spørsmålet er hvem.
+
+432
+01:15:13,510 --> 01:15:19,110
+Hvem er det som skal betale for forskjellige ulykker? Og det kan jo være avhengig av hvilken type ulykke f.eks.
+
+433
+01:15:21,510 --> 01:15:25,070
+Hvilke faktorer ved ulykken avgjør hvem som bor?
+
+434
+01:15:25,190 --> 01:15:27,550
+Du betaler, den som eier båten eller hvem som eier.
+
+435
+01:15:29,750 --> 01:15:34,630
+Jeg skal ikke gi dere masse tid til å diskutere dette, siden dere ikke diskuterte så mye med hverandre i nå,
+
+436
+01:15:34,910 --> 01:15:38,430
+så da kan dere heller bare tenke på det hjemme istedenfor å sitte her og tenke.
+
+437
+01:15:41,870 --> 01:15:47,510
+Så vi kommer til å gå gjennom dette neste uke, så da må dere jobbe med dette på forhånd.
+
+438
+01:15:47,990 --> 01:15:52,790
+Fordi hvis dere ikke jobber med det, så mister dere denne muligheten til å øve til eksamen.
+
+439
+01:15:57,230 --> 01:16:01,990
+Og det er ikke veldig mange sånne tidligere eksamensoppgaver og sånt å øve på.
+
+440
+01:16:05,590 --> 01:16:19,190
+Noen spørsmål? Vi kommer til å ha denne eksamens øvingen og en eksamensøving til,
+
+441
+01:16:20,070 --> 01:16:24,070
+som handler om hvordan man designer gode kontrakter og deres er forventet på eksamen,
+
+442
+01:16:24,470 --> 01:16:27,550
+og klarer å på en måte si noe fornuftig om en hvilken som helst,
+
+443
+01:16:27,910 --> 01:16:32,190
+nesten hvilken som helst type klausul i en kontrakt, om man vil gå for det eller ikke.
+
+444
+01:16:33,510 --> 01:16:34,190
+Det er veldig på en måte.
+
+445
+01:16:35,110 --> 01:16:43,270
+Så tenk på dette som på en måte DNB Drama ble eksempelet, og dette som på en måte eksempler på et mer generelt prinsipp som dere skal lære,
+
+446
+01:16:43,550 --> 01:16:49,750
+gjøre Og det er veldig lett når dere ser svaret på denne vedlikeholdsoppgaven og tenke at ja, det var lett,
+
+447
+01:16:49,990 --> 01:16:57,430
+Nå kan det hende, men det holder ikke å kunne denne matte opp medier og denne vedlikeholdsfasen.
+
+448
+01:16:59,030 --> 01:17:02,430
+Dere må skjønne det generelle prinsippet og klare å anvende det på en ny setting.
+
+449
+01:17:03,070 --> 01:17:09,150
+Så det er derfor det er viktig at dere faktisk bruker sjansen til å prøve dere, og å bryne dere på den før dere ser svaret.
+
+450
+01:17:16,550 --> 01:17:23,590
+Kan jeg spørre om noe i den forbindelse? Er det, tenker du? Er det da relevant for oss på eksamen å si noe som helst om gjeldende rett?
+
+451
+01:17:23,870 --> 01:17:32,030
+Hvis vi kan det, liksom? Eller er det kun hvis det har en økonomisk begrunnelse for seg eller eller ikke?
+
+452
+01:17:32,710 --> 01:17:40,790
+Eller hva tenker du der? Altså, det har ikke noe å si at det skal ikke ha noe å si om man kan gjøre det rette eller ikke på eksamen.
+
+453
+01:17:42,030 --> 01:17:48,990
+Om dere. Dette er ikke en test på om dere kan jussen, men hvis man kan det, liksom er det.
+
+454
+01:17:49,470 --> 01:17:51,790
+Det er ikke et kriterie negativt heller. Det er ikke negativt heller.
+
+455
+01:17:53,150 --> 01:17:57,110
+Jeg vil ikke si at det er positivt, men at vi skal si at er positivt betyr at jeg forventer at dere skal lære det.
+
+456
+01:17:58,270 --> 01:18:01,630
+Men det er absolutt ikke. Det er ikke negativt i det hele tatt. Mannen Men.
+
+457
+01:18:03,910 --> 01:18:11,550
+Og hvis det hjelper dere å. Få fram et godt økonomisk argument, så kan dere på en måte nevne det.
+
+458
+01:18:11,670 --> 01:18:19,830
+Men hvis de bare tenker på hva dere bruker tid på også. Var det noe spesielt eksempel knyttet til denne?
+
+459
+01:18:20,790 --> 01:18:27,190
+Nei, jeg var bare sånn som eksempel det vi snakket om i stad liksom, at den derre bilselgeren da.
+
+460
+01:18:27,550 --> 01:18:33,150
+Hvis man har hatt avtalerett og kontraktsrett, så vet man jo på en måte at man har visst.
+
+461
+01:18:33,390 --> 01:18:37,510
+De fleste har et visst forhold til at det er noe som heter reklamasjon, for eksempel, som nyanserer bildet litt.
+
+462
+01:18:38,270 --> 01:18:47,590
+Garantien ble også nevnt, selv om det er absolutt fint å måtte nevne noen eksempler på som løser det tekniske problemet på en måte.
+
+463
+01:18:48,470 --> 01:18:57,750
+Så da kan jeg jo nevne det, men ikke. Ikke for å liksom. Nå det ikke å vite om det er gjeldende rett når det gjelder.
+
+464
+01:18:58,030 --> 01:19:01,070
+Ikke for å diskutere om det er en god løsning på problemet.
+
+465
+01:19:05,350 --> 01:19:11,510
+Det er spørsmål. Okay, så nå skal vi gå over på.
+
+466
+01:19:13,030 --> 01:19:20,070
+Vi skal snakke en god del om dette. Det handler ikke om hvordan man lager gode kontrakter eller om kontrakter er.
+
+467
+01:19:22,710 --> 01:19:29,070
+Er bra eller ikke. Det handler om Hva gjør man i de tilfellene hvor kontrakter er vanskelig å håndheve?
+
+468
+01:19:30,270 --> 01:19:33,430
+Det er relevant ikke bare i. Som vi ser i.
+
+469
+01:19:33,670 --> 01:19:36,510
+Vi skal se på India hvor det er vanskelig å håndheve kontrakter.
+
+470
+01:19:39,350 --> 01:19:43,950
+Det vil også være relevant i enhver forretningssammenheng, også i Norge, for eksempel.
+
+471
+01:19:44,470 --> 01:19:47,270
+Det er ikke gratis å håndheve noen kontrakt i Norge.
+
+472
+01:19:50,990 --> 01:20:00,590
+Men at man ønsker at man har andre former for å sørge for at sine forretningspartnere holder kontrakter enn å bare true med et søksmål.
+
+473
+01:20:02,510 --> 01:20:07,670
+Det skal vi snakke om. Vi skal bruke Case en India, fordi de måtte sette det på en måte.
+
+474
+01:20:10,310 --> 01:20:13,310
+Det er den ekstreme enden hvor kontrakter er veldig dyrt.
+
+475
+01:20:13,550 --> 01:20:20,990
+Man kan ikke stole på formelle kontrakter igjen, i hvert fall ikke i en stor grad.
+
+476
+01:20:25,030 --> 01:20:29,230
+Så det er kapittel 16I boka.
+
+477
+01:20:29,550 --> 01:20:34,470
+Det er ikke. Det er ikke et eget bok. Det er ikke et eget kapittel om dette i pensumboka.
+
+478
+01:20:35,110 --> 01:20:41,910
+Så dette er noe som enten bare må følge slide, eller så må dere lese den boka som jeg har skrevet.
+
+479
+01:20:47,030 --> 01:20:57,230
+Og kapittel ni er viktig her da. Kapittel 16 er egentlig en anmeldelse, ofte av det som står i kapittel ni, som dere må lese de i sammenheng.
+
+480
+01:20:57,870 --> 01:21:08,990
+Egentlig må dere lese kapittel ni først. Okay, India, verdens største land er veldig viktig i seg selv.
+
+481
+01:21:11,350 --> 01:21:22,110
+Et av de raskest voksende økonomiene i verden. Og så veldig mye investeringer fra utlandet.
+
+482
+01:21:25,710 --> 01:21:38,410
+Deriblant fra Norge. Så dette er relevant. Og det vi skal se på er Telenor, som ønsket å utvide til India i 2008.
+
+483
+01:21:39,110 --> 01:21:43,990
+Vi skal bruke det som en motiverende case. Alt jeg sier om denne casen kommer ikke til å være et moteord.
+
+484
+01:21:45,430 --> 01:21:48,030
+Det er ikke nødvendigvis akkurat sånn som det skjedde,
+
+485
+01:21:48,270 --> 01:21:53,550
+men vi skal bruke det som en slags motivasjon for å snakke om hvordan drive forretninger i India.
+
+486
+01:21:57,750 --> 01:22:01,870
+Okay, så for å kunne operere i India så måtte Telenor ha en lisens.
+
+487
+01:22:05,510 --> 01:22:09,590
+Og de da inngikk et samarbeid med en bedrift som het Politikk.
+
+488
+01:22:12,630 --> 01:22:20,190
+Det var Indias største eiendomsutvikler, så det var litt pussig at de hadde en mobillisens, Men det hadde de,
+
+489
+01:22:21,470 --> 01:22:31,790
+så det ga den muligheten for Telenor og starte i India, og de startet dette selskapet Uninor i 2008.
+
+490
+01:22:35,180 --> 01:22:43,100
+Problemet var at det viste seg at United ikke hadde fått denne mobillisensen ved V.
+
+491
+01:22:43,980 --> 01:22:53,580
+Ved korrupsjon som man da kanskje burde kjøpt, og de da endte opp med å ikke ha noen lisens allikevel.
+
+492
+01:22:58,300 --> 01:23:09,420
+Fordi denne lisensen ble kansellert. Telenor anså dette som et brudd på kontrakten med Unitech, fordi de hadde lovet at de hadde denne lisensen,
+
+493
+01:23:09,900 --> 01:23:16,660
+som de egentlig da i praksis ikke hadde fordi de hadde fått den, hadde skaffet den på ulovlig måter, og det ble kansellert.
+
+494
+01:23:18,140 --> 01:23:29,620
+Så de gikk da til søksmål for 14 milliarder dollar mot Unitech i det indiske rettssystemet.
+
+495
+01:23:33,940 --> 01:23:39,340
+Så de hadde jo selvfølgelig investert ekstremt mye penger i dette India prosjektet.
+
+496
+01:23:40,460 --> 01:23:45,460
+Som da Olav. Alt dette gikk tapt ved å bygge dette, The brand og så videre.
+
+497
+01:23:51,780 --> 01:24:01,260
+Problemet som vi da etter hvert forstod, er at India er et av de mest ineffektive rettssystemene i India er et av de mest ineffektive i verden.
+
+498
+01:24:03,940 --> 01:24:07,820
+Det tar i gjennomsnitt fire år å håndheve en kontrakt. Dette er på en måte små kontrakter.
+
+499
+01:24:08,580 --> 01:24:13,340
+Det får dere på en måte en så stor sak som Telenor sin sak mot Unitech.
+
+500
+01:24:14,260 --> 01:24:17,820
+Hvor mange år det potensielt ville tatt.
+
+501
+01:24:20,460 --> 01:24:29,500
+Så det ser vi i India sammenlignet med andre områder som det er et av de mest ekstreme tilfellene av ineffektive domstoler.
+
+502
+01:24:35,020 --> 01:24:38,340
+Her ser vi en endelig 72 år etter.
+
+503
+01:24:41,700 --> 01:24:46,660
+Det er ikke avgjort, men inngått forlik.
+
+504
+01:24:50,580 --> 01:24:58,140
+Så det var tenke på håndhevelse av kontrakter fra India. Et av de et av de verste landene av 190 rangerte land.
+
+505
+01:24:58,380 --> 01:25:08,420
+Så kommer India på Nordmøre. Plass nummer 165. Enden på historien er at Telenor inngår et forlik med Unitech.
+
+506
+01:25:08,820 --> 01:25:12,980
+De skjønner at sannsynligvis at denne saken kommer aldri til å bli avgjort på en måte.
+
+507
+01:25:14,100 --> 01:25:24,060
+De inngikk et forlik. Vi vet ikke. Verdien av det forliket, men sannsynlig mye, mye mindre enn det de egentlig hadde krav på.
+
+508
+01:25:27,940 --> 01:25:42,590
+Og de da trekker seg ut av India. Okay, la oss nå tenke på dette på en veldig forenklet måte, hvor Telenor velger om de skal investere 100.
+
+509
+01:25:43,470 --> 01:25:50,990
+Med Unitech. Så velger Unitech om de kan skaffe en skaffer en lisens.
+
+510
+01:25:53,070 --> 01:26:00,230
+Dette er ikke helt akkurat sånn det foregikk, fordi de trodde Unitech hadde på en måte lisensen, selv om den var ulovlig skaffet på en ulovlig måte.
+
+511
+01:26:00,710 --> 01:26:08,070
+Men la oss si at de lover at disse skal lisens, og så må de investere noe for å for å skaffe denne lisensen.
+
+512
+01:26:09,430 --> 01:26:18,350
+Når de har denne lisensen kan de tjene 250. Da deler det sånn at Telenor får 150 og Unitech får 100.
+
+513
+01:26:19,430 --> 01:26:27,790
+Telenor får mer fordi de har investert mer. Alternativt kan Unitech velge å bare stjele de 100 som Telenor investerte.
+
+514
+01:26:28,260 --> 01:26:35,020
+Så dette er ikke akkurat sånn som det skjedde. Men men. Men dette illustrerer på en måte problemet.
+
+515
+01:26:39,780 --> 01:26:44,380
+Sånn at vi her ser dere ganske umiddelbart hvorfor de. Hvordan en kontrakt på dette.
+
+516
+01:26:51,100 --> 01:26:58,780
+Så Telenor kan da velge å investere eller ikke? Unitech kan skaffe lisensen eller å bare stikke av med deg, men de pengene?
+
+517
+01:27:06,140 --> 01:27:10,500
+Burde Telenor investere i. I dette tilfellet ja eller nei.
+
+518
+01:27:12,580 --> 01:27:19,740
+Spesielt med tanke på at kontrakter er vanskeligere å håndheve. Så snakk gjerne sammen før dere.
+
+519
+01:27:35,580 --> 01:27:36,540
+Så det var veldig klart nei.
+
+520
+01:27:39,140 --> 01:27:49,300
+Grunnen til at jeg ikke burde investere er at de atyyyyyy kan insentiver til å til å stikke av med de pengene de mener de investerer,
+
+521
+01:27:51,420 --> 01:28:00,340
+eller eventuelt insentiver til å ikke ikke skaffe lisensen eller sørge for at den lisensen faktisk er lovlig.
+
+522
+01:28:02,660 --> 01:28:07,380
+Hmmm. Okay, så her ser dere på en måte det tillitsproblemet og hvorfor.
+
+523
+01:28:07,980 --> 01:28:14,860
+Dette er på en måte grunnen til at vi argumenterte for at Peter og Marthe trengte en kontrakt på samme måte.
+
+524
+01:28:15,260 --> 01:28:20,380
+Så når man nå skal operere i et annet land, så burde man gjerne ha en kontrakt man kan håndheve.
+
+525
+01:28:21,540 --> 01:28:27,310
+Problemet er at i India så er det veldig vanskelig i praksis å håndheve kontraktene.
+
+526
+01:28:28,110 --> 01:28:31,150
+Og spørsmålet er hva kan Telenor gjøre?
+
+527
+01:28:31,670 --> 01:28:34,070
+Hvordan var det Telenor opererer i India?
+
+528
+01:28:34,470 --> 01:28:43,390
+Organisere seg selv på en måte som hvor de klarer å gjøre forretninger uten å være avhengig av de indiske domstolene, Så snakk.
+
+529
+01:28:44,350 --> 01:28:50,190
+Her vil de gjerne bruke litt tid på å snakke sammen, men jeg kommer til å ha en liste på fem eller seks forskjellige måter.
+
+530
+01:28:50,470 --> 01:28:57,750
+De kan på en måte. Fem eller seks metoder de kan bruke for å på en måte.
+
+531
+01:29:00,630 --> 01:29:16,030
+Gjøre dette problemet mulig. Bare.
+
+532
+01:29:18,750 --> 01:29:24,780
+I et annet land. Norsk lov.
+
+533
+01:29:36,220 --> 01:29:41,820
+Og utleveringsavtale. Det er jo kriminelle saker, så det funker ikke.
+
+534
+01:29:43,220 --> 01:29:50,540
+Det vet ikke jeg. Ja, det kan jeg si da jeg begynte da.
+
+535
+01:29:57,300 --> 01:30:00,820
+Er det ikke så mye mer?
+
+536
+01:30:01,620 --> 01:30:05,860
+Jeg. Vet ikke.
+
+537
+01:30:06,460 --> 01:30:12,340
+Det skjer ikke. Jeg går. Inn i de fleste.
+
+538
+01:30:20,180 --> 01:30:25,540
+Forresten er det ikke så veldig mye å gjøre.
+
+539
+01:30:28,580 --> 01:30:32,020
+Nei, jeg tror ikke det er sånn.
+
+540
+01:30:34,020 --> 01:30:38,740
+Nei eller x. Men. Det går.
+
+541
+01:30:42,340 --> 01:30:49,500
+Fint og sånt ja. I morgen er det.
+
+542
+01:30:50,140 --> 01:30:53,540
+Da er det viktig at du kan fungere her.
+
+543
+01:30:56,220 --> 01:30:59,260
+Skal du gjøre det skikkelig?
+
+544
+01:31:00,980 --> 01:31:05,380
+128. Det er kult! Vi trenger mer løsninger enn dette.
+
+545
+01:31:07,500 --> 01:31:12,940
+Hvorfor? Dette er en god idé, og det sto voldgift her, men det ble litt.
+
+546
+01:31:13,100 --> 01:31:16,220
+Jeg vet ikke helt hvorfor det skjedde. Det er en lignende løsning.
+
+547
+01:31:17,180 --> 01:31:21,020
+Man kan jo avtale i kontrakten at vi, viser er en disputt.
+
+548
+01:31:21,500 --> 01:31:25,820
+Så så så. Går man, bruker man domstolen i Norge for eksempel, eller en annen mann.
+
+549
+01:31:27,940 --> 01:31:32,620
+Det er en fin løsning. Dette er altså.
+
+550
+01:31:35,020 --> 01:31:38,060
+Et av problemene med det er at. Ja, og så har man fått en dom da, i Norge.
+
+551
+01:31:38,740 --> 01:31:43,580
+Og hva gjør man med den dommen? Da må man ta det ut i det indiske domstolene for å faktisk.
+
+552
+01:31:48,580 --> 01:31:57,180
+Få de pengene fra Unitech eller? Norske domstoler kan ikke fryse bankkontoene til Unitech i India eller sånn at dette hjelper litt, men en annen også.
+
+553
+01:31:57,660 --> 01:32:07,860
+Man må til slutt måtte ta det til i domstolene. Du trenger en god del flere her.
+
+554
+01:32:08,100 --> 01:32:45,090
+Så jeg vet ikke. India er et av verdens raskest voksende økonomier.
+
+555
+01:32:46,290 --> 01:32:52,850
+Det går an å gjøre forretninger i India, så det må finnes en måte å gjøre dette på som da fungerer.
+
+556
+01:33:05,690 --> 01:33:13,930
+Da jeg spør om noe, går det an? Og er det i det hele tatt et alternativ å endre rekkefølgen på det, for eksempel i det spilltreet du hadde da?
+
+557
+01:33:14,490 --> 01:33:21,020
+At det heller er Hva var det het Uniten? Ja, at det er de som gjør det første trekket på en måte.
+
+558
+01:33:21,660 --> 01:33:26,700
+Og så Telenor. For hvis du da tar en backwards, induksjon eller back, jeg husker ikke hva det er på norsk,
+
+559
+01:33:27,900 --> 01:33:31,780
+så vil vel resultatet bli annerledes hvis jeg ikke husker helt feil.
+
+560
+01:33:33,620 --> 01:33:34,100
+Veldig bra!
+
+561
+01:33:34,420 --> 01:33:45,660
+Det er en kan være en god ide at den, altså Unitech lisensen, først, og så det etter at de vet at det er sånn det egentlig er når du trodde det var.
+
+562
+01:33:47,460 --> 01:33:51,580
+Og så kommer Telenor investeringene etter at Unitech har gjort sine investeringer.
+
+563
+01:33:54,340 --> 01:33:58,460
+Det gjør at Telenor ikke trenger å stole på gyldig tech, fordi de allerede har gjort det de skal.
+
+564
+01:34:00,740 --> 01:34:02,700
+Problemet er da at Unitech da må stole på Telenor.
+
+565
+01:34:05,180 --> 01:34:16,010
+Og hvis Telenor ikke holder det de lover, og ikke Unitech at saksøker på en effektiv måte, så har man det tillitsproblemet Igjen andre veien.
+
+566
+01:34:20,290 --> 01:34:26,130
+Men det kan man kanskje på en måte. Hvis man kombinerer det med nettet da.
+
+567
+01:34:27,530 --> 01:34:33,890
+Altså unyttig. Kan saksøke Telenor i Norge og bruke det effektive, mer effektive systemet i Norge til å håndheve.
+
+568
+01:34:36,690 --> 01:34:45,850
+Kanskje først få en en dom, og så faktisk. Faktisk sørge for at den dommen blir.
+
+569
+01:34:49,810 --> 01:34:59,530
+Skjer i praksis. Okay, så fint, her er det noen som har allerede lest boka om disse to punktene?
+
+570
+01:35:00,010 --> 01:35:03,530
+Det er bra. Dette er to ting som vi kommer til å snakke om.
+
+571
+01:35:03,650 --> 01:35:11,810
+Vi kommer til å snakke om relasjoner. Dette punktet er altså på en måte relatert til at man hvilken rekkefølge man gjør ting på.
+
+572
+01:35:12,340 --> 01:35:17,220
+Man kan tenke seg at man man gjør det mer eller mindre samtidig, på en måte.
+
+573
+01:35:18,860 --> 01:35:24,220
+Vi skal diskutere det om det funker eller ikke. Det er mer ideer.
+
+574
+01:35:30,780 --> 01:35:35,740
+Jeg har et par ting til, men det er ikke så veldig viktig. Så vi kan være fornøyd med det som er stående.
+
+575
+01:35:42,980 --> 01:35:48,100
+På det ene. De to tingene som jeg har med som ikke dere har nevnt er omme.
+
+576
+01:35:50,780 --> 01:35:58,780
+Man må danse. Før man inngår en relasjon, så må man på en måte snakke med en tidligere forretningspartner om å.
+
+577
+01:36:00,220 --> 01:36:05,340
+Og å spørre. Er Unitech et selskap med godt omdømme, eller er det noen som lurer folk?
+
+578
+01:36:08,580 --> 01:36:12,250
+Siste punktet er Bare å kjøpe opp hele bedriften.
+
+579
+01:36:13,050 --> 01:36:20,690
+Det kunne de ikke gjort i dette tilfellet. Fordi hvis de hadde kjøpt opp Unitech, så hadde de vært et utenlandsselskap.
+
+580
+01:36:21,370 --> 01:36:26,770
+Da kunne vi ikke hatt denne lisensen. Så i dette tilfellet måtte de samarbeide med en indisk bedrift.
+
+581
+01:36:27,170 --> 01:36:34,570
+I andre tilfeller, i andre land, for eksempel i for eksempel Thailand. Så tok Telenor og kjøpte opp et lokalt mobilselskap.
+
+582
+01:36:36,930 --> 01:36:47,450
+Da har man full kontroll. Da trenger man ikke kontrakter på samme måte. Okay, så vi skal gå igjen.
+
+583
+01:36:47,730 --> 01:36:51,050
+Vi skal snakke sammen om om alle disse tingene. Og så skal vi da.
+
+584
+01:36:51,610 --> 01:36:56,290
+Målet er å. Kunne klare å tenke systematisk på.
+
+585
+01:36:56,450 --> 01:37:04,490
+Hvordan er det man på en måte gjør forretninger på en måte hvor man på en måte ikke trenger å være avhengig av kontrakter som kan håndheves?
+
+586
+01:37:05,610 --> 01:37:07,650
+Det går jo kanskje litt på den MRT der da,
+
+587
+01:37:08,050 --> 01:37:13,810
+men at man kunne jo tenke seg at i stedet for å inngå en stor avtale på en måte at man kunne delt opp i små avtaler,
+
+588
+01:37:14,250 --> 01:37:19,290
+og at betingelsen for å inngå en ny avtale er at de opprettholder den gamle og følger den som forutsatt.
+
+589
+01:37:20,050 --> 01:37:25,130
+Sånn at i et langsiktig perspektiv så vil det lønne seg å ikke backstabbe motparten.
+
+590
+01:37:26,930 --> 01:37:30,050
+Veldig bra. Veldig bra. Så det er noe vi skal snakke om her på en måte.
+
+591
+01:37:30,330 --> 01:37:40,650
+Altså hvordan man på en måte skaffer seg 1111 relasjon til til en forretningspartner hvor man ikke.
+
+592
+01:37:40,930 --> 01:37:46,890
+Man gir på en måte lavest mulig insentiver til en til for en av partene å stikke unna,
+
+593
+01:37:47,170 --> 01:37:56,970
+og å ikke holde avtalen ved å finne en måte å gjøre det på, kan være å dele det opp i mindre biter, sånn at fristelsen for å stikke unna er lav.
+
+594
+01:37:59,690 --> 01:38:11,570
+At man har og at man har på en måte de mulige fremtidige samarbeidene som en slags gulrot, Så det er litt det vi skal snakke om det.
+
+595
+01:38:14,330 --> 01:38:22,450
+Mer tanker i det. Okay, så la meg først snakke om dette.
+
+596
+01:38:23,690 --> 01:38:27,810
+Unngå forsinket utveksling. La meg vise dere hva jeg mener med.
+
+597
+01:38:31,810 --> 01:38:35,330
+Dette her. Dette er da sånn vi satte opp spillet var det en forsinket utveksling.
+
+598
+01:38:35,850 --> 01:38:41,970
+Først så investerte Telenor 100. Deretter Skaffetitech lisensen.
+
+599
+01:38:45,170 --> 01:38:51,450
+Og problemet med dette er at Telenor må stole på Unitech, som da på en måte gjør noe litt senere.
+
+600
+01:38:54,370 --> 01:38:58,210
+Så man kunne sett for seg at man kan løse dette på en måte som som følger.
+
+601
+01:39:00,850 --> 01:39:07,090
+Hydro tenker han først skaffe lisensen. Og så kan Telenor kjøpe lisensen av butikken.
+
+602
+01:39:07,810 --> 01:39:11,890
+I dette tilfellet kunne de ikke gjøre det. Men, men, i andre tilfeller så kanskje man kunne gjort noe sånt.
+
+603
+01:39:16,290 --> 01:39:23,610
+Dette er da en mer sånn umiddelbar utveksling hvor Telenor betaler penger til trekk og får lisensen.
+
+604
+01:39:28,850 --> 01:39:40,370
+Vil dette fungere? Ja, men i dette tilfellet hvis man kunne.
+
+605
+01:39:43,330 --> 01:39:46,810
+Tenke seg at Unitech skal få lese resten først?
+
+606
+01:39:47,010 --> 01:39:51,330
+Det kan du gjøre om du vil eller ikke. Og du og de vet at her kommer dere nok til å kjøpe lisensen.
+
+607
+01:39:54,490 --> 01:39:59,810
+Og det vil da. Lønne seg.
+
+608
+01:40:01,770 --> 01:40:05,340
+I dette tilfellet så tror jeg prisen på lisensen vil det da være 100?
+
+609
+01:40:09,140 --> 01:40:17,340
+Så her. På en måte løser man det problemet med tillit ved å ha et et punkt der hvor hvor på en måte den utviklingen skjer umiddelbart.
+
+610
+01:40:21,380 --> 01:40:26,340
+Men fungerer dette faktisk? Altså det.
+
+611
+01:40:26,700 --> 01:40:37,380
+Det finnes jo egentlig ikke noe som er helt umiddelbart. Enten må Telenor overføre pengene først, kanskje et sekund før de får lisensen,
+
+612
+01:40:37,860 --> 01:40:44,460
+eller det er veldig vanskelig å se for seg at de sitter der og på en måte gir en koffert med penger og får lisensen på en måte helt samtidig,
+
+613
+01:40:46,540 --> 01:40:49,700
+sånn at noen må gjøre først.
+
+614
+01:40:50,980 --> 01:40:54,500
+Så det er ikke sikkert at dette vil fungere.
+
+615
+01:40:59,100 --> 01:40:59,260
+For det.
+
+616
+01:40:59,420 --> 01:41:07,120
+Hvis Telenor betaler først, så vil De kan si at ja, vi kommer til å gi dere lisensen med en gang dere får betalingen, og så får de betalingen.
+
+617
+01:41:07,600 --> 01:41:16,520
+Så gir det ikke lisensen. Heller gjør at jeg kan gi prinsessen først, og det er noe vi kommer til å overføre med en gang vi får lisensen.
+
+618
+01:41:17,160 --> 01:41:20,240
+Men kanskje når de har fått lisensen, så tenker de vel kanskje at de ikke betaler allikevel.
+
+619
+01:41:22,680 --> 01:41:29,560
+Hmmm. Okay, så det er fortsatt et tillitsproblem, selv om man har ikke har denne forsinkede utvekslingen fordi man.
+
+620
+01:41:30,080 --> 01:41:34,760
+Man kan ikke unngå at den ene gjør noe før den andre.
+
+621
+01:41:36,480 --> 01:41:41,200
+Spørsmål til dere. Kan dere se for dere en løsning på dette problemet i praksis?
+
+622
+01:41:48,920 --> 01:41:56,960
+At den ene parten først forskutterer en del, og så betaler på etterskudd etter å ha mottatt for eksempel.
+
+623
+01:41:57,520 --> 01:42:04,080
+Veldig bra. Veldig bra Så det. La oss si Telenor betaler halvparten først.
+
+624
+01:42:04,440 --> 01:42:07,640
+Så får vi lisensen, og så betaler vi halvparten etterpå. Hmmm.
+
+625
+01:42:10,480 --> 01:42:12,520
+Det er sannsynligvis en bedre løsning enn å betale alt først,
+
+626
+01:42:12,800 --> 01:42:19,120
+men det vil ikke løse tillitsproblemene fordi en kan tenke at Telenor kommer ikke til å betale den andre avtalen.
+
+627
+01:42:23,680 --> 01:42:29,320
+Fristelsen for Telenor til å ikke betale den andre parten er mindre, siden det er bare halvparten.
+
+628
+01:42:31,920 --> 01:42:36,760
+Sånn at man kan løse det til en viss grad. Men men, vennligst ikke stol på hverandre hele tatt, så vil det ikke.
+
+629
+01:42:37,720 --> 01:42:44,600
+Vil ikke funke. Hmmm.
+
+630
+01:42:47,360 --> 01:42:50,960
+Sanksjoner hvis partene sviker. Da må jeg bare kommentere på det.
+
+631
+01:42:52,320 --> 01:43:00,210
+Altså, problemet med sanksjoner er at nå så kunne man hatt en kontrakt, så kunne man hatt en sanksjon at man saksøker, ikke sant?
+
+632
+01:43:00,410 --> 01:43:04,970
+I dette tilfellet så er domstolene så treg at man kan ikke ha en sånn type sanksjon.
+
+633
+01:43:07,570 --> 01:43:15,130
+Man kan se for seg andre typer sanksjoner som vold, eller altså man bryter loven på en måte på en eller annen måte.
+
+634
+01:43:17,770 --> 01:43:19,770
+Eller så kan vi ha sett for seg noe. Jeg vet ikke helt.
+
+635
+01:43:20,010 --> 01:43:26,730
+Det kan være at man kan se for seg noe som er lovlig, men som er en slags sanksjon, men som ikke involverer domstolene.
+
+636
+01:43:29,210 --> 01:43:33,570
+Så hvis man klarer å finne på en sånn type sanksjon, så kanskje man kunne? Kanskje man kunne gjort det.
+
+637
+01:43:37,490 --> 01:43:41,010
+Problemet er litt hvordan? Hvorfor? Hmmm.
+
+638
+01:43:45,090 --> 01:43:51,290
+Vi skal ikke snakke for mye om det, men men, man kan også få liksom det. Problemet med at er dette kredibel er det du kan true med?
+
+639
+01:43:52,210 --> 01:43:56,690
+Ja da, hvis hvis du ikke betaler så kommer vi til å gjøre punktet.
+
+640
+01:43:57,010 --> 01:44:00,050
+Men men, hvis man ikke får betalingen så tenker man jo kanskje man ikke gjør det allikevel.
+
+641
+01:44:00,770 --> 01:44:04,170
+Så man har et slags tillitsproblem også med en sånn type sanksjoner.
+
+642
+01:44:10,690 --> 01:44:16,410
+Det var ute etter. Er dette uavhengig tredjepart? Det man gjør typisk når man kjøper et.
+
+643
+01:44:16,770 --> 01:44:23,970
+For eksempel, hvis man kjøper et en leilighet i Norge, så sender man ikke pengene direkte til selger,
+
+644
+01:44:25,330 --> 01:44:34,170
+men man sender det etter det inn på en meglerkonto inntil man får nøklene, og så overfører megler pengene til selgeren.
+
+645
+01:44:36,010 --> 01:44:43,850
+Så dette kalles deponering? Dere måtte ikke vite dette må det, men at dette finnes.
+
+646
+01:44:45,050 --> 01:44:49,650
+Men nå vet dere det. På engelsk heter det echo.
+
+647
+01:44:51,450 --> 01:44:55,010
+Man bruker en tredjepart til å holde på pengene inntil, på en måte.
+

@@ -1,0 +1,28 @@
+/* Rettsøkonomi course-local CSS overrides.
+   Appended after the shared lib/style.css by build/export_to_html.sh, so these
+   rules win over the toolkit defaults. Keep it to Norwegian localization of the
+   English UI strings baked into the shared stylesheet (the shared file must stay
+   English for the English course). Box labels are localized separately via
+   window.bookBoxLabels in book-html.org. */
+
+/* Heading numbering localized to Norwegian: "Chapter N" -> "Kapittel N",
+   "Part I" -> "Del I". These override ONLY the ::before text content; the
+   layout (the chapter "KAPITTEL N" eyebrow sitting full-width above the
+   title, colours, spacing) is owned by the shared base stylesheet. The
+   selectors therefore mirror the base's — including the .foldable-heading
+   variant at matching specificity — so that, being appended after the base,
+   they win on content while inheriting the base layout. (The old two-column
+   phone-wrap fix that used to live here is now handled by the base; the
+   chapter eyebrow design supersedes it.) */
+.outline-3 > h3::before,
+.outline-3 > h3.foldable-heading::before {
+  content: "Kapittel " counter(chapter);
+}
+
+.outline-2 > h2::before {
+  content: "Del " counter(part, upper-roman);
+}
+
+/* (The TOC no longer shows a "Del I:" text prefix — the shared part-grouped
+   TOC identifies each part by a coloured spine + vertical label instead, so
+   the old #text-table-of-contents part-prefix override has been removed.) */

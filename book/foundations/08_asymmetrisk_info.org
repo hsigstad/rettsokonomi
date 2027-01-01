@@ -1,0 +1,138 @@
+** Asymmetrisk informasjon
+:PROPERTIES:
+:CUSTOM_ID: asymmetrisk-info
+:END:
+
+#+begin_foundationorientationbox
+
+*Introduserer:*
+- Skjult kvalitet og "lemons"-problemet (marked for varer av ukjent kvalitet)
+- Løsninger: sertifisering, garanti, signalisering, opplysningsplikt
+- Hvordan privat informasjon kan blokkere ellers effektive avtaler
+
+*Brukes i:*
+- [[#effektive-kontrakter][Effektive kontrakter]]
+- [[#forlik-soksmaal][Forlik og søksmål]]
+- [[#advokatmarkedet][Advokatmarkedet]]
+
+#+end_foundationorientationbox
+
+De fleste avtaler forutsetter at partene stoler nok på hverandre til å handle. Ofte
+vet imidlertid den ene parten mer om varen enn den andre – selgeren kjenner bilen han
+selger, arbeidstakeren kjenner sin egen innsats, låntakeren kjenner sin egen
+betalingsevne. Vi sier da at informasjonen er *asymmetrisk*. Dette kapitlet viser
+hvordan slik skjevfordelt informasjon kan blokkere handler begge parter egentlig
+ønsker, og hvilke grep – i og utenfor kontrakten – som demper problemet.
+
+Poenget er ikke at den uinformerte parten er godtroende. Tvert imot: nettopp fordi
+kjøperen vet at selgeren kan skjule svakheter, blir han skeptisk – og skepsisen
+rammer også de ærlige selgerne. Resultatet kan bli at gode varer ikke omsettes.
+
+*** Lemons-problemet – skjult kvalitet
+
+Tenk deg en bruktbilselger som sier at bilen er «god som ny». Kjøperen kan ikke se
+inn i motoren og vet ikke om selgeren snakker sant. Selv om selgeren faktisk har en
+god bil, står han overfor et problem: kjøperen har ingen grunn til å stole på ordet
+hans alene, og vil derfor ikke betale full pris. Den skjulte kvaliteten gjør at en
+handel begge ville tjent på, kan utebli.
+
+Dette kalles /lemons/-problemet (etter det engelske uttrykket for en dårlig bil): når
+kjøperen ikke kan skille gode varer fra dårlige, presses prisen ned mot det en dårlig
+vare er verdt, og selgere med gode varer trekker seg. Problemet ligger ikke hos den
+enkelte uærlige selger, men i at ingen selger uten videre kan bevise at nettopp hans
+vare er god.
+
+*** Løsninger: sertifisering, garanti, signalisering, opplysningsplikt
+
+Løsningen ligger i å gi selgeren med en god vare en troverdig måte å vise det på –
+å la ham signalisere kvalitet slik at kjøperen kan stole på det. Selgerens eget ord
+holder ikke; det trengs noe kjøperen kan feste lit til. Tre grep går igjen:
+
+- *Sertifisering av en tredjepart.* En tilstandsrapport er bare troverdig dersom den
+  er skrevet av noen andre enn selgeren selv. Skriver selgeren rapporten selv, er den
+  lite verdt; får en uavhengig part (for eksempel NAF) til å attestere tilstanden, kan
+  kjøperen stole på den.
+- *Garanti.* Lover selgeren pengene tilbake dersom motoren svikter, tar han selv
+  regningen om bilen viser seg å være dårlig. Bare en selger som tror bilen faktisk er
+  god, vil tilby en slik garanti – og nettopp derfor er garantien i seg selv et
+  troverdig signal.
+- *Opplysningsplikt.* Selv om en vare selges «som den er», plikter selgeren å opplyse
+  om feil han kjenner til. Etter kjøpsloven § 19 foreligger det en mangel dersom
+  selgeren har holdt tilbake opplysninger han burde ha gitt, tross forbeholdet. Da kan
+  kjøperen stole på at det som ikke nevnes, sannsynligvis er i orden.
+
+#+ATTR_HTML: :data-title Bruktbilen «god som ny»
+#+begin_examplebox
+En selger vil selge en bruktbil han vet er god, men kjøperen kan ikke vite om motoren
+er i orden og tør ikke stole på selgerens ord. Selgeren kan bygge tillit på tre måter:
+(1) en tilstandsrapport fra en uavhengig part, (2) en garanti som gir kjøperen
+pengene tilbake ved motorfeil, eller (3) opplysningsplikten, som pålegger ham å
+fortelle om kjente feil.
+
+Ingen av grepene er gratis. Det koster 3 000 kroner å få bilen sertifisert av NAF – en
+*transaksjonskostnad* i Coase-teoremets forstand. Noen selgere lar da være å selge en
+fullt brukbar bil fordi utgiften ikke er verdt det. Bilen skifter ikke hender selv om
+både kjøper og selger ville tjent på handelen, og samfunnet sitter igjen med et rent
+tap.
+
+Grepene demper dermed informasjonsproblemet, men fjerner det ikke. Asymmetrisk
+informasjon kan reduseres, aldri helt elimineres – og aldri kostnadsfritt.
+#+end_examplebox
+
+Bruktbilen illustrerer et mer generelt poeng om klausuler i kontrakter. Nesten enhver
+klausul kan forklares på én av to måter. Enten gjør den avtalen mer effektiv – den
+maksimerer den samlede kaka, slik som klausulen om hvem som skal frakte en vare (se
+[[#effektive-kontrakter][Effektive kontrakter]]). Eller så er den et svar på
+asymmetrisk informasjon – den er der for å skape tillit mellom partene, ikke for å
+øke effektiviteten. En garantiklausul hører til den andre typen: den står i kontrakten
+fordi kjøperen ellers ikke ville turt å handle. Møter du et spørsmål om hvorfor en
+bestemt klausul finnes, er dette de to forklaringene å prøve.
+
+*** Privat informasjon kan blokkere en handel
+
+Asymmetrisk informasjon rammer ikke bare varens kvalitet, men også det partene vet om
+hverandre. I en forhandling kjenner ingen den andres smertegrense sikkert – hvor lavt
+selgeren er villig til å gå, hvor mye kjøperen egentlig er villig til å betale – og begge
+har grunn til å holde kortene tett eller å bløffe. Da kan de ende opp uten avtale selv
+når en handel ville tjent begge. Det er den samme grunnmekanismen som i lemons-problemet:
+privat informasjon kan blokkere en ellers effektiv utveksling.
+
+Men det er en viktig forskjell. Mot skjult kvalitet finnes botemidler – sertifisering,
+garanti, opplysningsplikt – fordi den som sitter på den gode varen, gjerne vil bevise
+det. Mot skjult betalingsvilje eller skjulte forventninger finnes ingen tilsvarende
+løsning: ingen garanti kan tvinge fram en ærlig pris, og partene tjener nettopp på å
+skjule hva de tenker. Slike handler kan derfor rett og slett utebli.
+
+Den utviklede versjonen – hvordan en forhandling kan sprekke selv når det finnes et
+forhandlingsrom – hører hjemme i [[#nash-forhandlinger][Nash-forhandlinger]]. Den
+viktigste anvendelsen møter vi i [[#forlik-soksmaal][Forlik og søksmål]]: to parter som
+er privat uenige om hvem som vinner en rettssak, kan mislykkes i å forlike og havne i
+retten, selv om et forlik ville vært billigere for begge.
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-asymmetrisk-info
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+
+- Asymmetrisk informasjon betyr at én part vet mer enn den andre; skjult kvalitet kan
+  blokkere handler begge parter egentlig ønsker (lemons-problemet).
+- Løsningen er å gi den informerte parten en troverdig måte å vise det han vet på:
+  tredjeparts sertifisering, garanti og opplysningsplikt bygger tillit.
+- Klausuler i kontrakter forklares enten med effektivitet (kake-maksimering) eller med
+  asymmetrisk informasjon (tillit); en garantiklausul er svaret av den andre typen.
+- Privat informasjon om betalingsvilje kan hindre en ellers effektiv handel; her
+  hjelper verken sertifisering eller garanti.
+- Grepene demper informasjonsproblemet, men fjerner det aldri helt, og aldri
+  kostnadsfritt (jf. NAF-gebyret på 3 000 kroner).
+
+*** Kilder
+:PROPERTIES:
+:UNNUMBERED: t
+:END:
+
+- Lemons-problemet, der skjult kvalitet kan blokkere en handel, kommer fra Akerlof (1970).
+- Signalisering som svar på asymmetrisk informasjon stammer fra Spence (1973).
+
+Fullstendige referanser finnes i [[#referanser][Referanser]].

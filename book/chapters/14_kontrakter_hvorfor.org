@@ -1,0 +1,335 @@
+** Hvorfor kontrakter
+:PROPERTIES:
+:CUSTOM_ID: hvorfor-kontrakter
+:END:
+
+#+begin_chapterorientationbox
+
+*Grunnlag som brukes:*
+- [[#spillteori][Spillteori]]
+- [[#asymmetrisk-info][Asymmetrisk informasjon]]
+- [[#nka][Velferd, effektivitet og nytte-kostnadsanalyse]]
+
+*Læringsmål:*
+forklare hvorfor bindende kontrakter skaper verdi, og hvilke problemer de løser.
+
+#+end_chapterorientationbox
+
+*Typer spørsmål du bør kunne svare på*
+
+#+begin_questionblock
+
+- Hvorfor trenger partene en bindende kontrakt for at et bytte skal komme i stand?
+- Når er en avtale ønskelig – og når bør samfunnet la være å håndheve den?
+
+#+end_questionblock
+
+De fleste bytter i økonomien hviler på en kontrakt. Ofte er den underforstått: du
+betaler i kassa og får varen med det samme, og da trengs ingen skriftlig avtale. Men
+så snart den ene parten må yte først og den andre kan svikte etterpå, oppstår et
+tillitsproblem – og da kan et bytte som begge ville tjent på, likevel ikke bli noe av.
+Poenget med en bindende kontrakt er å løse akkurat dette: den gjør et bytte mulig som
+ellers ikke ville skjedd. Vi bruker [[#spillteori][spillteori]] til å vise hvordan, og
+[[#nka][nytte-kostnadsanalyse]] til å vurdere når en avtale er ønskelig.
+
+*** Hvorfor bindende avtaler skaper verdi
+
+Mange bytter har en tidsstruktur der den ene parten må yte først og den andre kan svikte
+etterpå: en kjøper forskutterer før varen er levert, en leverandør investerer i en
+spesialtilpasset del før kunden betaler. Så snart et løfte skal innfris *etter* at motparten
+har bundet seg, oppstår en fristelse til å svikte – og et bytte begge ville tjent på, kan
+likevel utebli.
+
+Vi kjenner igjen resonnementet fra [[#spillteori][spillteori]]: partene handler etter tur, så
+vi tegner spillet som et *spilltre* og løser det bakfra. Den som yter sist, velger det som
+lønner seg for ham der og da – og det kan være å bryte løftet. Regner den som skal yte først ut hva
+den andre da vil gjøre, ser hun at innsatsen er tapt, og lar være å yte. Byttet skjer ikke,
+selv om begge ville kommet bedre ut om det ble gjennomført. Dette kalles et *hold-up-problem*.
+
+En bindende kontrakt snur dette. Avtaler partene at den som ikke oppfyller – som *misligholder*
+avtalen – må betale erstatning, og en dommer kan tvangsfullbyrde kravet, endres regnestykket: å
+misligholde blir dyrere enn å oppfylle.
+Da er løftet troverdig, og motparten tør å yte først. Byttet kommer i stand, og begge tjener på
+det. Kontrakten skaper altså ikke verdi ved å flytte penger mellom partene, men ved å endre
+insentivene slik at et verdiskapende bytte blir mulig. Det
+[[#worked-examples-hvorfor-kontrakter][gjennomgåtte eksempelet]] nedenfor viser mekanismen
+konkret med en seilbåt Marte kjøper av Peder.
+
+*** Hva kontrakter løser – og når en avtale er ønskelig
+
+Kontrakten løser tillitsproblemet ved å gjøre et ellers ikke-troverdig løfte bindende.
+Men det er verdt å være presis om hvorfor det hjelper. Erstatningen den misligholdende parten
+eventuelt må betale, er en *ren overføring* til motparten, og etter [[#nka][nytte-kostnads­analysen]]
+teller en slik overføring verken som samfunnsøkonomisk nytte eller kostnad. Verdien
+kontrakten skaper, ligger ikke i selve erstatningen, men i at trusselen om den får byttet
+til å skje. Å svare at «kontrakten er bra fordi den skadelidte får erstatning» bommer
+derfor på poenget: erstatningen blir sjelden utbetalt i likevekt, nettopp fordi trusselen
+om den finnes.
+
+Er kontrakter da alltid av det gode? Nei. Økonomisk teori peker på tre vilkår som må
+være oppfylt for at en avtale skal være ønskelig – altså for at den skal være en
+[[#nka][Pareto-forbedring]] der begge parter kommer bedre ut uten at noen andre kommer
+dårligere ut:
+
+- *Frivillighet.* Partene må inngå avtalen av fri vilje. En kontrakt signert med
+  «pistol mot hodet» er ikke frivillig, og da kan man bli bundet til noe man ikke er
+  tjent med.
+- *Opplyste og rasjonelle parter.* Partene må forstå hva de signerer. Vet begge hva
+  avtalen innebærer, inngår de den bare hvis begge tjener på den. (Når den ene vet mer
+  enn den andre, oppstår et eget problem som hører hjemme i
+  [[#asymmetrisk-info][asymmetrisk informasjon]].) Prinsippet ligger bak reelle
+  begrensninger i avtaleretten: en avtale framkalt ved svik eller villedning håndheves ikke.
+- *Ingen tredjepart lider.* Virkningene må bli mellom partene. Rammer avtalen noen
+  utenfor, er den ikke lenger uten videre en forbedring for samfunnet.
+
+Er alle tre oppfylt, tilsier økonomisk teori at vi ønsker slike avtaler, og at retten
+bør la partene inngå dem fritt. Men noen avtaler bryter med det tredje vilkåret og
+håndheves derfor ikke, selv om partene skulle inngå dem frivillig. Et *priskartell* –
+for eksempel om Rema og Kiwi ble enige om å holde melkeprisen oppe – er en avtale som er
+god for de to, men som går ut over konsumentene, en tredjepart. Det samme gjelder avtaler
+om å begå kriminalitet eller dele utbyttet fra den: to som blir enige om hvordan de skal
+fordele tyvegods, kan ikke ta avtalen med til domstolen. Slike avtaler er ulovlige nettopp
+fordi virkningene ikke holder seg mellom partene.
+
+*** Coase-teoremet og transaksjonskostnader
+:PROPERTIES:
+:CUSTOM_ID: coase-transaksjonskostnader
+:END:
+
+Vi har sett når en avtale er ønskelig. Men vil ønskelige avtaler alltid bli inngått? Ikke
+nødvendigvis. Selv et bytte begge ville tjent på, kan utebli dersom det er dyrt å komme fram
+til avtalen. Kostnadene ved å finne en motpart, forhandle og skrive kontrakt kalles
+*transaksjonskostnader*. Er de lave, inngår folk de avtalene som lønner seg, og vi får et
+effektivt utfall. Er de høye, kan gode bytter utebli.
+
+Dette er kjernen i *Coase-teoremet*, oppkalt etter Ronald Coase, en av grunnleggerne av
+rettsøkonomien. Teoremet sier at dersom transaksjonskostnadene er null, vil partene
+forhandle seg fram til et effektivt utfall – uansett hvordan rettighetene i utgangspunktet
+er fordelt. Er kostnadene derimot større enn null, er det ikke sikkert vi når det
+effektive utfallet.
+
+#+ATTR_HTML: :data-title Potetposen på Rema
+#+begin_examplebox
+En potetpose koster Rema 30 kroner i innkjøp og ligger i hylla til 40. En kunde verdsetter
+posen til 36. Her finnes det i prinsippet en handel begge tjener på: selges posen for
+33, tjener både Rema og kunden 3 kroner hver. Likevel prutter ingen om enkeltvarer på
+Rema. Hvorfor ikke? Fordi individuelle forhandlinger om hver eneste vare ville vært
+enormt kostbare – lange køer og endeløs prating – og fordi ingen kan vite hvor mye kunden
+egentlig verdsetter posen (alle ville påstått at den var verdt lite). Transaksjons­kostnader
+og [[#asymmetrisk-info][asymmetrisk informasjon]] gjør at mange bytter som kunne kommet
+i stand, ikke gjør det. Tapet er reelt, men i dette tilfellet lite.
+#+end_examplebox
+
+Coase-teoremet har også en normativ side, og her blir det et argument for avtalefrihet.
+Retten bør utformes slik at avtaler er billige å inngå og håndheve – det vil si med lave
+transaksjonskostnader – da ordner partene selv opp der de kan. Dette er den økonomiske
+begrunnelsen for at man i utgangspunktet bør stå fritt til å inngå avtaler med hverandre, med
+de unntakene vi så over.
+
+Tredjepartene passer også inn i dette bildet. Tankegangen forklarer hvorfor de gjør avtalen
+problematisk: kunne de vært med i
+forhandlingen, ville ingen behøvd å tape. Om konsumentene kunne sittet ved bordet da Rema
+og Kiwi forhandlet om melkeprisen, ville de forhandlet fram en pris alle var tjent med.
+Det er nettopp fordi tredjepartene ikke kan forhandles inn, at slike avtaler kan skade
+samfunnet. Vi møter Coase igjen i [[#forlik-soksmaal][Forlik og søksmål]], der retten til
+å saksøke behandles som en omsettelig rettighet.
+
+*** Gjennomgåtte eksempler
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: worked-examples-hvorfor-kontrakter
+:HTML_CONTAINER_CLASS: structural-section worked-examples-section
+:END:
+
+#+ATTR_HTML: :data-title Seilbåt: forskuttering og hold-up
+#+begin_examplebox
+Marte vil kjøpe en seilbåt av Peder. Å bygge båten koster Peder 100, og Marte verdsetter
+den til 150. De blir enige om en pris på 130, der 100 betales som forskudd og resten ved
+levering. Bygger Peder båten, tjener han 130 − 100 = 30. Men har han først fått
+forskuddet på 100, kan han la være å bygge og beholde det.
+
+*Uten kontrakt.* Vi løser spillet bakfra. Kommer det til Peders valg, velger han å
+beholde forskuddet (100) framfor å bygge (30). Marte regner ut at hun i så fall taper
+forskuddet, og velger derfor å ikke forskuttere. Byttet skjer ikke – utfallet blir
+(0, 0) – selv om begge ville tjent på handelen. Dette er hold-up-problemet.
+
+#+begin_export html
+<svg viewBox="0 0 760 340" role="img" aria-label="Spilltre for seilbåtbyttet uten kontrakt"
+     style="width:100%;height:auto;font-family:inherit;font-size:16px">
+  <!-- branches -->
+  <line x1="80" y1="175" x2="390" y2="95"  stroke="#555"    stroke-width="2.4"/>
+  <line x1="80" y1="175" x2="390" y2="280" stroke="#0f9d78" stroke-width="3.4"/>
+  <line x1="390" y1="95" x2="690" y2="60"  stroke="#555"    stroke-width="2.4"/>
+  <line x1="390" y1="95" x2="690" y2="150" stroke="#0f9d78" stroke-width="3.4"/>
+  <!-- branch labels (white background so they don't sit on the strokes) -->
+  <g text-anchor="middle" fill="#222">
+    <rect x="184" y="123" width="102" height="24" fill="#fff"/>
+    <text x="235" y="140">Forskutterer</text>
+    <rect x="169" y="215" width="132" height="24" fill="#fff"/>
+    <text x="235" y="232" fill="#0b7a5e">Forskutterer ikke</text>
+    <rect x="497" y="65" width="86"  height="24" fill="#fff"/>
+    <text x="540" y="82">Bygger</text>
+    <rect x="475" y="110" width="130" height="24" fill="#fff"/>
+    <text x="540" y="127" fill="#0b7a5e">Bygger ikke</text>
+  </g>
+  <!-- decision nodes + leaves -->
+  <circle cx="80"  cy="175" r="6" fill="#222"/>
+  <circle cx="390" cy="95"  r="6" fill="#222"/>
+  <circle cx="690" cy="60"  r="4" fill="#555"/>
+  <circle cx="690" cy="150" r="4" fill="#555"/>
+  <circle cx="390" cy="280" r="4" fill="#555"/>
+  <!-- node labels -->
+  <text x="80"  y="162" text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Marte</text>
+  <text x="390" y="80"  text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Peder</text>
+  <!-- payoffs -->
+  <text x="705" y="64"  fill="#222">(20, 30)</text>
+  <text x="705" y="154" fill="#222">(−100, 100)</text>
+  <text x="405" y="299" fill="#0b7a5e" font-weight="700">(0, 0)</text>
+</svg>
+#+end_export
+
+#+ATTR_HTML: :class caption
+Utfall oppgis som (Marte, Peder). Grønt marker­er hva hver part velger i sitt eget
+beslutningspunkt ved baklengs induksjon.
+
+*Med kontrakt.* Anta at avtalen sier at Peder må betale 120 i erstatning hvis han ikke
+leverer, og at en dommer kan tvangsfullbyrde kravet – for eksempel ved å fryse Peders
+konto. Da endres bare det ene utfallet: bryter Peder nå, sitter han igjen med forskuddet
+på 100 minus erstatningen på 120, altså −20, mens Marte får erstatningen og ender på +20.
+Løser vi spillet bakfra på nytt, velger Peder å bygge (30 er bedre enn −20). Marte regner
+det ut, stoler på Peder og forskutterer. Utfallet blir (20, 30): Marte får båten hun
+verdsetter til 150 for prisen 130, og Peder tjener 30. Sammenlignet med at byttet ikke
+skjer, er dette en [[#nka][Pareto-forbedring]].
+
+#+begin_export html
+<svg viewBox="0 0 760 340" role="img" aria-label="Spilltre for seilbåtbyttet med kontrakt"
+     style="width:100%;height:auto;font-family:inherit;font-size:16px">
+  <!-- branches -->
+  <line x1="80" y1="175" x2="390" y2="95"  stroke="#0f9d78" stroke-width="3.4"/>
+  <line x1="80" y1="175" x2="390" y2="280" stroke="#555"    stroke-width="2.4"/>
+  <line x1="390" y1="95" x2="690" y2="60"  stroke="#0f9d78" stroke-width="3.4"/>
+  <line x1="390" y1="95" x2="690" y2="150" stroke="#555"    stroke-width="2.4"/>
+  <!-- branch labels (white background so they don't sit on the strokes) -->
+  <g text-anchor="middle" fill="#222">
+    <rect x="184" y="123" width="102" height="24" fill="#fff"/>
+    <text x="235" y="140" fill="#0b7a5e">Forskutterer</text>
+    <rect x="169" y="215" width="132" height="24" fill="#fff"/>
+    <text x="235" y="232">Forskutterer ikke</text>
+    <rect x="497" y="65" width="86"  height="24" fill="#fff"/>
+    <text x="540" y="82" fill="#0b7a5e">Bygger</text>
+    <rect x="475" y="110" width="130" height="24" fill="#fff"/>
+    <text x="540" y="127">Bygger ikke</text>
+  </g>
+  <!-- decision nodes + leaves -->
+  <circle cx="80"  cy="175" r="6" fill="#222"/>
+  <circle cx="390" cy="95"  r="6" fill="#222"/>
+  <circle cx="690" cy="60"  r="4" fill="#555"/>
+  <circle cx="690" cy="150" r="4" fill="#555"/>
+  <circle cx="390" cy="280" r="4" fill="#555"/>
+  <!-- node labels -->
+  <text x="80"  y="162" text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Marte</text>
+  <text x="390" y="80"  text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Peder</text>
+  <!-- payoffs -->
+  <text x="705" y="64"  fill="#0b7a5e" font-weight="700">(20, 30)</text>
+  <text x="705" y="154" fill="#222">(20, −20)</text>
+  <text x="405" y="299" fill="#222">(0, 0)</text>
+</svg>
+#+end_export
+
+#+ATTR_HTML: :class caption
+Utfall oppgis som (Marte, Peder). Kontrakten endrer bare bruddutfallet, fra (−100, 100)
+til (20, −20) – nok til å snu Peders valg og få byttet i stand.
+
+Merk at erstatningen på 120 aldri betales i likevekt: den finnes bare for å gjøre løftet
+troverdig. Verdien kontrakten skaper, er byttet den muliggjør, ikke overføringen.
+#+end_examplebox
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-hvorfor-kontrakter
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+- Når den ene parten må yte først og den andre kan svikte etterpå, kan et bytte begge er
+  tjent med, likevel utebli (hold-up). En bindende kontrakt løser dette ved å endre
+  insentivene, ikke ved å flytte penger: erstatningen betales sjelden i likevekt.
+- En avtale er ønskelig når den er frivillig, inngås av opplyste, rasjonelle parter,
+  og ingen tredjepart lider. Brytes det siste vilkåret – som ved kartell – håndheves
+  avtalen ikke, selv om partene skulle inngå den frivillig.
+- Coase-teoremet: med lave transaksjonskostnader ordner partene selv opp og når et
+  effektivt utfall. Retten bør derfor utformes slik at avtaler er billige å inngå og
+  håndheve (argumentet for avtalefrihet).
+
+*** Eksamensoppgaver
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-hvorfor-kontrakter
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+ATTR_HTML: :data-question-id hvorfor-kontrakter-eq1
+#+begin_examquestion
+#+EXAM_TITLE: Vindmøller
+#+PROPERTY: chapter 14
+#+PROPERTY: source Øvingsbank
+# PROVISIONAL release date — confirm/pull forward once covered in class (see build/exam_release_status.py)
+#+PROPERTY: release 2026-09-22
+#+PROPERTY: oving vindmolle
+#+INCLUDE: "../../assignments/questions/.gen/vindmolle.question.org"
+#+begin_goodanswer
+#+INCLUDE: "../../assignments/questions/.gen/vindmolle.goodanswer.org"
+#+end_goodanswer
+#+begin_examplesolution
+#+INCLUDE: "../../assignments/questions/.gen/vindmolle.examplesolution.org"
+#+end_examplesolution
+#+end_examquestion
+
+#+ATTR_HTML: :data-question-id hvorfor-kontrakter-eq2
+#+begin_examquestion
+#+EXAM_TITLE: Når er regulering av svindel med mobilbetaling berettiget?
+#+PROPERTY: chapter 14
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 25
+#+PROPERTY: release 2026-09-01
+
+Regjeringen vurderer nye regler som gir bankene større ansvar ved svindel med mobilbetaling. Slik
+svindel kan for eksempel skje ved at svindlere skaffer seg tilgang til offerets betalingsapp og
+overfører et stort beløp til en ukjent konto – en uvanlig transaksjon banken i prinsippet kan
+fange opp og stanse i sanntid. Bankene mener myndighetene ikke bør blande seg inn: slike inngrep
+gjør bare digitale banktjenester dyrere, og bankene er selv best i stand til å finne de mest
+effektive løsningene. Diskuter, ved hjelp av økonomisk teori, under hvilke betingelser offentlig
+regulering likevel kan være berettiget.
+
+#+begin_goodanswer
+Et godt svar tar utgangspunkt i Coase-teoremet: kan bank og kunder forhandle fritt og
+transaksjonskostnadene er lave, vil de selv avtale en effektiv fordeling av ansvaret, og
+regulering trengs ikke. Regulering kan derfor bare forsvares når forutsetningene svikter, og
+svaret bør peke på de konkrete bruddene: kundene er ikke fullt informerte eller forstår ikke
+avtalevilkårene, transaksjonskostnadene ved individuelle avtaler er høye, eller avtalene rammer
+tredjeparter (tilliten til hele betalingssystemet).
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker Coase-teoremet. Er rettighetene veldefinerte og transaksjonskostnadene lave, vil bank
+og kunder gjennom frivillige avtaler selv komme fram til en effektiv ansvarsfordeling –
+avtalefrihet gir da et effektivt utfall, og regulering er unødvendig. Regulering kan derfor bare
+begrunnes der forutsetningene ikke holder:
+
+- *Manglende informasjon.* Kundene kan ikke se hvilke banker som investerer i sikkerhet, og
+  forstår ikke fullt ut vilkårene de signerer. Da vil de ikke betale ekstra for bedre
+  beskyttelse, bankenes insentiv til å tilby den forsvinner, og markedet ender på et for lavt
+  sikkerhetsnivå. Et minstekrav eller et pålagt bankansvar kan rette opp dette.
+- *Høye transaksjonskostnader.* Coase forutsetter individuelle avtaler med hver kunde. I
+  praksis gjør asymmetrisk informasjon dette dyrt: en kunde som ber om beskyttelse, signaliserer
+  høy risiko, banken priser høyt, og kunder med moderat risiko velger bort beskyttelse selv når
+  den er effektiv. En pålagt standardkontrakt der banken bærer ansvaret, kan da være mer effektiv
+  enn de avtalene markedet faktisk får i stand.
+- *Tredjepartsvirkninger.* Svindel i én bank svekker tilliten til hele det digitale
+  betalingssystemet. Siden den enkelte banken ikke bærer denne kostnaden, blir sikkerheten for
+  lav, og regulering kan forsvares for å beskytte fellesgodet tillit.
+
+*Når er regulering mindre berettiget?* Der bank og kunder lett kan avtale effektive løsninger
+(lav kompleksitet, god informasjon) og konkurranse og omdømme disiplinerer, er inngrep unødig –
+og detaljerte regler kan låse inn dårlige løsninger når teknologien endrer seg raskt.
+#+end_examplesolution
+#+end_examquestion

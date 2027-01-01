@@ -1,0 +1,2105 @@
+1
+00:09:52,020 --> 00:10:40,260
+[Transcrição gerada automaticamente. Podem ter sido aplicadas edições para maior clareza.]
+Det. Er lyden båndet for jeg bor?
+
+2
+00:10:40,460 --> 00:10:45,000
+Det er ikke noe der. Er det det? Okay, så bra. Okay, Takk.
+
+3
+00:10:46,360 --> 00:10:50,920
+Okay, for de som følger med om online så var ikke lyden på de første ti minuttene.
+
+4
+00:10:51,640 --> 00:10:55,400
+Det vi brukte de første ti minuttene på var å svare på.
+
+5
+00:10:58,320 --> 00:11:04,520
+Kursevalueringen. Og så holdt jeg på å repetere det som vi snakket om på mandag.
+
+6
+00:11:05,160 --> 00:11:12,760
+Så til dere som følger med på video dere gikk ikke glipp av noe viktig. Det er bare bare å se på mandags forelesningen så vil dere få få akkurat det.
+
+7
+00:11:12,960 --> 00:11:16,320
+Akkurat det jeg sa. Så det vi begynte med nå er å diskutere.
+
+8
+00:11:19,640 --> 00:11:27,280
+Dette spørsmålet. En kombinasjon av timepris og suksesshonorar er er det som er mer vanlig i Norge i advokatkontrakter.
+
+9
+00:11:28,400 --> 00:11:36,360
+Advokaten får betalt per time, men får en høyere timesbetaling hvis saken blir vunnet.
+
+10
+00:11:37,480 --> 00:11:42,360
+Og spørsmålet nå som jeg vil at dere skal diskutere er om dette vil være en god kontrakt,
+
+11
+00:11:42,880 --> 00:11:53,480
+og løse kanskje de problemene som vi så på i de andre typer kontraktene, eller eventuelt hva som er problemet med en med denne type kontrakten.
+
+12
+00:12:11,080 --> 00:12:17,040
+Det første du trenger er en person du kan stole på.
+
+13
+00:12:17,840 --> 00:12:26,560
+Det er bare for at vi har det. Det er som du sier ganske så og si hva du vil.
+
+14
+00:12:27,840 --> 00:12:32,920
+Det står for en person. Så jeg vet ikke om det står skrevet.
+
+15
+00:12:34,160 --> 00:12:38,240
+Men det er mange som kan si at det er ikke noe.
+
+16
+00:12:38,360 --> 00:12:46,920
+tydelig at dersom man ønsker. Ja, det er jo en selvfølgelig ja eller nei nei.
+
+17
+00:12:50,480 --> 00:12:54,920
+Men jeg har sagt ja. Jeg vet ikke hva jeg skal si.
+
+18
+00:12:55,320 --> 00:12:58,640
+Det er ikke noe tema. Hva vil du heller jobbe mer med?
+
+19
+00:12:58,840 --> 00:13:12,440
+Det andre? Er det? Okay?
+
+20
+00:13:12,760 --> 00:13:16,200
+Er det noen som har lyst til å dele hva de tenker? Det er noen på ja.
+
+21
+00:13:16,400 --> 00:13:23,400
+Noen på nei. La oss kanskje diskutere hva.
+
+22
+00:13:23,840 --> 00:13:29,400
+Finner du noen potensielle svakheter ved denne modellen? Hvis dere tenker den er fungerer bra, så er det ikke så mye å si.
+
+23
+00:13:29,480 --> 00:13:39,580
+Men hvis dere ser noen potensielle svakheter med denne type kontrakt, vil det ikke fortsatt være risiko for at vi fakturerer for mange timer her også?
+
+24
+00:13:41,020 --> 00:13:47,780
+Veldig bra! Så dette denne type kontrakt vil ikke løse det problemet at du ikke kan kontrollere hvor mange timer de faktisk jobber.
+
+25
+00:13:48,780 --> 00:13:53,860
+Det er veldig vanskelig å vite hvor mange timer advokaten jobber, og advokaten kan føre flere timer enn det som faktisk ble jobbet.
+
+26
+00:13:56,220 --> 00:14:01,020
+Eventuelt kanskje fører timer hvor det egentlig ikke ble effektivt jobbet med saken din?
+
+27
+00:14:02,900 --> 00:14:17,060
+Veldig bra. Mer. Kommentarer. Denne type kontrakt har det den svakheten.
+
+28
+00:14:18,100 --> 00:14:28,460
+Fordelen med denne sammenlignet med en en vanlig timepriskontrakt hvor time timene prisen ikke varierer avhengig av utfallet er at den gir deg,
+
+29
+00:14:28,900 --> 00:14:33,740
+gir advokaten insentiver til å forsøke å vinne saken din, som er er en fordel.
+
+30
+00:14:34,820 --> 00:14:37,900
+Mhm. Men sannsynligvis så vil.
+
+31
+00:14:39,540 --> 00:14:46,020
+Hvis man setter opp dette så og regne på det, så vil advokaten fortsatt ha for lave insentiver til å jobbe med saken din.
+
+32
+00:14:47,300 --> 00:14:52,060
+På samme måte som i sånne continuance fie kontrakter.
+
+33
+00:14:54,660 --> 00:15:03,300
+La meg ikke gå helt tilbake. Så vil sannsynligvis insentivene her ikke være sterke nok til at advokaten jobber de timene som skal til.
+
+34
+00:15:08,260 --> 00:15:14,700
+Men fordelen er selvfølgelig at advokaten får noen insentiver. Annet enn omdømme og relasjon.
+
+35
+00:15:22,180 --> 00:15:28,660
+Dette temaet er hvordan man skal designe gode kontrakter for advokater er er et tema som fortsatt forskes på.
+
+36
+00:15:29,700 --> 00:15:37,590
+Så bare for å vise dere at dette er the state of the art forskningsfronten i på dette temaet så er den den nyeste.
+
+37
+00:15:40,510 --> 00:15:46,430
+Nyeste type kontrakten som er blitt foreslått for to år siden av Catherines Spir og Rosenberg.
+
+38
+00:15:49,950 --> 00:15:56,950
+Er egentlig en ganske genial idé, hvor man knytter honoraret til advokaten til siste avviste forlikstilbud,
+
+39
+00:15:58,510 --> 00:16:08,470
+sånn at hvis advokaten har avvist på dine vegne eller et forlikstilbud, eller så vil.
+
+40
+00:16:11,190 --> 00:16:19,030
+Så kan ikke advokaten ta mer betalt enn forskjellen mellom sluttresultatet og dette avviste forlikstilbudet.
+
+41
+00:16:21,670 --> 00:16:28,590
+Hvorfor er det en god idé? Jo, for det første så løser det det problemet med at advokaten kanskje gir det feil råd med tanke på forlik.
+
+42
+00:16:32,630 --> 00:16:39,870
+Hvis dette forlikstilbudet er veldig høyt, så vil det ikke gi mening å fortsette saken i dette.
+
+43
+00:16:40,270 --> 00:16:44,030
+I denne modellen får advokaten betalt per time, så det nytter.
+
+44
+00:16:44,550 --> 00:16:50,390
+Uansett hvor mange timer advokaten prøver å fakturere så så er maks.
+
+45
+00:16:50,830 --> 00:16:59,150
+Det advokaten kan fakturere er det som advokaten får til som gir deg over det forlikstilbudet som ble avvist,
+
+46
+00:16:59,950 --> 00:17:06,070
+sånn at dette begrenser på en måte advokatens insentiver til å overfakturere eller jobbe ineffektivt.
+
+47
+00:17:09,950 --> 00:17:16,190
+Det gir insentiver til å jobbe effektivt for å kunne øke dette sluttresultatet i rettssaken, sånn at den.
+
+48
+00:17:18,750 --> 00:17:27,590
+Den løser en del av de problemene. Som vi har sett både i suksesshonorar og ren timepris.
+
+49
+00:17:28,870 --> 00:17:37,930
+Den er ikke perfekt. Mange kan på en måte diskutere om dette vil fungere helt perfekt eller ikke.
+
+50
+00:17:38,450 --> 00:17:41,850
+Men, men, etter min mening er den det.
+
+51
+00:17:42,170 --> 00:17:47,850
+Dette er en veldig god ide, på en måte, til å lage bedre kontrakter for advokater.
+
+52
+00:17:49,530 --> 00:17:57,970
+Og det som også er kult med denne modellen er at man bruker den andre siden, den andre parten sin informasjon til å disiplinere sin egen advokat,
+
+53
+00:17:59,010 --> 00:18:06,970
+fordi den andre parten vet at din advokat blir betalt på denne måten, har insentiver til å gi gode forlikstilbud.
+
+54
+00:18:08,130 --> 00:18:17,250
+Kan man vise alt Dette er for avansert for dette kurset, men jeg vil bare vise dere dette at dette er på en måte et tema som.
+
+55
+00:18:20,010 --> 00:18:24,730
+Som er mer interessant enn det vi har dekket i denne forelesningen.
+
+56
+00:18:26,890 --> 00:18:39,480
+Spørsmål. Så Kathrine Bier var på BI og fikk ble faktisk æresdoktorat på BI, foreslått av meg.
+
+57
+00:18:41,480 --> 00:18:44,680
+Så hun har vært på BI og presentert denne forskningen i.
+
+58
+00:18:44,960 --> 00:18:47,800
+Hun var her i fjor og presenterte dette arbeidet.
+
+59
+00:18:49,760 --> 00:19:01,440
+Så det at BI ga Kathrine Bier dette æresdoktoratet signaliserer litt at BI forsøker å fokusere på dette rettsøkonomifeltet.
+
+60
+00:19:03,880 --> 00:19:09,120
+Eller? Dette er på en måte signal på BI sin sin sin satsing på å kombinere økonomi og jus.
+
+61
+00:19:15,840 --> 00:19:30,660
+Okay? Det vi har sett på nå er at man kan lage kontrakter hvor incentivene til advokaten er knyttet til utfallet av tvisten.
+
+62
+00:19:33,500 --> 00:19:39,820
+Men det vil være vanskelig å lage en helt perfekt kontrakt, kanskje i denne kontrakten.
+
+63
+00:19:40,380 --> 00:19:45,100
+Her er på en måte det nærmeste vi har, men man kan vise at den også har problemer.
+
+64
+00:19:46,820 --> 00:19:54,860
+Så i bunn og grunn så vil faktorer som omdømme relasjon være viktige i dette markedet for advokater.
+
+65
+00:20:01,940 --> 00:20:05,740
+La meg snakke litt om advokatfirmaer uten at vi går veldig dypt inn på dette.
+
+66
+00:20:06,460 --> 00:20:15,540
+Advokater jobber ofte ikke alene, men i større firmaer, og da er det på en måte nye nye problemer som dukker opp.
+
+67
+00:20:19,940 --> 00:20:26,540
+I Norge er det noen advokatfirmaer som dominerer innen.
+
+68
+00:20:29,420 --> 00:20:38,500
+Juridiske tjenester til til forretningslivet. Hvis man ser på de best betalte advokatene, så jobber de i disse.
+
+69
+00:20:39,500 --> 00:20:43,780
+Disse store. Eller partnere i disse store bedriftene.
+
+70
+00:20:46,740 --> 00:20:56,020
+Her. Her er man på plass nummer 170 på på lista, og det er fortsatt disse advokatfirmaene.
+
+71
+00:21:00,580 --> 00:21:04,820
+Så det virker som at disse store advokatfirmaene har en eller annen suksessoppskrift.
+
+72
+00:21:06,180 --> 00:21:10,060
+Det er en eller annen grunn til at. Altså, kanskje er det at de beste advokatene drar dit.
+
+73
+00:21:10,260 --> 00:21:18,380
+Det er derfor de får godt betalt, Eller det er noe med forretningsmodellen som gjør at at det gir mening å ha sånne store advokatfirmaer,
+
+74
+00:21:19,700 --> 00:21:26,060
+og at de kan utkonkurrere de de mindre. Spørsmålet til dere som dere kan diskutere er Hvorfor tenker dere at.
+
+75
+00:21:29,060 --> 00:21:33,260
+Advokatbransjen i Norge er mer og mer dominert av disse store bedriftene?
+
+76
+00:21:48,900 --> 00:22:06,100
+Ja. Men det er vel.
+
+77
+00:22:07,020 --> 00:22:12,700
+Får du noen gang? Tenkt på at det som skjer?
+
+78
+00:22:15,260 --> 00:22:21,710
+Er at du. Sier Ja, og så kan man ha det, så er det jo.
+
+79
+00:22:32,030 --> 00:22:42,950
+Ikke sånn det er nå. Og da er det bedre enn noen gang tidligere, selv om det ikke er sånn det er noe som.
+
+80
+00:22:50,750 --> 00:23:02,750
+Er veldig bra. Her har dere. Enten lest godt i boka eller eller dere har gjettet akkurat det jeg kommer til å snakke om, som er omdømme og relasjoner.
+
+81
+00:23:04,670 --> 00:23:17,470
+Så. På grunn av disse problemene i advokatmarkedet, hvor man ikke kan observere hva advokaten gjør, så vil omdømme og relasjoner være veldig viktige.
+
+82
+00:23:19,880 --> 00:23:23,240
+Disse advokatbedriftene. De er.
+
+83
+00:23:25,640 --> 00:23:32,000
+Veldig gamle. De har bygd opp et omdømme over over 100 år.
+
+84
+00:23:32,240 --> 00:23:39,400
+For for alle unntatt to av disse, sånn at høyst sannsynlig så har det det.
+
+85
+00:23:40,280 --> 00:23:43,840
+En del av forklaringen med omdømme å gjøre. Disse har et godt omdømme.
+
+86
+00:23:46,640 --> 00:23:52,240
+De har. Bygd seg opp dette, dette omdømmet over tid.
+
+87
+00:23:52,560 --> 00:23:58,520
+Folk vet at de får kvalitet hvis de velger en av disse firmaene,
+
+88
+00:23:59,160 --> 00:24:04,080
+og sannsynligvis så har de disse firmaene også omdømme insentiver til å faktisk levere.
+
+89
+00:24:05,600 --> 00:24:12,040
+Hvis man starter opp en mindre advokatfirma som er mindre ukjent, så vil kanskje det.
+
+90
+00:24:12,880 --> 00:24:19,210
+Dette advokatfirmaet kan ha veldig gode advokater, men ha en En mindre track record.
+
+91
+00:24:22,010 --> 00:24:32,570
+I i å levere sånn at man velger de advokatfirmaene man har hørt om og man vet leverer, og som på en måte scorer høyt på disse omdømme rankingene.
+
+92
+00:24:39,970 --> 00:24:43,050
+Hmmm ja, det andre kan være relasjoner.
+
+93
+00:24:47,410 --> 00:24:54,730
+Relasjoner fungerer godt. Relasjon. Se for dere en relasjon mellom en kunde og et advokatfirma.
+
+94
+00:24:57,410 --> 00:25:06,530
+Relasjoner fungerer bra hvis blant annet sannsynligheten for nye samarbeidsmuligheter er høy og verdien av dette er høyt,
+
+95
+00:25:06,690 --> 00:25:10,770
+men spesielt sannsynligheten for nye samarbeidsmuligheter er høy.
+
+96
+00:25:11,850 --> 00:25:22,930
+Og siden disse store firmaene De jobber innen alle områder av avisen nesten så vil sannsynligheten for at
+
+97
+00:25:23,170 --> 00:25:29,650
+du bruker dem igjen være høyere enn at de vil ha insentiver til å pleie en god relasjon til sine klienter,
+
+98
+00:25:30,050 --> 00:25:32,490
+fordi de vet at disse klientene kan komme til å bruke.
+
+99
+00:25:35,330 --> 00:25:43,290
+En bør bruke dem i en senere anledning, kanskje på et annet område i avisen, mens hvis man er et lite spesialisert advokatfirma,
+
+100
+00:25:44,090 --> 00:25:49,690
+så er sannsynligheten for at du trenger de trenger noen innen akkurat dette feltet mye lavere.
+
+101
+00:25:52,010 --> 00:25:55,690
+Og hvis de trenger ofte noen i det samme feltet, så kanskje bruker du en intern advokat i stedet.
+
+102
+00:25:57,050 --> 00:25:59,850
+Så at det kan være en annen økonomisk forklaring på hvorfor.
+
+103
+00:26:01,090 --> 00:26:11,130
+Store advokatfirmaer som dekker store områder av av av av retten er er med, har mer suksess for å knytte dette til.
+
+104
+00:26:14,090 --> 00:26:21,980
+Til teorien vi har sett. Så kan man også se for seg at disse firmaene har bygget seg opp, siden de er eldre firmaer.
+
+105
+00:26:22,300 --> 00:26:27,140
+De har bygget opp relasjoner over tid, som kan også være en del av forklaringen.
+
+106
+00:26:32,260 --> 00:26:38,860
+Kommentarer. Det kan også være selvfølgelig andre forklaringer,
+
+107
+00:26:39,420 --> 00:26:48,700
+sånn som stordriftsfordeler eller bare evnen til å ta på seg veldig komplekse oppgaver som dekker flere områder av jusen.
+
+108
+00:26:57,140 --> 00:27:02,620
+Ja, vi skal ikke snakke om så mye om dette, men det er også på en måte interessant når man tenker på advokatfirmaer.
+
+109
+00:27:03,740 --> 00:27:09,340
+Hvordan er det disse firmaene skaper insentiver til sine partnere og og ansatte,
+
+110
+00:27:10,940 --> 00:27:16,190
+blant annet For eksempel, hvis man gir insentiver til å fakturere veldig mange timer,
+
+111
+00:27:17,710 --> 00:27:27,470
+så kan dette skape selvfølgelig problemer ved at man overfakturerer, og det kan skade omdømmet til advokatfirmaet over tid,
+
+112
+00:27:27,670 --> 00:27:33,470
+sånn at disse advokatfirmaene må ha en eller annen måte for å gi insentiver.
+
+113
+00:27:36,870 --> 00:27:40,270
+Til å generere inntekt, selvfølgelig til advokatfirmaene,
+
+114
+00:27:41,110 --> 00:27:48,070
+men også sørge for at de gjør en god kvalitet og at de ikke genererer den inntekten ved å lure kundene, overfakturere og så videre.
+
+115
+00:27:50,030 --> 00:27:59,110
+Så akkurat hvordan advokatfirmaene løser dette, det, det vet jeg ikke, men det har i hvert fall blitt skrevet en del om om dette i det siste.
+
+116
+00:28:03,990 --> 00:28:07,870
+Hmmm, ja dette har jeg allerede sagt.
+
+117
+00:28:09,430 --> 00:28:11,750
+Hmmm. Okay.
+
+118
+00:28:12,030 --> 00:28:21,990
+Så for å konkludere denne casen om advokatmarkedet vi har brukt av økonomiske analyser til å prøve å forstå hvordan dette markedet fungerer.
+
+119
+00:28:23,430 --> 00:28:32,190
+Hvorfor kontraktene er som de er. Hva er gode kontrakter og hvorfor omdømme og relasjoner sannsynligvis er viktig i spesielt i denne.
+
+120
+00:28:32,830 --> 00:28:40,990
+I dette markedet, hvor det er vanskelig å observere hva advokaten faktisk gjør, eller forstå hva advokaten gjør i saken din.
+
+121
+00:28:43,630 --> 00:28:49,550
+Vi har fokusert på tvisteløsning. Det markedet for andre typer juridiske tjenester kan være annerledes enn dette.
+
+122
+00:28:51,310 --> 00:28:59,990
+Det har vi ikke gått inn på. Det som er på en måte det unike med tvisteløsning, er at man kan knytte betalingen til utfallet i saken.
+
+123
+00:29:00,870 --> 00:29:03,870
+Det kan man sannsynligvis gjøre i andre typer juridiske tjenester også,
+
+124
+00:29:04,150 --> 00:29:09,270
+men akkurat hvordan det gjøres, det vet ikke jeg, og det skal vi heller ikke snakke om.
+
+125
+00:29:12,690 --> 00:29:40,530
+Spørsmål. Kommentarer. Okay, da går vi rett over til eksamensøving ti, som da egentlig er en anvendelse av det vi nettopp der.
+
+126
+00:29:44,330 --> 00:29:49,490
+Dere skal klare å se paralleller mellom denne oppgaven og.
+
+127
+00:29:52,290 --> 00:29:53,930
+Det vi har sett på om markedet for advokater.
+
+128
+00:29:55,370 --> 00:30:06,170
+Dette er en helt ny setting, men veldig mange av de samme ideene kan brukes til å analysere hvordan meglere blir betalt.
+
+129
+00:30:14,570 --> 00:30:27,330
+I denne casen. Er du en eiendomsmegler i et større firma. En utbygger skal selge 50 nye leiligheter og ønsker å inngå en kontrakt med meglerfirmaer.
+
+130
+00:30:28,490 --> 00:30:33,530
+Og spørsmålet er hvordan burde denne kontrakten være?
+
+131
+00:30:33,890 --> 00:30:45,130
+Burde det være en fast pris? Meglerfirmaet får en fastpris uavhengig av utfallet og hvor mye man får solgt disse leilighetene For.
+
+132
+00:30:47,250 --> 00:30:51,130
+Skal man ha en timepris hvor megleren får betalt per time,
+
+133
+00:30:53,570 --> 00:30:58,730
+så kanskje en avtale diskuterer hvor mange timer bolig megleren megler meglerfirmaet jobber.
+
+134
+00:30:59,130 --> 00:31:04,410
+I den saken burde de få en flat provisjon, det vil si en procent av salgssummen.
+
+135
+00:31:06,460 --> 00:31:10,380
+Hmmm. La oss si en procent eller to procent eller noe sånt.
+
+136
+00:31:12,220 --> 00:31:15,900
+Eventuelt en progressiv provisjon for eksempel.
+
+137
+00:31:18,820 --> 00:31:29,980
+Ti procent av salgsprisen som er høyere enn et visst nivå, og dette nivået kan være mye høyere enn prisantydningen,
+
+138
+00:31:30,820 --> 00:31:37,620
+men det kan også være høyere enn på en måte et eller annet nivå som man avtaler med utbyggeren.
+
+139
+00:31:39,140 --> 00:31:43,540
+Problemet med å bruke det prisantydningen er at det er meglerfirmaet som setter denne prisantydningen.
+
+140
+00:31:46,940 --> 00:31:48,380
+Som potensielt kan skape et problem.
+
+141
+00:31:48,980 --> 00:31:59,140
+Det kan man diskutere, men det er også mulig å se for seg at dette nivået er noe som utbyggeren og meglerfirmaet setter sammen,
+
+142
+00:32:01,140 --> 00:32:06,900
+eller eventuelt utbyggeren foreslår. Diskuter sammen.
+
+143
+00:32:07,340 --> 00:32:13,500
+Hva er en god modell for å betale disse meglerne, og prøv å knytte det til økonomisk teori.
+
+144
+00:32:14,660 --> 00:32:19,660
+Dette kunne vært en en eksamensoppgave, så dette er veldig god øving til eksamen.
+
+145
+00:32:20,140 --> 00:32:30,340
+Tenk på hvordan dere ville satt det opp på eksamen, og selvfølgelig se parallellene til dette markedet for advokater.
+
+146
+00:33:02,220 --> 00:33:09,710
+Lærere og. Lørdag. Ble.
+
+147
+00:33:13,390 --> 00:33:21,630
+Det presentert. Så.
+
+148
+00:33:27,830 --> 00:33:31,870
+Du skal vite hva. Jeg tenker.
+
+149
+00:33:37,950 --> 00:33:47,190
+På. Og hvis du har lyst til å jobbe med det, så.
+
+150
+00:33:55,750 --> 00:34:03,160
+Har du ikke insentivet? Står det så.
+
+151
+00:34:05,520 --> 00:34:17,400
+Er det fordi. Vi ikke vil ha revolusjon?
+
+152
+00:34:22,280 --> 00:34:25,760
+I Syria? Hvis du vil se f.eks.
+
+153
+00:34:26,280 --> 00:34:30,000
+Interessant, så kan du legge igjen en kommentar.
+
+154
+00:34:31,000 --> 00:34:37,680
+De som ønsker å tro på det for å få prisen, mens de må sitte med finansieringen og som prinsipp.
+
+155
+00:34:40,240 --> 00:34:48,960
+Og bare for å legge til rette for en familie som taper på å måtte betale ned gjeld som sitter på vent.
+
+156
+00:34:52,200 --> 00:34:57,120
+Her er det jo faktisk sånn at noen burde ta seg tid til.
+
+157
+00:34:59,880 --> 00:35:09,320
+I verste fall. Så ja. Men det er jo et insentiv med bare provisjon, Man får jo mer betalt for det.
+
+158
+00:35:10,520 --> 00:35:16,880
+Og eksempelvis det å ha en fisk som heller ikke det er noe godt poeng med det.
+
+159
+00:35:17,080 --> 00:35:21,960
+Du ser det med å hjelpe til ikke å vente for lenge på det.
+
+160
+00:35:22,240 --> 00:35:31,840
+Det er noe som jeg tror ikke kommer til å være der, men det er uansett ikke noe jeg ikke bare har i.
+
+161
+00:35:34,680 --> 00:35:49,360
+Dag. Så. Skal vi ta en liten diskusjon sammen?
+
+162
+00:35:50,960 --> 00:35:58,900
+Er det noen som har noen argumenter for en av modellene eller mot en av modellene.
+
+163
+00:36:19,260 --> 00:36:26,340
+Deres burde ikke anbefales fordi man får det samme uansett hvor mye innsats man legger i jobben.
+
+164
+00:36:27,420 --> 00:36:31,340
+Så da må man ikke være så veldig bra.
+
+165
+00:36:32,460 --> 00:36:36,300
+Så nøkkelen her er selvfølgelig å tenke på insentivene på en måte.
+
+166
+00:36:37,260 --> 00:36:40,980
+Man må tenke på insentivene til seg selv.
+
+167
+00:36:41,540 --> 00:36:51,900
+Må det. Her er det på en måte du representerer meglerfirmaet og skal bestemme klausulen, eller du skal foreslå en avtale.
+
+168
+00:36:53,300 --> 00:36:58,540
+Og da er det viktig å tenke på hva er kommer til å være dine insentiver for å levere.
+
+169
+00:37:00,940 --> 00:37:04,700
+Hvorfor? Fordi hvis du foreslår en en kontrakt hvor du ikke har gode insentiver.
+
+170
+00:37:06,020 --> 00:37:12,740
+Da vil sannsynligvis betalingen som Nordbygg er villig til å betale ville være mye lavere.
+
+171
+00:37:15,740 --> 00:37:23,820
+Hmmm. Mer tanker. Ja.
+
+172
+00:37:24,260 --> 00:37:29,780
+Den timepris blir litt det samme som med advokater, at de kan bli overfakturere fordi du får mer og mer betalt,
+
+173
+00:37:30,100 --> 00:37:33,260
+og de vil ha insentiv til å jobbe mye mer enn de egentlig trengte.
+
+174
+00:37:34,700 --> 00:37:40,620
+Veldig bra! Så timepris kan. Dette er på en måte nøyaktig de samme problemene som advokater.
+
+175
+00:37:42,020 --> 00:37:49,500
+De kan. Jobbe for mye, eventuelt for lite hvis de.
+
+176
+00:37:49,700 --> 00:37:53,300
+Hvis den timeprisen er lav. De kan overfakturere.
+
+177
+00:37:54,270 --> 00:37:58,070
+De kan skrive flere timer enn de faktisk jobbet.
+
+178
+00:37:58,470 --> 00:38:05,030
+Og så videre. Er det noen som har noe på flat provisjon versus progressiv progressiv?
+
+179
+00:38:14,510 --> 00:38:17,870
+Progressiv provisjon gir jo megler insentiver til å vente da?
+
+180
+00:38:18,470 --> 00:38:22,670
+Den sitter jo ikke på gjeld for eksempel for alle de boligene da.
+
+181
+00:38:23,670 --> 00:38:30,510
+Så mens Nordbygda betaler for de boligene og venter på at det blir solgt, så kan megler bare presse opp prisen.
+
+182
+00:38:33,230 --> 00:38:37,990
+Veldig bra. Så det det er et veldig godt poeng som ikke er tenkt på i min min løsning som dere kommer til å se.
+
+183
+00:38:38,110 --> 00:38:41,190
+Men men, det er et veldig godt poeng å tenke på.
+
+184
+00:38:41,670 --> 00:38:53,070
+Hva gir disse? Kanskje denne Progressiv provisjon gir insentiver til å la leilighetene ligge ute For alltid på en måte.
+
+185
+00:38:54,790 --> 00:38:58,110
+Siden du gir veldig høye insentiver til å få en høy salgspris.
+
+186
+00:38:58,630 --> 00:39:02,270
+Man bare venter og venter til man får den som er villig til å by høyt.
+
+187
+00:39:04,270 --> 00:39:09,550
+Og imens må Nordbygg måtte betale sin gjeld og sine.
+
+188
+00:39:12,710 --> 00:39:20,190
+Sine kontrakter, sånn at hvis ikke denne er knyttet til også kanskje en enkel ressurs som sier noe om.
+
+189
+00:39:25,590 --> 00:39:30,030
+Tidspunktet for dette salget, så kanskje kan det gi feil insentiv?
+
+190
+00:39:30,710 --> 00:39:34,470
+Ja, og så handler de også litt om hvordan de får satt opp prisen.
+
+191
+00:39:35,350 --> 00:39:39,670
+Meglerne vet jo mer om markedet kanskje. Eller utbygger? Ikke nødvendigvis, men kanskje.
+
+192
+00:39:40,590 --> 00:39:46,270
+Og hvis de blir enige, så kan jo megleren kanskje overbevise utbygger om at markedet er dårligere.
+
+193
+00:39:46,830 --> 00:39:51,200
+Sett en lavere pris, og så blir den sånn for en høyere pris. Og da får de bedre betalt.
+
+194
+00:39:52,640 --> 00:40:03,480
+Veldig bra. Sånn at asymmetrisk informasjon for å knytte det til det vi har dekket i kurset kan være relevant her og hvor dette nivået ligger.
+
+195
+00:40:05,960 --> 00:40:12,000
+Det kan være at hvis man har en sånn type modell, kanskje de sier at ja, det kommer ikke til å bli solgt for veldig mye.
+
+196
+00:40:12,200 --> 00:40:18,880
+Og så lurer man motparten og bare kaster inn ekstremt mye.
+
+197
+00:40:21,440 --> 00:40:26,400
+Ja, som er flat funker som så vil jo et visst tidspunkt når megleren har jobbet slik at
+
+198
+00:40:26,560 --> 00:40:30,240
+du vil slippe å være lønnsomt å jobbe med tanke på prosent man får ut av salgssummen.
+
+199
+00:40:32,240 --> 00:40:35,840
+Veldig bra. Mhm en procent.
+
+200
+00:40:36,560 --> 00:40:41,800
+Vi så på en advokatkontrakt hvor advokaten fikk ti procent og argumentert for at da vil advokaten jobbe for lite.
+
+201
+00:40:42,560 --> 00:40:43,480
+Her får de kun en procent.
+
+202
+00:40:47,160 --> 00:40:55,500
+Man kan sette opp akkurat samme argument for å argumentere at flat provisjon gir alt for lave insentiver til å til å pushe prisen.
+
+203
+00:41:05,260 --> 00:41:12,340
+Okay? Veldig bra. Dette er veldig gode ideer.
+
+204
+00:41:15,420 --> 00:41:21,380
+Jeg skal gi dere et hint, og så kan dere prøve å skrive ut deres eget svar til neste gang.
+
+205
+00:41:22,420 --> 00:41:29,180
+Hmmm. Det ene hintet er det.
+
+206
+00:41:29,340 --> 00:41:32,340
+Her er det to hint. Det ene hintet er på en måte.
+
+207
+00:41:33,820 --> 00:41:38,380
+Tenk på dette. På samme måte som alle andre kontrakter.
+
+208
+00:41:39,540 --> 00:41:54,020
+Hvilken klausul er det som maksimerer den totale nytten for Nordbygg Pluss meglerfirmaet sa at de ikke tenk på dette som bare kun.
+
+209
+00:41:55,260 --> 00:42:00,020
+Ikke kun se på meglerfirma sin side. Se på den totale kaka.
+
+210
+00:42:00,940 --> 00:42:06,940
+Hvilken klausul er det som øker den totale kaka? Hva er det som øker den totale verdien for de to partene?
+
+211
+00:42:10,100 --> 00:42:18,540
+Den klausulen som gjør det vil være den beste klausulen, fordi da kan man justere for eksempel prosenten her eller timeprisen her,
+
+212
+00:42:18,700 --> 00:42:22,180
+eller prisen på de forskjellige, sånn at man kommer bedre ut.
+
+213
+00:42:24,540 --> 00:42:31,100
+Både for meglerfirma og for Nordbygg. Så bruk det som.
+
+214
+00:42:32,540 --> 00:42:36,220
+Organiser svaret deres rundt rundt dette.
+
+215
+00:42:38,500 --> 00:42:42,860
+Og så burde det også stått asymmetrisk informasjon her. Jeg vet ikke om jeg kommer til å ha det i mitt svar,
+
+216
+00:42:43,020 --> 00:42:54,660
+men det er også noe som vi alltid vil ha med i i sånne type kontraktsspørsmål, og det var en veldig god idé som kom her om det.
+
+217
+00:42:57,140 --> 00:43:03,740
+Og selvfølgelig, hva som avgjør hvilken av disse er effektive vil avhenge av insentivene til megler.
+
+218
+00:43:07,740 --> 00:43:19,060
+Hmmm, skal vi se? Ja, vi la oss ta pause nå siden det bare er ett minutt igjen og møtes igjen kl. 11.
+
+219
+00:43:19,580 --> 01:00:54,030
+Og da, da skal vi snakke om oppgaver b. Okay, så dette er oppgave B.
+
+220
+01:00:57,630 --> 01:01:06,710
+Progressiv provisjon ble forbudt i 2007 når selgeren er en privatperson.
+
+221
+01:01:08,390 --> 01:01:15,600
+I dette tilfellet så er utbyggeren Ikke en privatperson, men en en bedrift.
+
+222
+01:01:16,240 --> 01:01:19,520
+Da er det lov hvis selgeren er en privatperson.
+
+223
+01:01:20,680 --> 01:01:30,480
+Hvis jeg skulle solgt min leilighet, så kunne jeg ikke ansatt en megler med mer progressiv provisjon.
+
+224
+01:01:34,640 --> 01:01:38,000
+Spørsmålet til dere er dette. Er dette forbudet en god idé?
+
+225
+01:01:38,600 --> 01:01:40,320
+Er det et godt forbud, eller burde det vært lov?
+
+226
+01:01:41,320 --> 01:01:47,800
+Diskutert sammen og på en måte prøve å huske hvilke økonomiske teorier vi kan bruke på denne type spørsmål?
+
+227
+01:02:05,320 --> 01:02:11,640
+Nei, det er det ikke. Jeg tror det er det var litt merkelig.
+
+228
+01:02:13,440 --> 01:02:19,080
+Det er kanskje det samme om han får oss.
+
+229
+01:02:22,360 --> 01:02:26,680
+Til å tenke hva? Jeg skriver. Kanskje du?
+
+230
+01:02:30,000 --> 01:02:38,080
+Bare kjører på? Jeg. Trodde ikke at det var.
+
+231
+01:02:42,720 --> 01:02:47,320
+Akkurat. Det du sa.
+
+232
+01:02:47,480 --> 01:03:02,280
+Du kan ikke se på det. Du er liten. Det er ikke alle som leser i forskjellige butikker fordi de ikke vil ha det.
+
+233
+01:03:03,400 --> 01:03:16,210
+Men jeg skal ikke være så veldig vanskelig å fokusere på noen timer mens politiet som gjør underlige ting som jeg har sett, ikke noe som helst.
+
+234
+01:03:18,610 --> 01:03:22,050
+Og derfor får en eiendomsmegler som.
+
+235
+01:03:24,850 --> 01:03:34,170
+Sørger for å ta vare på. Seg selv på denne tjenesten.
+
+236
+01:03:37,930 --> 01:03:38,610
+Og det tror jeg du skal gjøre.
+
+237
+01:03:39,570 --> 01:03:54,530
+Det stemmer at du skal se og høre at du ikke trenger å være i stand til å lære, og det er viktig at man føler seg bedre med seg.
+
+238
+01:03:58,210 --> 01:04:02,490
+Selv. For her er det åpenbart at det er en.
+
+239
+01:04:06,570 --> 01:04:14,370
+Del. Jeg lar det gå. Det blir så deilig å gjøre noe.
+
+240
+01:04:16,810 --> 01:04:20,290
+Med det. Ja, det.
+
+241
+01:04:23,770 --> 01:04:28,970
+Gjør det. Jeg skal være forberedt på det.
+
+242
+01:04:29,250 --> 01:04:33,930
+Det er veldig viktig for at det skal. Være helt.
+
+243
+01:04:39,770 --> 01:04:49,930
+Okay? Er det noen som har lyst til å dele hva de tenker? Enten om dere forstår hvilken økonomisk teori vi skal bruke på denne type spørsmål, eller.
+
+244
+01:04:50,290 --> 01:04:53,810
+Eller om dere har argumenter for eller mot forbudet.
+
+245
+01:04:59,730 --> 01:05:07,350
+Ja, vi tenkte på det at det er privatpersoner. Og da blir det på en måte en styrke, et misforhold i styrke eller informasjon mellom partene.
+
+246
+01:05:07,750 --> 01:05:12,470
+Så vi tenkte kanskje på det med asymmetrisk informasjon. Veldig bra.
+
+247
+01:05:15,950 --> 01:05:27,830
+Det at det er forbudt for privatpersoner, men ikke for. Bedrifter på en måte, kan bety at dette har noe med blant annet informasjon å gjøre.
+
+248
+01:05:28,470 --> 01:05:33,830
+Veldig bra. Veldig bra. Tenkt. Flere tanker.
+
+249
+01:05:49,430 --> 01:05:55,430
+Er det noen som vet hvilken teoretisk rammeverk som vi skal bruke på denne type spørsmål?
+
+250
+01:06:10,030 --> 01:06:15,710
+Okay, Hvis ikke så er det hintet mitt. Hva slags type teori er det vi bruker på denne denne type spørsmål?
+
+251
+01:06:16,430 --> 01:06:22,990
+Dette er spørsmål som egentlig handler om lovens inngripen i kontraktsfriheten.
+
+252
+01:06:24,270 --> 01:06:28,830
+Ja. Nei.
+
+253
+01:06:29,670 --> 01:06:40,430
+Ikke effektive kontrakter. Oppgave A er et spørsmål om effektive kontrakter, sånn at det i kurset.
+
+254
+01:06:40,750 --> 01:06:47,590
+Når vi snakker om effektive kontrakter, så snakker vi på en måte hva er det kontrakter som er effektive for partene å velge?
+
+255
+01:06:49,270 --> 01:06:50,390
+Dette spørsmålet, eller?
+
+256
+01:06:50,870 --> 01:06:59,430
+Man kunne jo på en måte kalt dette også et spørsmål om effektive kontrakter hvis man tenker på samfunnsøkonomisk effektivitet Effektivitet totalt.
+
+257
+01:07:03,680 --> 01:07:08,360
+Men når jeg sier teorien om effektive kontrakter, så tenker jeg på dette.
+
+258
+01:07:08,560 --> 01:07:12,760
+Hvilken klausul er det som maksimerer summen av partenes nytte?
+
+259
+01:07:16,840 --> 01:07:31,400
+Men alt handler om effektivitet. Ja. Ja, en nytte kostnadsanalyse er er riktig det på en måte egentlig.
+
+260
+01:07:31,800 --> 01:07:37,400
+Det ligger i bunnen på alle sånne type spørsmål hvor det handler om hva er det loven burde si?
+
+261
+01:07:38,320 --> 01:07:43,960
+Sannsynligvis. Grunnen til et sånt forbud må jo være at forhåpentligvis at nytten ved forbud er høyere enn kostnadene.
+
+262
+01:07:45,520 --> 01:07:50,040
+Men det er et til teoretisk rammeverk som jeg på en måte er ute etter.
+
+263
+01:07:51,560 --> 01:07:55,160
+Hmmm, ja det er det at jeg skal være en uavhengig mellommann.
+
+264
+01:07:57,640 --> 01:08:06,640
+Hmmm. Det er noe som burde kanskje være det.
+
+265
+01:08:06,880 --> 01:08:11,960
+Det burde vært en diskusjon om det. I et godt svar på dette må det?
+
+266
+01:08:12,080 --> 01:08:19,680
+Er det på en måte en fordel at eiendomsmeglere er opptrer mer uavhengig enn å kun representere den ene siden.
+
+267
+01:08:21,840 --> 01:08:27,440
+Men det er ikke. Men det er ikke det teoretiske rammeverket som jeg er ute etter.
+
+268
+01:08:27,720 --> 01:08:32,160
+Men men det bordet, det er en del av den anvendelsen av det teoretiske rammeverket.
+
+269
+01:08:33,280 --> 01:08:36,560
+Det er noe som man må kanskje tenke på.
+
+270
+01:08:42,680 --> 01:08:49,720
+Etc.. Jeg kan gi dere det hintet. Nå husker jeg ikke hva vi kaller dette i kurset,
+
+271
+01:08:50,000 --> 01:08:58,200
+men i hvert fall vi har på en måte dette resultatet at avtaler eller avtaler generelt er bra for samfunnet,
+
+272
+01:08:59,000 --> 01:09:04,930
+så lenge disse avtalene er inngått frivillig. Partene er rasjonelle og forstår hva avtalen innebærer.
+
+273
+01:09:06,690 --> 01:09:13,810
+Hvis de signerer, hvis man signerer noe og har lest og skjønt hva det er, så må det bety at man kommer bedre ut enn å ikke signere.
+
+274
+01:09:16,210 --> 01:09:23,730
+Og det tredje punktet er at ingen tredjepart lider. Så hvis man har en avtale man inngår mellom, som inngås mellom to parter,
+
+275
+01:09:24,090 --> 01:09:33,290
+men en tredje part lider som ikke er en del av den avtalen, så kan det være en grunn til å til å gjøre den type avtale forbudt.
+
+276
+01:09:35,730 --> 01:09:46,610
+Hmmm. Eller et annet argument for å gjøre en type klausul eller avtale forbudt kan være punkt nummer to.
+
+277
+01:09:47,850 --> 01:09:51,290
+At partene ikke er rasjonelle, forstår ikke hva de signerer.
+
+278
+01:09:52,450 --> 01:09:59,860
+De er ikke informert nok om det. Og der er det. Poenget med asymmetrisk informasjon kan komme inn her.
+
+279
+01:10:01,460 --> 01:10:08,060
+Hvis dere har noe å si om asymmetrisk informasjon om at partene ikke er informert nok, så er dette det punktet.
+
+280
+01:10:14,700 --> 01:10:23,500
+Sånn at jeg får å diskutere om dette er et godt forbud eller ikke, så er det nyttig å organisere svaret rundt disse tre betingelsene.
+
+281
+01:10:26,020 --> 01:10:32,140
+Avtalen inngått frivillig. Det er på en måte ikke et ikke et spørsmål her, så egentlig er det to eller tre.
+
+282
+01:10:35,020 --> 01:10:43,860
+Og i bunnen her så er det en nytte kostnadsanalyse. Så hadde man kunne ha svart på dette med bare en en ren nytte kostnadsanalyse.
+
+283
+01:10:45,220 --> 01:10:53,700
+Men men, det er nyttig å organisere svaret rundt dette, fordi det at noen signerer en avtale på en måte forteller noe om nytten eller kostnaden.
+
+284
+01:10:55,300 --> 01:10:59,860
+Sånn at det å bruke en ren nytte kostnadsanalyse på dette kan være på en måte vanskelig.
+
+285
+01:11:00,780 --> 01:11:06,420
+Dette er på en måte en shortcut, fordi ja, hvis man signerer avtalen så betyr det at det er en god avtale stort sett.
+
+286
+01:11:09,220 --> 01:11:15,220
+Sånn at du får å svare på denne oppgaven, så vil jeg anbefale å strukturere det rundt disse tre betingelsene.
+
+287
+01:11:17,180 --> 01:11:24,100
+Det gjelder alle sånne type spørsmål som handler om inngripen i kontraktsfrihet, som egentlig er dette.
+
+288
+01:11:27,340 --> 01:11:43,100
+Spørsmål eller kommentarer? Man kan komme på argumenter både på to og tre til fordel for forbudet.
+
+289
+01:11:44,900 --> 01:11:49,580
+Selvfølgelig, om de argumentene er gode nok eller ikke. Det på en måte kan være avhengig av forskjellige faktorer.
+
+290
+01:11:50,420 --> 01:11:55,800
+Men hvis man skal prøve å forsvare dette forbudet, så finnes det argumenter både her og her.
+
+291
+01:11:59,840 --> 01:12:11,680
+Og tenk også på hvordan vi diskuterte forbudet om at advokater skal ha en andel få betalt, avhengig av utfallet i saken.
+
+292
+01:12:14,240 --> 01:12:27,800
+Spørsmål. Kommentarer. Okay, så vi skal gå gjennom dette.
+
+293
+01:12:28,800 --> 01:12:32,280
+Vi skal gå gjennom min løsning neste mandag eller kommende mandag,
+
+294
+01:12:33,160 --> 01:12:38,920
+så husk på å prøve å løse denne selv og skrive opp deres egen løsning før dere ser min.
+
+295
+01:12:45,560 --> 01:12:52,560
+Okay, la oss bruke siste halvtimen på at jeg gir deg en kort oppsummering av hele kurset.
+
+296
+01:12:54,400 --> 01:13:01,120
+Jeg tror jeg rekker det på en halvtime. Selve verktøyene vi bruker i dette kurset.
+
+297
+01:13:01,440 --> 01:13:04,240
+Det er ikke så veldig mange verktøy. Det er ikke så veldig mange ting å kunne.
+
+298
+01:13:04,800 --> 01:13:14,200
+Det som er vanskelig med dette kurset er å kunne bruke det sånn at det å oppsummere verktøyene dere skal bruke, det går ganske kjapt.
+
+299
+01:13:14,760 --> 01:13:15,880
+Det betyr ikke at dette er et lett kurs.
+
+300
+01:13:17,360 --> 01:13:25,800
+Det som er vanskelig er å anvende dem sånn at for å forberede deg til eksamen, så må dere øve på eksamens relevante oppgaver.
+
+301
+01:13:27,000 --> 01:13:42,880
+Okay? Rettsøkonomi er bruk av økonomisk teori til å forstå hvordan rettsregler kontrakter påvirker insentiver og folks atferd.
+
+302
+01:13:43,840 --> 01:13:49,960
+Og det er også, og vi også bruker det til å forstå hvilke regler er gode?
+
+303
+01:13:50,730 --> 01:13:57,410
+Hvilke kontraktklausuler er gode? Og her er det en nytte kostnadsanalyse som vi som vi bruker.
+
+304
+01:14:01,330 --> 01:14:06,050
+Jeg tror eller håper at dette kurset har gitt deg en ny måte å tenke på rundt.
+
+305
+01:14:09,850 --> 01:14:16,170
+Rundt jussen, som kanskje på en måte komplementerer det dere eventuelt har i de mer juridiske fagene.
+
+306
+01:14:20,210 --> 01:14:24,210
+Målet med kurset har vært at dere skal opparbeide dere en evne,
+
+307
+01:14:24,650 --> 01:14:32,410
+en ferdighet til å gjøre en rettsøkonomisk analyse av et nesten som helst, nesten hvilken som helst juridisk spørsmål.
+
+308
+01:14:34,330 --> 01:14:44,890
+Det er en veldig generell evne ferdighet som har vært målet mitt at dere skal tilegne dere, og det er det jeg kommer til å teste på eksamen.
+
+309
+01:14:46,730 --> 01:14:51,860
+Det betyr at for å øve til eksamen, så må dere trene dere selv i den ferdigheten igjen og igjen.
+
+310
+01:14:52,220 --> 01:14:56,420
+Øve på oppgaver. Det er den eneste måten å tilegne seg en ferdighet på er å øve.
+
+311
+01:14:57,980 --> 01:15:00,900
+Det går ikke an å lese seg til en ferdighet, man må gjøre det.
+
+312
+01:15:03,580 --> 01:15:10,100
+Denne ferdigheten er vanskelig fordi dere blir bedt om å anvende noe på et helt nytt tema.
+
+313
+01:15:13,580 --> 01:15:21,340
+Det betyr at det vil ikke bli forventet at du gjør en perfekt analyse rett som økonomiske analyser på eksamen,
+
+314
+01:15:22,020 --> 01:15:29,340
+fordi dette dere blir kastet ut i en helt ny case. Men det som avgjør om du får en god karakter eller ikke,
+
+315
+01:15:29,540 --> 01:15:38,220
+er at du viser at du forstår teorien og du bruker teorien på en fornuftig måte, og at du klarer å knytte den til casen.
+
+316
+01:15:39,740 --> 01:15:44,660
+Det kan være at det er på en måte rettsøkonomiske perspektiver til den casen som dere ikke fanger opp.
+
+317
+01:15:47,300 --> 01:15:52,420
+Det kan være veldig mange måter å anvende teorien på på en gitt case.
+
+318
+01:15:54,620 --> 01:16:04,300
+Det er ikke forventet at dere. Dere kommer ikke til å ha tid til å trekke på alle mulige perspektivene, og det vil også være på en måte.
+
+319
+01:16:06,580 --> 01:16:12,980
+Det er vanskelig å kreve at dere klarer det på en måte. Dette er et innføringskurs i rettsøkonomi, sånn at.
+
+320
+01:16:16,580 --> 01:16:22,780
+Jeg trenger ikke en perfekt analyse, men dere må klare. Dere må vise at dere forstår teorien og klarer å bruke den på en fornuftig måte.
+
+321
+01:16:26,820 --> 01:16:32,580
+Det er litt vanskelig å si akkurat akkurat hvordan sensuren fungerer, men men,
+
+322
+01:16:33,020 --> 01:16:39,260
+jeg kommer til å lete etter signaler på at dere har forstått pensum og klarer å anvende det.
+
+323
+01:16:41,780 --> 01:16:44,540
+Hvis det er perspektiver som dere har glemt, hvis det er veldig viktige perspektiver,
+
+324
+01:16:45,060 --> 01:16:48,640
+må det veldig åpenbare perspektiver som dere ikke tar med, så vil det trekke.
+
+325
+01:16:48,960 --> 01:16:53,280
+Men hvis det er på en måte perspektiver man kan trekke inn, men som man ikke.
+
+326
+01:16:53,680 --> 01:16:58,840
+Som ikke er essensielle, så trenger ikke det å trekke ned så lenge det dere gjør er riktig.
+
+327
+01:17:00,040 --> 01:17:04,000
+Og det er veldig mange måter å svare på på eksamen på som kan gi en annen.
+
+328
+01:17:06,200 --> 01:17:12,000
+Mine løsningsforslag er på en måte eksempel på en A. Men det finnes veldig mange andre måter å svare på eksamen på.
+
+329
+01:17:14,320 --> 01:17:22,280
+En besvarelse eller fra en serie. For det første så vil en.
+
+330
+01:17:24,000 --> 01:17:30,880
+Hmmmmm. Hvis det er feil i logikken på en måte eller det ting som trekker ned.
+
+331
+01:17:31,160 --> 01:17:35,080
+Hvis jeg ser at det på en måte er det er logisk feil. Det henger ikke sammen på en måte.
+
+332
+01:17:35,560 --> 01:17:43,280
+Man kommer til konklusjoner som ikke følger av antakelsene. Det jeg på en måte trekker ned, for da klarer vi ikke å bruke teorien.
+
+333
+01:17:43,840 --> 01:17:51,720
+Men Hvis du på en måte kommer med masse konklusjoner uten å forklare hvordan dere kommer ut av den rettsøkonomiske analysen,
+
+334
+01:17:52,160 --> 01:17:57,120
+så er det en typisk ting som trekker ned. Andre ting som trekker ned er på en måte å.
+
+335
+01:17:59,560 --> 01:18:03,520
+Åpenbart ikke bruke riktig verktøy for oppgaven.
+
+336
+01:18:04,560 --> 01:18:15,080
+Hvis det er et spørsmål om. Hvorvidt en type klausul i en kontrakt burde være forbudt eller ikke.
+
+337
+01:18:15,440 --> 01:18:20,480
+Hvis dere da ikke bruker det jeg nettopp sa at dere skulle bruke, så vil jeg trekke ned,
+
+338
+01:18:21,200 --> 01:18:31,040
+fordi det er på en måte veldig åpenbart at her må man bruke det. Noen typer verktøy på en måte er obligatorisk å bruke til en gitt type oppgave.
+
+339
+01:18:32,840 --> 01:18:41,160
+Det er også en ting som som som trekker ned, og en tredje ting som trekker ned er hvis man måtte bare gulper opp teorien på en måte.
+
+340
+01:18:41,640 --> 01:18:52,840
+Man klarer ikke å knytte den til casen, at da ser det ut som dere har bare pugget noe fra fra boka og bare eller eventuelt tatt det med på notatarket,
+
+341
+01:18:53,400 --> 01:18:59,200
+og så bare skriver dere av notatarket på eksamen hvor det ikke er klart hvordan dette henger sammen med oppgaven.
+
+342
+01:19:02,200 --> 01:19:06,240
+Ja, akkurat hvor lista ligger for A, B eller C.
+
+343
+01:19:06,440 --> 01:19:09,800
+Det er litt vanskelig å beskrive egentlig. Hmmm.
+
+344
+01:19:10,560 --> 01:19:14,400
+Jeg skjønner at det er på en måte ubehagelig å ikke vite akkurat hvor lista ligger.
+
+345
+01:19:20,560 --> 01:19:25,160
+Men det er snakk om grad av forståelse på en måte. Jo mer forståelse du viser, jo høyere karakter.
+
+346
+01:19:25,560 --> 01:19:29,560
+Men akkurat hvor grensen ligger, det er veldig vanskelig for meg å forklare.
+
+347
+01:19:31,880 --> 01:19:38,040
+Hmm, hvis dere har en god ide til hvordan jeg kan gjøre det, kanskje. Kanskje jeg burde vise noen eksempelbesvarelser eller noe sånn.
+
+348
+01:19:38,160 --> 01:19:41,330
+Jeg kan vurdere å gjøre det. Så dere ser på en måte.
+
+349
+01:19:41,690 --> 01:19:48,770
+Hva er en C? Hva er en B? Mer et spørsmål.
+
+350
+01:19:56,730 --> 01:19:59,570
+Jeg har lagt ut som dere så på Canvas så har jeg lagt ut en øvelseseksamen.
+
+351
+01:20:00,450 --> 01:20:04,930
+Så det er to tidligere eksamener og en øvelseseksamen som dere kan bryne dere på.
+
+352
+01:20:06,050 --> 01:20:11,450
+Men pass på at dere ikke ser på svarene før dere har skrevet dere deres eget svar,
+
+353
+01:20:11,650 --> 01:20:16,650
+fordi det er på en måte de eneste mulighetene i tillegg til de eksamens øvingene vi har hatt.
+
+354
+01:20:17,250 --> 01:20:20,890
+Det er de eneste mulighetene til å faktisk øve på reelle eksamensoppgaver.
+
+355
+01:20:22,570 --> 01:20:27,810
+Dere kan bruke notebooken til å generere. Potensielle eksamenspørsmål.
+
+356
+01:20:30,130 --> 01:20:34,010
+Vi skal snakke om det i neste uke. Men på en måte.
+
+357
+01:20:36,210 --> 01:20:43,260
+De oppgavene dere får genererer i Nok. Boken er gode oppgaver, men det kan være noen av de kan være altfor lette.
+
+358
+01:20:43,500 --> 01:20:52,220
+Noen kan være altfor vanskelige, men det er vanskelig for meg å lage en prompt til Notebook som genererer oppgaver med perfekt vanskelighetsgrad.
+
+359
+01:20:53,940 --> 01:20:57,380
+Disse tidligere eksamene har den vanskelighetsgraden som eksamen vil kreve,
+
+360
+01:20:58,180 --> 01:21:02,700
+så dere kan bruke Notebook til å generere oppgaver og trene dere på å se svar.
+
+361
+01:21:02,980 --> 01:21:08,900
+Sjekk svarene eller få på en måte raskt svar fra Notebook om dere er på riktig vei eller ikke.
+
+362
+01:21:10,380 --> 01:21:14,460
+Det kan dere gjøre. Det er billig å gjøre på de notebook genererte oppgavene,
+
+363
+01:21:15,140 --> 01:21:21,220
+men hvis dere gjør det på disse oppgavene som mister dere muligheten til å faktisk trenere på å tenke selv.
+
+364
+01:21:28,420 --> 01:21:33,780
+Okay? La meg gå gjennom teoriene som dere skal kunne.
+
+365
+01:21:36,660 --> 01:21:41,900
+For det første velferdsteori. Det aller viktigste her er egentlig nytte kostnadsanalyse om dere bruker.
+
+366
+01:21:43,700 --> 01:21:48,380
+Det er fint hvis dere bruker disse begrepene. Pareto forbedring på et effektivitet. Kalorikkte forbedring.
+
+367
+01:21:48,780 --> 01:21:56,780
+Det er ikke så viktig at dere gjør det, men det er viktig at dere klarer å anvende nytte kostnadsanalyse og gjør det på en riktig måte.
+
+368
+01:21:59,100 --> 01:22:03,260
+Om dere husker det er jo feil hvis dere sier Kaldor Hicks.
+
+369
+01:22:03,460 --> 01:22:06,740
+Og så er det egentlig paretoforbedring dere snakker om.
+
+370
+01:22:06,980 --> 01:22:10,540
+Hvis dere bruker de feil, så er det kan det trekke.
+
+371
+01:22:13,460 --> 01:22:16,020
+Men hver gang dere bruker nytte kostnadsanalyse,
+
+372
+01:22:16,740 --> 01:22:23,260
+dere trenger ikke å si at det er kaloriks basert på kalorikforbedring eller hva dere kaller uliktskriteriet.
+
+373
+01:22:24,260 --> 01:22:29,020
+Dere kan bare direkte bruke nytte kostnadsanalyse og si Her bruker vi nytte kostnadsanalyse.
+
+374
+01:22:31,220 --> 01:22:36,470
+Pareto forbedring og Pareto effektivitet er på en måte noe som Vi sjelden bruker.
+
+375
+01:22:37,990 --> 01:22:40,190
+Vi snakker om Pareto forbedring når vi snakker om kontrakter.
+
+376
+01:22:40,950 --> 01:22:46,790
+Hvis noen signerer en kontrakt, så betyr det sannsynligvis at begge parter får det bedre.
+
+377
+01:22:47,110 --> 01:22:47,910
+Altså en Pareto forbedring.
+
+378
+01:22:49,510 --> 01:22:58,350
+Eller man kan en klausul som øker kaka kan kan føre til en paretoforbedring hvis man justerer prisen sånn at begge får det bedre ut.
+
+379
+01:22:59,150 --> 01:23:04,470
+Ellers så bruker vi ikke paretoforbedring så veldig mye. Og Pareto effektivitet, det bruker vi egentlig aldri.
+
+380
+01:23:08,430 --> 01:23:11,550
+Det aller, aller viktigste verktøyet i kurset er nytte kostnadsanalyse.
+
+381
+01:23:13,470 --> 01:23:17,270
+Det er garantert at det kommer til å være nyttig på eksamen.
+
+382
+01:23:19,110 --> 01:23:26,510
+Dette bruker dere for å analysere hva om en lov en regel er god eller ikke, eller om en klausul i en kontrakt er god eller ikke.
+
+383
+01:23:29,190 --> 01:23:35,960
+Det som er viktig for å gjøre dette riktig er Bruk konkrete kostnader.
+
+384
+01:23:36,400 --> 01:23:41,560
+Og nytter det betyr det trenger ikke være penger.
+
+385
+01:23:42,760 --> 01:23:48,160
+Alle mulige kostnader og nytter kan være konkrete, men det trenger å være penger for det.
+
+386
+01:23:48,880 --> 01:23:59,200
+Det kan være på en måte. Hvis man kjøper en leilighet og det er fin utsikt, så er det en konkret nytte utsikt fordi man har glede av den utsikten.
+
+387
+01:24:02,720 --> 01:24:08,760
+Men ting som svekket tillit, ja det kan hende at man har en.
+
+388
+01:24:09,040 --> 01:24:16,920
+Og jeg har mindre. Jeg stoler mindre på kapitalmarkedet. Det på en måte gjør meg får meg til å føle meg ille på en måte.
+
+389
+01:24:18,480 --> 01:24:22,080
+Det er sannsynligvis ganske liten kostnad, reell kostnad. Så den.
+
+390
+01:24:22,360 --> 01:24:30,000
+Når man snakker om svekket tillit i kapitalmarkedet, vil de reelle kostnadene være færre investeringer og dårligere advokasjon av kapital.
+
+391
+01:24:33,520 --> 01:24:40,720
+Sånn at Knut alle punktene i nytte kostnadsanalysen til konkrete kostnader eller nytter.
+
+392
+01:24:49,600 --> 01:24:54,400
+Når dere gjør en nytte kostnadsanalyse, så er det egentlig aldri mulig å si konkret om hvor høye.
+
+393
+01:24:55,720 --> 01:25:03,120
+Sette et tall på det. Men veldig ofte så er spørsmålet hvilken faktor avgjør om dette er en god idé eller ikke?
+
+394
+01:25:04,280 --> 01:25:09,680
+Og da må dere diskutere. Hvilke faktorer avgjør hvor høye eller lave disse nytten eller kostnadene er?
+
+395
+01:25:16,520 --> 01:25:24,120
+Tredje punktet. Nytte kostnadsanalyse bryr seg ikke om ulikhet, så ulikhet må.
+
+396
+01:25:24,840 --> 01:25:29,280
+Hvis det er relevant, må diskuteres som et eget punkt i tillegg.
+
+397
+01:25:30,420 --> 01:25:36,420
+Det kan veldig ofte ha er vi i settinger hvor ulikhet ikke er en viktig.
+
+398
+01:25:37,620 --> 01:25:40,420
+Et viktig aspekt hvor det er en kontrakt mellom to bedrifter eller.
+
+399
+01:25:42,940 --> 01:25:47,580
+Det kan også være sånn at man har en kontrakt hvor det er ulikhet mellom de to partene.
+
+400
+01:25:48,020 --> 01:25:58,740
+Men. Eller hvis man har en kontrakt hvor det er ulikhet mellom de to partene, så kan man kommentere at her er ulikhet et potensielt problem.
+
+401
+01:25:59,100 --> 01:26:04,380
+Men hvis man skulle gjort en inngripen i kontraktsfriheten for å.
+
+402
+01:26:07,500 --> 01:26:09,020
+Bekjempe ulikhet via kontraktsretten,
+
+403
+01:26:09,780 --> 01:26:14,660
+så ville ikke det være en effektiv måte å gjøre det på da kanskje man finner andre effektive, mer effektive måter å gjøre det på?
+
+404
+01:26:25,500 --> 01:26:30,750
+Jeg tror ikke vi har, bortsett fra det ene eksempelet om den nyretransplantasjonen,
+
+405
+01:26:32,230 --> 01:26:40,710
+så har vi ikke i kurset dekket så mange eksempler hvor både ulikhet er dette.
+
+406
+01:26:41,710 --> 01:26:50,430
+Dette er en setting hvor på en måte. Ulikhet er selve poenget.
+
+407
+01:26:51,110 --> 01:27:00,510
+Selve poenget med et offentlig helsevesen er blant annet å redusere ulikhet, sånn at hvis man bruker nytte kostnadsanalyse på helsevesenet,
+
+408
+01:27:03,670 --> 01:27:06,670
+så blir det veldig problematisk, fordi ulikhet er på en måte selve poenget.
+
+409
+01:27:07,670 --> 01:27:11,470
+Hvis man gjør nytte kostnadsanalyse i på skattesystemet er det også veldig problematisk,
+
+410
+01:27:12,350 --> 01:27:18,110
+fordi selve poenget med skattesystemet er blant annet å utligne ulikhet.
+
+411
+01:27:20,230 --> 01:27:34,140
+I dette kurset så dekker vi. Ikke sånne offentlige tjenester eller skattesystemet.
+
+412
+01:27:35,260 --> 01:27:39,500
+Sånn veldig ofte så vil det være sånn at ulikhet kan potensielt være.
+
+413
+01:27:41,420 --> 01:27:45,500
+Altså, ulikhet er i spill. Måten man er på, arter med forskjellig ulikhet.
+
+414
+01:27:46,540 --> 01:27:49,580
+Men veldig ofte kan man argumentere at dette er ikke.
+
+415
+01:27:51,860 --> 01:27:57,140
+Dette er ikke stedet for å måtte bekjempe ulikhet. Det finnes mer effektive måter å bekjempe ulikhet på.
+
+416
+01:28:00,060 --> 01:28:06,700
+Men hvis ulikhet er i spill, så er det veldig fint å ha et en diskusjon om rundt dette.
+
+417
+01:28:07,940 --> 01:28:16,140
+Og noen ganger så kan man argumentere for at her i disse type kontraktene er ulikhet viktig,
+
+418
+01:28:16,460 --> 01:28:19,980
+og ulikhet kanskje burde være et mål i seg selv på en måte.
+
+419
+01:28:21,700 --> 01:28:28,310
+Man begrenser kontraktsfriheten i Arbeidsretten, kanskje fordi man ønsker å utjevne.
+
+420
+01:28:37,430 --> 01:28:42,750
+Punkt fire. I nytte kostnadsanalyse så må man regne alle sine.
+
+421
+01:28:43,030 --> 01:28:51,110
+Nytter ikke bare dine egne. Vi anvender nytte kostnadsanalyse også på effektive kontrakter i de tilfellene.
+
+422
+01:28:51,710 --> 01:28:59,190
+Så. Så på en måte har vi en versjon hvor vi ser kun på nytten og kostnadene til partene i kontrakten.
+
+423
+01:29:01,230 --> 01:29:05,230
+Hvis det er tredjeparter som blir negativt påvirket av denne kontrakten,
+
+424
+01:29:06,190 --> 01:29:11,150
+så vil en samfunnsøkonomisk analyse av denne klausulen involvere også de tredjepartene.
+
+425
+01:29:12,270 --> 01:29:14,990
+Men for å tenke på hva som er best for de to partene,
+
+426
+01:29:16,190 --> 01:29:22,030
+så regner man på kostnadene og nytten for disse to partene, sånn at det avhenger av hva spørsmålet.
+
+427
+01:29:24,400 --> 01:29:30,080
+Om kontrakter sier Så bruker man så enten teller man bare de to partene i kontrakten, eller så regner man også med tredjeparter.
+
+428
+01:29:31,680 --> 01:29:35,840
+Spørsmålet er Burde denne type klausulen være? Er det lov eller ikke, så regner man med tredjeparter.
+
+429
+01:29:37,240 --> 01:29:41,200
+Hvis spørsmålet er hva burde denne parten foreslå som en klausul?
+
+430
+01:29:41,880 --> 01:29:44,880
+Så tar man ikke med tredjeparter, fordi da er det implisitt.
+
+431
+01:29:45,360 --> 01:29:55,840
+Hva er det? Hva er det i denne partens? Hva er på en måte lønnsomt for denne parten å foreslå, ikke hva som er best for samfunnet?
+
+432
+01:30:00,120 --> 01:30:07,480
+Hmm. Selvfølgelig burde kanskje egentlig burde inkludere hele samfunnet,
+
+433
+01:30:08,680 --> 01:30:13,760
+men veldig ofte så vil vil det måtte være kontrakter hvor det ikke er noen tredjeparter som lider uansett.
+
+434
+01:30:16,480 --> 01:30:24,560
+Spørsmål om nytte kostnadsanalyse. Hvordan dere setter det opp,
+
+435
+01:30:24,680 --> 01:30:30,800
+om dere setter det opp i en tabell eller en liste på nytter og liste på kostnader eller akkurat hvordan dere setter opp er ikke så veldig viktig,
+
+436
+01:30:31,200 --> 01:30:38,120
+men det må være tydelig på en måte. Det må komme tydelig frem Hva er på en måte din liste med eller din dine.
+
+437
+01:30:38,960 --> 01:30:42,680
+Det nytter nytten av kostnadene på hver side. Ofte er det på en måte sammenligne.
+
+438
+01:30:45,640 --> 01:30:52,080
+Et alternativ med et annet alternativ, for eksempel. Så akkurat om dere setter opp en tabell eller en liste, eller bare.
+
+439
+01:30:55,400 --> 01:30:58,520
+Bare skriver det er ikke så veldig viktig, men det må komme tydelig fram.
+
+440
+01:30:58,760 --> 01:31:02,080
+Hva er de faktiske nytten og kostnadspunktene dere har med?
+
+441
+01:31:10,320 --> 01:31:16,120
+Den andre teorien er teori nummer, rasjonelle, kriminelle og mer generelt teorien om insentiver.
+
+442
+01:31:17,800 --> 01:31:22,890
+Dette er på en måte en Anmeldelse av den mer generelle teorien om insentiver.
+
+443
+01:31:23,410 --> 01:31:31,410
+At folk er rasjonelle. Veldig ofte, så antar vi, kan du anta at folk er risiko nøytrale som på en måte en baseline antakelse.
+
+444
+01:31:33,490 --> 01:31:39,650
+Gjerne diskuter hvis hvis det vil forandre konklusjonen hva som vil skje hvis personen er risikoavers.
+
+445
+01:31:41,610 --> 01:31:46,490
+Hmmm. Denne teorien er.
+
+446
+01:31:49,170 --> 01:31:58,530
+Burde være ganske grei. Man kan anvende dette ikke bare på kriminalitet, men også på andre.
+
+447
+01:32:00,570 --> 01:32:04,210
+Alle mulige insentiver. Men det er ikke sikkert hva man bruker akkurat det og bo.
+
+448
+01:32:12,410 --> 01:32:17,170
+I når vi snakker om forliksforhandlinger, så på en måte har sannsynligheten for å vinne.
+
+449
+01:32:19,630 --> 01:32:26,470
+Ganget med hvor mye du i erstatning du får, har noe å si for om man vil akseptere et forlikstilbud eller ikke.
+
+450
+01:32:27,270 --> 01:32:32,950
+Så samme type matematikk som egentlig bare er forventet straff eller forventet gevinst.
+
+451
+01:32:33,790 --> 01:32:37,430
+Sammenligne forventet gevinst med forventet kostnad.
+
+452
+01:32:40,270 --> 01:32:48,070
+Anvendes på veldig mange steder. Dere trenger ikke å kalle dette noe annet enn insentiver om dere vil,
+
+453
+01:32:48,630 --> 01:32:58,750
+men hvis dere vil bruke dette navnet teorien om rasjonelle kriminelle, kan dere gjerne bruke det i oppgaver som handler om kriminalitet.
+
+454
+01:33:07,150 --> 01:33:17,350
+Tredje verktøyet er markedsteori. Det bruker man typisk når hvis man har et marked med mange tilbydere og mange kjøpere,
+
+455
+01:33:18,510 --> 01:33:27,430
+så har man en tilbud og en etterspørselskurve, og prisen vil være der hvor de kurvene krysser.
+
+456
+01:33:29,310 --> 01:33:36,470
+Og typisk gjenstand oppgave kan det være at man har noe som øker kostnaden til produsentene, for eksempel.
+
+457
+01:33:36,830 --> 01:33:41,230
+Og spørsmålet er hvordan blir prisen påvirket eller mengden påvirket?
+
+458
+01:33:43,470 --> 01:33:49,950
+I noen typer oppgaver kan det være nyttig å diskutere hvordan. Hvordan vil denne rette selgeren påvirke et marked?
+
+459
+01:33:51,870 --> 01:33:56,230
+For eksempel så diskuterte vi markedet for narkotika.
+
+460
+01:33:57,390 --> 01:33:59,470
+Vi diskuterte markedet for hvitvasking.
+
+461
+01:34:01,310 --> 01:34:09,870
+Det kan være et hvilket som helst annet marked hvor det kan være naturlig å sette opp en sånn og diskutere ved hjelp av en sånn figur,
+
+462
+01:34:11,510 --> 01:34:15,800
+og det som da ofte har noe å si, er hvor bratte disse kurvene er. Hvor elastiske er de?
+
+463
+01:34:15,960 --> 01:34:23,840
+Kurvene for om Denne politikken vil på en måte først og fremst påvirke mengde, eller først og fremst påvirke pris.
+
+464
+01:34:27,760 --> 01:34:32,000
+Og det har også noe å si. For hvem er det som betaler for for denne politikken?
+
+465
+01:34:33,280 --> 01:34:37,520
+Hvor vi diskuterte blant annet Hvem er det som betaler for AML?
+
+466
+01:34:38,880 --> 01:34:46,680
+Er det bankene eller kundene? Neste verktøyet er spillteori.
+
+467
+01:34:48,800 --> 01:34:55,720
+Det er to måter å sette dette opp på. Det ene er såkalt normalform i en sånn tabell.
+
+468
+01:34:57,360 --> 01:35:02,760
+Det andre er i såkalt utvidet form, hvor man.
+
+469
+01:35:05,840 --> 01:35:10,040
+Da alltid har en som han som velger først og den andre velger etterpå.
+
+470
+01:35:10,800 --> 01:35:17,080
+Veldig ofte så har man en sånn setting hvor det er en person som velger først, og den andre velger etterpå.
+
+471
+01:35:17,560 --> 01:35:26,120
+Og da er det naturlig å sette opp dette som et spill. Tre. Dere må ikke gjøre det på eksamen hvis dere ikke vil sette opp et tegnet et spill tre.
+
+472
+01:35:27,880 --> 01:35:33,080
+Men hvis det hjelper med å formidle ideene dine, så gjør det.
+
+473
+01:35:34,280 --> 01:35:40,920
+Og på eksamen så kan dere bruke webkamera. Og ta bilde av tegninger som dere har tegnet.
+
+474
+01:35:42,080 --> 01:35:56,600
+Det kommer en link til det senere. En anmeldelse på spillteori var i det kapittelet om strategisk håndheving, hvor man.
+
+475
+01:36:00,920 --> 01:36:05,040
+Da har. I dette tilfellet hadde vi en bank som kan overvåke ulike transaksjoner med forskjellig sannsynlighet.
+
+476
+01:36:07,160 --> 01:36:16,970
+Hvitvaskeren responderer på denne Strategien, og spørsmålet er da på en måte Hva er en effektiv måte å prøve å bekjempe kriminalitet,
+
+477
+01:36:17,770 --> 01:36:24,690
+hvor denne kriminaliteten responderer på den type overvåking som man har?
+
+478
+01:36:26,410 --> 01:36:27,450
+Det kan være noe.
+
+479
+01:36:28,210 --> 01:36:36,450
+En type spørsmål som kan kan komme på eksamen, hvor man har en eller annen type overvåking, og spørsmålet er på en måte vil dette fungere?
+
+480
+01:36:38,210 --> 01:36:44,570
+Hva er en god måte å overvåke eller prøve å redusere denne type kriminalitet på?
+
+481
+01:36:45,970 --> 01:36:52,930
+Og da skal man da tenke på hva er. Kostnadene til hvitvasker ved de forskjellige.
+
+482
+01:36:56,090 --> 01:37:04,130
+De forskjellige strategiene. Og det har noe å si for hva som er effektiv måte å bekjempe det på.
+
+483
+01:37:07,690 --> 01:37:10,730
+Vi bruker også spillteori på å snakke om relasjoner.
+
+484
+01:37:13,010 --> 01:37:22,330
+Da er det disse tre faktorene som dere må typisk trekke på På eksamen var fristelsen for å bryte eller for å.
+
+485
+01:37:26,170 --> 01:37:38,930
+For å gjøre noe som som skader den andre i relasjonen og og relasjonen fungerer så lenge den fristelsen ikke er høyere enn verdien av relasjonen,
+
+486
+01:37:39,930 --> 01:37:49,250
+og den verdien av relasjonen er avhengig av sannsynligheten for at man møtes igjen og fortjenesten ved ved.
+
+487
+01:37:49,890 --> 01:38:00,850
+Ved framtidige disse framtidige samarbeidsmulighetene. Så dette har vi anvendt på både på lovlig.
+
+488
+01:38:03,610 --> 01:38:13,590
+Forretninger og ulovlige forretninger. Og det er spesielt viktig i ulovlige kriminalitet, hvor man ikke kan bruke domstolene til å håndheve avtaler.
+
+489
+01:38:22,750 --> 01:38:26,510
+På eksamen vil dere høyst sannsynlig få et spørsmål om hvordan.
+
+490
+01:38:28,070 --> 01:38:34,030
+Er denne klausulen god eller dårlig? Burde denne parten inkludere denne klausulen eller ikke?
+
+491
+01:38:35,590 --> 01:38:41,230
+Og da er det. Først og fremst denne teorien om effektive kontrakter.
+
+492
+01:38:42,150 --> 01:38:54,870
+Ideen om at begge parter ønsker en klausul som som øker den totale kaka, og så kan man justere prisen sånn at begge parter kommer bedre ut.
+
+493
+01:38:57,150 --> 01:39:05,190
+Det andre perspektivet er asymmetrisk informasjon. I enkelte transaksjoner så vet den ene siden mer enn den andre,
+
+494
+01:39:05,830 --> 01:39:13,040
+og det kan være nyttig å inkludere en klausul som betrygger den andre parten, sånn som en garanti og så videre.
+
+495
+01:39:14,080 --> 01:39:19,960
+Så når dere analyserer kontraktsklausuler, så er det disse to perspektivene som spiller inn.
+
+496
+01:39:20,120 --> 01:39:30,240
+Veldig ofte spiller begge inn. En klausul kan for eksempel forsvares både forsvares via at det skaper mer effektivitet,
+
+497
+01:39:31,040 --> 01:39:35,880
+via at de gir partene bedre insentiver, og også at det gir at det løser disse informasjonsproblemene.
+
+498
+01:39:38,640 --> 01:39:43,120
+Eventuelt så kan det være en løs URL som gir riktige insentiver, men.
+
+499
+01:39:48,200 --> 01:39:54,680
+Er dårlig med tanke på informasjonsdeling. Det er kanskje mindre vanlig, men noen ganger er disse to.
+
+500
+01:39:55,920 --> 01:40:03,160
+Kan disse to argumentene føre i forskjellige retninger, og da vil du måtte spørsmålet være Hvilken av de disse argumentene er sterkest?
+
+501
+01:40:11,110 --> 01:40:15,150
+Forhandlinger har vi først og fremst brukt i forliksforhandlinger.
+
+502
+01:40:23,270 --> 01:40:26,910
+Vi har vel ikke sett noen andre anvendelser, bortsett fra akkurat dette eksempelet her.
+
+503
+01:40:27,910 --> 01:40:37,870
+Hmmm. Det betyr kanskje at det stort sett er det i forliksforhandlinger at vi kommer til å bruke Nash forhandlinger,
+
+504
+01:40:39,590 --> 01:40:43,150
+Men det er ikke feil å trekke på dette i en.
+
+505
+01:40:44,710 --> 01:40:53,870
+I en kontraktsforhandling. Og det kan være at. Når vi snakker om asymmetrisk informasjon, så er det egentlig.
+
+506
+01:40:58,750 --> 01:41:05,600
+Å innføre og ha en garanti, for eksempel, kan gjøre at forhandlingsposisjonene til til denne typen blir bedre,
+
+507
+01:41:07,480 --> 01:41:12,920
+sånn at man kan kan trekke inn Nash forhandlinger også i spørsmål om kontrakter.
+
+508
+01:41:19,960 --> 01:41:28,160
+Og så har vi snakket om. Ideen om at asymmetrisk informasjon kan noen ganger føre til at forhandlinger bryter sammen.
+
+509
+01:41:31,240 --> 01:41:39,920
+Jeg har ikke gitt dere en. Jeg har ikke gitt den fulle teorien på dette, fordi den fulle teorien er alt for komplisert for et for bachelor nivå.
+
+510
+01:41:40,640 --> 01:41:48,560
+Men i hvertfall, dere skal vite om denne ideen som vi da har benyttet til å forklare hvorfor rettssaker skjer.
+
+511
+01:41:55,960 --> 01:42:02,330
+Mmm. Dette har jeg allerede snakket om tidligere i dag.
+
+512
+01:42:02,490 --> 01:42:08,970
+Veldig ofte så vil det. Hva kan dere få? Et spørsmål som handler om. Burde denne typen klausul i en kontrakt være lovlig eller ikke lovlig?
+
+513
+01:42:11,010 --> 01:42:13,450
+Og da er det dette perspektivet som som er viktig å bruke.
+
+514
+01:42:15,010 --> 01:42:24,170
+Avtaler er fører til en Pareto forbedring i samfunnet, eller det fører til at alle får det bedre så lenge de er inngått frivillig.
+
+515
+01:42:24,810 --> 01:42:28,650
+De som signerer den forstår hva det innebærer og er rasjonelle, og ingen tredjeparter.
+
+516
+01:42:29,210 --> 01:42:35,330
+Lider det på en eksamen, så kan dere få gjerne spørsmål om hvordan denne kontrakten være,
+
+517
+01:42:35,570 --> 01:42:41,970
+være lov eller ikke, og da må dere diskutere hvorvidt en av disse betingelsene ikke holder.
+
+518
+01:42:49,330 --> 01:42:58,370
+Siste teorien er teorien om omdømme. Vi har ikke en veldig avansert teori på området, men det er også alt for avansert for for dette nivået.
+
+519
+01:42:58,730 --> 01:43:05,310
+Men det. Men i veldig mange oppgaver så er omdømme en faktor.
+
+520
+01:43:07,030 --> 01:43:13,030
+Og spesielt må man da diskutere. Er det sånn at dette blir offentlig kjent eller ikke?
+
+521
+01:43:13,310 --> 01:43:15,750
+Det har den veldig mye å si for om omdømmeinsentiver eksisterer.
+
+522
+01:43:18,710 --> 01:43:26,270
+Har denne parten et insentiv til å ha et omdømme for en viss type handling eller ikke?
+
+523
+01:43:26,830 --> 01:43:33,070
+Det er også en viktig faktor som avgjør om omdømme insentiver eksisterer.
+
+524
+01:43:36,830 --> 01:43:45,350
+Jeg skal bare se hvor mye vi har igjen. Ja, jeg tror.
+
+525
+01:43:48,110 --> 01:43:54,270
+Jeg tror vi må ta dette neste forelesning fordi vi kommer til å rekke til å gå gjennom.
+
+526
+01:43:54,510 --> 01:44:00,460
+Det er noen som har noen spørmål før vi slutter. Okay, da sees vi på mandag.
+

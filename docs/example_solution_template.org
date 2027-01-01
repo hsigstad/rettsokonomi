@@ -1,0 +1,87 @@
+#+TITLE: Mal for eksempelsvar (Rettsøkonomi)
+#+OPTIONS: toc:nil num:nil
+
+* Formål
+
+Denne malen definerer en *fleksibel struktur* for eksempelsvarene i øvingene og i
+boka: den gjør den økonomiske resonneringen synlig og konsistent, og gir studentene en
+modell for hvordan et svar kan bygges opp.
+
+Den er *pedagogisk stillas, ikke et obligatorisk format.* Eksempelsvar kan være mer
+strukturerte enn det som forventes av studentene; studentene vurderes på resonnementet,
+ikke på om de gjengir overskriftene. Ulike spørsmål aktiverer ulike deler av strukturen.
+
+*Teknisk:* overskrifter inne i et eksempelsvar skrives som *fet ledetekst*, ikke som
+org-overskrifter (=**=), slik at innholdet er gyldig når det single-sources inn i boka
+(=build/inject_oving.py=) og rendres i øving-HTML-ene. (Samme regel som i the English course.)
+
+* Resonneringsgrammatikk
+
+Sterke svar gjør typisk disse grepene – ikke alle, og ikke alltid i denne rekkefølgen:
+
+1. Identifiser *hva som vurderes/besluttes* (en regel, klausul, politikk eller handling),
+   og mot hvilket alternativ.
+2. Identifiser *aktørene* og hvilken *margin* som endres.
+3. Velg den *relevante teorien* fra kurset og forklar *mekanismen* som knytter
+   regel/handling til atferd og utfall.
+4. Veie de relevante virkningene (reelle kostnader og nytte, eller insentivene i en
+   beslutningsregel).
+5. Oppgi *forutsetningene* konklusjonen hviler på.
+6. Trekk en *betinget konklusjon*.
+
+* Kjerne og utløste seksjoner
+
+*Kjernen (alltid):* (i) hva som vurderes, (ii) den relevante teorien med minst én
+mekanismesetning som anvender den på oppgaven, og (iii) en *betinget konklusjon*.
+
+Alt annet er *utløst* – ta det med bare når spørsmålet eller resonnementet krever det.
+Særlig: en *kostnad–nytte-seksjon er ikke påkrevd.* Den hører hjemme i velferds-/NKA-
+spørsmål, ikke i spørsmål der svaret er en insentiv- eller mekanismeanalyse.
+
+* Tre typer spørsmål
+
+- *Velferd / nytte-kostnadsanalyse* («bør tyveri være straffbart?», «er AML verdt det?»):
+  svaret veier reelle sosiale kostnader mot nytte → bruk *Reelle kostnader og nytte*.
+  (Eksempler: =tyveri=, =aml=.)
+- *Insentiv / mekanismedesign* («hvordan kan myndighetene utnytte dette?», «hvem bør bære
+  risikoen?»): svaret setter opp en beslutningsregel/insentivbetingelse og viser hvordan
+  tiltak eller klausuler endrer den → *ingen* kostnad–nytte-oppstilling; kjernen er
+  *Teori og mekanisme* + betingelsen. (Eksempler: =panama=, =mna=, =bareboat=.)
+- *Privat beslutning / strategisk atferd* («hvilken ordning foretrekker du?»): følg
+  logikken i selve beslutningsproblemet (ofte baklengs induksjon), minimalt med
+  overskrifter. (Eksempel: =vindmolle=.)
+
+* Seksjonsbibliotek
+
+Bruker et svar overskrifter, velg fra listen (verbatim), som en delmengde i denne
+rekkefølgen. De fleste svar bruker 2–5.
+
+- *Hva som vurderes og sammenligningsgrunnlag* – hva som evalueres/besluttes, og sammenligningsgrunnlaget.
+- *Aktører og margin* – hvem, og hvilken beslutning/margin som endres.
+- *Teori og mekanisme* – hvilken kursmodell (nytte-kostnadsanalyse, rettslige insentiver,
+  spillteori, asymmetrisk informasjon, omdømme og relasjonelle kontrakter,
+  Nash-forhandlinger), og hvordan insentivene/atferden endres.
+- *Reelle kostnader og nytte* /(utløst: velferds-/NKA-spørsmål)/ – reelle ressurskostnader
+  og nytte som punktliste, ikke overføringer (bøter, skatt, erstatning). Abstrakte begreper
+  (tillit, omdømme) oversettes til de reelle virkningene de gir.
+- *Verifiserbarhet og håndheving* /(utløst: oppdagelse/håndheving)/ – er atferden
+  observerbar/håndhevbar; hvorfor det er kostbart å endre oppdagelsessannsynligheten \(P\).
+- *Forhandling* /(utløst: forhandling/forlik)/ – utsideverdier, friksjoner, hvordan
+  prosedyre eller troverdige trusler flytter forhandlingsmakt.
+- *Forutsetninger* – betingelsene konklusjonen hviler på.
+- *Betinget konklusjon* – hva som følger (som betingelser eller en beslutningsregel), og
+  hvordan det endres om en sentral forutsetning svikter.
+
+* Mønstereksempler
+
+- Mekanismedesign (ingen NKA): =panama= – aktørens valg settes opp som en betingelse, og
+  hvert virkemiddel vises å endre en størrelse i den.
+- Privat beslutning (minimal struktur): =vindmolle= – baklengs induksjon gjennom
+  beslutningsproblemet.
+
+* Forholdet til «Hva et godt svar bør inneholde»
+
+Hvert eksempelsvar har også en kort =goodanswer=-boks. Den sier i brede ordelag hva et
+sterkt svar bruker (hvilke teorier, og at virkemidler/klausuler bør knyttes til de
+relevante størrelsene) – uten å pålegge en trinnvis struktur. Selve eksempelløsningen er
+bare ett mulig svar.

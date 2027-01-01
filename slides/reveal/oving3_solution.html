@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksamensøving 3: Beviskrav — løsning · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<!-- Eksamensøving 3, Beviskrav — SOLUTION deck. Truly gated: file withheld from decks/
+     until solution_released. Reveal port of the solution part of the legacy beamer
+     assignments/1crime_slides_Q3.org. -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Rettsøkonomi · Eksamensøving 3 — løsning</div>
+      <h1>Beviskrav</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+    </section>
+
+    <section class="center">
+      <p class="big">Hvorfor er beviskravet høyere i straffesaker («utover enhver rimelig tvil») enn i sivile saker («sannsynlighetsovervekt»)?</p>
+    </section>
+
+    <section>
+      <h2>Nytte-kostnadsanalyse</h2>
+      <ul>
+        <li><strong>Nytten</strong> av en domfellelse = den avskrekkende effekten — høyere jo større sannsynligheten for skyld er.</li>
+        <li><strong>Kostnaden</strong> = de samfunnsøkonomiske kostnadene ved domfellelse.</li>
+      </ul>
+      <p>Vi bør dømme når nytten overstiger kostnaden.</p>
+    </section>
+
+    <section>
+      <h2>Straffesaker</h2>
+      <table>
+        <thead><tr><th>Nytte ved straff</th><th>Kostnad ved straff</th></tr></thead>
+        <tbody>
+          <tr><td>Avskrekkende effekt</td><td>Drift av fengsel</td></tr>
+          <tr><td></td><td>Frihetsberøvelse</td></tr>
+        </tbody>
+      </table>
+      <p class="eq">⇒ domfellelse er svært kostbart</p>
+      <p>⇒ straff bare når nytten (sannsynligheten for skyld) er veldig høy ≈ <strong>utover enhver rimelig tvil</strong>.</p>
+    </section>
+
+    <section>
+      <h2>Sivile saker</h2>
+      <table>
+        <thead><tr><th>Nytte ved erstatning</th><th>Kostnad ved erstatning</th></tr></thead>
+        <tbody>
+          <tr><td>Avskrekkende effekt</td><td>Saksøkte må betale</td></tr>
+          <tr><td>Saksøker får betalt</td><td></td></tr>
+        </tbody>
+      </table>
+      <p class="eq">⇒ erstatning er i hovedsak en overføring — ingen samfunnsøkonomisk kostnad</p>
+      <p>⇒ ileggelse så lenge den avskrekkende effekten er positiv ≈ <strong>sannsynlighetsovervekt</strong>.</p>
+    </section>
+
+    <section>
+      <h2>Diskusjon</h2>
+      <p>Ifølge denne teorien burde man:</p>
+      <ol>
+        <li>ha et <em>lavere</em> beviskrav i straffesaker hvor straffen kun er en bot, og</li>
+        <li>ha et <em>høyere</em> beviskrav i sivile saker hvor «straffen» er kostbar for samfunnet.</li>
+      </ol>
+      <p>Ser vi dette?</p>
+    </section>
+
+    <section>
+      <h2>Sanksjonens kostnad vs. beviskrav</h2>
+      <table style="font-size:.7em">
+        <thead><tr><th>Type sak</th><th>Sanksjon</th><th>Samf.øk. kostnad</th><th>Beviskrav</th></tr></thead>
+        <tbody>
+          <tr><td>Kontrakt/erstatning</td><td>Erstatning</td><td>Lav</td><td>Sannsynlighetsovervekt</td></tr>
+          <tr><td>Forvaltningsgebyr (konkurranseloven m.m.)</td><td>Gebyr</td><td>Lav/middels</td><td>Klar sannsynlighetsovervekt</td></tr>
+          <tr><td>Sivil sak: påstått underslag</td><td>Avskjed</td><td>Høy (jobbtap)</td><td>Klar sannsynlighetsovervekt</td></tr>
+          <tr><td>Straff – bøter</td><td>Bot</td><td>Middels/Høy*</td><td>Utover rimelig tvil</td></tr>
+          <tr><td>Straff – fengsel</td><td>Fengsel</td><td>Svært høy</td><td>Utover rimelig tvil</td></tr>
+        </tbody>
+      </table>
+      <p class="eq">⇒ Loven reflekterer til en viss grad økonomisk teori</p>
+      <p style="font-size:.55em;opacity:.85">*En bot drar med seg <strong>rulleblad</strong> og <strong>subsidiær fengsel</strong> (strl. § 55) — derfor er den reelle kostnaden ikke like lav som ved et gebyr.</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  Transcript.deck();
+</script>
+</body>
+</html>

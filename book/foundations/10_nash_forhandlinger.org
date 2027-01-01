@@ -1,0 +1,164 @@
+** Nash-forhandlinger
+:PROPERTIES:
+:CUSTOM_ID: nash-forhandlinger
+:END:
+
+# KILDER: lec06 (2025-09-23) ~[01:06:00–01:11:54] bruktbil (kjøper 250 000, selger
+#   200 000 → møtes på midten 225 000); trusselpunkt/utsideverdi flytter delingen; Nash-
+#   likevekt ≠ Nash-forhandlinger ~[01:11:54]; tålmodighet nevnt men "ikke på eksamen";
+#   asymmetrisk info kan bryte forhandlingen; Rema-poteter (mulig handel, transaksjons-
+#   kostnader hindrer). Bruktbil + forlik (Marte/Peder, 111 400) er anvendelseskapitlenes
+#   case (Effektive kontrakter / Forlik og søksmål) – refereres, brukes IKKE som eksempel her.
+# NYTT EKSEMPEL (ikke fra slides – bekreft med Henrik): lønnsforhandling
+#   (bedrift 600 000, kandidat 500 000 → 550 000), etter samme mønster som Spillteori
+#   bruker etableringshindring/straffespark i stedet for de navngitte case-ene.
+# TERMINOLOGI (bekreft med Henrik): "trusselpunkt" er primærbegrep, "BATNA" og
+#   "utsideverdi" gloses inn ved første bruk. Si fra om du heller vil ha rent norsk.
+
+#+begin_foundationorientationbox
+
+*Introduserer:*
+- Forhandlingsproblemet og trusselpunktet (BATNA)
+- Nash-forhandlingsløsningen: deling av overskuddet
+
+*Brukes i:*
+- [[#effektive-kontrakter][Effektive kontrakter]]
+- [[#forretninger-uten-kontrakter][Forretninger uten kontrakter]]
+- [[#forlik-soksmaal][Forlik og søksmål]]
+
+#+end_foundationorientationbox
+
+Ofte kan to parter skape verdi sammen ved å bli enige – en handel, en kontrakt eller
+et forlik. Men verdien må også deles, og der har partene motstridende interesser:
+begge vil ha mest mulig av kaka. For å kunne si noe om hvor de ender opp, trenger vi en
+enkel teori om forhandlinger. Vi bruker bare én: *Nash-forhandlinger* – partene møtes på
+midten. Det er en antakelse, ikke en dyp modell, men den er tilstrekkelig for kurset.
+
+*** Forhandlingsproblemet og trusselpunktet
+
+Start med det som gjør en avtale mulig. Hver part har et *trusselpunkt* (også kalt
+/BATNA/ – beste alternativ til en forhandlet løsning – eller /utsideverdi/): det hun
+sitter igjen med hvis forhandlingen ryker og ingen avtale inngås. En kjøper som ikke får
+kjøpt, beholder pengene; en selger som ikke får solgt, beholder tingen; en arbeidssøker
+som takker nei, har det beste alternative tilbudet sitt.
+
+En avtale er mulig bare når den samlet sett skaper mer verdi enn trusselpunktene til
+sammen – når det finnes noe å dele. Differansen mellom det den ene maksimalt er villig
+til å gi og det den andre minst er villig til å godta, er *overskuddet* fra avtalen.
+Mengden av alle utfall som gjør begge minst like godt stilt som ved trusselpunktet, kaller
+vi *forhandlingsrommet*. Finnes ikke et slikt rom – krever selgeren mer enn kjøperen er
+villig til å betale – blir det ingen handel, uansett hvor dyktige forhandlerne er.
+
+*** Nash-løsningen: deling av overskuddet
+
+Hvor i forhandlingsrommet ender partene? Kurset bruker ett enkelt svar, oppkalt etter
+matematikeren John Nash (kjent fra filmen /A Beautiful Mind/ og en nobelpris i økonomi):
+partene møtes på midten. Overskuddet deles likt. Dette er ikke en spådom som alltid
+slår til – det er en rimelig antakelse om en nokså symmetrisk situasjon, og den er nok
+til å regne på utfallet.
+
+#+ATTR_HTML: :data-title Lønnsforhandling: møtes på midten
+#+begin_examplebox
+En bedrift vil ansette en kandidat. Bedriften vurderer at kandidaten er verdt inntil
+600 000 kroner i året – mer vil den ikke betale. Kandidaten har allerede et konkret
+tilbud fra en annen arbeidsgiver på 500 000 og godtar ikke mindre enn det. Begge tjener
+altså på en avtale et sted mellom 500 000 og 600 000: overskuddet er 100 000.
+
+#+begin_export html
+<svg viewBox="0 0 760 210" role="img" aria-label="Forhandlingsrom og midtpunkt for lønnsforhandlingen"
+     style="width:100%;height:auto;font-family:inherit;font-size:16px">
+  <!-- forhandlingsrom (skravert bånd mellom trusselpunktene) -->
+  <rect x="150" y="105" width="460" height="20" fill="#e3f3ee"/>
+  <!-- akse -->
+  <line x1="150" y1="115" x2="610" y2="115" stroke="#555" stroke-width="2.4"/>
+  <!-- trusselpunkt-marketører (endene) -->
+  <line x1="150" y1="100" x2="150" y2="130" stroke="#555" stroke-width="2.4"/>
+  <line x1="610" y1="100" x2="610" y2="130" stroke="#555" stroke-width="2.4"/>
+  <!-- midtpunkt (Nash) -->
+  <line x1="380" y1="95" x2="380" y2="135" stroke="#0f9d78" stroke-width="3.4"/>
+  <circle cx="380" cy="115" r="6" fill="#0f9d78"/>
+  <!-- topptekst -->
+  <text x="380" y="46" text-anchor="middle" fill="#222" font-size="15">Forhandlingsrommet – overskudd 100 000</text>
+  <text x="380" y="86" text-anchor="middle" fill="#0b7a5e" font-weight="700">Nash: møtes på midten</text>
+  <!-- verdier -->
+  <text x="150" y="152" text-anchor="middle" fill="#222">500 000</text>
+  <text x="380" y="152" text-anchor="middle" fill="#0b7a5e" font-weight="700">550 000</text>
+  <text x="610" y="152" text-anchor="middle" fill="#222">600 000</text>
+  <!-- beskrivende etiketter -->
+  <g text-anchor="middle" fill="#555" font-size="14">
+    <text x="150" y="174">Kandidatens trusselpunkt:</text>
+    <text x="150" y="190">godtar ikke mindre</text>
+    <text x="610" y="174">Bedriftens trusselpunkt:</text>
+    <text x="610" y="190">betaler ikke mer</text>
+  </g>
+</svg>
+#+end_export
+
+#+ATTR_HTML: :class caption
+Enhver lønn i forhandlingsrommet gjør begge bedre stilt enn uten avtale. Nash-
+forhandlinger antar at partene møtes på midten – 550 000 – slik at overskuddet på
+100 000 deles likt: hver part vinner 50 000 sammenlignet med sitt trusselpunkt.
+
+Nash-antakelsen gir en lønn på 550 000: kandidaten får 50 000 mer enn det beste
+alternativet, og bedriften betaler 50 000 mindre enn det den maksimalt var villig til.
+Overskuddet er delt likt.
+#+end_examplebox
+
+Det er trusselpunktene som bestemmer midten. Flytter et trusselpunkt seg, flytter
+midtpunktet med. Får kandidaten et bedre tilbud utenfra – si 540 000 – krymper
+forhandlingsrommet til [540 000, 600 000], og midten stiger til 570 000. En sterkere
+utsideverdi gir en sterkere forhandlingsposisjon. Dette er hele grunnen til at man på et
+marked gjerne later som man ikke er så interessert: man forsøker å presse sitt eget
+trusselpunkt (og dermed midtpunktet) i egen favør. Poenget er at alt vi ellers ville kalt
+forhandlingsmakt – alternative tilbud, hvor mye man trenger avtalen – allerede ligger i
+trusselpunktene. Setter vi dem riktig, er «møtes på midten» nok.
+
+Moderne forhandlingsteori legger til at *tålmodighet* teller: den som har best tid, kan
+presse delingen i egen favør. Vi nøyer oss med Nash-antakelsen og regner med midtpunktet;
+tålmodighet nevnes bare for helhetens skyld og er ikke noe du behøver å regne på til
+eksamen.
+
+*** Når forhandlinger bryter sammen
+
+At et forhandlingsrom finnes, garanterer ikke at partene finner det. Ingen kjenner den
+andres trusselpunkt sikkert, og begge har grunn til å bløffe: kandidaten kan overdrive
+hvor godt det andre tilbudet er, bedriften kan underdrive hva stillingen er verdt. Med
+slik *asymmetrisk informasjon* kan partene ende uten avtale selv når en avtale ville
+tjent begge – de bruker tid og krefter på å posisjonere seg, og noen ganger sprekker det.
+Selve forhandlingen er da en transaksjonskostnad. Dette er grunnen til at man ikke pruter
+i kassa på Rema selv om det finnes et forhandlingsrom: å forhandle om hver vare ville
+koste mer enn det er verdt. Det generelle prinsippet – at privat informasjon kan
+blokkere en ellers effektiv utveksling – er tema i [[#asymmetrisk-info][Asymmetrisk
+informasjon]].
+
+En siste, men viktig avklaring: Nash-forhandlinger er ikke det samme som Nash-likevekt.
+Begge er oppkalt etter John Nash, men Nash-likevekt er løsningsbegrepet for spill (se
+[[#spillteori][Spillteori]]), mens Nash-forhandlinger er denne antakelsen om at
+overskuddet deles på midten. Å blande dem er en klassisk eksamensfeil.
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-nash-forhandlinger
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+- Hver part har et trusselpunkt (BATNA/utsideverdi) – verdien uten avtale. En avtale er
+  bare mulig når den skaper et overskudd, det vil si når det finnes et forhandlingsrom.
+- Nash-forhandlinger antar at partene møtes på midten og deler overskuddet likt. Sjekk
+  alltid først at forhandlingsrommet finnes før du regner midtpunktet.
+- Det er trusselpunktene som bestemmer delingen: en bedre utsideverdi flytter midtpunktet
+  i din favør. All forhandlingsmakt ligger allerede i trusselpunktene.
+- Asymmetrisk informasjon og bløffing kan hindre en avtale selv når et forhandlingsrom
+  finnes; selve forhandlingen er da en transaksjonskostnad.
+- Nash-forhandlinger (deling på midten) er ikke Nash-likevekt (løsningsbegrep i
+  spillteori) – en vanlig eksamensfeil.
+
+*** Kilder
+:PROPERTIES:
+:UNNUMBERED: t
+:END:
+
+- Den aksiomatiske forhandlingsløsningen – delingen av overskuddet – stammer fra Nash (1950).
+- At tålmodighet påvirker delingen, er kjernen i moderne forhandlingsteori etter Rubinstein (1982).
+
+Fullstendige referanser finnes i [[#referanser][Referanser]].

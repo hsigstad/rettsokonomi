@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksamensøving 8: Skjult eierskap — løsning · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- Eksamensøving 8, Skjult eierskap — SOLUTION deck. Trust-sabotage framing: courts
+     are closed (ex turpi), so trust rests on reputation + relational contracts, read
+     through the legal-incentives model; the state breaks it by making one side report.
+     Lean slides (Henrik does the talking): one key equation+levers slide, then one
+     real-world story per lever. Reuses assignments/questions/panama_solution.org. One
+     poll near the end (the ↑B paradox, ov9_beloenning). Gated until solution_released. -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="cover" data-background-image="assets/oving8-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard">
+        <div class="course">Rettsøkonomi · Eksamensøving 8 — løsning</div>
+        <h1>Skjult eierskap</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <!-- BEGIN case-intro (auto-synced from oving8.html via build/sync_oving8_intro.py — do not edit here) -->
+
+    <section>
+      <h2>Panama Papers</h2>
+      <figure class="img-omitted" data-file="ov9_panama_title.png" aria-label="Tidenes største dokumentlekkasje avslører at statsledere og politikere gjemmer bort milliarder"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Aftenposten, 2016</figcaption><!--teach:img <img src="assets/ov9_panama_title.png" alt="Tidenes største dokumentlekkasje avslører at statsledere og politikere gjemmer bort milliarder" style="width:90%;max-width:1150px"> --></figure>
+      <p>I 2016 avslørte lekkasjen hvordan velstående klienter over hele verden skjulte formue gjennom anonyme selskapsstrukturer.</p>
+      <p class="src">Faksimile: Aftenposten, 2016</p>
+    </section>
+
+    <section>
+      <h2>Mossack Fonseca</h2>
+      <figure class="img-omitted" data-file="ov9_panama0.png" aria-label="Dokumenter og kontorbygg — Mossack Fonseca på Seychellene"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Aftenposten (Panama Papers), 2016</figcaption><!--teach:img <img src="assets/ov9_panama0.png" alt="Dokumenter og kontorbygg — Mossack Fonseca på Seychellene" style="width:90%;max-width:1150px"> --></figure>
+      <p>Det panamanske advokatfirmaet var spesialisert på å konstruere anonyme selskapsstrukturer i skatteparadiser.</p>
+      <p class="src">Faksimile: Aftenposten (Panama Papers), 2016</p>
+    </section>
+
+    <section>
+      <h2>DNB i Luxembourg</h2>
+      <figure class="img-omitted" data-file="ov9_panama_dnb1.png" aria-label="DNB sendte rike nordmenn til skatteparadis"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Aftenposten, 2016</figcaption><!--teach:img <img src="assets/ov9_panama_dnb1.png" alt="DNB sendte rike nordmenn til skatteparadis" style="width:90%;max-width:1150px"> --></figure>
+      <p>Mellom 2006 og 2010 hjalp DNBs datterselskap flere titalls norske kunder med å opprette postkasseselskaper på Seychellene.</p>
+      <p class="src">Faksimile: Aftenposten, 2016</p>
+    </section>
+
+    <section>
+      <h2>Selskaper kloden rundt</h2>
+      <figure class="img-omitted" data-file="ov9_dnb1.png" aria-label="Kart: DNBs selskaper fra Norge via Luxembourg og Panama til Seychellene"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Aftenposten</figcaption><!--teach:img <img src="assets/ov9_dnb1.png" alt="Kart: DNBs selskaper fra Norge via Luxembourg og Panama til Seychellene" style="width:80%;max-width:1050px">
+      <p class="src">Kartagena / Statens kartverk</p> --></figure>
+    </section>
+
+    <section>
+      <h2>Slik fungerte ordningen</h2>
+      <figure class="img-omitted" data-file="ov9_dnb2.png" aria-label="Fem steg: norsk eier, DNB Luxembourg kjøper selskap, tre ansatte i Panama utgjør styret, styret gir eieren fullmakt, selskapet investerer"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Aftenposten</figcaption><!--teach:img <img src="assets/ov9_dnb2.png" alt="Fem steg: norsk eier, DNB Luxembourg kjøper selskap, tre ansatte i Panama utgjør styret, styret gir eieren fullmakt, selskapet investerer" style="width:72%;max-width:900px"> --></figure>
+    </section>
+
+    <section>
+      <h2>Klienten gir fra seg kontrollen</h2>
+      <figure class="img-omitted" data-file="ov9_straamenn.png" aria-label="DNBs tre stråmenn satt i 4000 styrer hver"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Aftenposten, 2016</figcaption><!--teach:img <img src="assets/ov9_straamenn.png" alt="DNBs tre stråmenn satt i 4000 styrer hver" style="width:64%;max-width:860px"> --></figure>
+      <p>Kunden står formelt som eier av ingenting – stråmenn fyller registrene – men rår over midlene gjennom en fullmakt. I praksis overlater kunden <strong>rådigheten over formuen til tilretteleggeren</strong>, og må stole på hen.</p>
+      <p class="src">Faksimile: Aftenposten, 2016</p>
+    </section>
+
+    <section class="center">
+      <h2>Systemet hviler på tillit</h2>
+      <p>Avtalene kan ikke håndheves: å gå til sak ville tvinge deg til å dokumentere ditt eget lovbrudd, og avtaler med ulovlig formål håndheves uansett ikke (<em>pactum turpe</em>). Partene må stole på hverandre om <strong>to</strong> ting:</p>
+      <ul style="display:inline-block;text-align:left">
+        <li>at ingen <strong>angir</strong> den andre til myndighetene</li>
+        <li>at tilretteleggeren ikke <strong>stikker av</strong> med midlene</li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <h2>Alt hviler på at ingen snakker</h2>
+      <p>Ordningen faller sammen i det én av dem forteller det til myndighetene. Panama Papers ble nettopp til fordi noen snakket – en innsider lekket 11,5 millioner dokumenter fra Mossack Fonseca.</p>
+    </section>
+
+    <section>
+      <h2>… og tilretteleggeren kan svikte kunden</h2>
+      <p><strong>The Harris Organization</strong> (Panama) solgte hemmelighold og «asset protection» – og tappet selv kundene som skjulte formue hos dem (et insolvent pyramidespill, avslørt 1998).</p>
+      <p>Kundene kunne ikke klage: da noen ba om pengene tilbake, <em>truet Harris med å melde dem til skattemyndighetene</em>. Flere ble siden selv dømt for skatteunndragelse.</p>
+    </section>
+
+    <section>
+      <h2>Også en stråmann – Jahre-saken</h2>
+      <figure class="img-omitted" data-file="ov9_jahre.png" aria-label="60 prosent av den hemmelige Jahre-formuen borte"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Aftenposten</figcaption><!--teach:img <img src="assets/ov9_jahre.png" alt="60 prosent av den hemmelige Jahre-formuen borte" style="width:62%;max-width:820px"> --></figure>
+      <p>Skipsreder Anders Jahres stråmann satt med den skjulte utenlandsformuen; arvingene og staten brukte rundt 30 år på å få pengene tilbake.</p>
+      <p class="src">Faksimile: Aftenposten</p>
+    </section>
+
+    <section class="center">
+      <h2>Spørsmål</h2>
+      <p class="big">Hvordan kan skattemyndigheter, politiet, lovgivere eller compliance-avdelinger utnytte dette behovet for tillit til å svekke eller bryte ned slike systemer?</p>
+      <p>Diskuter ved hjelp av økonomisk teori.</p>
+    </section>
+
+    <!-- END case-intro -->
+
+    <section class="center">
+      <h2>Ikke angi</h2>
+    </section>
+
+    <section>
+      <h2>Når lønner det seg å angi?</h2>
+      <p class="eq">B + P · T &gt; V</p>
+      <p>Man melder fra når gevinsten ved å angi – belønningen <strong>B</strong> pluss den forventede straffen <strong>P · T</strong> man slipper – overstiger <strong>V</strong>: verdien av relasjon og omdømme man <em>taper ved å angi</em>.</p>
+      <p>Fire størrelser staten kan påvirke:</p>
+      <ul>
+        <li><strong>↑ P</strong> — innsyn og informasjonsutveksling; spaning …</li>
+        <li><strong>↑ T</strong> — høyere straff; kriminalisere tilretteleggingen …</li>
+        <li><strong>↑ B</strong> — amnesti; varslerbelønning …</li>
+        <li><strong>↓ V</strong> — bryt relasjonen; reduser omdømmetapet …</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Øke P: innsyn og informasjonsutveksling</h2>
+      <ul>
+        <li><strong>Automatisk informasjonsutveksling</strong> (FATCA, OECDs CRS) og <strong>register over reelle eiere</strong> svekker hemmeligholdet kraftig.</li>
+        <li><strong>Lekkasjer:</strong> Panama Papers var selv en lekkasje – innsidere og varslere avdekker skjulte kontoer.</li>
+        <li><strong>Etterforskning og revisjon</strong> – og flere innvidde: hver mulig angiver hever <strong>P</strong>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Øke P: fordekt spaning</h2>
+      <div style="display:flex;align-items:center;gap:2em">
+        <p style="flex:1;margin:0"><strong>Spaning / undercover</strong>: en agent utgir seg for å være klient og fanger tilretteleggeren – eller omvendt: en agent som tilrettelegger fanger unndrageren. Lettest når tilrettelegging er kriminalisert.</p>
+        <figure style="margin:0;max-width:44%">
+          <figure class="img-omitted" data-file="ov8_abscam.jpg" aria-label="FBI-overvåkingsbilde fra ABSCAM-operasjonen, 1979"><figcaption>Bilde utelatt i åpen versjon · Foto: FBI, ABSCAM-operasjonen (1979)</figcaption><!--teach:img <img src="assets/ov8_abscam.jpg" alt="FBI-overvåkingsbilde fra ABSCAM-operasjonen, 1979" style="width:100%"> --></figure>
+          <figcaption class="src" style="margin-top:.3em">Foto: FBI, ABSCAM-operasjonen (1979)</figcaption>
+        </figure>
+      </div>
+      <aside class="notes">
+        ABSCAM (1978–80) var en FBI-stingoperasjon mot politisk korrupsjon – bildet
+        viser kongressmann Michael Myers med en konvolutt på 50 000 dollar fra en
+        agent utkledd som mellommann for en fiktiv sjeik. Brukt her som illustrasjon
+        av teknikken, ikke som skattesak.
+
+        Samme grep er brukt offshore mot tilretteleggere: i US v. Vandyk, St-Cyr &
+        Poulin (E.D. Va. 2014) opprettet tilretteleggerne en offshore-stiftelse for
+        agenter som utga seg for å være amerikanske klienter, og satt selv som
+        proformastyremedlem – nøyaktig stråmann/nominee-strukturen i denne øvingen.
+        IRS Criminal Investigation har lovhjemmel til fordekte operasjoner
+        (26 U.S.C. § 7608(c)).
+
+        NB (viktig nyanse): offshore-stings tiltales nesten alltid som HVITVASKING
+        (eller bedrageri), ikke skatteunndragelse – agentene presenterer «kriminelt
+        utbytte» som fullbyrder en hvitvaskingsforbrytelse på stedet, mens en
+        skattesak ville krevd et reelt, fullbyrdet skattetap. Så si «stings fanger
+        tilretteleggere», ikke «skatteunndragelses-stings». Selve tilretteleggingen
+        ER straffbar (US: 26 U.S.C. § 7206(2), Klein-conspiracy; Norge: medvirkning
+        til skattesvik) – og firmanivå-ansvaret er skjerpet med UK Criminal Finances
+        Act 2017 («failure to prevent facilitation»).
+
+        Kilde: DOJ, «U.S. and Canadian Citizens Charged …» (justice.gov/opa, 2014).
+      </aside>
+    </section>
+
+    <section>
+      <h2>Øke P: globalt eiendomsregister</h2>
+      <div style="display:flex;align-items:center;gap:2em">
+        <p style="flex:0 1 600px;margin:0">Ett globalt register over de reelle eierne av alle aktiva.</p>
+        <figure class="img-omitted" data-file="ov8_zucman.jpg" aria-label="Bokomslag: «The Hidden Wealth of Nations» av Gabriel Zucman"><figcaption>Bilde utelatt i åpen versjon · Bokomslag: Gabriel Zucman, «The Hidden Wealth of Nations» (2015)</figcaption><!--teach:img <img src="assets/ov8_zucman.jpg" alt="Bokomslag: «The Hidden Wealth of Nations» av Gabriel Zucman" style="max-height:440px;max-width:300px"> --></figure>
+      </div>
+      <p class="src">Bokomslag: Gabriel Zucman, «The Hidden Wealth of Nations» (2015)</p>
+      <aside class="notes">
+        Dette sprenger tillitssabotasje-rammen: i stedet for å vippe V−B>PT angriper
+        man roten – perfekt oppdagelse. Globalt eiendomsregister (Piketty/Zucman/TJN):
+        bygd på sentrale verdipapirregistre (DTC/Euroclear/Clearstream), utvidet til
+        eiendom, kunst, krypto. Spenning: offentlige eierregistre ble bremset av
+        EU-domstolen i 2022 (personvern, C-37/20).
+
+        SKATTENIVÅ vs. UNNDRAGELSE (god innvending): nivået på skatten og det å
+        UNNDRA er i utgangspunktet ulike ting – høyere sats gjør tvert imot
+        unndragelse mer fristende (gevinsten ved å skjule vokser med satsen,
+        jf. Allingham–Sandmo). Zucmans milliardærskatt (G20 2024: 2 % av formuen på
+        ~3 000 milliardærer, som i dag betaler ~0–0,5 %) er derfor ikke et
+        unndragelses-virkemiddel i seg selv, men en skattepolitikk som nettopp
+        FORUTSETTER registeret for å kunne håndheves – tatt ut av selve sliden av den
+        grunn. Full survey: docs/oving8_anti_evasion_survey.md.
+      </aside>
+    </section>
+
+    <section>
+      <h2>Øke T: gå etter institusjonen</h2>
+      <ul>
+        <li>Ramme hele den lovlige virksomheten, ikke enkeltpersoner: <strong>Wegelin</strong> (Sveits' eldste bank) ble <em>oppløst</em> i 2013; trusselen mot <strong>UBS</strong> (2009) tvang fram 780 mill. dollar og utlevering av kundenavn.</li>
+        <li><strong>Kriminalisere tilretteleggingen</strong> (UK Criminal Finances Act 2017): firmaet straffes for å «la være å hindre» unndragelse.</li>      </ul>
+      <aside class="notes">
+        ↑T her er ikke-monetær og rettet mot firmaet: å true hele den lovlige
+        virksomheten (inndra lisens, stenge markedstilgang) er et særlig sterkt T
+        mot en stor, anerkjent aktør som har mye å miste – derfor utleverte UBS
+        kundene framfor å miste alt. Baksiden – presses de store ut, flytter
+        tyveririsikoen til små aktører – utvikles på «Store og små aktører».
+      </aside>
+    </section>
+
+    <section>
+      <h2>Øke B</h2>
+      <div style="display:flex;align-items:center;gap:2em">
+        <ul style="flex:1;margin:0">
+          <li><strong>Amnesti</strong> – norsk <em>frivillig retting</em>: melder du fra før myndighetene selv får opplysningene, slipper du tilleggsskatt (betaler skatt + renter).</li>
+          <li><strong>Varslerbelønning:</strong> UBS-bankmannen Bradley Birkenfeld fikk 104 mill. dollar; opplysningene tvang UBS til å utlevere ~4 450 kundenavn.</li>
+          <li><strong>Kjøp av stjålne data:</strong> staten betaler for lekkede kontolister – en de facto belønning som frister innsidere til å angi.</li>
+        </ul>
+        <figure class="img-omitted" data-file="ov8_birkenfeld.png" aria-label="Bokomslag: «Lucifer's Banker» av Bradley C. Birkenfeld"><figcaption>Bilde utelatt i åpen versjon · Bokomslag: Bradley C. Birkenfeld, «Lucifer's Banker» (2016)</figcaption><!--teach:img <img src="assets/ov8_birkenfeld.png" alt="Bokomslag: «Lucifer's Banker» av Bradley C. Birkenfeld" style="max-height:420px;max-width:34%"> --></figure>
+      </div>
+      <p class="src">Bokomslag: Bradley C. Birkenfeld, «Lucifer's Banker» (2016)</p>
+      <aside class="notes">
+        Frivillig retting (skatteamnesti, skatteforvaltningsloven § 14-4 d; ordning
+        siden 1950): en retting som ikke er utløst av igangsatte kontrolltiltak gir
+        ingen tilleggsskatt – inntil 10 år bakover, skatt + renter betales, ingen
+        straff. Automatisk informasjonsutveksling (CRS) utløste en bølge frivillige
+        rettinger, og Finansdepartementet har foreslått å avvikle ordningen nettopp
+        fordi opplysningene nå kommer uansett. USAs OVDP er den amerikanske
+        parallellen – og der ble disclosure-opplysningene «a prime source of
+        information for follow-on prosecutions of bankers, investment advisers, and
+        other facilitators»: den som meldte seg måtte oppgi banken og rådgiverne som
+        hjalp. Amnestiet bruker altså KLIENTEN til å angi ENABLEREN (som ikke får
+        amnesti) – ren «ikke angi». For norsk frivillig retting er dette lite
+        dokumentert; disclosuren avslører uansett bank/struktur, men ordningen
+        verner den som melder seg, ikke tilretteleggeren.
+        NB: Norge har amnesti-grepet, men ikke et varslerbelønnings-program for
+        skatt (Birkenfeld er amerikansk); en belønning er dessuten en overføring,
+        ikke en reell kostnad.
+      </aside>
+    </section>
+
+    <section>
+      <h2>Senke V: bryt relasjonen</h2>
+      <img src="assets/ov8_rotasjon_radgiver.svg" alt="En roterende skare rådgivere peker mot én kunde" style="max-height:344px;max-width:80%">
+      <p class="muted" style="font-size:.66em;margin:.15em 0 .05em">Anta 50 i verdi per år og 90 % sjanse for fortsatt kundeforhold neste år.</p>
+      <ul style="font-size:.8em">
+        <li><strong>Uten rotasjon:</strong> V = 50 + 0,9·50 + 0,9²·50 + … = <strong>500</strong> → høy V, rådgiveren tier (V &gt; B + P · T).</li>
+        <li><strong>Med rotasjon</strong> (ny rådgiver hvert år): bare årets <strong>50</strong> → sterkere insentiv til å angi.</li>
+      </ul>
+      <aside class="notes">
+        Dette er ↓V lest med den relasjonelle kontrakten fra boka (samme
+        geometriske sum som India-caset): verdien av det framtidige forholdet er
+        δv + δ²v + … Rotasjon kutter skyggen av framtiden – ingen gjentatt kontakt
+        → den relasjonelle delen av V faller → B + P · T > V slår inn, og
+        rådgiveren får sterkere insentiv til å angi.
+
+        Den relasjonelle delen av V sitter i ÉN person — kunden stoler på
+        rådgiveren, ikke merkevaren. Da Birkenfeld byttet til UBS, fikk han den
+        amerikanske eiendomsmilliardæren Igor Olenicoff til å flytte ~200 mill.
+        dollar etter seg fra Barclays; tilliten fulgte mannen. At V delvis er
+        bankmannens egen substansieres av lønnssystemet: private bankers avlønnes i
+        stor grad på hva de henter inn (bonus på forvaltet kapital / netto nye
+        midler, ofte 50–150 % av grunnlønn), og «boken» er personlig og portabel.
+        Evidens for at kundene følger rådgiveren: hele apparatet av
+        konkurranseklausuler, «garden leave», bransjeavtalen Broker Protocol og
+        garantibonuser (1–2 år) ved jobbytte finnes nettopp av den grunn. I vanlig
+        meglervirksomhet anslås 60–90 % å følge; i private banking demper garden
+        leave + 12-mnd solicitasjonsforbud dette (realisert ~25 % av midlene) – men
+        innstrammingen viser at firmaene regner med at kundene ville fulgt.
+        Bankmannen fanger altså selv en del av relasjonsverdien. Derfor kan firmaets egen compliance angripe V ved å
+        rotere rådgivere og la flere dele hver kunde, så ingen enkelt
+        tillitsrelasjon får bygd seg opp.
+        (NB kilde: Olenicoff var Barclays-kunde som Birkenfeld vervet til UBS –
+        si «fikk ham til å flytte etter seg», ikke «tok med seg kunden».)
+
+        Prisen er svakere legitime kunderelasjoner. Og det er et compliance-grep,
+        ikke noe loven uten videre kan påby.
+
+        NB realisme: rotasjon er mekanismen i reindyrket form, men gjøres nesten
+        ikke i bank – kunderelasjonen ER produktet og hviler på kontinuitet, så
+        rotasjon er dyrt og lite effektivt. Diagrammet er en stilisert illustrasjon,
+        ikke en bankpolicy; de rene eksemplene er ikke-bank (innkjøp, toll, dommere,
+        revisorrotasjon – neste slide).
+
+        SEPARAT, mer realistisk mekanisme – fire-øyne / dual kontroll: krev en
+        ekstra innvidd per ordning. Den personen mangler den dype relasjonen (lav
+        V), har mindre å tape og dermed sterkere insentiv til å angi; ordningen er
+        bare så trygg som den innvidde med lavest V (og flere innvidde hever P). I
+        motsetning til rotasjon kan regelverket faktisk kreve dette.
+      </aside>
+    </section>
+
+    <section>
+      <h2>Senke V: rotasjon er et kjent mottiltak</h2>
+      <p>Samme mekanisme – kutte skyggen av framtiden i et gjentatt, bilateralt forhold:</p>
+      <ul>
+        <li><strong>Innkjøp:</strong> jobbrotasjon og pålagt ferie mot returprovisjon</li>
+        <li><strong>Toll og grensekontroll:</strong> roterende tollere</li>
+        <li><strong>Diplomati:</strong> rotasjon mot «clientitis»</li>
+        <li><strong>Domstoler:</strong> tilfeldig tildeling av dommere</li>
+        <li><strong>Revisjon:</strong> pålagt revisor-/partnerrotasjon</li>
+      </ul>
+      <aside class="notes">
+        ACFE («Report to the Nations»): jobbrotasjon/pålagt ferie er blant de fem
+        mest effektive anti-korrupsjonskontrollene – ~49 % lavere mediantap ($64k
+        mot $140k) og om lag halvert varighet (8 mot 16 mnd) – men blant de minst
+        brukte.
+      </aside>
+    </section>
+
+    <section>
+      <h2>Senke V: fire-øyne</h2>
+      <p>Krev at <strong>flere</strong> er innvidd i hver ordning (dual kontroll – et vanlig AML-krav).</p>
+      <ul>
+        <li>Hemmeligholdet holder bare om <em>alle</em> tier → ordningen er ikke tryggere enn den innvidde med <strong>lavest V</strong>.</li>
+        <li>Den ekstra personen mangler den dype kunderelasjonen – lav <strong>V</strong>, sterkere insentiv til å angi (og flere innvidde hever <strong>P</strong>).</li>
+      </ul>
+      <p class="src">I motsetning til rotasjon: realistisk, og regelverket kan kreve det.</p>
+    </section>
+
+    <section>
+      <h2>Senke V: reduser omdømmetapet</h2>
+      <div style="display:flex;align-items:center;gap:2em">
+        <div style="flex:1">
+          <p>Omdømmetapet (2000) rammer bare om sviket blir <strong>kjent</strong> og straffes omdømmemessig. Bryt det båndet – på to nivåer:</p>
+          <ul>
+            <li><strong>Individnivå:</strong> beskytt angiveren (anonym varsling, konfidensiell retting).</li>
+            <li><strong>Markedsnivå:</strong> svekk rating- og sertifiseringssystemene som ellers gjør svik synlig.</li>
+          </ul>
+          <p>Omdømmedelen faller bort: <strong>V</strong> fra 2500 til 500.</p>
+        </div>
+        <figure class="img-omitted" data-file="ov9_adverstising_secrecy.png" aria-label="Nettside som reklamerer for «nominee services», diskresjon og sikkerhet"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Privacy Management Group (nettsted)</figcaption><!--teach:img <img src="assets/ov9_adverstising_secrecy.png" alt="Nettside som reklamerer for «nominee services», diskresjon og sikkerhet" style="max-width:40%;max-height:380px"> --></figure>
+      </div>
+      <p>Å svekke omdømmesystemet har dessuten en egen virkning utenfor angi-regnestykket: kunden finner ikke lenger en pålitelig tilrettelegger (asymmetrisk informasjon).</p>
+      <p class="src">Faksimile: Privacy Management Group (nettsted)</p>
+      <aside class="notes">
+        Omdømmedelen av V faller bare når svik ikke lenger straffes omdømmemessig.
+        To nivåer, samme mekanisme: anonym varsling skjuler DET ENE sviket (individ);
+        å slå ut rating-/sertifiseringssystemet fjerner straffen for ALLE (marked) –
+        dette er disiplin-effekten (↓V). Anonymitet er dermed ikke et eget poeng, men
+        individnivå-varianten av å senke omdømmetapet.
+
+        Siste linje er en ANNEN virkning i tillegg – SCREENING: uten troverdige
+        systemer kan ikke kunden skille pålitelige fra upålitelige tilretteleggere
+        (asymmetrisk informasjon), så markedet får ikke matchet og krymper. Det ligger
+        UTENFOR V−B>PT (markedsdannelse, ikke V-reduksjon) – samme logikk som «store
+        mot små» – og er i praksis ofte det tyngste argumentet for å angripe
+        omdømmesystemet.
+      </aside>
+    </section>
+
+    <section>
+      <h2>Negativ B: staten leverer tilliten</h2>
+      <div style="display:flex;align-items:center;gap:2.4em">
+        <div style="flex:1">
+          <blockquote style="font-size:.9em">«Den som forsettlig røper en hemmelighet som er betrodd ham i egenskap av styremedlem, ansatt, oppdragstaker eller representant for en bank … straffes med fengsel inntil tre år eller med bot.»</blockquote>
+          <p class="src">Sveits' banklov (1934) art. 47 – forfatterens oversettelse</p>
+        </div>
+        <img src="assets/ov8_swiss_flag.svg" alt="Sveits' flagg" style="width:200px;flex:0 0 auto">
+      </div>
+      <aside class="notes">
+        Poenget: statlig levert tillit. Tilliten må ikke alltid bygges møysommelig
+        gjennom omdømme og relasjoner – noen ganger leverer loven den gratis: den
+        sveitsiske bankhemmeligheten gjorde det straffbart å røpe en klient, så en
+        bankmann var pålitelig uten å ha bygd noe omdømme (loven, ikke personen,
+        garanterte tausheten). Klienten trengte altså ikke stole på den enkelte
+        bankmannens diskresjon.
+        Formelt er dette et NEGATIVT B: å røpe klienten er straffbart, så insiderens
+        nettogevinst ved å angi blir B − D og kan bli negativ – speilbildet av en
+        varslerbelønning. Et havnland vrir altså B-grepet motsatt vei (straffer
+        angivelse i stedet for å belønne den); og fordi det går via B og ikke V,
+        trengs ingen opparbeidet omdømmeverdi for at bankmannen skal tie.
+        Derfor blir det et eget grep å FJERNE den statlige tillitsinfrastrukturen
+        (automatisk informasjonsutveksling o.l. – jf. ↑P-sliden foran). NB:
+        art. 47 er bankhemmeligheten fra bankloven av 1934; strafferammen er senere
+        hevet (i dag inntil tre år, fem ved vinning). Originalteksten er på
+        tysk/fransk; gjengivelsen her er forfatterens oversettelse.
+      </aside>
+    </section>
+
+    <section>
+      <h2>Advokaten: samme tillit fra loven</h2>
+      <div style="display:flex;align-items:center;gap:2em">
+        <div style="flex:1">
+          <p>Taushetsplikten gjør advokaten til en trygg hemmeligholder – slik sveitsiske banker en gang var. Da mange land begynte å utveksle kontoopplysninger automatisk (OECDs CRS, fra 2017), ble banken en mindre trygg kanal for hemmelighold – og mye av tilretteleggingen flyttet til advokater utenfor rapporteringsplikten.</p>
+          <blockquote style="font-size:.78em">«Advokater har taushetsplikt om alle opplysninger som de får tilgang til … i forbindelse med oppdrag … i advokatvirksomheten.»</blockquote>
+          <p class="src">Advokatloven (2022) § 32</p>
+        </div>
+        <figure style="max-width:40%;margin:0;text-align:center">
+          <figure class="img-omitted" data-file="ov8_sortesvane.jpg" aria-label="Nøkkelbilde fra TV 2-dokumentaren «Den sorte svane» (2024)"><figcaption>Bilde utelatt i åpen versjon · «Den sorte svane» (TV 2, 2024)</figcaption><!--teach:img <img src="assets/ov8_sortesvane.jpg" alt="Nøkkelbilde fra TV 2-dokumentaren «Den sorte svane» (2024)" style="max-width:100%;max-height:360px"> --></figure>
+          <figcaption class="src">Dansk eksempel: «Den sorte svane» (TV 2, 2024)</figcaption>
+        </figure>
+      </div>
+      <aside class="notes">
+        EKSAKT NORSK RETT: taushetsplikt i advokatloven (2022) § 32 (sitert over);
+        den gir også et bevisforbud – retten kan ikke ta imot advokatforklaring «om
+        noe som er betrodd dem i deres stilling» (strpl § 119); brudd er straffbart
+        (strl § 211). GRENSEN: advokater HAR rapporteringsplikt ved mistanke om
+        hvitvasking (hvitvaskingsloven § 26 (1)), men er UNNTATT for opplysninger om
+        klientens rettsstilling/rettergang (§ 26 (3)); og den som faktisk bistår et
+        lovbrudd er medvirker – taushetsplikt verner aldri advokatens egen straffbare
+        deltakelse (crime-fraud).
+
+        MIGRASJON (vår tolkning): da bankhemmeligheten falt med automatisk
+        informasjonsutveksling (CRS, 2017), flyttet tilretteleggingen til advokater
+        (bak taushetsplikten, ofte utenfor bankenes KYC/AML-plikter) – og til USA,
+        som ikke ble med på CRS. «Unlike banks … such middlemen are not required to
+        closely scrutinize the source of their clients' wealth» (ICIJ); «American
+        lawyers remain under no compulsion to … check the source of any funds» (New
+        Republic). EU-domstolen vernet taushetsplikten mot DAC6-varsling (C-694/20,
+        2022); USAs «Enablers Act» stoppet i Senatet (2022).
+
+        «DEN SORTE SVANE» (TV 2 DK, 2024): advokat Amira Smajic gikk undercover som
+        muldvarp; skjulte kameraer fanget ~20 (advokater, forretningsfolk,
+        gjengmedlemmer) i samtaler om svindel, hvitvask og skatteunddragelse.
+        «Navngivne advokater og erhvervsfolk samarbejder med rockere og
+        bandekriminelle om blandt andet hvidvask og skatteunddragelse» (TV 2). To
+        poeng: (1) advokater som tilretteleggere; (2) metoden er muldvarp/spaning
+        (jf. ABSCAM). NB: opptak/påstander, ikke nødvendigvis domfellelser. Norske
+        paralleller (Økokrim): ~700 mill. kr hvitvasket via klientkontoer hos et
+        advokatfirma (advokat tiltalt); advokatassistent dømt til 3 år. Full lovtekst
+        + sitater: docs/oving8_enablers_quotes.md.
+      </aside>
+    </section>
+
+    <section class="center">
+      <h2>Ikke stjele</h2>
+    </section>
+
+    <section>
+      <h2>Når lønner det seg å stjele?</h2>
+      <p class="eq">L &gt; V</p>
+      <p>Engangsgevinsten tilretteleggeren kan stjele <strong>L</strong>, mot verdien av videre samarbeid og omdømme <strong>V</strong>. Tyveri lønner seg når ulikheten snur.</p>
+      <p>To størrelser staten kan påvirke:</p>
+      <ul>
+        <li><strong>↓ V</strong> — svekke rating-/sertifiseringssystemene som avslører tyveri; true retten til å operere</li>
+        <li><strong>↑ L</strong> — la tilretteleggeren beholde byttet; en avtale med ulovlig formål håndheves ikke, så kunden har ingen rettshjelp (<em>pactum turpe</em>)</li>
+      </ul>
+      <aside class="notes">
+        Speiler «ikke angi», men her disiplinerer omdømme og relasjon, ikke
+        oppdagelsesrisiko. Talleksempel (som i løsningen): ærlighet gir 100 i
+        honorar, bedrageri gir 1 000 nå men koster framtidige kunder verdt 2 000 –
+        tilretteleggeren er ærlig fordi V = 2000 > 1000 = L. Nyansen er tveegget: å senke V får
+        tilretteleggeren til å stjele, noe som rammer unndrageren (markedet blir
+        upålitelig), men ikke nødvendigvis selve skattekravet. Store og små: en
+        stor, anerkjent aktør har høy V og stjeler sjelden; presses de ut, flytter
+        virksomheten til små aktører uten omdømme – der er V lav og tyveri reelt.
+        Kilde: panama_solution.org.
+      </aside>
+    </section>
+
+    <section>
+      <h2>Store og små aktører</h2>
+      <p>En stor, anerkjent aktør stjeler sjelden – den lovlige virksomheten er langt mer verdt enn å bedra én kunde (<em>L &lt; V</em>). Tyveririsikoen er størst hos små aktører uten rykte å miste.</p>
+      <p>Presses de store ut – <strong>Mossack Fonseca</strong> oppløst (2018), <strong>DNB Luxembourg</strong> avviklet, <strong>UBS</strong> ut av skjult offshore-banking – flytter virksomheten til stadig mindre anerkjente aktører: lav <strong>V</strong>, og <em>tyveri</em> blir en reell risiko for kunden (<em>L &gt; V</em>).</p>
+      <aside class="notes">
+        NB om UBS: banken overlevde (for stor til å drepes, jf. ↑T-sliden), men
+        forlot den udeklarerte offshore-virksomheten etter 2009 – altså presset ut av
+        hemmelighold-markedet, ikke oppløst som Mossack Fonseca eller Wegelin.
+      </aside>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov9_beloenning"></div></section>
+
+    <section>
+      <h2>Paradokset: belønn unndragelse for å felle tilretteleggeren</h2>
+      <ul>
+        <li>Tilsynelatende perverst: la unndrageren beholde det unndratte <em>og</em> få en belønning – man betaler for kriminalitet.</li>
+        <li>Men kobles belønningen til <strong>bevis mot tilretteleggeren</strong>, blir hver kunde en mulig angiver.</li>
+        <li>Da tør ingen tilrettelegger tilby tjenesten, og <strong>markedet for skatteunndragelse forsvinner</strong>.</li>
+      </ul>
+      <aside class="notes">
+        Dette er leniency-/amnestilogikken fra konkurranserett (Spagnolo 2004;
+        Motta &amp; Polo 2003): en belønning til den som angir først – gjerne
+        finansiert av motpartens straff – kan velte samarbeidet og være
+        selvfinansierende, fordi den sjelden utløses i likevekt. Samme fangens
+        dilemma som under ↑P, nå drevet av ↑B. Forbehold: (i) belønningen må kobles
+        til bevis mot ENABLEREN, ellers subsidierer man bare unndragelse; (ii) må
+        være «collusion-proof» – ikke lønne et iscenesatt opplegg der de to deler
+        gevinsten (først-til-mølla, ingen belønning til den som organiserte
+        opplegget, clawback); (iii) virker bare når P er troverdig – uten reell
+        oppdagelsesrisiko er det ingenting å angi seg bort fra.
+      </aside>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // the one poll in this deck: the ↑B paradox (ov9_beloenning)
+  Transcript.deck();
+</script>
+</body>
+</html>

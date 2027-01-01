@@ -1,0 +1,62 @@
+#+TITLE: Diamanter
+#+SUBTITLE: Eksempelsvar
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+# SINGLE SOURCE: the book (ch. 16) pulls the two blocks below via
+# build/inject_oving.py; the student site renders them as boxes. The question is
+# single-sourced from diamanter.org. Keep sub-points as *bold lead-ins* (not **
+# headings). Edit HERE, not in the book.
+
+Hvordan kan de fire kjennetegnene ved diamanthandelen lette handel uten formelle
+kontrakter? (Se oppgaveteksten.)
+
+#+begin_goodanswer
+Et godt svar forankrer diskusjonen i de to mekanismene fra grunnlaget: *omdømme*
+(kjennetegn 1) og *relasjonelle kontrakter* (kjennetegn 2–4), og forklarer for hvert
+kjennetegn *hvorfor* det gir en kjøper insentiv til å betale de 60 dagene senere selv
+uten en domstol. Det knytter kjennetegn 1 til vilkåret om at et brudd må bli *offentlig
+kjent* (plakaten), og kjennetegnene 2–4 til at verdien av det fortsatte forholdet må
+overstige gevinsten ved å svikte – gjerne med et lite talleksempel. Det beste svaret
+forklarer *hvorfor* et langsiktig forhold er verdifullt (gjentatt spill: det framtidige
+samarbeidet man taper ved å svikte), skiller tydelig mellom omdømme (markedsbredt, krever
+offentlighet) og relasjon (bilateralt), og bruker megleren (kjennetegn 3) til å vise
+hvordan tillit kan bygges selv mellom parter som sjelden handler direkte med hverandre.
+#+end_goodanswer
+
+#+begin_examplesolution
+Uten formelle kontrakter kan forhandlere disiplineres gjennom omdømme eller
+relasjonelle kontrakter.
+
+*Kjennetegn 1* gjør et tidligere avtalebrudd allment kjent. Betaler ikke en kjøper
+etter 60 dager som avtalt, kan selgeren gå til voldgift; etterlever ikke kjøperen
+avgjørelsen, henges bildet hans opp i klubben. Omdømmet hans svekkes, og andre
+forhandlere blir tilbakeholdne med å handle med ham. Omdømme virker bare når atferden
+blir offentlig kjent, og plakaten kan derfor forstås som en måte å gjøre bruddet
+offentlig på.
+
+*Kjennetegnene 2–4* forklares med relasjonelle kontrakter. Anta at kjøperen lover å
+betale 100 etter 60 dager. Han vil holde løftet så lenge *verdien av det framtidige
+forholdet* til selgeren er større enn de 100 han kan stikke av med i dag. Det er gjentatt
+spill som gir mekanismen: verdien av forholdet er summen av gevinstene ved fortsatt
+samarbeid framover, og den er høy når partene forventer å handle ofte i framtiden og hver
+handel er verdifull. Bryter kjøperen løftet, mister han denne framtidige verdien – og det
+er dette framtidstapet, ikke en domstol, som gjør løftet troverdig.
+
+- *Kjennetegn 2:* I et tett, homogent miljø møtes de samme personene igjen og igjen –
+  ikke bare i handel, men også privat (familie, synagoge). Forholdet til motparten er
+  dermed verdifullt også utenfor forretningslivet, slik at det framtidige tapet ved å
+  svikte blir større – og insentivet til å holde avtaler sterkere.
+- *Kjennetegn 3:* Selv når kjøper og selger sjelden handler direkte – og derfor ikke
+  selv har et forhold å miste – kan en *megler* som har et løpende forhold til begge,
+  bære tilliten. Tilliten går da i en kjede: selgeren stoler på megleren, og megleren
+  stoler på kjøperen. Hvert ledd disiplineres av et forhold som er verdt mer enn
+  engangsgevinsten ved å svikte: kjøperen betaler for ikke å skade sitt verdifulle
+  forhold til megleren (som kan formidle nye selgere og handler senere), og megleren
+  formidler bare kjøpere han stoler på, fordi en kjøper som ikke betaler ville skade
+  meglerens eget verdifulle forhold til selgeren. Den gjentatte interaksjonen trengs
+  altså ikke mellom kjøper og selger, bare mellom hver av dem og megleren.
+- *Kjennetegn 4:* Siden avtaler hviler på relasjoner, lykkes de forhandlerne som har
+  flest og sterkest relasjoner best.
+#+end_examplesolution

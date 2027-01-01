@@ -1,0 +1,17 @@
+#!/bin/sh
+# Pre-push guard for this PUBLIC course repo — the last gate before content goes
+# live (CI runs only AFTER a push). Blocks the push if anything that must not be
+# public is tracked.
+# Activate in a clone with:  git config core.hooksPath build/git-hooks
+root="$(git rev-parse --show-toplevel)"
+# 1) static checks: private paths, student data (GDPR), image provenance
+if ! python3 "$root/build/check_public_safe.py"; then
+  echo "pre-push: BLOCKED — fix the above before pushing to the public repo." >&2
+  exit 1
+fi
+# 2) perceptual check: no stripped third-party image embedded in a committed PDF
+#    (best-effort; skips cleanly if the private repo / Pillow / pdfimages are absent)
+if ! python3 "$root/build/check_pdf_leak.py"; then
+  echo "pre-push: BLOCKED — a PDF embeds a stripped third-party image." >&2
+  exit 1
+fi

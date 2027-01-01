@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksamensøving 1: Tyveri · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<!-- Eksamensøving 1, Oppgave 1 (tyveri). Short in-class deck: question + hints + live
+     polls only. Deliberately stops before the four samfunnsøkonomiske kostnader — the
+     lecture gives hints, not a joint walkthrough or an in-class solution; students work
+     the answer themselves. Modern reveal port of the legacy beamer
+     assignments/1crime_slides_Q1.org. Menti slots → live polls. -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Rettsøkonomi · Eksamensøving 1</div>
+      <h1>Tyveri</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+    </section>
+
+    <section class="center">
+      <p class="big">Hvorfor er tyveri straffbart? Forklar ved hjelp av økonomisk teori.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov1_teori"></div></section>
+
+    <section>
+      <h2>Hint: Nytte-kostnadsanalyse</h2>
+      <p>Vi ønsker å vise at <strong>nytten</strong> ved at tyveri er straffbart er høyere enn <strong>kostnaden</strong>.</p>
+      <p>Nytten ved at tyveri er straffbart = reduksjonen i kostnadene tyveri påfører samfunnet.</p>
+    </section>
+
+    <section>
+      <h2>Et eksempel</h2>
+      <img src="assets/steal_laptop.jpg" alt="Tyveri av datautstyr" style="max-height:280px">
+      <p>En tyv bryter seg inn på et kontor og stjeler datautstyr for 100 000 kr.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov1_kostnad"></div></section>
+
+    <section>
+      <h2>Et raskt svar</h2>
+      <ul>
+        <li>Bedriften taper 100 000</li>
+        <li>Tyven tjener 100 000</li>
+        <li>⇒ tyveriet har ingen samfunnsøkonomisk kostnad?</li>
+      </ul>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov1_galt"></div></section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();   // adds the "Vis transkript" toggle when the deck has a transcript
+</script>
+</body>
+</html>

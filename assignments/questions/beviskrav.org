@@ -1,0 +1,10 @@
+#+TITLE: Beviskrav
+#+SUBTITLE: Strafferett
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+I straffesaker er beviskravet «skyld utover enhver rimelig tvil», mens
+det i sivile saker er «sannsynlighetsovervekt». Bruk økonomisk teori
+til å forklare hvorfor beviskravet er høyere i straffesaker enn i
+sivile saker.

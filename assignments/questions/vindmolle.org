@@ -1,0 +1,18 @@
+#+TITLE: Vindmøller
+#+SUBTITLE: Kontraktsrett
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+Firmaet ditt skal sette opp en vindmøllepark. Du kontakter en produsent av vindmøller.
+Produsenten foreslår to ordninger:
+
+- *Ordning 1*: Signer en formell kontrakt om å produsere vindmøller til en pris av 110 per
+  stykk.
+- *Ordning 2* (/uten formell kontrakt/): For hver vindmølle betaler firmaet ditt først 50.
+  Deretter konstruerer produsenten vindmøllen. Er du fornøyd, betaler du ytterligere 50. Er
+  du ikke fornøyd, trenger du ikke betale de siste 50, og kan velge en annen produsent for
+  de resterende vindmøllene.
+
+Hvilken ordning foretrekker du, og hvorfor? Forklar ved hjelp av økonomisk teori dersom du
+ønsker (1) én vindmølle, (2) to vindmøller og (3) 100 vindmøller.

@@ -1,0 +1,15 @@
+#+TITLE: Innleie av tankskip
+#+SUBTITLE: Kontraktsrett
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+Du er rådgiver i et shippingselskap som vurderer å leie et tankskip på en langsiktig
+/bareboat-charter/ fra et rederi. «Bareboat» betyr at skipet leies ut uten mannskap, slik
+at leietakeren selv bemanner og driver det.
+
+*(a)* Sjefen din foreslår en klausul som gir rederiet ansvaret for *vedlikeholdet* av skipet
+i hele leieperioden. Er det en god idé?
+
+*(b)* Under leieperioden kan det skje *ulykker* – for eksempel kollisjoner. Hvem bør bære
+kostnadene ved slike ulykker? Diskuter ved hjelp av økonomisk teori.

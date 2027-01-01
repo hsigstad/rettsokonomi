@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Løsningsforslag — Innbo · Rettsøkonomi</title>
+<!-- Gemini Notebook-generert løsningsforslag (Innbo O3, FG-lås), regenerert med den oppdaterte
+     prompten. Ordrett. Reachable only via the ki_eksamen deck (not in nav). -->
+<style>
+  body{font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       max-width:800px;margin:0 auto;padding:2.5rem 1.25rem;color:#1a1a1a}
+  h1{font-size:1.5rem;margin:0 0 .4rem}
+  h2{font-size:1.15rem;margin:2rem 0 .5rem;border-bottom:2px solid #e3b23c;padding-bottom:.25rem}
+  .q{color:#666;font-size:.92rem;font-style:italic;margin:.2rem 0 .3rem}
+  .src{color:#999;font-size:.82rem;margin:0 0 1.4rem}
+  .warn{background:#fdecea;border-left:4px solid #c0392b;color:#8a1c12;font-weight:700;
+        border-radius:0 8px 8px 0;padding:.7rem 1rem;margin:0 0 1.4rem;font-size:.95rem}
+  .box{background:#f3f3ef;border-radius:8px;padding:.9rem 1.2rem;margin:1rem 0}
+  .lead{font-weight:600;margin:1.2rem 0}
+  p{margin:.7rem 0}
+  ul,ol{margin:.6rem 0;padding-left:1.3rem}
+  li{margin:.35rem 0}
+  table{border-collapse:collapse;width:100%;margin:.8rem 0;font-size:.95rem}
+  th,td{border:1px solid #ddd;padding:.6rem .7rem;text-align:left;vertical-align:top;width:50%}
+  th{background:#f6f6f4;font-size:.9rem}
+  .num{background:#f6f6f4;border-radius:8px;padding:.8rem 1.1rem;margin:.8rem 0}
+  @media (prefers-color-scheme:dark){
+    body{background:#15150f;color:#e8e8e3}
+    .q{color:#b4b4ac}.src{color:#888}
+    .warn{background:#3a1a16;border-left-color:#e06a5c;color:#f0a99f}
+    th,td{border-color:#333}th,.num,.box{background:#23231c}}
+</style>
+</head>
+<body>
+  <h1>Løsningsforslag — Innbo, Oppgave 3</h1>
+  <p class="q">TryggBolig vurderer en klausul som krever FG-godkjent sikkerhetslås (minst
+  7 000 kr, ofte dørbytte). Hvilke faktorer avgjør om klausulen bør inkluderes?</p>
+  <p class="warn">⚠ Advarsel: Generert med Gemini Notebook og ikke kvalitetssikret.</p>
+
+  <div class="box">
+    <strong>Slik svarer du.</strong> Et godt svar bør bruke nytte-kostnadsanalyse og trekke
+    på minstekostnadsprinsippet. Analysen bør drøfte om en obligatorisk klausul om
+    sikkerhetslås øker partenes samlede overskudd sammenlignet med et frivillig regime.
+    Kjernespørsmålet er å veie den reelle ressurskostnaden ved lås og dørbytte opp mot den
+    forventede reduksjonen i innbruddsskader og administrasjon. Et sterkt svar påpeker at
+    endringer i forsikringspremie og erstatningsutbetalinger er rene overføringer som
+    kanselleres i analysen, samt hvordan informasjonsskjevhet om kundenes faktiske risiko
+    påvirker om et påbud eller en frivillig rabattordning gir best tilpasning.
+  </div>
+
+  <p class="lead">For å besvare denne oppgaven bruker vi nytte-kostnadsanalyse,
+  minstekostnadsprinsippet og asymmetrisk informasjon.</p>
+
+  <h2>Hva som vurderes og sammenligningsgrunnlag</h2>
+  <p>Vi vurderer innføringen av en obligatorisk klausul i innboforsikringsavtalen til
+  TryggBolig AS som krever installasjon av FG-godkjent sikkerhetslås (til minst 7 000 kr
+  inkludert eventuelt dørbytte) mot sammenligningsgrunnlaget, som er en avtale uten et slikt
+  obligatorisk krav (der kunden står fritt, eventuelt med tilbud om en frivillig premierabatt
+  ved godkjent lås). Riktig klausul er den som gjør partenes samlede overskudd størst; prisen
+  (forsikringspremien) kan deretter justeres slik at begge parter kommer bedre ut.</p>
+
+  <h2>Insentiver og atferdsrespons</h2>
+  <p>Kunden har den fysiske kontrollen over boligen og sikringstiltakene, mens TryggBolig
+  bærer den økonomiske risikoen ved et innbrudd. Full innboforsikring kan svekke kundenes
+  private insentiv til å gjennomføre dyre sikringstiltak (som 7 000 kr for dør og lås) fordi
+  gevinsten i form av færre skadeutbetalinger i hovedsak tilfaller forsikringsselskapet. En
+  obligatorisk klausul tvinger kunden til å gjennomføre tiltaket.</p>
+  <p>Etter minstekostnadsprinsippet bør ansvaret for skadeforebygging ligge hos den parten
+  som kan avverge skaden til lavest kostnad. Siden kunden har best mulighet til å installere
+  låsen, er kunden rett part til å utføre tiltaket, forutsatt at tiltakets forventede
+  skadereduksjon overstiger ressurskostnaden.</p>
+  <p>Kunden har imidlertid bedre informasjon om sin egen faktiske innbruddsrisiko (f.eks.
+  beliggenhet og boligtype) enn TryggBolig har. Et universelt påbud tvinger også
+  lavrisikokunder til å ta en høy fast investering på 7 000 kr der den forventede
+  skadereduksjonen er liten. Dersom konkurrenter tilbyr forsikring uten låskrav, vil et påbud
+  føre til at lavrisikokunder bytter selskap, slik at TryggBolig står igjen med en mer
+  risikoutsatt kundemasse. En alternativ ordning med frivillig premierabatt (screening) lar
+  kundene selv velge sikring ut fra sin egen risiko.</p>
+  <div class="num">
+    <p><strong>Numerisk illustrasjon:</strong> anta at et innbrudd påfører boligen en reell
+    innbo- og skadekostnad på 100 000 kr. For en høyrisikobolig med 10 %
+    innbruddssannsynlighet er forventet tap 10 000 kr. Dersom en sikkerhetslås til 7 000 kr
+    reduserer sannsynligheten til 2 % (forventet tap 2 000 kr), er den reelle skadereduksjonen
+    8 000 kr. Siden nytten (8 000 kr) overstiger ressurskostnaden (7 000 kr), øker klausulen
+    samlet overskudd med 1 000 kr.</p>
+    <p>For en lavrisikobolig med 2 % utgangsrisiko som faller til 1 %, er skadereduksjonen kun
+    1 000 kr (2 000 kr − 1 000 kr). Med en installasjonskostnad på 7 000 kr gir påbudet et
+    samfunnsøkonomisk nettotap på 6 000 kr for denne boligen.</p>
+  </div>
+
+  <h2>Reelle nytter og kostnader</h2>
+  <table>
+    <thead><tr><th>Nytte</th><th>Kostnad</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><strong>N1.</strong> Redusert forventet reelt innbruddstap og materielle
+        ødeleggelser.</td>
+        <td><strong>K1.</strong> Direkte ressurskostnad ved kjøp og montering av lås samt
+        dørbytte (minst 7 000 kr per husholdning).</td>
+      </tr>
+      <tr>
+        <td><strong>N2.</strong> Reduserte administrasjons- og saksbehandlingskostnader ved
+        færre skadesaker.</td>
+        <td><strong>K2.</strong> TryggBoligs kostnader til kontroll og verifisering av
+        godkjente låser.</td>
+      </tr>
+      <tr>
+        <td></td>
+        <td><strong>K3.</strong> Vridnings- og omstillingstap dersom lavrisikokunder tvinges
+        til ueffektive tiltak eller bytter til dårligere tilpassede produkter.</td>
+      </tr>
+    </tbody>
+  </table>
+  <p>Erstatningsutbetalinger fra TryggBolig til kunden ved skade og justeringer i
+  forsikringspremien er rene overføringer mellom partene som kanselleres i det
+  samfunnsøkonomiske regnskapet. Om klausulen øker det samlede overskuddet avhenger av om den
+  reelle skadereduksjonen (N1) og sparte administrasjonskostnader (N2) overstiger de samlede
+  ressurskostnadene til låser, dører og verifisering (K1 + K2 + K3).</p>
+
+  <h2>Betinget konklusjon</h2>
+  <p>Om TryggBolig bør inkludere en obligatorisk klausul om FG-godkjent sikkerhetslås
+  avhenger av:</p>
+  <ol>
+    <li>andelen kunder med høy innbruddsrisiko der den forventede skadereduksjonen (N1)
+    overstiger den faste ressurskostnaden på 7 000 kr (K1),</li>
+    <li>konkurransesituasjonen og risikoen for ugunstig kundeseleksjon dersom lavrisikokunder
+    bytter til konkurrenter uten låskrav,</li>
+    <li>kostnaden ved å verifisere og kontrollere at låsene faktisk installeres korrekt (K2).</li>
+  </ol>
+  <p>Dersom en stor andel av kundemassen bor i spesielt innbruddsutsatte boliger der
+  skadereduksjonen er høy, og kontrollkostnadene er lave, vil en obligatorisk klausul være
+  velferdsøkende og bør inkluderes. Dersom kundemassen har dominans av lavrisikoboliger eller
+  konkurransen i markedet er sterk, bør TryggBolig utelate klausulen eller erstatte den med en
+  frivillig premierabatt for kunder som velger å installere godkjent sikring.</p>
+</body>
+</html>

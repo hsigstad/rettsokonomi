@@ -1,0 +1,450 @@
+** Når bør noe være straffbart?
+:PROPERTIES:
+:CUSTOM_ID: straffbart
+:END:
+
+#+begin_chapterorientationbox
+
+*Grunnlag som brukes:*
+- [[#nka][Velferd, effektivitet og nytte-kostnadsanalyse]]
+- [[#rettslige-insentiver][Rettslige insentiver]]
+- [[#marked][Tilbud, etterspørsel og elastisitet]]
+
+*Læringsmål:*
+bruke nytte-kostnadsanalyse til å vurdere om en handling bør være straffbar eller heller
+lovlig, og anvende avveiningen på nye handlinger du ikke har sett før.
+
+#+end_chapterorientationbox
+
+*Typer spørsmål du bør kunne svare på*
+
+#+begin_questionblock
+
+- Hvorfor er en bestemt handling (tyveri, innsidehandel, hvitvasking) straffbar?
+- Når bør en handling ikke være straffbar?
+
+#+end_questionblock
+
+#+ATTR_HTML: :data-activation-id straffbart-1 :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: Etter nytte-kostnadsanalyse bør en handling gjøres straffbar når:
+
+#+OPTION: a
+Handlingen er moralsk forkastelig
+
+#+OPTION: b :correct t
+Reduksjonen i den reelle samfunnsskaden overstiger kostnaden ved håndheving og straff
+
+#+OPTION: c
+Et offer lider et tap som er større enn gjerningspersonens gevinst
+
+#+OPTION: d
+Handlingen er lett å oppdage og bevise
+
+#+CORRECT_EXPLANATION:
+Riktig. Straffbarhet avgjøres av en nytte-kostnadsanalyse: nytten er reduksjonen i den
+reelle samfunnsskaden, kostnaden er håndheving og straff. Verken moralsk fordømmelse, et
+tap for et offer eller oppdagbarhet er i seg selv avgjørende – de kan inngå i regnestykket,
+men det er nytten mot kostnaden som teller.
+
+#+INCORRECT_EXPLANATION:
+Ikke helt. En regel innføres når nytten overstiger kostnaden. For straffbarhet er nytten
+reduksjonen i den reelle samfunnsskaden, og kostnaden ressursene til håndheving og straff.
+Se på beslutningsregelen på nytt.
+#+end_activationquestion
+
+Et sentralt spørsmål i kurset er hvorfor en handling er gjort straffbar. Svaret via
+økonomisk teori går alltid gjennom en [[#nka][nytte-kostnadsanalyse]]: en regel finnes
+fordi nytten av den overstiger kostnaden. For straffbarhet er nytten reduksjonen i den
+reelle samfunnsøkonomiske skaden handlingen påfører, og kostnaden ressursene som går med
+til håndheving og straff – politi, domstoler og fengsel, der frihetsberøvelse attpåtil er
+en reell kostnad for den innsatte. En handling bør være straffbar når den reduserte
+samfunnsskaden overstiger håndhevings- og straffekostnaden.
+
+En grundig analyse av hvorfor en handling bør være straffbar krever at
+nytte-kostnadsanalysen ([[#nka][Velferd, effektivitet og nytte-kostnadsanalyse]]) anvendes
+riktig, og trekker ofte også på teorien om rasjonelle lovbrytere ([[#rettslige-insentiver][Rettslige
+insentiver]]) og markedsteori ([[#marked][Tilbud, etterspørsel og elastisitet]]). De
+gjennomgåtte eksemplene under viser hvordan – men bare for noen eksempler. På eksamen vil du
+bli forventet å kunne forklare hvorfor en hvilken som helst annen atferd er eller ikke er
+straffbar.
+
+*** Gjennomgåtte eksempler
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: worked-examples-straffbart
+:HTML_CONTAINER_CLASS: structural-section worked-examples-section
+:END:
+
+#+ATTR_HTML: :data-title Bør salg av narkotika legaliseres?
+#+begin_workedexample
+Salg av narkotika er et godt gjennomgangscase, fordi en fullstendig analyse trekker på
+nesten hele verktøykassen – nytte-kostnadsanalyse, markedsteori og teorien om rasjonelle
+kriminelle. Spørsmålet besvares som en nytte-kostnadsanalyse som stiller kostnadene ved
+kriminalisering opp mot kostnadene ved legalisering:
+
+| *Kostnader ved kriminalisering* | *Kostnader ved legalisering*             |
+|---------------------------------+------------------------------------------|
+| Politi                          | Økt narkotikabruk, og med den:           |
+| Fengsel                         | – kriminalitet begått i rus              |
+| Domstol                         | – vinningskriminalitet blant avhengige   |
+| Vold                            | – helseproblemer                         |
+| Utrygge varer                   |                                          |
+| Tapte skatteinntekter           |                                          |
+| Tapt gevinst fra handel?        |                                          |
+
+Kriminalisering koster reelle ressurser: politi, domstoler og fengsel – og fengsel
+innebærer i tillegg frihetsberøvelse, som er en reell kostnad for den innsatte – som heller
+ikke kan bidra produktivt i samfunnet mens han soner.
+Illegale markeder fører også med seg vold. Et illegalt marked mangler dessuten
+kvalitetskontroll – varene kan være urene eller av ukjent styrke, med overdoser og
+forgiftninger som følge. Helseskade opptrer altså på begge sider: gjennom utrygge varer
+ved kriminalisering, og gjennom økt bruk ved legalisering. Kriminalisering betyr videre
+tapte skatteinntekter – et illegalt marked skattlegges ikke – og at markedet mister
+*gevinsten fra handelen*: verdien godet har for kjøperen, minus kostnaden ved å framstille
+og selge det. Et frivillig kjøp skaper en slik gevinst – kjøperen verdsetter godet minst
+like høyt som prisen, og selgeren får dekket kostnadene sine. Men posten er usikker: den
+hviler på at kjøperne rasjonelt verdsetter forbruket, en antakelse man kan stille spørsmål
+ved når det gjelder avhengighet. Kjøper folk mot sin egen interesse, er verdien for dem
+illusorisk, og da faller hele gevinsten bort – derav spørsmålstegnet i tabellen. Legalisering sparer
+kostnadene ved kriminalisering – ikke bare håndheving, men også vold, utrygge varer og tapte
+skatteinntekter – men øker sannsynligvis narkotikabruken, og med den følger kriminalitet begått
+i rus, vinningskriminalitet blant avhengige, og helseproblemer. Legg
+merke til at økt bruk ikke i seg selv er en kostnad: den teller bare gjennom de
+kostnadene den fører med seg – det er dem vi skal telle.
+
+*Hvordan virker kriminalisering på markedet?* For å tallfeste kostnadene ved
+legalisering trenger vi en modell for narkotikamarkedet ([[#marked][Tilbud,
+etterspørsel og elastisitet]]). Når salg er straffbart, må selgerne
+ha en høyere pris for å tilby en gitt mengde – straffen er en kostnad ved å tilby.
+Tilbudet skifter altså opp, og markedet havner i en ny likevekt med lavere omsatt
+mengde og høyere pris.
+
+Om dette faktisk reduserer forbruket – som er det vi bryr oss om – avhenger av
+etterspørselens elastisitet. Er etterspørselen uelastisk, kjøper brukerne dosen sin
+nesten uansett pris (som avhengige gjør), og forbruket faller lite selv om prisen
+stiger. Er etterspørselen elastisk, faller forbruket mye når prisen går opp.
+Effektiviteten av kriminalisering avhenger altså kritisk av hvor bratt
+etterspørselskurven er.
+
+De to figurene under viser hvorfor. I begge skyver straffen tilbudet like mye opp – fra
+/Tilbud/ til /Tilbud etter straff/. Det eneste som skiller dem, er etterspørselen. Er
+den uelastisk (bratt), stiger prisen mye (P → P′), mens mengden nesten ikke faller (M →
+M′): kriminaliseringen flytter penger, ikke atferd. Er den elastisk (slak), faller
+mengden mye, mens prisen knapt stiger: nå virker tiltaket på selve forbruket. Effekten på
+forbruket – det vi faktisk bryr oss om – er altså stor bare når etterspørselen er
+elastisk.
+
+#+begin_export html
+<svg viewBox="0 0 585 330" role="img" aria-label="Straff i narkotikamarkedet med uelastisk (bratt) etterspørsel: prisen stiger mye, mengden faller lite"
+     style="width:100%;height:auto;font-family:inherit;font-size:14px">
+  <defs><marker id="mk-ar-inel" markerWidth="9" markerHeight="9" refX="4.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 z" fill="#12508f"/></marker></defs>
+  <!-- guides E1 -->
+  <line x1="55" y1="175" x2="250" y2="175" stroke="#aaa" stroke-dasharray="3 3"/>
+  <line x1="250" y1="175" x2="250" y2="288" stroke="#aaa" stroke-dasharray="3 3"/>
+  <!-- guides E2 -->
+  <line x1="55" y1="125" x2="240" y2="125" stroke="#12508f" stroke-dasharray="3 3"/>
+  <line x1="240" y1="125" x2="240" y2="288" stroke="#12508f" stroke-dasharray="3 3"/>
+  <!-- axes -->
+  <line x1="55" y1="28" x2="55" y2="288" stroke="#333" stroke-width="1.5"/>
+  <line x1="55" y1="288" x2="435" y2="288" stroke="#333" stroke-width="1.5"/>
+  <text x="50" y="22" text-anchor="end" fill="#333">Pris</text>
+  <text x="433" y="308" text-anchor="end" fill="#333">Mengde</text>
+  <!-- curves -->
+  <line x1="223" y1="40" x2="272" y2="286" stroke="#333" stroke-width="2.2"/>
+  <line x1="80" y1="260" x2="420" y2="90" stroke="#333" stroke-width="2.2"/>
+  <line x1="80" y1="205" x2="420" y2="35" stroke="#12508f" stroke-width="2.2" stroke-dasharray="7 4"/>
+  <text x="195" y="36" fill="#333">Ettersp&#248;rsel</text>
+  <text x="426" y="94" fill="#333">Tilbud</text>
+  <text x="426" y="39" fill="#12508f">Tilbud etter straff</text>
+  <path d="M150 225 L150 170" stroke="#12508f" stroke-width="1.6" marker-end="url(#mk-ar-inel)"/>
+  <!-- equilibria -->
+  <circle cx="250" cy="175" r="4.5" fill="#333"/>
+  <circle cx="240" cy="125" r="4.5" fill="#12508f"/>
+  <text x="49" y="180" text-anchor="end" fill="#333">P</text>
+  <text x="49" y="130" text-anchor="end" fill="#12508f" font-weight="700">P&#8242;</text>
+  <text x="254" y="304" text-anchor="start" fill="#333">M</text>
+  <text x="236" y="304" text-anchor="end" fill="#12508f" font-weight="700">M&#8242;</text>
+  <!-- deltaM bracket -->
+  <path d="M240 276 L250 276" stroke="#12508f" stroke-width="1.4"/>
+  <path d="M240 272 L240 280" stroke="#12508f" stroke-width="1.4"/>
+  <path d="M250 272 L250 280" stroke="#12508f" stroke-width="1.4"/>
+</svg>
+#+end_export
+
+#+ATTR_HTML: :class caption
+*Uelastisk (bratt) etterspørsel.* Straffen skyver tilbudet opp, men fordi kjøperne kjøper
+nesten uansett pris, går prisen kraftig opp (P → P′) mens mengden knapt faller (M → M′).
+Kriminaliseringen reduserer nesten ikke forbruket.
+
+#+begin_export html
+<svg viewBox="0 0 585 330" role="img" aria-label="Straff i narkotikamarkedet med elastisk (slak) etterspørsel: mengden faller mye, prisen stiger lite"
+     style="width:100%;height:auto;font-family:inherit;font-size:14px">
+  <defs><marker id="mk-ar-elas" markerWidth="9" markerHeight="9" refX="4.5" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 z" fill="#12508f"/></marker></defs>
+  <!-- guides E1 -->
+  <line x1="55" y1="175" x2="250" y2="175" stroke="#aaa" stroke-dasharray="3 3"/>
+  <line x1="250" y1="175" x2="250" y2="288" stroke="#aaa" stroke-dasharray="3 3"/>
+  <!-- guides E2 -->
+  <line x1="55" y1="157" x2="177" y2="157" stroke="#12508f" stroke-dasharray="3 3"/>
+  <line x1="177" y1="157" x2="177" y2="288" stroke="#12508f" stroke-dasharray="3 3"/>
+  <!-- axes -->
+  <line x1="55" y1="28" x2="55" y2="288" stroke="#333" stroke-width="1.5"/>
+  <line x1="55" y1="288" x2="435" y2="288" stroke="#333" stroke-width="1.5"/>
+  <text x="50" y="22" text-anchor="end" fill="#333">Pris</text>
+  <text x="433" y="308" text-anchor="end" fill="#333">Mengde</text>
+  <!-- curves -->
+  <line x1="58" y1="127" x2="432" y2="220" stroke="#333" stroke-width="2.2"/>
+  <line x1="80" y1="260" x2="420" y2="90" stroke="#333" stroke-width="2.2"/>
+  <line x1="80" y1="205" x2="420" y2="35" stroke="#12508f" stroke-width="2.2" stroke-dasharray="7 4"/>
+  <text x="438" y="224" fill="#333">Ettersp&#248;rsel</text>
+  <text x="426" y="94" fill="#333">Tilbud</text>
+  <text x="426" y="39" fill="#12508f">Tilbud etter straff</text>
+  <path d="M150 225 L150 170" stroke="#12508f" stroke-width="1.6" marker-end="url(#mk-ar-elas)"/>
+  <!-- equilibria -->
+  <circle cx="250" cy="175" r="4.5" fill="#333"/>
+  <circle cx="177" cy="157" r="4.5" fill="#12508f"/>
+  <text x="49" y="180" text-anchor="end" fill="#333">P</text>
+  <text x="49" y="162" text-anchor="end" fill="#12508f" font-weight="700">P&#8242;</text>
+  <text x="250" y="304" text-anchor="middle" fill="#333">M</text>
+  <text x="177" y="304" text-anchor="middle" fill="#12508f" font-weight="700">M&#8242;</text>
+  <!-- deltaM bracket -->
+  <path d="M177 276 L250 276" stroke="#12508f" stroke-width="1.4"/>
+  <path d="M177 272 L177 280" stroke="#12508f" stroke-width="1.4"/>
+  <path d="M250 272 L250 280" stroke="#12508f" stroke-width="1.4"/>
+</svg>
+#+end_export
+
+#+ATTR_HTML: :class caption
+*Elastisk (slak) etterspørsel.* Samme skift i tilbudet, men nå trekker mange kjøpere seg
+unna når prisen stiger: mengden faller mye (M → M′) mens prisen knapt endrer seg. Her
+virker kriminaliseringen på forbruket.
+
+*Paradokset.* Fordi prisen stiger, tjener de som selger, mer per salg. Jo hardere et
+illegalt marked bekjempes, desto høyere blir prisen, og desto mer lønnsomt blir det å
+selge og å gå inn i markedet. Det gjør narkotikasalg svært vanskelig å bli kvitt helt.
+De høyere prisene har også en bakside: avhengige må skaffe mer penger for å dekke
+behovet, noe som kan drive vinningskriminalitet. Nettopp fordi bekjempelse er kostbar
+og aldri fullstendig, er det – som for kriminalitet ellers ([[#avskrekking][Optimal
+avskrekking]]) – ikke samfunnsøkonomisk effektivt å sikte mot null omsetning. Det
+finnes et nivå der summen av skadekostnadene og bekjempelseskostnadene er lavest.
+
+*Skatt som alternativ.* Priseffekten er ikke forbeholdt strafferetten. En avgift på et lovlig
+salg oppnår langt på vei det samme – høyere pris og lavere omsatt mengde – men gir staten
+inntekter i stedet for å koste håndhevingsressurser. Skal avgiften virke, må riktignok ulovlig,
+ubeskattet salg bekjempes, så handelen ikke bare flytter til et svartemarked. Men
+kriminalisering kan dempe forbruket også på måter en avgift ikke kan: normer spiller inn – er
+noe forbudt, kan det oppleves som mindre sosialt akseptabelt, slik at selve forbudet demper
+bruken – og et illegalt marked er tungvint for kjøperen, som får vanskeligere tak i produktet.
+
+*Konklusjon.* Analysen gir ingen ja/nei-konklusjon. Om narkotikasalg bør legaliseres
+avhenger av etterspørselens elastisitet og av hvor store de samfunnsøkonomiske
+kostnadene ved økt bruk er – uten tall kan vi ikke konkludere. Kostnadene ved
+kriminalisering (politi, fengsel, domstol, vold) er forholdsvis lette å tallfeste;
+kostnadene ved legalisering (økt bruk og dens følger) er vanskeligere å måle. Det du
+skal kunne, er å identifisere hvilke faktorer som avgjør svaret – ikke å komme med et
+ubetinget svar.
+En eksamensoppgave av denne typen ber nettopp om faktorene, ikke om et ja eller nei.
+#+end_workedexample
+
+#+ATTR_HTML: :data-title Hvorfor er hvitvasking straffbart?
+#+begin_workedexample
+*Casen (direktørsvindel).* Anta at lastebilsjåføren David blir bedt om å ta imot 17 millioner
+på kontoen sin og sende dem videre til Hongkong mot 5 % betaling. Det viser seg at pengene
+stammer fra svindel – bakmenn hadde hacket e-posten til en forretningsmann og fått banken hans
+til å overføre beløpet – og David blir dømt for hvitvasking, selv om han ikke visste hvor
+pengene kom fra. Hvorfor skal han i fengsel for å ha flyttet penger?
+
+Svaret er ikke at hvitvasking er skadelig i seg selv – hvitvaskeren flytter bare penger fra
+én konto til en annen og påfører i seg selv ingen direkte skade. Straffbarhet er begrunnet i
+at den reduserer annen kriminalitet. Å vise hvorfor krever at teorien om rasjonelle
+kriminelle ([[#rettslige-insentiver][Rettslige insentiver]]) brukes to ganger – først på
+hvitvaskeren, så på den opprinnelige lovbryteren – i tillegg til en
+[[#nka][nytte-kostnadsanalyse]].
+
+*Hva hvitvasking er, og hvorfor den kreves.* Hvitvasking er å bistå med å få utbyttet av en
+straffbar handling til å se lovlig ervervet ut. De kriminelle kan ikke bare overføre
+utbyttet til egen konto – da blir de tatt umiddelbart. De trenger noen som David til å bryte
+sporet (utenlandske kontoer, kontanter, krypto-miksere, diamanter) slik at pengene til slutt
+kan brukes som tilsynelatende lovlig inntekt.
+
+*Første anvendelse: hvitvaskeren.* Anta at David er risikonøytral, at
+oppdagelsessannsynligheten er \(P = 0{,}20\) og straffen \(T = 1\,000\,000\) (egentlig
+fengsel, men regn med bot for enkelhets skyld). Han påtar seg oppdraget når forventet gevinst
+dekker forventet straff:
+\[ (1-P)\,G \ge P\,T \quad\Rightarrow\quad 0{,}80\,G \ge 0{,}20\times 1\,000\,000 \quad\Rightarrow\quad G \ge 250\,000. \]
+David må altså ha minst 250 000 for å ta oppdraget. Var hvitvasking ikke straffbar, ville
+\(P\,T = 0\), og konkurranse mellom villige mellommenn ville presset prisen mot null – det
+koster jo ikke noe å flytte penger. Hovedeffekten av å kriminalisere hvitvasking er derfor at
+det hever prisen på hvitvasking, fra nær null til den risikopremien straffen krever.
+
+*Andre anvendelse: den opprinnelige lovbryteren.* Denne prisen betales av bedrageren. Hans
+netto utbytte er utbyttet fra bedrageriet minus det han må betale David (og øvrige ledd i
+kjeden). Bruker vi teorien om rasjonelle kriminelle en gang til – nå på bedrageren – begår
+han bedrageriet bare når dette netto-utbyttet dekker hans egen forventede straff. Ved å
+gjøre hvitvasking dyrere sitter bedrageren igjen med mindre av utbyttet, og noen bedragerier
+som ellers var lønnsomme, blir det ikke lenger. Dette er mekanismen: straff for hvitvasking
+reduserer antallet underliggende lovbrudd ved å la de kriminelle beholde mindre av utbyttet
+selv.
+
+*Svaret.* Kriminalisering av hvitvasking gir en tredje måte å bekjempe kriminalitet på, ved
+siden av å øke oppdagelsessannsynligheten \(P\) og straffen \(T\) for selve bedrageriet: å
+angripe gevinsten \(G\) ved å gjøre det dyrt å bruke utbyttet. Hvitvasking er altså straffbart
+for å redusere annen kriminalitet – ikke fordi hvitvaskingen i seg selv er skaden.
+
+*Hvor stor er effekten?* Nytten av å kriminalisere er færre underliggende lovbrudd; kostnaden
+er de betydelige ressursene som går med til å etterforske hvitvasking, og til rettssaker og
+straff for den. Om nytten er stor,
+avhenger av flere faktorer:
+- *Oppdagelsessannsynlighet.* En høyere strafferamme betyr lite hvis \(P\) er forsvinnende
+  lav (si 0,1 %); da endres knapt forventet straff, og prisen på hvitvasking løftes ikke.
+- *Elastisitet.* Som i narkotikamarkedet ([[#marked][Tilbud, etterspørsel og elastisitet]])
+  avhenger utfallet av etterspørselen etter hvitvasking. Er den bratt – de kriminelle har så
+  lukrative inntekter at de må hvitvaske uansett – går bare prisen opp, uten at kriminaliteten
+  faller. Er den slakere, faller mengden hvitvasking, og dermed også den underliggende
+  kriminaliteten, siden nesten alt utbytte må hvitvaskes.
+Om straff for hvitvasking faktisk reduserer kriminaliteten, er til slutt et empirisk spørsmål.
+#+end_workedexample
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-straffbart
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+
+- En handling bør være straffbar når nytten – reduksjonen i den reelle
+  samfunnsøkonomiske skaden handlingen påfører – overstiger kostnaden ved håndheving og
+  straff. Å identifisere hva den reelle skaden faktisk består av, er ofte det
+  vanskeligste.
+- For markedskriminalitet virker kriminalisering gjennom prisen: den hever kostnaden ved
+  å selge og skifter tilbudet opp, men om forbruket faktisk faller avhenger av
+  etterspørselens elastisitet. Siden høyere pris også øker selgernes fortjeneste, lar
+  markedet seg ikke fjerne helt – og en avgift kan gi samme priseffekt med inntekter til
+  staten i stedet for håndhevingskostnader.
+
+*** Eksamensoppgaver
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-straffbart
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+# SINGLE-SOURCED from assignments/questions/tyveri{,_solution}.org via
+# build/inject_oving.py (linked by "#+PROPERTY: oving tyveri"). The three
+# INCLUDEs pull generated, heading-free fragments from .gen/. Edit the solution
+# in assignments/questions/tyveri_solution.org, NOT here.
+#+ATTR_HTML: :data-question-id straffbart-eq1
+#+begin_examquestion
+#+EXAM_TITLE: Hvorfor er tyveri straffbart? (Eksamensøving 1)
+#+PROPERTY: chapter 11
+#+PROPERTY: source Eksamensøving 1
+#+PROPERTY: points 25
+# PROVISIONAL release date — confirm/pull forward once covered in class (see build/exam_release_status.py)
+#+PROPERTY: release 2026-09-01
+#+PROPERTY: oving tyveri
+#+INCLUDE: "../../assignments/questions/.gen/tyveri.question.org"
+#+begin_goodanswer
+#+INCLUDE: "../../assignments/questions/.gen/tyveri.goodanswer.org"
+#+end_goodanswer
+#+begin_examplesolution
+#+INCLUDE: "../../assignments/questions/.gen/tyveri.examplesolution.org"
+#+end_examplesolution
+#+end_examquestion
+
+#+ATTR_HTML: :data-question-id straffbart-eq2
+#+begin_examquestion
+#+EXAM_TITLE: Hvorfor er det forbudt å skjule eiendeler før en konkurs?
+#+PROPERTY: chapter 11
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 25
+#+PROPERTY: release 2026-09-01
+
+Vestfrakt AS er et mellomstort transportselskap i fare for å bli insolvent. Eierne har investert store
+private midler, og for ikke å tape alt vurderer de å overføre verdifulle eiendeler til et annet
+selskap de kontrollerer, slik at eiendelene ikke blir en del av konkursboet hvis Vestfrakt går
+konkurs. Dette er ulovlig etter norsk lov.
+
+Hva kan være grunnen til dette forbudet? Hvilke faktorer avgjør om forbudet er en god regel?
+Diskuter ved hjelp av økonomisk teori.
+
+#+begin_goodanswer
+Et godt svar gjør en nytte-kostnadsanalyse av forbudet. Den sentrale nytten er bedre tilgang
+til kapital for selskaper med begrenset ansvar: var skjuling lovlig, kunne eiere ta opp lån,
+overføre verdiene og så slå selskapet konkurs – noe som ville gjort kreditorer tilbakeholdne
+med å låne ut. Kostnaden er ressursene til håndheving (etterforskning og rettsforfølgelse) og
+til eiernes forsøk på å omgå forbudet. Svaret bør se at tilbakebetalingen til kreditorene bare
+er en overføring (som kanselleres i analysen), og konkludere med Kaldor-Hicks: forbudet er godt
+om nytten overstiger kostnadene.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker nytte-kostnadsanalyse. Forbudet er en god regel hvis den samlede nytten overstiger den
+samlede kostnaden.
+
+| Nytte ved forbud                          | Kostnad ved forbud                      |
+|-------------------------------------------+-----------------------------------------|
+| Bedre tilgang til kapital for bedrifter   | Håndheving (etterforskning, domstoler)  |
+|                                           | Eiernes kostnader ved å omgå forbudet   |
+
+Hovednytten er kapitaltilgang. Uten forbudet ville eiere med begrenset ansvar hatt sterke
+insentiver til å låne, tømme selskapet for verdier og så la det gå konkurs; kreditorene ville
+forutsett dette og krevd høyere rente eller latt være å låne ut. Forbudet fjerner dette
+insentivet og gjør kreditt billigere og mer tilgjengelig.
+
+Kostnaden er håndheving pluss omgåelse. Her er teorien om den rasjonelle lovbryteren nyttig:
+er den forventede straffen avskrekkende nok, trengs det få ressurser på etterforskning, fordi
+ingen vil forsøke seg.
+
+Legg merke til at det eierne må betale kreditorene, motsvares av det kreditorene får – en ren
+overføring som kanselleres. Igjen står nytten (kapitaltilgang) mot kostnadene (håndheving og
+omgåelse). Forbudet er derfor en god regel når (i) det øker kapitaltilgangen mye, (ii)
+håndhevingskostnadene er lave, og (iii) omgåelseskostnadene er lave. En kortere merknad om
+fordeling hører også hjemme: kreditorer er ofte rikere enn eierne, så fordelingshensyn kan tale
+for å la eierne beholde noe – men omfordeling gjøres vanligvis mer effektivt på andre måter.
+#+end_examplesolution
+#+end_examquestion
+
+#+ATTR_HTML: :data-question-id straffbart-eq3
+#+begin_examquestion
+#+EXAM_TITLE: Kreditorunndragelse: hvorfor også straff?
+#+PROPERTY: chapter 11
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 15
+#+PROPERTY: release 2026-09-01
+
+Eierne i det kriserammede Vestfrakt AS vurderer å skjule verdifulle eiendeler fra kreditorene før
+en mulig konkurs. Kreditorene kan saksøke dem sivilt for å få verdiene tilbake – men skjuling
+av eiendeler i forbindelse med konkurs kan i tillegg straffes med bøter eller fengsel.
+
+Hva kan være grunnen til at slik skjuling også kan straffes strafferettslig? Forklar ved hjelp
+av økonomisk teori.
+
+#+begin_goodanswer
+Et godt svar viser at trusselen om et sivilt søksmål i seg selv ikke gir sterke nok insentiver
+til å avstå fra skjuling – fordi skjulingen ikke alltid oppdages, og et forlik lar eierne betale
+mindre enn de skjulte verdiene. En strafferettslig sanksjon øker den forventede kostnaden ved å
+skjule og kan dermed avskrekke der den sivile trusselen ikke rekker, særlig for eiere som ikke
+bryr seg om omdømme eller relasjonen til kreditorene.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker teorien om den rasjonelle lovbryteren. Et sivilt søksmål alene avskrekker ikke, av to
+grunner: skjulingen oppdages ikke alltid, og selv når den oppdages, ender saken gjerne i et
+forlik der eierne betaler mindre enn de skjulte verdiene (hvorfor, ser vi i
+@@html:<a href="#sivilprosess-insentiver">Sivilprosess og insentiver</a>@@). Den forventede
+kostnaden ved å skjule blir derfor lav.
+
+Anta at eierne skjuler verdier for \(120\), at skjulingen oppdages med sannsynlighet \(0{,}4\),
+og at et sivilt søksmål i så fall gir kreditorene \(70\) tilbake gjennom forlik. Forventet
+gevinst ved skjuling er da \(120 - 0{,}4\times 70 = 92 > 0\): det lønner seg fortsatt.
+
+Legg nå til en strafferettslig sanksjon – si \(25\,\%\) sannsynlighet for en bot på \(500\).
+Forventet gevinst blir
+\[ 120 - 0{,}4\times 70 - 0{,}25\times 500 = -33 < 0, \]
+og eierne avstår. Den ekstra straffen trengs nettopp fordi skjulingen ikke oppdages med
+sikkerhet, og fordi et sivilt søksmål bare gir et forlik lavere enn de skjulte verdiene. Behovet
+er størst for eiere som ikke disiplineres av omdømme eller relasjonen til kreditorene (se
+@@html:<a href="#forretninger-uten-kontrakter">Forretninger uten kontrakter</a>@@) – for
+eksempel de som starter nye selskaper med stråmenn.
+#+end_examplesolution
+#+end_examquestion

@@ -1,0 +1,77 @@
+# Private paths — these must NEVER be tracked in this PUBLIC repo.
+# They live only in the private satellite repo (Rettsøkonomi-private).
+# One glob per line. A trailing "/**" means the directory and everything under it.
+# Enforced by build/check_public_safe.py (CI + optional pre-commit hook).
+#
+# Rettsøkonomi past exams — per the school library's guidance: past
+# exam papers are NOT published on the public site. Students get the official
+# question papers AND sensorveiledninger via the school's Canvas exam-papers tool
+# (Eksamen module → "Tidligere eksamensoppgaver"). So the verbatim ordinary-exam
+# files live only in the private satellite (Rettsøkonomi-private): the 2024 and 2026
+# year folders, the real 2025 exam (exams/2025/exam*), and exams/2025/inside.org
+# (an unfinished draft). The exams/past_exams/*.md sets are exam-derived too.
+#
+# Kept PUBLIC as retired practice (NOT real course exams): the øvelseseksamen
+# (exams/ovelseseksamen/, Lakselus — also in the book, ch15) and the Strøm/Innbo
+# practice sets (exams/ovelseseksamen/strom*, exams/ovelseseksamen/innbo*), taught this
+# term with public KI solution decks. BEFORE drafting the next delivery's exam,
+# add its year folder here, e.g. exams/2027/**.
+exams/2024/**
+exams/2025/exam.org
+exams/2025/exam.tex
+exams/2025/exam_solution.org
+exams/2025/exam_solution.tex
+exams/2025/inside.org
+exams/2026/**
+exams/past_exams/**
+exams/drafts/**
+
+# Raw deck-authoring source layer (169MB, unused by published decks/book) — archive only
+lectures/**
+
+# Unpublished backlog / working notes under docs/ — these live in Rettsøkonomi-private.
+# NB: a docs/*.md file saying "repo-only, the builds don't glob docs/" is NOT safe —
+# that only hid it from the SITE/COCKPIT, not from this public GitHub repo. List it here.
+docs/exam_question_ideas.md
+docs/oving8_anti_evasion_survey.md
+docs/oving8_enablers_quotes.md
+
+# Fetch-annotations process logs are reports/scratch (CLAUDE.md: not committed).
+.claude/annotation_responses_*.md
+
+# Completed-task archive — lives in Rettsøkonomi-private; public repo keeps TODO.md only.
+done.md
+
+# Instructor-internal docs — planning, build plans, Canvas setup/announcements,
+# lecture log, øving cadence, working rewrite docs, the student-site plan, the
+# cohort survey, and the teaching idea bank (moved to the private satellite repo).
+docs/administration.md
+docs/announcement_templates.md
+docs/book_build_plan.md
+docs/book_update_2027.md
+docs/canvas_setup.md
+docs/enable_notebooklm.md
+docs/lecture_progress.md
+docs/oving_cadence.md
+docs/panama_rewrite.md
+docs/student_site_plan.md
+docs/surveys/**
+docs/teaching_ideas.md
+
+# Grading calibration / AI-set preliminary grade notes — instructor-internal.
+# The public ki_niva decks keep only the sanitized graded examples (A–D) and the
+# synthetic example answers (ai/notebooklm/demo/*_synthetic_answer.md stay public).
+ai/notebooklm/demo/grading_levels.md
+
+# Last year's (2025H) lecture transcripts — historical instructor reference, not
+# used by the build (which reads only ai/notebooklm/published/). The 2026 RAW
+# captions (raw_transcripts/2026-*.srt) stay PUBLIC as provenance for forkers;
+# only the 2025 material moves to the private satellite.
+ai/notebooklm/transcripts/**
+ai/notebooklm/raw_transcripts/2025_transcripts.md
+
+# Syllabus / course description — the public student site is just the book (no
+# Emneplan page: PUBLIC build sets show_syllabus=False). The emneplan, AI policy,
+# the Emweb course-catalog template and the plaintext kursbeskrivelse all live
+# only in the private satellite (Rettsøkonomi-private).
+syllabus/**

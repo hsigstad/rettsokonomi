@@ -1,0 +1,267 @@
+% ============================================================
+% preamble.tex — visual-first, textbook-style defaults
+% (Designed for org-mode LaTeX export; assumes hyperref is loaded by org.)
+% ============================================================
+
+% ============================================================
+% Page layout
+% ============================================================
+\usepackage[
+  paper=a4paper,
+  inner=3.0cm,
+  outer=2.7cm,
+  top=2.7cm,
+  bottom=3.0cm,
+  headheight=14pt
+]{geometry}
+
+% Slightly more air than default, far less than 1.5x
+\usepackage{setspace}
+\setstretch{1.08}
+
+% ============================================================
+% Fonts and typography
+% ============================================================
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+
+% Screen-optimized text font
+\usepackage{libertinus}
+
+% Better kerning/line breaks (subtle but high impact)
+\usepackage{microtype}
+
+% ============================================================
+% Mathematics
+% ============================================================
+\usepackage{amsmath, amssymb, amsthm}
+\usepackage{mathtools}
+
+% ============================================================
+% Figures and tables
+% ============================================================
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{threeparttable}
+
+% ============================================================
+% Colors
+% ============================================================
+\usepackage{xcolor}
+\definecolor{darkgray}{gray}{0.35}
+\definecolor{darkyellow}{RGB}{184,134,11} % dark goldenrod
+\definecolor{darkblue}{RGB}{0,70,140}
+\definecolor{darkgreen}{RGB}{0,120,60}
+\definecolor{darkpurple}{RGB}{90,45,130}
+
+% Hyperref setup (hyperref is typically loaded by org export)
+\hypersetup{
+  colorlinks=true,
+  linkcolor=darkblue,
+  citecolor=darkblue,
+  urlcolor=darkblue
+}
+
+% ============================================================
+% Tooltips for PDF (foundation concept definitions)
+% ============================================================
+\usepackage{pdfcomment}
+
+% Style tooltipped links to be visually distinct
+% (pdftooltip command is used by tooltip-filter.el during export)
+
+% ============================================================
+% Section and chapter formatting
+% ============================================================
+\usepackage{titlesec}
+
+\titleformat{\chapter}
+  {\normalfont\LARGE\bfseries}
+  {\thechapter}{1em}{}
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries}
+  {\thesection}{1em}{}
+
+\titleformat{\subsection}
+  {\normalfont\large\bfseries}
+  {\thesubsection}{1em}{}
+
+% More “book-like” vertical rhythm (less empty space above chapters)
+\titlespacing*{\chapter}{0pt}{-10pt}{24pt}
+
+% ============================================================
+% Headers and footers
+% ============================================================
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+
+\fancyhf{}
+\fancyhead[L]{\nouppercase{\leftmark}}
+\fancyhead[R]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% ============================================================
+% Lists
+% ============================================================
+\usepackage{enumitem}
+\setlist[itemize]{noitemsep, topsep=4pt}
+\setlist[enumerate]{noitemsep, topsep=4pt}
+
+% ============================================================
+% Quotes
+% ============================================================
+\usepackage{csquotes}
+
+% ============================================================
+% Theorem-like environments
+% ============================================================
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[chapter]
+\newtheorem{example}{Example}[chapter]
+
+\theoremstyle{plain}
+\newtheorem{proposition}{Proposition}[chapter]
+
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}[chapter]
+
+% ============================================================
+% Boxes (pedagogical callouts)
+% ============================================================
+\usepackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+
+% Shared “calm” styling: slightly rounded + subtle shadow
+\tcbset{
+  enhanced,
+  breakable,
+  arc=2mm,
+  boxrule=0.8pt,
+  drop shadow=black!5,
+  left=8pt,
+  right=8pt,
+  top=7pt,
+  bottom=7pt,
+  before skip=8pt,
+  after skip=10pt
+}
+
+% Intuition: explain the mechanism / logic (core)
+\newtcolorbox{intuitionbox}{
+  colback=gray!4,
+  colframe=darkgray,
+  title=Intuition,
+  fonttitle=\bfseries
+}
+
+% Example: concrete illustration (core)
+\newtcolorbox{examplebox}{
+  colback=blue!2,
+  colframe=darkblue,
+  title=Example,
+  fonttitle=\bfseries
+}
+
+% Takeaway: what to remember / apply (core, exam-facing)
+\newtcolorbox{takeawaybox}{
+  colback=green!2,
+  colframe=darkgreen,
+  title=Takeaway,
+  fonttitle=\bfseries
+}
+
+% Robustness: awareness-level extensions (not part of the core toolkit)
+\newtcolorbox{robustnessbox}{
+  colback=yellow!4,
+  colframe=darkyellow,
+  title=Robustness,
+  fonttitle=\bfseries
+}
+
+% Assumptions: key assumptions that frame the analysis (explicit lens)
+\newtcolorbox{assumptionbox}{
+  colback=purple!3,
+  colframe=darkpurple,
+  title=Assumptions in Focus,
+  fonttitle=\bfseries
+}
+
+% Worked application: full reasoning template (exam model)
+% Visually close to Example, but slightly stronger frame.
+\newtcolorbox{workedexample}{
+  colback=blue!2,
+  colframe=darkblue,
+  boxrule=1.0pt,
+  title=Worked Example (Exam-style reasoning),
+  fonttitle=\bfseries
+}
+
+% ------------------------------------------------------------
+% Chapter Orientation (module-level metadata)
+% ------------------------------------------------------------
+\newtcolorbox{chapterorientationbox}{
+  colback=gray!3,
+  colframe=black!40,
+  boxrule=0.7pt,
+  title=Chapter Orientation,
+  fonttitle=\bfseries,
+  coltitle=black
+}
+
+% ------------------------------------------------------------
+% Question block (presentation-only, not a pedagogical box)
+% ------------------------------------------------------------
+\newtcolorbox{questionblock}{
+  colback=yellow!3,
+  colframe=black!30,
+  boxrule=0.6pt,
+  before skip=6pt,
+  after skip=20pt
+}
+
+% ------------------------------------------------------------
+% Foundations Orientation box (specification header)
+% ------------------------------------------------------------
+\newtcolorbox{foundationorientationbox}{
+  breakable,
+  colback=gray!3,
+  colframe=black!60,
+  title=Foundations Orientation,
+  fonttitle=\bfseries
+}
+
+% ============================================================
+% Footnotes
+% ============================================================
+\usepackage[hang,flushmargin]{footmisc}
+
+% ============================================================
+% Bibliography (author–year, economics-friendly)
+% ============================================================
+\usepackage[
+  backend=biber,
+  style=authoryear,
+  maxcitenames=2,
+  maxbibnames=99
+]{biblatex}
+\addbibresource{references.bib}
+
+% ============================================================
+% Misc
+% ============================================================
+\usepackage{url}
+\usepackage{comment}
+
+% Prevent widows and orphans
+\clubpenalty=10000
+\widowpenalty=10000
+
+% ============================================================
+% Title page styling
+% ============================================================
+\usepackage{tikz}

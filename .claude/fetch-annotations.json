@@ -1,0 +1,5 @@
+{
+  "url_prefix": "https://hsigstad.github.io/rettsokonomi/",
+  "group": "__public__",
+  "note": "Annotations fetched from the public group (no group id needed). For a private group, set HYPOTHESIS_TOKEN (fetch tool) / HYPOTHESIS_API_TOKEN (post/edit tools) and pass --group $HYPOTHESIS_GROUP from secrets.env."
+}

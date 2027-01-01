@@ -1,0 +1,379 @@
+** Forretninger uten kontrakter
+:PROPERTIES:
+:CUSTOM_ID: forretninger-uten-kontrakter
+:END:
+
+#+begin_chapterorientationbox
+
+*Grunnlag som brukes:*
+- [[#omdomme][Omdømme og gjentatte interaksjoner]]
+- [[#spillteori][Spillteori]]
+- [[#nka][Velferd, effektivitet og nytte-kostnadsanalyse]]
+
+*Læringsmål:*
+analysere hvordan forretninger gjennomføres når rettslig håndheving er svak eller kostbar: omdømme, relasjoner og private mekanismer.
+
+#+end_chapterorientationbox
+
+*Typer spørsmål du bør kunne svare på*
+
+#+begin_questionblock
+
+- Hvordan kan aktører få en avtale til å holde uten domstoler, og hva avgjør om de ulike
+  mekanismene virker?
+- Hvordan kan myndighetene bekjempe kriminalitet ved å utnytte at ulovlige avtaler
+  ikke kan håndheves?
+
+#+end_questionblock
+
+Det er ikke trusselen om søksmål som får folk til å holde de fleste avtaler. Selv der
+domstolene fungerer godt, er en rettssak kostbar, treg og usikker, og noen ganger mangler
+avtalen et rettslig sikkerhetsnett helt: domstolene kan være for svake eller trege til å
+håndheve den, eller avtalen kan selv være ulovlig – en bestikkelse, et kartell, en
+narkotikahandel – slik at ingen domstol noen gang vil håndheve den. Da må avtalen holdes
+oppe av noe annet enn frykten for en dom.
+
+*** Håndheving uten domstol
+:PROPERTIES:
+:CUSTOM_ID: handheving-uten-domstol
+:END:
+
+Vi kjenner problemet igjen som hold-up-problemet fra [[#hvorfor-kontrakter][Hvorfor
+kontrakter]]: den ene parten må yte først, den andre kan svikte etterpå. Løser vi spillet
+bakfra, svikter den andre når det lønner seg – og da tør ikke den første å yte. Uten en
+måte å binde den som yter sist, blir den lønnsomme handelen aldri noe av.
+
+Verktøykassen som likevel får handel til å skje, bygger på de private mekanismene fra
+[[#omdomme][Omdømme og gjentatte interaksjoner]] – pluss noen flere:
+
+- *Unngå forsinket utveksling.* Skjer ytelsene samtidig, forsvinner
+  fristelsen til å svikte; en uavhengig tredjepart (escrow) kan holde pengene til begge
+  har levert.
+- *Overlat håndhevingen til en tredjepart begge stoler på.* Partene kan avtale at tvister
+  avgjøres av en annen instans enn de ordinære domstolene – ved voldgift, av en
+  bransjeorganisasjon, eller av domstolene i et annet land. Også i den ulovlige verdenen
+  finnes slike private håndhevere: en kriminell organisasjon som både dømmer og fullbyrder
+  mellom parter som ikke kan gå til retten.
+- *Bygg en langsiktig relasjon.* Verdien av et fortsatt forhold disiplinerer: den andre
+  holder avtalen for ikke å miste framtidig samarbeid (en
+  [[#gjentatte-spill][relasjonell kontrakt]]).
+- *Velg en partner med godt omdømme.* Frykten for at et brudd blir offentlig kjent og
+  skremmer bort framtidige partnere, disiplinerer selv en fremmed ([[#omdomme-selvhandhevelse][omdømme]]).
+- *Integrer vertikalt.* Kjøper den ene parten den andre, opptrer de som ett selskap i
+  stedet for to parter som må stole på en kontrakt mellom seg.
+
+To av verktøyene – relasjon og omdømme – disiplinerer bare når framtiden er verdt mer enn
+engangsgevinsten ved å svikte nå, men de henter framtidsverdien fra hver sin kilde. En
+*relasjon* hviler på fortsatt samhandling med den *samme* parten: den holder når det er
+sannsynlig at de handler med hverandre igjen, fristelsen ved å svikte er liten, og det
+videre samarbeidet er verdifullt. *Omdømme* hviler derimot på framtidige handler med
+*andre*: det disiplinerer bare hvis et brudd blir offentlig kjent, slik at det skremmer
+bort framtidige partnere, og hvis et godt rykte er verdt nok for deg.
+
+Under settes verktøykassen i arbeid på to tilfeller – ett lovlig (Telenor i India, med
+svake domstoler) og ett ulovlig (Kongsberg i Romania).
+
+*** Gjennomgåtte eksempler
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: worked-examples-forretninger-uten-kontrakter
+:HTML_CONTAINER_CLASS: structural-section worked-examples-section
+:END:
+
+#+ATTR_HTML: :data-title Telenor i India: en lovlig avtale med svake domstoler
+#+begin_examplebox
+Telenor ville inn i det indiske mobilmarkedet i 2008 og trengte en 2G-lisens. De gikk
+sammen med Unitech, Indias største eiendomsutvikler, som hadde skaffet seg en slik lisens.
+Det viste seg senere at Unitech hadde fått lisensen gjennom korrupsjon, og Indias
+høyesterett annullerte den. Telenor sto uten lisensen de hadde betalt for, og saksøkte
+Unitech for 14 milliarder dollar for kontraktsbrudd. Men en slik sak lar seg knapt føre i
+India: landet hadde rundt 50 millioner ubehandlede saker, det tok ifølge Verdensbanken
+(2019) om lag fire år å håndheve én kontrakt, og India var rangert som nummer 163 av 190
+land på kontraktshåndheving. Telenor forlikte langt under 14 milliarder dollar og trakk
+seg ut i 2017.
+
+Bak historien ligger et enkelt spill. La oss forenkle kraftig og sette stiliserte tall på
+situasjonen for å få fram mekanismen: Telenor kan investere 100 sammen med Unitech. Gjør
+de det, kan Unitech skaffe lisensen (kostnad 50); med lisensen tjener partene 250 til
+sammen, 50 på hver. Men Unitech kan i stedet stjele de 100 Telenor har investert.
+
+#+begin_export html
+<svg viewBox="0 0 800 340" role="img" aria-label="Spilltre for investeringsspillet"
+     style="width:100%;height:auto;font-family:inherit;font-size:16px">
+  <!-- branches -->
+  <line x1="70" y1="170" x2="360" y2="80"  stroke="#0f9d78" stroke-width="3.4"/>
+  <line x1="70" y1="170" x2="360" y2="260" stroke="#555"    stroke-width="2.4"/>
+  <line x1="360" y1="260" x2="660" y2="180" stroke="#555"    stroke-width="2.4"/>
+  <line x1="360" y1="260" x2="660" y2="300" stroke="#0f9d78" stroke-width="3.4"/>
+  <!-- branch labels (white background so they don't sit on the strokes) -->
+  <g text-anchor="middle" fill="#222">
+    <rect x="150" y="113" width="134" height="24" fill="#fff"/>
+    <text x="217" y="130" fill="#0b7a5e">Ikke investere</text>
+    <rect x="175" y="203" width="82"  height="24" fill="#fff"/>
+    <text x="216" y="220">Investere</text>
+    <rect x="450" y="208" width="124" height="24" fill="#fff"/>
+    <text x="512" y="225">Skaffe lisens</text>
+    <rect x="482" y="268" width="60"  height="24" fill="#fff"/>
+    <text x="512" y="285" fill="#0b7a5e">Stjele</text>
+  </g>
+  <!-- decision nodes + leaves -->
+  <circle cx="70"  cy="170" r="6"   fill="#222"/>
+  <circle cx="360" cy="260" r="6"   fill="#222"/>
+  <circle cx="360" cy="80"  r="4"   fill="#555"/>
+  <circle cx="660" cy="180" r="4"   fill="#555"/>
+  <circle cx="660" cy="300" r="4"   fill="#555"/>
+  <!-- node labels -->
+  <text x="70"  y="150" text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Telenor</text>
+  <text x="360" y="300" text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Unitech</text>
+  <!-- payoffs -->
+  <text x="378" y="86"  fill="#0b7a5e" font-weight="700">(0, 0)</text>
+  <text x="678" y="186" fill="#222">(50, 50)</text>
+  <text x="678" y="306" fill="#0b7a5e" font-weight="700">(−100, 100)</text>
+</svg>
+#+end_export
+
+Utfall oppgis som (Telenor, Unitech). Grønne grener = handlingene som velges ved baklengs
+induksjon. Vi løser bakfra: hvis Telenor har investert, velger Unitech mellom å skaffe
+lisensen (gevinst 50) og å stjele (gevinst 100) – og stjeler. Telenor regner dette ut:
+investerer de, ender de på \(-100\); lar de være, ender de på \(0\). Altså investerer de
+ikke, og den lønnsomme handelen blir aldri noe av.
+
+Hvordan kan Telenor likevel handle? Verktøykassen over, satt i arbeid: escrow løser lite
+her, fordi selve avtalen er en forsinket utveksling. Telenor kan i stedet angi en utenlandsk jurisdiksjon
+(voldgift, f.eks. Singapore International Commercial Court), bygge en langsiktig relasjon
+med Unitech, velge en partner med et omdømme å tape, eller integrere vertikalt ved å kjøpe
+Unitech – Boehm og Oberfield (2020) fant at bedrifter i indiske delstater med tregere
+domstoler er mer vertikalt integrerte, særlig i relasjonsavhengige bransjer.
+
+Se nærmere på relasjonen, med tall som i forelesningen. Anta at det etter hver lisens er
+90 % sannsynlig at en ny samarbeidsmulighet dukker opp, og at Unitech tjener 50 på hver
+lisens det leverer. Unnlater Unitech å levere denne gangen, tjener det 50 ekstra nå, men
+mister alt framtidig samarbeid. Den tapte framtiden er verdt
+\(0{,}9 \times 50 + 0{,}9^2 \times 50 + \dots = 450\). Siden engangsgevinsten ved å bryte
+(50) er langt mindre enn dette (450), lønner det seg å levere – og løftet blir troverdig
+uten noen domstol. En relasjonell kontrakt holder altså når gevinsten ved å bryte er
+mindre enn den forventede verdien av forholdet, og det krever nettopp de tre faktorene: høy
+sannsynlighet for nye handler, lav fristelse ved å bryte, og høy verdi av samarbeidet.
+#+end_examplebox
+
+#+ATTR_HTML: :data-title Kongsberg i Romania: en ulovlig avtale
+#+begin_examplebox
+Kongsberg Gruppen, et norsk statskontrollert teknologiselskap i forsvarsindustrien,
+leverte våpen til Romania for 1,5 milliarder kroner mellom 1999 og 2008. Selskapets
+salgssjef hadde skaffet kontraktene ved å bestikke rumenske myndigheter. Mulige
+konsekvenser: kostbar etterforskning, negativ medieomtale, straffe- og sivilrettslig
+ansvar, og – verst – eksklusjon fra offentlige anskaffelser i Norge, EU og USA.
+(Bestikkelse av utenlandske tjenestemenn er straffbart i Norge, og et selskap kan holdes
+ansvarlig for handlinger begått av sine ansatte; i USA rammer Foreign Corrupt Practices
+Act (FCPA) alle med virksomhet der.)
+
+Vil du sikre en kontrakt ved å bestikke forsvarsministeren, ryker den naive framgangsmåten
+– møt opp, spør rett ut, gi en koffert med penger – på flere problemer: ministeren kan
+frykte en felle (som i Abscam-skandalen, der en FBI-agent utga seg for å være en saudisk
+sjeik), eller at du tar opp samtalen for å utpresse ham senere. Og selv om han tar imot,
+kan du ikke stole på at han faktisk gir deg kontrakten.
+
+Kongsberg bestemmer først om de betaler bestikkelsen (100). Tar ministeren imot, velger
+han deretter om han gir kontrakten til Kongsberg eller til en venn. Kongsbergs verdi av
+kontrakten er 250; ministerens verdi av å gi kontrakten til en venn er 50.
+
+#+begin_export html
+<svg viewBox="0 0 800 340" role="img" aria-label="Spilltre for bestikkelsesspillet"
+     style="width:100%;height:auto;font-family:inherit;font-size:16px">
+  <!-- branches -->
+  <line x1="70" y1="170" x2="360" y2="80"  stroke="#0f9d78" stroke-width="3.4"/>
+  <line x1="70" y1="170" x2="360" y2="260" stroke="#555"    stroke-width="2.4"/>
+  <line x1="360" y1="260" x2="660" y2="180" stroke="#555"    stroke-width="2.4"/>
+  <line x1="360" y1="260" x2="660" y2="300" stroke="#0f9d78" stroke-width="3.4"/>
+  <!-- branch labels -->
+  <g text-anchor="middle" fill="#222">
+    <rect x="150" y="113" width="134" height="24" fill="#fff"/>
+    <text x="217" y="130" fill="#0b7a5e">Ikke bestikke</text>
+    <rect x="173" y="203" width="86"  height="24" fill="#fff"/>
+    <text x="216" y="220">Bestikke</text>
+    <rect x="440" y="208" width="144" height="24" fill="#fff"/>
+    <text x="512" y="225">Gi til Kongsberg</text>
+    <rect x="464" y="268" width="96"  height="24" fill="#fff"/>
+    <text x="512" y="285" fill="#0b7a5e">Gi til venn</text>
+  </g>
+  <!-- decision nodes + leaves -->
+  <circle cx="70"  cy="170" r="6"   fill="#222"/>
+  <circle cx="360" cy="260" r="6"   fill="#222"/>
+  <circle cx="360" cy="80"  r="4"   fill="#555"/>
+  <circle cx="660" cy="180" r="4"   fill="#555"/>
+  <circle cx="660" cy="300" r="4"   fill="#555"/>
+  <!-- node labels -->
+  <text x="70"  y="150" text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Kongsberg</text>
+  <text x="360" y="300" text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Minister</text>
+  <!-- payoffs -->
+  <text x="378" y="86"  fill="#0b7a5e" font-weight="700">(0, 0)</text>
+  <text x="678" y="186" fill="#222">(150, 100)</text>
+  <text x="678" y="306" fill="#0b7a5e" font-weight="700">(−100, 150)</text>
+</svg>
+#+end_export
+
+Utfall oppgis som (Kongsberg, Minister). Bestikkelsen er 100. Grønne grener = baklengs
+induksjon. Ministeren har alt fått bestikkelsen på 100: gir han kontrakten til Kongsberg,
+sitter han igjen med 100; gir han den til en venn, får han 100 pluss vennetjenesten verdt
+50, altså 150 – så han gir den til vennen. Kongsberg forstår dette og bør ikke bestikke.
+Tillit er grunnproblemet – som i investeringsspillet, men nå uten noen domstol å falle
+tilbake på, siden avtalen selv er ulovlig.
+
+De vanlige verktøyene svikter her: en kontrakt er utelukket; å unngå forsinket
+utveksling hjelper lite, fordi en offentlig kontrakt tildeles gjennom en anbudsprosess som
+rigges over tid; en relasjon holder ikke, fordi sjansen for
+nye handler med samme minister er lav – forsvarsministeren skiftes ut omtrent hvert fjerde år,
+så framtiden er for liten til å disiplinere; og omdømme forutsetter offentlighet – å straffe en
+upålitelig minister ved å gjøre bruddet kjent ville røpe bestikkelsen. Hemmeligholdet som
+gjør korrupsjon mulig, undergraver nettopp de mekanismene som skaper tillit.
+
+*Løsningen: agent og «no cure, no pay».* Kongsberg brukte en agent – en pensjonert
+rumensk general med sterke politiske forbindelser – som allerede hadde den gjentatte
+relasjonen til makthaverne som Kongsberg manglet.
+
+Hvorfor løser det tillitsproblemet? Kjeden deles i to. Mellom Kongsberg og agenten er
+avtalen *lovlig og håndhevbar*: en «no cure, no pay»-avtale der agenten får betalt bare
+hvis Kongsberg vinner anbudet. Kongsberg betaler ikke noe på forskudd, og en domstol kan om
+nødvendig fullbyrde avtalen – denne lenken er tilbake på trygg grunn. Den ulovlige lenken,
+mot ministeren, bæres av agenten, og her er det hans *varige relasjon* som disiplinerer:
+fordi han handler med makthaverne igjen og igjen, taper han mer på å svikte enn han vinner
+på det – en troverdighet en engangsaktør som Kongsberg aldri kunne fått. Agenten flytter
+altså den delen av tilliten som ikke kan håndheves rettslig, dit den kan holdes privat.
+
+Ordningen gir samtidig oppdragsgiveren en unnskyldning: agenten tar seg av det ulovlige, så
+Kongsberg kan hevde ikke å ha visst om bestikkelsene. Men skulle slik uvitenhet frita for
+ansvar, ville håndhevingen vært tannløs – enhver kunne satt bestikkelsen ut til en mellommann
+og vasket hendene sine. Rettspraksis lukker derfor døra: i *United States v. Bourke* ble en
+investor dømt fordi han burde ha forstått at en tredjepart betalte bestikkelser, og nær 90 %
+av FCPA-sakene involverer mellommenn – i tråd med det teorien tilsier.
+
+Dette peker rett på hvordan korrupsjon bekjempes: gjør nettopp «no cure, no pay»-kontrakten
+med mellommannen ulovlig og ikke-håndhevbar. Da ryker den lovlige lenken som holdt kjeden
+sammen, og oppdragsgiveren sitter igjen med det opprinnelige tillitsproblemet. Poenget
+generaliserer: forstår vi hvordan tillit skapes i en ulovlig avtale, vet vi også hvor vi
+skal slå for å rive den ned.
+#+end_examplebox
+
+*** Fra forretninger til kriminalitetsbekjempelse
+:PROPERTIES:
+:CUSTOM_ID: fra-forretninger-til-kriminalitet
+:END:
+
+Fordi kriminelle er avhengige av private
+håndhevingsmekanismer, kan myndighetene bekjempe kriminalitet ved å undergrave dem –
+oppskriften er å finne mekanismen som skaper tilliten, og slå den ut. To eksempler viser
+hvordan.
+
+Det ene er å *bryte tilliten mellom medskyldige*: klarer politiet å gjøre det troverdig at
+den ene kan angi den andre mot en mildere straff, faller samarbeidet fra hverandre av seg
+selv. Dette er *fangens dilemma* satt i system, og det utnyttes i
+[[#handheving][Strategisk håndheving]].
+
+Det andre så vi i Kongsberg-eksempelet: når tilliten hviler på en lovlig, håndhevbar
+avtale med en mellommann, kan den rives ned ved å gjøre nettopp slike avtaler ugyldige.
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-forretninger-uten-kontrakter
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+- Det finnes mange måter å få avtaler til å holde uten å lene seg på domstolene: unngå
+  forsinket utveksling, overlat håndhevingen til en tredjepart begge stoler
+  på, bygg en relasjon, velg en partner med godt omdømme, eller integrer vertikalt.
+- Relasjon og omdømme hviler på hver sin kilde: en relasjon holder når gjensyn med samme
+  part er sannsynlig, fristelsen lav og samarbeidet verdifullt; omdømme holder når brudd
+  blir offentlig kjent og et godt rykte er verdt nok for framtidige handler med andre
+  (jf. [[#omdomme][Omdømme og gjentatte interaksjoner]]).
+- En måte å bekjempe kriminalitet på er å bryte ned de private mekanismene den hviler på:
+  ulovlige avtaler holdes av de samme mekanismene, så de faller sammen når myndighetene
+  undergraver tilliten mellom medskyldige.
+
+*** Eksamensoppgaver
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-forretninger-uten-kontrakter
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+ATTR_HTML: :data-question-id forretninger-uten-kontrakter-eq1
+#+begin_examquestion
+#+EXAM_TITLE: Diamanthandel uten kontrakter (Eksamensøving 8)
+#+PROPERTY: chapter 16
+#+PROPERTY: source Eksamensøving 8
+#+PROPERTY: points 25
+#+PROPERTY: release 2026-12-01
+#+PROPERTY: oving diamanter
+#+INCLUDE: "../../assignments/questions/.gen/diamanter.question.org"
+#+begin_goodanswer
+#+INCLUDE: "../../assignments/questions/.gen/diamanter.goodanswer.org"
+#+end_goodanswer
+#+begin_examplesolution
+#+INCLUDE: "../../assignments/questions/.gen/diamanter.examplesolution.org"
+#+end_examplesolution
+#+end_examquestion
+
+
+#+ATTR_HTML: :data-question-id forretninger-uten-kontrakter-eq2
+#+begin_examquestion
+#+EXAM_TITLE: Store eller små innkjøpskontrakter?
+#+PROPERTY: chapter 16
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 25
+#+PROPERTY: release 2026-11-25
+
+Fjellbetong AS er en av tre store sementprodusenter i Norge. Hver av de tre er fast
+leverandør til hver sin byggevarekjede, og de har over tid latt være å underby
+hverandre hos de andres kjeder. Nordvegg kjøper sementen sin fra Fjellbetong, og
+mistenker at prisen er høy fordi de to andre produsentene lar være å by på Nordveggs
+leveranse. Nordvegg vurderer hvordan de skal legge opp innkjøpene for å få
+produsentene til å konkurrere om leveransen: mange hyppige, små kontrakter, eller
+sjeldne, store kontrakter — for eksempel all sementleveranse i flere år til den som
+tilbyr lavest pris. Hva bør Nordvegg velge? Diskuter ved hjelp av økonomisk teori.
+
+#+begin_goodanswer
+Et godt svar ser prissamarbeidet som en [[#gjentatte-spill][relasjonell kontrakt]]: markedsdelingen håndheves ikke av domstolene, men av trusselen om gjengjeldelse, og holder bare så lenge nåverdien av fortsatt samarbeid overstiger engangsgevinsten ved å bryte ut. Et sterkt svar ser at Nordvegg styrer engangsgevinsten gjennom kontraktenes størrelse, og konkluderer med at sjeldne, store kontrakter gjør et brudd fristende nok til at samarbeidet rakner, mens mange små stabiliserer det – så Nordvegg bør velge sjeldne, store kontrakter.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker [[#gjentatte-spill][relasjonelle kontrakter]] (gjentatte spill): et samarbeid uten rettslig håndheving holder bare når nåverdien av å samarbeide overstiger engangsgevinsten ved å bryte.
+
+*Hva holder prissamarbeidet oppe.* De tre produsentene har delt markedet: hver er fast leverandør til sin egen kjede og lar være å underby de andre. Ingen domstol håndhever en slik (ulovlig) avtale. Det som disiplinerer, er trusselen om gjengjeldelse: byr en rival på Nordvegg (Fjellbetongs kjede), svarer Fjellbetong med å ta rivalens egen kjede, og prisene faller overalt. Rivaler vil avstå fra å forsøke å underby Fjellbetong hos Nordvegg så lenge
+
+\[ \underbrace{\text{engangsgevinsten ved å kuppe Nordvegg}}_{\text{gevinst ved brudd}} \;<\; \underbrace{\text{nåverdien av å beholde egen kjede til høy pris}}_{\text{verdi av samarbeidet}}. \]
+
+*Nordveggs virkemiddel: størrelsen på engangsgevinsten.* Nordvegg kan påvirke hvor stor engangsgevinsten er, gjennom hvor store og hvor sjeldne kontraktene er. Jo større leveranse som står på spill i én kontrakt, desto mer frister det en rival å underby Fjellbetong og ta den.
+
+*Talleksempel.* Anta at hver produsent tjener 120 i året på sin egen kjede under samarbeidet, og at sannsynligheten for at markedet består til neste år er 0,8. Nåverdien av å beholde egen kjede er da
+
+\[ 0{,}8\cdot 120 + 0{,}8^2\cdot 120 + \dots = \frac{0{,}8}{1-0{,}8}\cdot 120 = 480. \]
+
+Det er dette en rival setter på spill ved å bryte ut.
+
+- /Hyppige, små kontrakter:/ å kuppe Nordvegg sikrer leveransen bare fram til neste (snarlige) utlysning – en liten engangsgevinst, si 100. Siden \(100 < 480\), lønner det seg ikke å bryte. Ingen kupper, og prisen forblir høy.
+- /Sjeldne, store kontrakter (all leveranse i flere år til lavestbydende):/ nå sikrer et kupp en stor, langvarig leveranse – en engangsgevinst på, si, 600. Siden \(600 > 480\), lønner det seg å bryte: en rival underbyr, markedsdelingen rakner, og konkurransen presser prisen ned.
+
+*Konklusjon: Nordvegg bør lyse ut sjeldne, store kontrakter.* Man skulle kanskje tro at hyppige utlysninger («å holde leverandørene på tå hev») skjerper konkurransen, men i dette tilfellet vil det kunne stabilisere samarbeidet, fordi hvert enkelt kupp blir for lite til å være verdt gjengjeldelsen. En stor, langvarig kontrakt gjør derimot fristelsen stor nok til at markedsdelingen rakner.
+
+*Forbehold som kan snu konklusjonen.* Rådet hviler på at konkurranse bare kan komme fra de tre produsentene selv – at en lavere pris krever at én av dem bryter ut. Finnes det i stedet mindre produsenter eller nye aktører som kan betjene en liten kontrakt, men ikke en svært stor, flerårig leveranse, snur bildet: hyppige, små kontrakter bringer da inn konkurranse utenfra direkte, mens en stor kontrakt stenger dem ute og holder budgivningen innenfor samarbeidet. Da kan hyppige, små kontrakter være best for konkurransen.
+
+#+end_examplesolution
+#+end_examquestion
+
+#+ATTR_HTML: :data-question-id forretninger-uten-kontrakter-eq3
+#+begin_examquestion
+#+EXAM_TITLE: Skjult eierskap
+#+PROPERTY: chapter 16
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 25
+# release past-dated: øvingen er alt gjennomgått; sett til faktisk dato om den spores
+#+PROPERTY: release 2026-12-15
+#+PROPERTY: oving panama
+#+INCLUDE: "../../assignments/questions/.gen/panama.question.org"
+#+begin_goodanswer
+#+INCLUDE: "../../assignments/questions/.gen/panama.goodanswer.org"
+#+end_goodanswer
+#+begin_examplesolution
+#+INCLUDE: "../../assignments/questions/.gen/panama.examplesolution.org"
+#+end_examplesolution
+#+end_examquestion

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksamensøving med KI · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<!-- Siste forelesning Rettsøkonomi. Minimal lenke-hub: Henrik underviser muntlig og
+     åpner sidene herfra.
+       · Oppgavesett: ../exams/strom.html, ../exams/innbo.html (på studentsiden)
+       · Ulike nivåer av svar: ki_niva.html (graderte A–D eksempelsvar; et svakt svar
+         brukes til Gemini Notebook-tilbakemeldingsdemoen)
+       · Løsningsforslag: ki_losning_strom.html / ki_losning_innbo.html (placeholdere,
+         genereres live med Gemini Notebook)
+     Alle companion-sidene ligger i slides/reveal/ → copytree til decks/, ikke i nav. -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="cover" data-background-image="assets/ki_eksamen-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard tc-tl" style="left:-7.5%">
+        <div class="course">Rettsøkonomi · Siste forelesning</div>
+        <h1>Eksamensøving med KI</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <section>
+      <h2 style="margin:0 0 .6em">Plan for forelesningen</h2>
+      <ol style="font-size:1.02em;line-height:1.45;max-width:94%;margin:0">
+        <li style="margin-bottom:.5em">Gemini Notebook for å lage eksamensoppgaver</li>
+        <li style="margin-bottom:.5em">Jobb i grupper med en øvingsoppgave</li>
+        <li style="margin-bottom:0">Gemini Notebook for løsningsforslag og tilbakemelding på oppgaven</li>
+      </ol>
+    </section>
+
+    <section class="center">
+      <div style="display:flex;flex-direction:column;gap:1.1em;text-align:center">
+
+        <div>
+          <h3 style="margin:0 0 .15em">Oppgavesett</h3>
+          <p class="big" style="margin:0"><a href="../exams/strom.html">Strøm</a> &nbsp;·&nbsp; <a href="../exams/innbo.html">Innbo</a></p>
+        </div>
+
+        <div>
+          <p class="big" style="margin:0"><a href="ki_niva.html">Graderte svar A–D →</a></p>
+        </div>
+
+        <div>
+          <h3 style="margin:0 0 .15em">Løsningsforslag fra Gemini Notebook</h3>
+          <p class="big" style="margin:0"><a href="ki_losning_strom.html">Strøm</a> &nbsp;·&nbsp; <a href="ki_losning_innbo.html">Innbo</a></p>
+        </div>
+
+      </div>
+    </section>
+
+    <section>
+      <div style="color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.62em;margin-bottom:.5em">Innbo · Oppgave 3 · 25 poeng</div>
+      <p style="font-size:1.02em;line-height:1.5;margin:0">TryggBolig AS vurderer å innføre en klausul i forsikringsavtalen som krever at alle kunder installerer en FG-godkjent sikkerhetslås til en kostnad på minst 7 000 kroner. Installasjonen vil i mange tilfeller kreve utskifting av dør. <strong>Hvilke faktorer avgjør om TryggBolig burde inkludere en slik klausul?</strong> Diskuter ved hjelp av økonomisk teori.</p>
+    </section>
+
+    <section>
+      <div style="color:var(--accent);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.62em;margin-bottom:.5em">Strøm · Oppgave 3 · 25 poeng</div>
+      <p class="muted" style="font-size:.82em;line-height:1.45;margin:0 0 .6em">NordEnergi AS er en strømleverandør; strømprisene har svingt kraftig, og det er debatt om dagens markedsmodell for strøm fungerer etter hensikten.</p>
+      <p style="font-size:1.02em;line-height:1.5;margin:0">Videre vurderer regjeringen å stanse utbygging av flere utenlandskabler for strømeksport, etter press fra industri og husholdninger som mener kablene har bidratt til høye strømpriser i Norge. <strong>Er dette en god idé?</strong> Diskuter ved hjelp av økonomisk teori.</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  Transcript.deck();
+</script>
+</body>
+</html>

@@ -1,0 +1,75 @@
+#+TITLE: Skjult eierskap
+#+SUBTITLE: Eksempelsvar
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+# SINGLE SOURCE: the book (når øvingen kobles inn) pulls the two blocks below
+# into its exam-question boxes via build/inject_oving.py, and the student site +
+# instruktør-cockpit render them as boxes too. Keep sub-punkter som *bold lead-ins*
+# (ikke ** overskrifter) så innholdet er gyldig inne i bokas example-solution-blokk.
+# Tabeller og inline-matte er trygt; unngå nøstede blokker (#+begin_quote / bokser)
+# inne i blokkene.
+
+#+begin_goodanswer
+Et godt svar bruker teoriene om [[https://hsigstad.github.io/rettsokonomi/book.html#omdomme][omdømme og relasjonelle kontrakter]], supplert med [[https://hsigstad.github.io/rettsokonomi/book.html#rettslige-insentiver][kjernemodellen for rettslige insentiver]], til å forklare hvordan tillit opprettholdes uten domstoler og hvordan staten kan svekke den. Et godt svar setter opp en betingelse for når en part velger å samarbeide – med de relevante størrelsene verdi av relasjon og omdømme, oppdagelsessannsynlighet, straff og en eventuell belønning – og knytter konkrete virkemidler til disse størrelsene.
+#+end_goodanswer
+
+#+begin_examplesolution
+Oppgaven gir oss at domstolene ikke kan brukes; avtalene må derfor håndheves utenrettslig, gjennom [[https://hsigstad.github.io/rettsokonomi/book.html#omdomme][omdømme og relasjonelle kontrakter]]. Vi ser først på «ikke angi», deretter «ikke stjele».
+
+-----
+
+*«Ikke angi»*
+
+Her kan en part – en kunde, en ansatt hos tilretteleggeren, eller en samarbeidspartner – vurdere å melde fra til myndighetene. Å melde fra koster parten to ting:
+
+1. *Verdien av det videre samarbeidet* med motparten (en relasjonell kontrakt). Gir samarbeidet 50 i året med 90 % sjanse for et nytt år, er nåverdien \(50 + 0{,}9 \cdot 50 + 0{,}9^2 \cdot 50 + \dots = 500\). Dette tapet kommer uansett, for parten har brutt med denne ene motparten.
+2. *Verdien av omdømmet som pålitelig motpart i dette markedet* – et rykte for å overholde avtalen: ikke angi, og for en tilrettelegger heller ikke stjele. For en som lever av å operere her – særlig en ansatt eller en tilrettelegger – er dette gjerne mye større enn verdien av én relasjon, si 2000, fordi den som blir kjent som angiver, ikke får arbeide med noen i bransjen igjen. Men dette tapet inntrer bare dersom det blir kjent at parten anga: omdømme virker, som ellers, bare når atferden blir offentlig kjent.
+
+Blir angivelsen kjent, er taushet dermed verdt \(500 + 2000 = 2500\); holdes den skjult, bare 500.
+
+Parten veier gevinsten ved å angi mot kostnaden. Gevinsten er belønningen \(B\) (en eventuell varslerbelønning, minus straffen som eventuelt ilegges etter at man har meldt seg) pluss den forventede straffen \(P\,T\) man slipper unna ved å komme ren. Kostnaden er at man gir opp \(V\) – verdien av relasjon og omdømme (her \(500 + 2000 = 2500\) dersom angivelsen blir kjent, men bare 500 om den holdes skjult, siden omdømmetapet bare inntrer når atferden blir offentlig kjent). Parten melder fra når gevinsten overstiger kostnaden,
+
+\[ B + P\,T \;>\; V, \]
+
+og tier ellers. Dette er [[https://hsigstad.github.io/rettsokonomi/book.html#rettslige-insentiver][grunnmodellen for rettslige insentiver]] – en aktør velger det ulovlige når gevinsten overstiger den forventede straffen – anvendt på valget mellom å bli i ordningen og å angi.[fn::I grunnmodellens notasjon \(G > P\,T\) er «lovbruddet» å bli i ordningen, med gevinst \(G = V - B\); parten angir når det motsatte gjelder, \(V - B < P\,T\), som er det samme som \(B + P\,T > V\).]
+
+Skattemyndigheter, politi, lovgivere eller compliance-avdelinger kan påvirke hver av de fire størrelsene i ulikheten.
+
+*Heve \(P\).* Etterforskning, revisjon, spaning og infiltrasjon (en agent som utgir seg for å være klient eller tilrettelegger), informasjonsutveksling mellom lands skattemyndigheter, register over reelle eiere og lekkasjer. \(P\) settes ikke bare av myndighetene: en tilrettelegger har mange kunder og ansatte, og hver mulig angiver hever \(P\), så lavere straff til den som melder seg først kan utløse et kappløp – et [[https://hsigstad.github.io/rettsokonomi/book.html#fangens-dilemma][fangens dilemma]].
+
+*Heve \(T\).* Høyere \(T\) hever forventet straff; å gjøre det straffbart å tilrettelegge for unndragelse rammer også tilretteleggeren: det hever \(T\) for tilretteleggeren, gir myndighetene etterforskningshjemmel (hever \(P\)), og gjør aktøren til en som selv risikerer straff, og dermed en mulig angiver. Sanksjonen kan være ikke-monetær og rettet mot firmaet – å true hele den lovlige virksomheten (inndra lisens, stenge markedstilgang). Det er et særlig sterkt \(T\) mot en stor, anerkjent aktør som har mye å miste, og kan få den til å utlevere kundene framfor å miste alt (UBS utleverte rundt 4 450 kundenavn i 2009).
+
+*Heve \(B\): amnesti og varslerbelønning.* Lav reststraff for den som melder seg (frivillig retting) og en eventuell belønning; amnestiet løser samtidig at kunden ellers måtte inkriminere seg selv. Amnesti virker bare når \(P\) er reell – ved \(P \approx 0\) er det ingen forventet straff å slippe unna – mens en ren varslerbelønning virker uansett.
+
+*Senke \(V\).* \(V\) har to deler – verdien av den ene relasjonen (500) og omdømmeverdien (2000) – og vi kan angripe hver av dem:
+
+- *Senke omdømmedelen – kutt båndet mellom svik og omdømmetap.* Omdømmetapet (2000) inntrer bare dersom sviket blir kjent og kan straffes omdømmemessig; brytes det båndet, faller omdømmedelen bort og \(V\) går fra 2500 til 500. Det kan skje på to nivåer: (i) på /individnivå/ ved å beskytte angiveren (anonym varsling, konfidensiell frivillig retting) – men full anonymitet er vanskelig når opplysningene peker mot én kilde; (ii) på /markedsnivå/ ved å svekke rating- og sertifiseringssystemene som ellers ville gjort et svik synlig. (Samme reputasjonsangrep dukker opp i «ikke stjele» nedenfor, der svekkede rating-/sertifiseringssystemer lar en tyv slippe omdømmetap.)
+- *Senke relasjonsdelen – rotasjon.* Relasjonsdelen av \(V\) bygger på en langvarig, bilateral relasjon mellom én rådgiver og én kunde (i UBS-saken var kundene knyttet til enkeltrådgivere). I prinsippet kan rotasjon av rådgivere hindre at én slik relasjon bygger seg opp, slik at relasjonsdelen av \(V\) faller. I praksis gjøres dette nesten ikke i bank: kunderelasjonen *er* produktet og hviler på kontinuitet, så rotasjon er dyrt og lite effektivt (og neppe noe loven kan påby). Mekanismen ser vi derfor i reindyrket form andre steder – jobbrotasjon i innkjøp, roterende tollere, tilfeldig dommertildeling, pålagt revisorrotasjon.
+- *Senke relasjonsdelen – trekk inn en innvidd med lav \(V\) (fire-øyne).* Krev at mer enn én person er involvert i hver ordning (dual kontroll – et vanlig AML-/compliancekrav). Hemmeligholdet holder bare om *alle* innvidde tier, så ordningen er ikke tryggere enn den innvidde med lavest \(V\). Den ekstra personen mangler den dype kunderelasjonen, har dermed mindre å tape (lav \(V\)) og sterkere insentiv til å angi; samtidig hever flere innvidde \(P\). I motsetning til rotasjon er dette en realistisk bankkontroll som regelverket faktisk kan kreve.
+- *Gjøre ordningen dyrere å drive*: krav som tvinger opp tilretteleggerens pris senker netto verdi av ordningen uavhengig av oppdagelsesrisiko (AML-øvingen: hvitvasking bekjempes ved å gjøre den kostbar, ikke ved beslag).
+
+Å svekke rating- og sertifiseringssystemene (omdømmedelen over) har dessuten en virkning som ligger *utenfor* ulikheten \(B + P\,T > V\): uten troverdige systemer klarer ikke kunden å skille pålitelige fra upålitelige tilretteleggere (asymmetrisk informasjon).
+
+*Mekanismer utenfor kursets modeller.* Viljen til å melde fra – og til å unndra i det hele tatt – avhenger også av sosiale normer: er skatteunndragelse bredt akseptert, bærer det å angi en større sosial kostnad, og et rykte for diskresjon verdsettes høyere, så tausheten blir mer stabil; snur normene, blir det lettere å melde fra. Slike normmekanismer ligger utenfor de formelle verktøyene i kurset; et svar forventes ikke å analysere dem. Et beslektet eksempel er «name-and-shame» (offentlig utlisting av unndragere eller tilretteleggere): virkningen går i hovedsak gjennom sosial stigma, som også ligger utenfor de formelle verktøyene.
+
+-----
+
+*«Ikke stjele»*
+
+Vi ser nå på den andre dimensjonen. Her er det tilretteleggeren som kan bryte, og gevinsten ved å bryte er det hen kan stjele. Oppsettet speiler «ikke angi», men her disiplinerer omdømme og relasjon, ikke oppdagelsesrisiko: tilretteleggeren holder seg ærlig så lenge verdien av det videre samarbeidet og omdømmet \(V\) overstiger engangsgevinsten \(L\) ved å stjele. Det lønner seg altså å stjele hvis
+
+\[ L \;>\; V. \]
+
+Eksempel: en tilrettelegger kan velge ærlighet (100 i honorar) eller bedrageri (stikke av med 1 000, men miste framtidige kunder verdt 2 000); hen forblir ærlig fordi \(V = 2000 > 1000 = L\).
+
+Vil staten gjøre markedet upålitelig for unndrageren selv, kan den vippe ulikheten mot tyveri – senke \(V\) eller heve \(L\):
+
+*Senke \(V\).* Gjøre et brudd mindre synlig, så omdømmetapet uteblir (svekke rating- og sertifiseringssystemer som ellers ville avslørt en som stjeler – samme omdømmeinfrastruktur som angripes i «ikke angi»), eller gjøre selve omdømmet mindre verdt (øke sjansen for at aktøren mister retten til å operere, så framtiden – og dermed ryktet – blir mindre verdt).
+
+*Heve \(L\).* Øke det tilretteleggeren sitter igjen med ved å stjele, for eksempel la tilretteleggeren beholde midler hen tar kontroll over. Loven trekker i samme retning: en avtale med ulovlig formål håndheves ikke av domstolene (pactum turpe), så kunden får ikke rettens hjelp til å kreve midlene tilbake – tyveriet er i praksis allerede uten rettslig risiko.
+
+*Store og små aktører.* En stor, veletablert aktør stjeler sjelden – den lovlige virksomheten er langt mer verdt enn å bedra én kunde (\(V\) er svært høy) – så tyveririsikoen er størst hos mindre aktører uten et rykte å miste. Men lykkes staten med å presse de store, anerkjente institusjonene ut, flytter virksomheten til mindre og mindre anerkjente aktører – og der kan tyveri bli et reelt problem for kunden, siden disse ikke har et verdifullt omdømme å miste.
+
+#+end_examplesolution

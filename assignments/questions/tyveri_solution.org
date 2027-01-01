@@ -1,0 +1,85 @@
+#+TITLE: Tyveri
+#+SUBTITLE: Eksempelsvar
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+Hvorfor er tyveri straffbart? Forklar ved hjelp av økonomisk teori.
+
+# SINGLE SOURCE: the book (ch. 11) pulls the two blocks below into its
+# exam-question boxes via build/inject_oving.py, and the student site renders
+# them as boxes too. Keep sub-points as *bold lead-ins* (not ** headings) so the
+# content is valid inside the book's example-solution block. Edit the solution
+# HERE — the book copy is generated.
+
+#+begin_goodanswer
+Et godt svar bruker nytte-kostnadsanalyse, supplert med teorien om rasjonelle
+kriminelle for å forklare avskrekking i forventningsverdi-termer. Nytten ved å
+kriminalisere er reduksjonen i tyveriets reelle kostnader: feilallokering av ressurser
+(tingen er verdt mer for eieren enn for tyven), svekkede investeringsinsentiver, reelle
+beskyttelseskostnader, og ressursene som går med til selve tyveriet (innbrudd, skjuling,
+frakt) – rene sløsekostnader. Disse veies mot kostnaden ved håndheving og straff (politi,
+rettssystem og fengsel, der frihetsberøvelsen er en reell kostnad). Et sterkt svar
+forklarer at avskrekkingen er det som gjør nytten realiserbar, og påpeker at god
+avskrekking kan holde de faktiske håndhevingskostnadene lave fordi få tyverier begås.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker nytte-kostnadsanalyse, supplert med teorien om rasjonelle kriminelle for å
+forklare avskrekking i forventningsverdi-termer. La oss bruke et tyveri av en laptop fra
+en bedrift som eksempel.
+
+*Nytten ved at tyveri er straffbart* er en reduksjon i kostnadene forbundet med tyveri.
+Vi kan se for oss fire slike kostnader:
+
+*1. Feilallokering av ressurser.* Når tyven stjeler laptopen, overføres denne ressursen
+fra bedriften til tyven uten bedriftens samtykke. Laptopen har en spesifikk verdi for
+bedriften, da den inneholder spesialtilpasset programvare, data og pågående arbeid. For
+tyven har den kanskje bare verdi som et objekt som kan selges raskt for kontanter. Denne
+forskjellen i verdsettelse viser at ressursen nå brukes langt mindre effektivt, og det
+går tapt økonomisk verdi i samfunnet.
+
+*2. Manglende insentiv for investering.* Hvis tyveri var utbredt, ville bedriften ha
+mindre insentiv til å investere i dyrt utstyr som laptoper, og ville nøle med å påta seg
+komplekse eller langvarige prosjekter, vel vitende om at ressursene kan bli stjålet. Det
+gir lavere investering i teknologi og innovasjon, som igjen reduserer den generelle
+økonomiske aktiviteten og velstanden.
+
+*3. Økte kostnader for beskyttelse.* Som en konsekvens av tyveriet må bedriften bruke
+ekstra ressurser på sikkerhetstiltak – alarmsystem, sikkerhetsprogramvare eller vektere.
+Disse kostnadene bidrar ikke direkte til produktive aktiviteter; i stedet for å utvikle
+nye produkter må bedriften bruke midler på å beskytte seg mot fremtidige tyverier.
+
+*4. Kostnader ved selve tyveriet.* Tyven pådrar seg også kostnader ved å gjennomføre
+handlingen – å bryte seg inn, skjule spor og transportere byttet. Disse ressursene (tid,
+verktøy, fysisk innsats) er samfunnsøkonomisk sett rene sløsekostnader: de skaper ingen
+verdi, men brukes utelukkende for å muliggjøre en ulovlig overføring av eiendom. I
+motsetning til kostnader ved produksjon eller handel, som kan gi verdiskaping, har slike
+innbruddskostnader ingen produktiv funksjon og utgjør en ren reduksjon av samfunnets
+totale ressurser.
+
+*Kostnadene ved at tyveri er straffbart* er ressursene som går med til å håndheve
+forbudet:
+
+- Politiarbeid :: Det krever ressurser å forebygge, etterforske og pågripe personer som
+  begår tyveri – lønn til politibetjenter, utstyr, kjøretøy og overvåking.
+- Rettssystemet :: Tyveri må håndteres i rettssystemet, med kostnader til dommere,
+  advokater, rettssaler og administrasjon av forhandlingene.
+- Straff :: En dom kan medføre fengselsstraff. Fengsling krever ressurser til å drive
+  fengsler og fører til at den dømte ikke kan arbeide. Frihetsberøvelsen er også en stor
+  kostnad.
+
+*Avskrekking.* At tyveri gjøres straffbart, gir bare en gevinst dersom kriminelle faktisk
+responderer på straff. Etter teorien om rasjonelle kriminelle stjeler tyven når
+\((1-P)G > PT\), der \(G\) er utbyttet, \(P\) er sannsynligheten for å bli tatt og \(T\)
+straffen. Kriminalisering hever den forventede straffen \(PT\) og reduserer dermed antall
+tyverier. Det er nettopp denne avskrekkingen som gjør at nytten ved å kriminalisere kan
+realiseres i det hele tatt. Er straffen avskrekkende nok, blir dessuten selve
+håndhevingskostnadene relativt små, siden få begår tyveri og det dermed blir få saker å
+etterforske, få rettssaker og få fengselsdommer.
+
+*Oppsummering.* Tyveri bør (ifølge økonomisk teori) være straffbart dersom kostnadene
+forbundet med tyveri er høyere enn kostnadene forbundet med å straffe det. Man kan
+argumentere for at de økonomiske kostnadene ved tyveri beskrevet over er langt større enn
+kostnadene ved håndheving og straff.
+#+end_examplesolution

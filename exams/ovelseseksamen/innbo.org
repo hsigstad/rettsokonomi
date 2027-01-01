@@ -1,0 +1,41 @@
+#+TITLE: Eksamenøving Rettsøkonomi1 - Rettsøkonomi
+#+DATE: 
+#+AUTHOR: Henrik Sigstad
+#+OPTIONS: num:nil
+
+* Retningslinjer for besvarelse av eksamen
+
+Det er din oppgave å vise at du har forstått kursmaterialet. Svar på
+spørsmålene på en måte som viser din forståelse:
+
+1. Bruk konkrete eksempler som er relevante for spørsmålet. (Hvis dine
+   eksempler er knyttet til den spesifikke saken som diskuteres i
+   spørsmålet, viser du at du ikke bare har memorert kursmaterialet,
+   men at du har forstått det).
+
+2. Det er en god idé å bruke konkrete numeriske eksempler for å
+   tydeliggjøre poengene dine.
+
+3. Bruk eksplisitt teorien som er diskutert i kurset i dine svar. For
+   eksempel, hvis svaret ditt baserer seg på nytte-kostnadsanalyse,
+   oppgi eksplisitt at du bruker nytte-kostnadsanalyse og forklar
+   hvorfor det er relevant.
+
+4. Oppgi eksplisitt forutsetningene bak analysen din. Hvis mulig,
+   oppgi også hvordan konklusjonene dine ville endres dersom
+   forutsetningene ikke holder.
+
+\clearpage
+
+* Innboforsikring og forsikringssvindel
+
+Selskapet *TryggBolig AS* tilbyr innboforsikring til privatpersoner. De siste årene har flere kunder valgt å stå uten forsikring, samtidig som antallet store skadeutbetalinger har økt.  
+Bransjen rapporterer også om økende forekomst av forsikringssvindel, særlig ved påståtte tyverier og brannskader. Enkelte kunder har fått avslag fordi selskapet mener skadene ikke er tilstrekkelig dokumentert.
+
+Ledelsen i TryggBolig AS vurderer nå ulike tiltak for å redusere svindel, styrke lønnsomheten og sikre tilliten til selskapet. Samtidig vurderer myndighetene å gjøre innboforsikring obligatorisk for alle husholdninger.  
+Du er ansatt som økonomisk rådgiver og blir bedt om å gi en faglig vurdering av situasjonen.
+
+1. (25 poeng). Et økende antall husholdninger står uten innboforsikring. Myndighetene vurderer derfor å innføre krav om obligatorisk forsikring for alle. Forslaget har skapt politisk debatt: Partier på høyresiden advarer mot statlig inngripen i et privat marked, mens partier på venstresiden mener at en slik ordning er nødvendig for å sikre sosial trygghet. Diskuter forslaget ved hjelp av økonomisk teori.
+2. (25 poeng). TryggBolig AS oppdager at enkelte kunder systematisk overdriver tap for å få høyere erstatning. Drøft hvordan forsikringsselskapet bør utforme sine reaksjoner og kontrollrutiner for å redusere omfanget av slik atferd.
+3. (25 poeng). TryggBolig AS vurderer å innføre en klausul i forsikringsavtalen som krever at alle kunder installerer en FG-godkjent sikkerhetslås til en kostnad på minst 7 000 kroner. Installasjonen vil i mange tilfeller kreve utskifting av dør. Hvilke faktorer avgjør om TryggBolig burde inkludere en slik klausul. Diskuter ved hjelp av økonomisk teori.
+4. (25 poeng). Etter flere tilfeller av mistenkt forsikringssvindel vurderer TryggBolig AS hvordan de bør håndtere tvister med kunder som får avslag på erstatning. I ett tilfelle hevder en kunde at en brann ødela innboet, men selskapet mener brannen var påsatt og har avslått utbetaling. Kunden varsler søksmål. Selskapet kan enten inngå forlik for å unngå rettssak, eller nekte utbetaling og risikere søksmål. Diskuter hvilken strategi TryggBolig AS bør velge ved hjelp av økonomisk teori.

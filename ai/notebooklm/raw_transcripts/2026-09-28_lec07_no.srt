@@ -1,0 +1,2229 @@
+1
+00:02:21,070 --> 00:02:28,430
+[Transcrição gerada automaticamente. Podem ter sido aplicadas edições para maior clareza.]
+Okay, så i dag skal vi gå gjennom en løsning på et annet sted hvis fem eller hele løsningen ligger ute.
+
+2
+00:02:31,630 --> 00:02:40,150
+På en måte, når dere. Går inn på nettsiden her, så skal dere finne løsningen.
+
+3
+00:02:44,190 --> 00:02:48,230
+Her. Her ser dere mitt svar.
+
+4
+00:02:48,550 --> 00:02:56,050
+Som vanlig, hvor måtte jeg vise hvordan? Her er det ganske kort, men likevel så er dette bra nok.
+
+5
+00:02:56,250 --> 00:02:59,610
+For drøyt. For et ansvar, selvfølgelig.
+
+6
+00:03:01,490 --> 00:03:10,690
+Man kan godt skrive mer om dette, men dette er på en måte de punktene som jeg ville hatt med meg hvordan man skal bruke teorien.
+
+7
+00:03:11,890 --> 00:03:15,250
+Men la meg gå gjennom også når vi tar i forelesningen.
+
+8
+00:03:18,570 --> 00:03:28,130
+Så det første spørsmålet var da. Om rederiet som leier ut dette skipet burde være ansvarlig for vedlikeholdet?
+
+9
+00:03:31,250 --> 00:03:37,370
+Og du skal svare på dette på vegne av de som skal leie.
+
+10
+00:03:38,090 --> 00:03:43,490
+Hva er best for de som leier skipet? Og da bruker jeg økonomisk teori.
+
+11
+00:03:45,610 --> 00:03:56,170
+Og akkurat som dette skal løses på akkurat samme måte som som det spørsmålet om hvem Peder eller Martin skal frakte båten fra Kristiansand til Oslo.
+
+12
+00:03:57,410 --> 00:04:05,290
+Man skal bruke en nytte kostnadsanalyse og se hva er det som reduserer de totale kostnadene, og man burde velge den klausulen.
+
+13
+00:04:09,010 --> 00:04:14,250
+Dette er nesten alltid når det gjelder når dere skal analysere kontrakter.
+
+14
+00:04:14,690 --> 00:04:19,610
+Hva er en god klausul i en kontrakt så er det nesten alltid dette dere må bruke.
+
+15
+00:04:19,930 --> 00:04:27,890
+Dere må tenke Hva er det som reduserer den totale den samlede kostnaden eller maksimerer den totale nytten ved kontrakten?
+
+16
+00:04:28,850 --> 00:04:32,050
+Og man burde gå for den strategien som gjør det. Hvorfor?
+
+17
+00:04:32,810 --> 00:04:39,930
+Fordi hvis man gjør det, så kan man på en måte justere prisen i kontrakten sånn at begge partene får en bedre deal.
+
+18
+00:04:45,090 --> 00:04:54,530
+Sånn at begge sider i en kontrakt hvor de egentlig er enige om hvilke klausuler som skal inkluderes, bortsett fra prisen.
+
+19
+00:04:56,090 --> 00:05:02,050
+I dette. Denne oppgaven har det ikke noe å si egentlig om du representerer leietakeren eller rederiet.
+
+20
+00:05:03,170 --> 00:05:10,570
+Svaret ville vært det samme at i dette tilfellet sannsynligvis best at leietaker tar vedlikeholdet.
+
+21
+00:05:15,090 --> 00:05:20,010
+Hvis dere da klarer å argumentere for at det reduserer kostnadene, hvis dere tenker at det er billigst totalt,
+
+22
+00:05:20,970 --> 00:05:26,090
+at reder da har ansvaret for vedlikeholdet, så burde det være svaret.
+
+23
+00:05:33,010 --> 00:05:36,810
+Okay, så her er det bare veldig enkelt. Eksempel. Dette er akkurat det vi gjorde på Peder og Martin.
+
+24
+00:05:37,090 --> 00:05:41,890
+La oss si bare kostnadene ved vedlikehold er forskjellig. Det kan være i dette tilfellet,
+
+25
+00:05:42,290 --> 00:05:48,930
+og kanskje det er billigere for rederiet å gjøre vedlikeholdet fordi de har mer tilgang til kompetanse, eller de kjenner skipet sitt.
+
+26
+00:05:49,530 --> 00:05:54,320
+Det Kunne vært et argument for at rederiet burde ha det ansvaret, fordi det er billigere for dem å gjøre det.
+
+27
+00:05:56,640 --> 00:05:59,760
+Det koster 200 for leietaker, men 100 for rederiet.
+
+28
+00:06:02,800 --> 00:06:08,240
+Da vil det lønne seg at rederiet tar på seg ansvaret, og man kan da justere prisen sånn at begge sider får det bedre.
+
+29
+00:06:09,080 --> 00:06:14,200
+Sånn at antall leieprisen ville vært tusen om leietaker hadde hatt ansvaret.
+
+30
+00:06:16,080 --> 00:06:27,840
+Hvis man da i stedet flytter ansvaret over til reder, og sparer man 100, så kan man dele den 100 mellom seg, sånn at man kan øke prisen til 1150.
+
+31
+00:06:30,080 --> 00:06:35,680
+Det er bedre for leietaker fordi de betaler 150 istedenfor tusen som du betalte før pluss til 200 for vedlikeholdet.
+
+32
+00:06:37,040 --> 00:06:47,400
+Og det er bedre for reder, som da sitter igjen med 1050, som er prisnivået minus det de betaler for vedlikehold.
+
+33
+00:06:48,080 --> 00:07:00,640
+Så begge sider får 50 bedre, sånn at ideen er er at hvis disse er billigere over hodet at reder tar ansvaret, så er det det beste for begge parter.
+
+34
+00:07:00,880 --> 00:07:02,840
+Vil man justere prisen sånn at begge får en bedre bil?
+
+35
+00:07:05,520 --> 00:07:10,960
+I dette tilfellet så kan man kanskje argumentere for at det er billigst at leietaker tar ansvaret.
+
+36
+00:07:13,960 --> 00:07:17,600
+Og kanskje den viktigste grunnen, eller en grunn er at de måtte.
+
+37
+00:07:18,760 --> 00:07:28,080
+De er på en måte nærmere skipet. Det ville kanskje vært kostbart for rederne å sende noen ut til et skip som er på en måte langt ute på havet et sted,
+
+38
+00:07:28,280 --> 00:07:33,640
+mens mens de som leier kanskje allerede har mannskap om bord som kan ta seg av en del vedlikehold.
+
+39
+00:07:35,200 --> 00:07:42,360
+Det andre poenget er, som er et poeng som ikke er i den enkle Peder og Marte Kontrakten som vi så på i forelesning,
+
+40
+00:07:42,960 --> 00:07:45,920
+er insentivene til å faktisk ta godt vare på skipet.
+
+41
+00:07:47,800 --> 00:07:59,200
+Så hvis reder hadde hatt ansvaret for vedlikeholdet, så kunne man tenke seg at leietaker vil være mer uforsiktig og på en måte overbelaster skipet,
+
+42
+00:07:59,480 --> 00:08:01,640
+gjør at det blir mer mer skader som trenger mer vedlikehold.
+
+43
+00:08:04,880 --> 00:08:09,600
+Så dette er på en måte det ekstra momentet som jeg håper at noen, i hvert fall noen av dere, så.
+
+44
+00:08:15,400 --> 00:08:19,400
+Så i mitt svar så skal det være noen taleksempler som viser dette. Hvordan?
+
+45
+00:08:19,840 --> 00:08:29,880
+På en måte. Det kan være effektivt for den som faktisk kan begrense kostnadene ved mer forsiktig bruk.
+
+46
+00:08:30,200 --> 00:08:34,920
+Begrenser vedlikeholdskostnadene ved med mer forsiktig bruk har ansvaret for kostnader,
+
+47
+00:08:35,320 --> 00:08:42,640
+fordi på den måten så bruker de skipet på en måte som reduserer de totale kostnadene ved å være forsiktig og vedlikehold.
+
+48
+00:08:45,730 --> 00:08:54,850
+Noen spørsmål. Sånn at mitt svar til sjefen var at det ville ikke være lurt.
+
+49
+00:08:55,050 --> 00:08:58,610
+Det høres kanskje lurt ut at Reidar tar på seg det, fordi da sparer man de pengene.
+
+50
+00:08:59,330 --> 00:09:07,090
+Men man må tenke. Tenke at hvis man har den klausulen om at reder har ansvaret for vedlikehold, så vil man kanskje være mindre forsiktig.
+
+51
+00:09:07,890 --> 00:09:15,410
+Reder vil da måtte betale mye i vedlikehold, og derfor vil reder kreve en høyere pris sånn at man ender opp med en dårligere tid.
+
+52
+00:09:18,570 --> 00:09:24,450
+Selvfølgelig kan dere ende opp med å konkludere at det er best at reder har vedlikeholdsansvaret.
+
+53
+00:09:26,050 --> 00:09:34,210
+Hva dere ender opp med som konklusjon har ikke så mye å si, så lenge dere klarer å bruke økonomisk teori til å til å forsvare det dere ender opp med,
+
+54
+00:09:34,330 --> 00:09:36,450
+Og det kan godt hende at dere ender opp med et svar som er sånn.
+
+55
+00:09:36,730 --> 00:09:42,690
+Det avhenger av dette, og dette brettet for eksempel, avhenger av kanskje noen typer vedlikehold.
+
+56
+00:09:43,530 --> 00:09:47,980
+Vil det ville være bedre av leder. Gjør hvis de har veldig spesifikk kompetanse om skipet, for eksempel.
+
+57
+00:09:50,820 --> 00:09:54,060
+Er det noen spørsmål om denne oppgaven?
+
+58
+00:10:05,780 --> 00:10:13,300
+Typisk i disse. Bare for å knytte det til virkeligheten, så er det typisk sånn at leietaker har det ansvaret i praksis i slike kontrakter.
+
+59
+00:10:19,260 --> 00:10:22,340
+Men det kan også være på en måte at man har noen sterkere studier,
+
+60
+00:10:22,620 --> 00:10:26,420
+sånn at rederen skal bære kostnadene ved større strukturelle operasjoner på en måte.
+
+61
+00:10:27,180 --> 00:10:37,620
+Dette er et eksempel på en type sær klausul som kan legge til for enkelte typer vedlikehold, hvorav det kan være av forskjellige grunner.
+
+62
+00:10:37,900 --> 00:10:39,380
+Best at reder har alt for det.
+
+63
+00:10:44,730 --> 00:10:52,410
+Så er det forutsett at slike reparasjoner ikke kan tilskrives befrakterens uaktsomhet, sånn at hvis man har vært uforsiktig med skipet og fører til,
+
+64
+00:10:53,130 --> 00:10:57,810
+og det fører til disse store kostnadene, så er det leietaker som skal betale for det.
+
+65
+00:10:58,850 --> 00:11:07,930
+Som også knytter dette til insentivene og det at man ikke ønsker at leietaker skal være uforsiktig for skipet.
+
+66
+00:11:13,770 --> 00:11:17,970
+Andre oppgaven er veldig lik, så jeg skal være litt raskere gjennom den.
+
+67
+00:11:18,730 --> 00:11:26,330
+Den handler da om ulykker. Hvem skal betale for ulykker, og da må man bruke akkurat samme metode og se på hvilke.
+
+68
+00:11:27,250 --> 00:11:31,970
+Hvilken klausul vil redusere de totale kostnadene ved forsiktighet og ulykker,
+
+69
+00:11:33,370 --> 00:11:43,450
+Og disse ulykkene kan være veldig kostbare og problemer hvis En reder har ansvaret for å betale for disse ulykkene,
+
+70
+00:11:43,850 --> 00:11:51,890
+så kan man se for seg at leietaker vil være mer uforsiktig, og vi ender opp med flere ulykker som vil være veldig kostbart, sa hun.
+
+71
+00:11:53,170 --> 00:12:03,930
+På akkurat samme måte kan man argumentere at det er best at leietaker har ansvaret ved ulykker, bortsett fra ulykker som.
+
+72
+00:12:09,890 --> 00:12:15,570
+Bortsett fra ulykker som kanskje ikke kan knyttes til om leietaker har vært uforsiktig eller ikke,
+
+73
+00:12:15,690 --> 00:12:20,290
+men om om det er om det er problemer med båten som leietaker ikke kunne vite om,
+
+74
+00:12:20,450 --> 00:12:31,770
+som er på en måte som burde faller på på rederen, sånn at rederen har insentiver til å faktisk sørge for at båten er i er i god stand,
+
+75
+00:12:32,050 --> 00:12:44,810
+at det ikke er noen strukturelle feil med båten og så videre. Og der ser dere typisk talleksempel som jeg pleier å sette opp i mine svar.
+
+76
+00:12:45,170 --> 00:12:50,970
+Dere må ikke gjøre det på eksamen, men det er fint hvis dere gjør det, for da kommer det veldig tydelig fram hva dere tenker.
+
+77
+00:12:52,530 --> 00:12:58,770
+Og her er jeg bare anta at man kan være forsiktig eller ikke forsiktig. Hvis man er forsiktig koster det tid.
+
+78
+00:12:59,450 --> 00:13:06,130
+Det reduserer sannsynligheten for kollisjon fra en procent til noll komma en procent, og disse kollisjonene koster 10:00.
+
+79
+00:13:08,250 --> 00:13:14,890
+Og hvis man er forsiktig her, vil det lønne seg å være forsiktig, fordi for å spare de totale kostnadene,
+
+80
+00:13:16,730 --> 00:13:26,210
+fordi de kostnadene tid er mye mindre enn noll komma ni prosentpoeng økning i sannsynlighet for en så dyr kollisjon,
+
+81
+00:13:27,210 --> 00:13:34,890
+så det lønner seg å være forsiktig. Men hvis leietaker ikke betaler for det for disse ulykkene, så vil det ikke være forsiktige.
+
+82
+00:13:35,570 --> 00:13:40,610
+Da vil du måtte ha insentiver til å ta litt sjanser, og det vil føre til.
+
+83
+00:13:43,810 --> 00:13:44,810
+Veldig dyre ulykker.
+
+84
+00:13:45,690 --> 00:13:54,170
+Og siden reder forstår dette, så vil reder ville kreve en høyere leiepris for å bli kompensert for å betale for disse store ulykkene,
+
+85
+00:13:55,810 --> 00:14:03,490
+sånn at det er ikke fordelaktig for leietaker å argumentere for en klausul hvor reder har ansvaret hvis det skjer en ulykke.
+
+86
+00:14:04,090 --> 00:14:09,850
+De burde skjønne at det er best for oss at vi tar det ansvaret for ulykken selv, fordi da kan vi få en billigere pris.
+
+87
+00:14:15,530 --> 00:14:34,010
+Spørsmål. Dette er veldig enkel økonomisk teori som får som hjelper oss til å forstå klausuler i kontrakter som ville vært vanskelig å.
+
+88
+00:14:37,660 --> 00:14:46,060
+Men man har på en måte en intuitiv forståelse at den som har den i en kontrakten som må føre til en kostnad, burde ha ansvaret for de kostnadene.
+
+89
+00:14:48,740 --> 00:14:52,500
+Men dette gir oss et presist språk til å snakke om dette.
+
+90
+00:14:58,020 --> 00:15:06,740
+Dere skal på eksamen. Klare å diskutere en hvilken som helst klausul i en kontrakt på denne måten.
+
+91
+00:15:08,500 --> 00:15:17,300
+Vi skal se til neste uke. Skal vi si en. Et perspektivty som dere kan trekke inn når dere diskuterer klausuler.
+
+92
+00:15:17,820 --> 00:15:31,140
+Men dette er hoved hovedpoenget. Så det at dette her er et generelt prinsipp som vi kaller minstekostnadsprinsippet i boka.
+
+93
+00:15:31,420 --> 00:15:34,190
+Dere trenger ikke å sitere det prinsippet på eksamen eller ikke, men.
+
+94
+00:15:36,710 --> 00:15:47,350
+Veldig ofte er det den som billigst kan avverge eller bære en risiko som burde bære den, fordi da reduserer man de totale kostnadene i kontrakten.
+
+95
+00:15:49,910 --> 00:15:56,470
+Fordi man gir insentiv til dem som kan redusere risikoen til å faktisk redusere risikoen.
+
+96
+00:15:56,830 --> 00:16:05,310
+Så da er det ser man både. Da reduserer man disse kostnadene ved ulykker eller vedlikehold, eller andre andre typer risiko.
+
+97
+00:16:14,630 --> 00:16:18,750
+Dette finner man også i standardkontrakter, og at at det er.
+
+98
+00:16:22,190 --> 00:16:25,230
+Gjerne leietaker som har ansvaret ved disse ulykkene.
+
+99
+00:16:27,830 --> 00:16:35,140
+Men her er et eksempel dersom tap oppstår som følge av teknisk svikt eller konstruksjonsfeil ved fartøyet, kan eieren bære ansvaret for dette.
+
+100
+00:16:35,940 --> 00:16:41,860
+Hvis det er en ulykke som skjer på grunn av at eieren har gjort en dårlig jobb i å gi,
+
+101
+00:16:41,980 --> 00:16:46,660
+og på en måte sørge for at skipet er i god stand før de leier ut, så er det eier som burde betale.
+
+102
+00:16:47,820 --> 00:16:54,380
+Det gir eieren insentiver til å faktisk sørge for at det ikke er konstruksjonsfeil i skipet.
+
+103
+00:16:55,660 --> 00:16:59,820
+Hvis ikke, så kunne man tenke seg at redere leier ut skip hvor de vet at det kanskje er feil,
+
+104
+00:17:00,220 --> 00:17:03,700
+men de vet at hvis det skjer en ulykke, så er det leietaker som betaler.
+
+105
+00:17:07,300 --> 00:17:13,820
+Hvis leietaker forstår det, så kan de på en måte kreve en lavere pris leiepris for å kompensere for at de
+
+106
+00:17:13,940 --> 00:17:18,820
+kanskje må betale for disse veldig kostbare ulykkene som ikke de kan kontrollere.
+
+107
+00:17:25,140 --> 00:17:29,500
+En siste faktor som man kan trekke inn er risikovilje. Hmm.
+
+108
+00:17:31,900 --> 00:17:39,540
+Hvem er villig til å bære en bære den risikoen som hadde for noen type ulykker som på en måte ingen kan kontrollere?
+
+109
+00:17:40,060 --> 00:17:49,220
+For eksempel hvis det er store naturkatastrofer eller krig, så kanskje, så er det det ingen som kan på en måte redusere de kostnadene.
+
+110
+00:17:50,540 --> 00:17:55,820
+Det er ikke en leietaker eller reder som har ansvaret for denne naturkatastrofen som inntreffer.
+
+111
+00:17:57,260 --> 00:18:03,980
+Kanskje da. Da kan man kanskje se på hvem som er villig, som er, som har mulighet til å bære denne risikoen.
+
+112
+00:18:04,740 --> 00:18:06,020
+Og hvem er det som kan forsikre seg billigst?
+
+113
+00:18:06,420 --> 00:18:17,140
+For eksempel mens jeg tror ikke at naturkatastrofer og krig, så kan man jo se for seg at leietaker kan begrense de kostnadene ved å.
+
+114
+00:18:20,220 --> 00:18:23,260
+Måtte. Hvis man kan forutsi noe av de katastrofene,
+
+115
+00:18:24,940 --> 00:18:33,900
+eller man vet at her er det et krigsområde her hvor man allikevel kjører gjennom et krigsområde, så burde man kanskje ha ansvaret.
+
+116
+00:18:40,740 --> 00:19:12,220
+Okay? Så la oss nå kort diskutere eksamen neste eksamensøving som er en tilsvarende.
+
+117
+00:19:15,660 --> 00:19:18,660
+Et tilsvarende spørsmål Hva er en god klausul i en kontrakt?
+
+118
+00:19:21,580 --> 00:19:25,700
+Så vi skal ikke. Jeg skal ikke gi dere svaret på denne, men vi skal, Jeg skal la dere diskutere det,
+
+119
+00:19:26,830 --> 00:19:31,350
+Så kan dere prøve å løse den frem til neste uke, og så kommer jeg til å gi dere min løsning.
+
+120
+00:19:38,230 --> 00:19:44,750
+Så dette handler da om oppkjøp av en bedrift som kjøper opp en annen bedrift.
+
+121
+00:19:46,710 --> 00:19:54,670
+Dette er veldig, veldig kostbare transaksjoner, typisk som krever ekstremt mye arbeid fra advokater og diverse.
+
+122
+00:19:57,430 --> 00:20:07,910
+Og disse kontraktene i seg selv er jo veldig komplekse og går over 100 hundrevis av sider, men likevel så skal vi på en måte.
+
+123
+00:20:11,910 --> 00:20:21,430
+Dere skal kunne klare å bruke økonomisk teori til å. Gi mening ut av disse kontraktene, og hvorfor en klausul er med og ikke.
+
+124
+00:20:23,470 --> 00:20:31,960
+Så det er den oppgaven. Denne oppgaven handler om hvilke garantier som selger hvordan.
+
+125
+00:20:32,400 --> 00:20:41,680
+Med så typisk. Når man selger en bedrift til en oppkjøper, så har man inkluderer man visse garantier.
+
+126
+00:20:45,360 --> 00:20:53,520
+Og. Denne oppgaven er en fiktiv bedrift, Norsk Teknologi AS, som skal bli kjøpt opp av et utenlandsk selskap.
+
+127
+00:20:56,000 --> 00:21:10,200
+De driver med teknologi. Kjøperne er bekymret for en del risikomomenter som knyttet til til denne norske bedriften, blant annet.
+
+128
+00:21:10,560 --> 00:21:14,200
+Kanskje er det mulige patentkrav fra konkurrenter?
+
+129
+00:21:15,080 --> 00:21:18,200
+Er på en måte teknologien veldig lik opp mot konkurrentene?
+
+130
+00:21:19,160 --> 00:21:26,590
+Er det sannsynlighet for at de kommer med søksmål knyttet til at de har kopiert teknologien til konkurrenter.
+
+131
+00:21:28,590 --> 00:21:33,630
+De er bekymret for at kanskje etterspørselen etter denne teknologien vil gå ned over tid.
+
+132
+00:21:36,310 --> 00:21:38,350
+De er også bekymret for at når de skal slå sammen disse selskapene,
+
+133
+00:21:38,870 --> 00:21:43,230
+at kulturforskjellene mellom selskapene gjør det vanskelig å få dem til å fungere sammen.
+
+134
+00:21:44,590 --> 00:21:45,990
+De er bekymret over fremtidige skattekrav.
+
+135
+00:21:48,630 --> 00:21:58,470
+Har denne norske bedriften beveget seg i gråsonen hva gjelder skatt, og kan det komme en stor skattesmell fra norske skattemyndigheter?
+
+136
+00:22:00,070 --> 00:22:07,070
+De er også bekymret for fremtidige EU regler som kan gjøre teknologien ulovlig.
+
+137
+00:22:07,710 --> 00:22:13,150
+Så se for dere for eksempel GDPR type regler eller som kan komme det.
+
+138
+00:22:15,070 --> 00:22:25,150
+Spørsmålet er Hvilke garantier burde selgeren? Hvilke av disse risikoene burde selgeren garantere for?
+
+139
+00:22:30,190 --> 00:22:38,150
+At den de garantiene betyr at hvis noen av disse risikoene inntreffer, så skal selgeren betale erstatning til kjøperen.
+
+140
+00:22:42,550 --> 00:22:45,750
+Så snakk sammen med hverandre.
+
+141
+00:22:47,670 --> 00:22:55,390
+Tenk på og tenk på hva dere føler de burde ta ansvar for og men også gjerne prøver å knytte til økonomisk teori.
+
+142
+00:22:56,070 --> 00:23:02,390
+Så bruk litt tid på å snakke sammen om hvilken av disse tingene dere tenker at de burde ta.
+
+143
+00:23:03,510 --> 00:23:11,270
+Hvor garantere? At det skulle skje en forening?
+
+144
+00:23:11,910 --> 00:23:16,350
+Det skjønner ikke hva de snakker. Om.
+
+145
+00:23:19,230 --> 00:23:26,190
+Du. Kan krysse av for like mye.
+
+146
+00:23:26,510 --> 00:23:30,750
+Hvis jeg skulle være så hadde jeg gått ikke vil se ut som en.
+
+147
+00:23:33,550 --> 00:23:43,310
+Fremtidig skatt lenger nedover. Et spørsmål. Jeg har tenkt å mestre naturen og rettstvist ikke skal komme på fremtidens skattekrav.
+
+148
+00:23:44,750 --> 00:23:50,830
+Å ha en kjempegod erstatningsordning rundt utgjør en.
+
+149
+00:23:53,790 --> 00:24:01,550
+Ganske viktig historisk utvikling. Jeg synes ikke det er det alltid, så det er spennende.
+
+150
+00:24:03,310 --> 00:24:09,910
+Nei, nei, det er ikke. Det er ikke sånn at skattereglene er som skapt for.
+
+151
+00:24:12,990 --> 00:24:21,510
+Oss som lever fremtidig og på baksmell Tilbakemeldingen Skal vi si Nei, det blir det ikke, for å si.
+
+152
+00:24:24,390 --> 00:24:29,550
+Det sånn. Det er. Slutt.
+
+153
+00:24:32,950 --> 00:24:43,150
+Det skal ikke skje. Nei.
+
+154
+00:24:50,110 --> 00:25:16,080
+Ja. Jeg vil gjerne høre hva dere tenker litt hvis dere deler hva dere har tenkt.
+
+155
+00:25:16,440 --> 00:25:19,840
+Jeg kommer ikke til å gi dere fullt svar, men jeg kan gi dere noen hint eller noen.
+
+156
+00:25:24,520 --> 00:25:29,440
+Noen hint om om dere er på riktig spor eller ikke. Er det noen som har lyst til å fortelle hva de tenker?
+
+157
+00:25:34,120 --> 00:25:42,080
+Det er bare to som har så langt. Her burde man, ja, man kan se at man kan velge mer enn én, ikke sant?
+
+158
+00:25:43,320 --> 00:25:50,400
+Her ser du ut som dere har valgt kun ett svar, men det skal være mulig å velge mer enn ett.
+
+159
+00:26:03,960 --> 00:26:16,730
+Er. Og så vil jeg fortelle hvorfor de tenker. Rettstvister om patentkrav de burde ta på seg erstatningsansvar for det.
+
+160
+00:26:45,290 --> 00:27:09,050
+Og vente til jeg får noe svar fra dere. Eventuelt fremtidige skattekrav.
+
+161
+00:27:09,690 --> 00:27:15,920
+Hvorfor tenker dere det gir mening at vi skal garantere for.
+
+162
+00:27:45,480 --> 00:27:45,880
+Den med skattekrav.
+
+163
+00:27:46,840 --> 00:27:57,040
+Hvis de ikke forteller alt de kan fortelle om sånne ting, så bør jo de ha et ansvar for det at de sier ifra om det som foreligger i selskapet.
+
+164
+00:27:59,080 --> 00:28:05,160
+Veldig bra. Dette handler litt om informasjon.
+
+165
+00:28:09,640 --> 00:28:17,320
+Det er på en måte. Ja, jeg skal ikke si alt for mye, men men.
+
+166
+00:28:17,960 --> 00:28:25,560
+Men du er vel inne på noe det Dette på en måte handler om at den som kjøper ikke vet mindre enn den som selger.
+
+167
+00:28:28,960 --> 00:28:34,280
+Så mitt tips er å tenke på denne typen her. Jeg måtte se om du ser paralleller til.
+
+168
+00:28:37,160 --> 00:28:43,440
+Til denne mannen som prøvde å selge en bil og vet mer om motoren til bilen enn det du vet i.
+
+169
+00:28:48,840 --> 00:28:50,840
+Det perspektivet. Dette er på en måte det andre perspektivet.
+
+170
+00:28:52,240 --> 00:28:59,840
+Det ene perspektivet som dere må bruke på på denne oppgaven, er det som vi så på i i denne.
+
+171
+00:29:04,560 --> 00:29:08,640
+Den forrige eksamens øvingen. Om om den. Om innleie av tankskip.
+
+172
+00:29:09,770 --> 00:29:14,090
+Nytte kostnadsanalyse. Hvilke klausuler er det som reduserer totale kostnader?
+
+173
+00:29:17,130 --> 00:29:25,890
+Tenk på insentivene og så videre i det innleie av tankskip eksempelet kunne.
+
+174
+00:29:27,570 --> 00:29:31,810
+Så var det viktig å tenke på insentivene til innleier til å være forsiktig med båten.
+
+175
+00:29:33,810 --> 00:29:39,330
+Her kan det være andre typer insentiver som spiller inn, som gjør at at en av deklausulene er.
+
+176
+00:29:40,370 --> 00:29:46,570
+Er det bra at selger tar på seg, eventuelt at det er bra at kjøper da passer for de kan kontrollere.
+
+177
+00:29:50,090 --> 00:29:53,090
+De kostnadene på en på en bedre på en bedre måte.
+
+178
+00:29:54,250 --> 00:30:00,810
+Så tenk på samme måte som ved tankskip, men også tenk på dette med asymmetrisk informasjon.
+
+179
+00:30:03,490 --> 00:30:09,160
+Her har vi ikke en veldig avansert teori. På dette.
+
+180
+00:30:11,840 --> 00:30:16,360
+Det finnes veldig avanserte økonomiske teorier på asymmetrisk informasjon og sånn.
+
+181
+00:30:16,600 --> 00:30:21,600
+Vi har ikke en veldig dyp teori på dette, men men.
+
+182
+00:30:22,120 --> 00:30:27,360
+Se hva vi snakket om i forelesning og hva som står i boka om asymmetrisk informasjon og hvordan dere kan bruke det.
+
+183
+00:30:30,520 --> 00:30:45,560
+Okay, det er mine to hint. Noen spørsmål? Okay, så bruk muligheten til å prøve å løse dette til neste gang.
+
+184
+00:30:45,760 --> 00:30:49,160
+Dette er på en måte deres mulighet til å øve til eksamen, så bruk den muligheten.
+
+185
+00:30:49,920 --> 00:31:10,970
+Som alltid og da så skal jeg gi dere svaret mitt svar neste uke. Så dere kommer til å få se veldig mye fancy genererte bilder fremover.
+
+186
+00:31:16,050 --> 00:31:20,730
+Jeg synes det er litt gøy at man kan illustrere slidesene sine på en veldig presis måte.
+
+187
+00:31:22,850 --> 00:31:27,250
+Vi skal nå gå tilbake til India og se hvordan det gikk med Telenor i India,
+
+188
+00:31:27,650 --> 00:31:34,170
+og hvordan de kan operere i India, selv om det er vanskelig å håndheve kontrakter der.
+
+189
+00:31:42,010 --> 00:31:49,210
+Så Som dere husker så gikk det dårlig for Telenor.
+
+190
+00:31:52,690 --> 00:31:55,530
+Den partneren, den indiske partneren som lovte at de hadde en lisens.
+
+191
+00:31:56,010 --> 00:32:05,250
+En mobillisens hadde de ikke allikevel, fordi den ble kansellert av indisk høyesterett på grunn av korrupsjon, Og de saksøkte.
+
+192
+00:32:07,130 --> 00:32:14,010
+De forsøkte å saksøke sin partner. Men, men, det gikk ikke så bra, fordi domstolene i India er veldig, veldig treige.
+
+193
+00:32:15,930 --> 00:32:22,210
+Og spørsmålet da er hva er det? Man kan gjøre?
+
+194
+00:32:22,890 --> 00:32:30,130
+Hvordan kan man organisere forretningene sine for å ikke havne i en situasjon hvor man trenger å håndheve en kontrakt?
+
+195
+00:32:34,690 --> 00:32:38,850
+Og da er det disse fem tingene som vi skal snakke oss gjennom.
+
+196
+00:32:40,130 --> 00:32:43,730
+Vi begynte å snakke om og unngå forsinket utveksling.
+
+197
+00:32:49,530 --> 00:32:54,770
+Og da hvor deponering eller scrol er en del av den løsningen.
+
+198
+00:32:55,250 --> 00:33:00,250
+Hvis man selv om man har en umiddelbar utveksling.
+
+199
+00:33:01,250 --> 00:33:07,820
+Telenor ville gitt En koffert med penger til Unitech, og Unitech ville gitt dem mobillisensen.
+
+200
+00:33:08,860 --> 00:33:14,500
+Nesten samtidig så kan man jo se for seg at selv at det ikke skjer helt samtidig.
+
+201
+00:33:15,500 --> 00:33:24,940
+Telenor først overfører, og i neste sekund så skal. Unitech gi lisensen etter at de har sjekket at det kommer inn på konto.
+
+202
+00:33:26,660 --> 00:33:30,940
+Men da kan jo Unitech bare stikke av og ikke gi dem lisensen.
+
+203
+00:33:32,380 --> 00:33:39,220
+Og for å løse det så kan man bruke en tredjepart hvor Telenor overfører pengene til en tredjepart som begge to stoler på.
+
+204
+00:33:40,340 --> 00:33:46,020
+Og etter at Telenor har fått lisensen, så sier de fra til den tredjeparten at nå har vi fått det.
+
+205
+00:33:46,500 --> 00:33:55,740
+Og da overfører den tredje parten til Unitech pengene, sånn at hvis man har denne type mer umiddelbar utveksling,
+
+206
+00:33:56,980 --> 00:34:03,410
+så trenger man ikke en Kontrakt hvor man trenger noen som begge to stoler på.
+
+207
+00:34:07,170 --> 00:34:11,130
+Så det er en måte å unngå å ha en kontrakt som man må håndheve.
+
+208
+00:34:13,930 --> 00:34:19,410
+I en domstol. Hmmm.
+
+209
+00:34:20,170 --> 00:34:29,050
+Problemet er at enkelte typer transaksjoner kan man ikke løse ved en slik umiddelbar utveksling.
+
+210
+00:34:30,490 --> 00:34:36,570
+Hmmm. Og et veldig godt eksempel på det er finans finans.
+
+211
+00:34:38,290 --> 00:34:41,850
+I finans så for eksempel låner banken ut penger til et selskap.
+
+212
+00:34:43,690 --> 00:34:47,330
+Selskapet investerer de pengene og så får banken tilbake senere.
+
+213
+00:34:48,450 --> 00:34:53,450
+Det er umulig å gjøre det om til en utveksling som er umiddelbart, eller å bruke escrow.
+
+214
+00:34:54,570 --> 00:34:58,170
+Når banken kunne satt de pengene inn på en konto til en tredjepart.
+
+215
+00:35:00,700 --> 00:35:06,020
+som har fått det tilbake. Med renter og med om fem år.
+
+216
+00:35:06,980 --> 00:35:13,980
+Det ville ikke vært en god løsning, fordi da ville ikke selskapet ha tilgang til de pengene som de faktisk trenger for å investere.
+
+217
+00:35:15,780 --> 00:35:22,420
+Finans er et veldig godt eksempel på en type handel som ikke går an å løse med en krone.
+
+218
+00:35:26,700 --> 00:35:33,580
+Og siden kontrakter er vanskelig å håndheve i India, så vil vi måtte forvente at finans er en sektor som er underutviklet i India.
+
+219
+00:35:35,060 --> 00:35:42,220
+Så la oss se på neste slide om det faktisk er sånn. Det er mye som tyder på det.
+
+220
+00:35:42,740 --> 00:35:55,780
+For eksempel, hvis man ser på utestående kreditt til privat sektor, så er vi i India 55 procent av BNP som er utestående lån.
+
+221
+00:35:56,540 --> 00:36:06,140
+I Norge er det tre ganger så mye. Ser man på renten på disse lånene, så er renta mye høyere i India enn i Norge, sånn at.
+
+222
+00:36:08,860 --> 00:36:12,580
+Finanssektoren er mye mer utviklet i Norge enn i India.
+
+223
+00:36:14,420 --> 00:36:19,940
+Og høyst sannsynlig så er en del av forklaringen på det at det er vanskelig å håndheve disse kontraktene.
+
+224
+00:36:20,380 --> 00:36:26,660
+Så hvis man da ikke låner ut penger noen, og de betaler ikke tilbake i India, så må de gå til domstolene.
+
+225
+00:36:27,180 --> 00:36:34,100
+Domstolene er veldig treige. Og det er umulig å løse dette med dype sko.
+
+226
+00:36:34,540 --> 00:36:40,500
+Eller for å drive med finans er man veldig avhengig av at rettssystemet fungerer.
+
+227
+00:36:44,860 --> 00:36:48,260
+Og man finner også innad i India at de stedene hvor man har raskere domstoler,
+
+228
+00:36:48,780 --> 00:36:53,740
+så har man mer eller eller hvis man av forskjellige grunner får raskere domstoler fordi
+
+229
+00:36:53,940 --> 00:36:58,500
+man får flere dommere til ett sted som fører det til mer banklån og tilgang til kreditt,
+
+230
+00:36:59,820 --> 00:37:08,780
+så det virker som det er en kausal sammenheng. Okay, så det var første punkt.
+
+231
+00:37:09,380 --> 00:37:15,860
+Det andre punktet er ikke. Jeg skal ikke snakke så mye om dette andre punktet, men det er at man kan jo gi en kontrakt.
+
+232
+00:37:16,260 --> 00:37:21,620
+Så kan man skrive inn en annen jurisdiksjon, for eksempel.
+
+233
+00:37:22,820 --> 00:37:27,140
+Man kan si at okay, hvis det er en eller annen konflikt relatert til denne kontrakten,
+
+234
+00:37:27,700 --> 00:37:36,220
+så så gjør vi det i Singapor i denne kommersielle domstolen som er veldig rask og som gir oss en avgjørelse veldig,
+
+235
+00:37:36,540 --> 00:37:44,660
+veldig raskt og som er som alle sto på. Problemet med dette er at etter at man har fått den dommen fra Singapore, så må man jo håndheve den dommen.
+
+236
+00:37:46,020 --> 00:37:54,510
+Denne denne domstolen i Singapore vil kunne gi deg et papir som sier at dette avgjorde vi, så må du ta det til den indiske domstolen,
+
+237
+00:37:54,910 --> 00:38:03,430
+eller faktisk, hvis vi, hvis ikke den andre siden, betaler frivillig, så må man ha en indisk dommer til å blokkere bankkontoer og sånne ting.
+
+238
+00:38:05,270 --> 00:38:08,710
+Så dette er en god idé, Men det er ikke det. Løser ikke alle problemene.
+
+239
+00:38:11,150 --> 00:38:20,230
+Hmmm. Så de brukte faktisk voldgift i Singapore i dette tilfellet.
+
+240
+00:38:20,670 --> 00:38:30,590
+Hva? Hvor? Hvordan det gikk, det vet jeg ikke. Den tredje løsningen er noe vi skal snakke mye mer om, som er relasjoner.
+
+241
+00:38:35,310 --> 00:38:43,350
+Så man skulle kanskje tenke seg at økonomer ikke har så mye å snakke, mye å si om relasjoner, Men vi har faktisk teorier på relasjoner.
+
+242
+00:38:44,150 --> 00:38:53,020
+Det er veldig enkel teori, selvfølgelig masse kompleksitet i relasjoner som den teorien ikke vil dekke, men den dekker noe av.
+
+243
+00:38:55,900 --> 00:39:00,620
+Essensen, I hvert fall sånn jeg ser det. Vi skal.
+
+244
+00:39:00,940 --> 00:39:05,780
+Dere skal nå få en etter hvert en økonomisk teori på hvordan relasjoner fungerer.
+
+245
+00:39:06,100 --> 00:39:08,420
+Når kan man stole på relasjonene sine,
+
+246
+00:39:08,660 --> 00:39:17,260
+og hvordan kan man da benytte seg av relasjoner til å gjøre forretninger der hvor det er vanskelig å håndheve kontrakten?
+
+247
+00:39:24,060 --> 00:39:30,900
+Okay, så husk dette veldig enkle spillet Telenor først investerer og så skaffer Unitech lisensen Eller ikke.
+
+248
+00:39:31,300 --> 00:39:34,620
+Det er vår veldig simpliserte og egentlig litt feilaktige.
+
+249
+00:39:40,020 --> 00:39:46,060
+Forenkling av av det som skjedde, men det gjør det på en måte enklere å snakke om.
+
+250
+00:39:49,100 --> 00:39:55,830
+Så antar jeg at de. Unitech og Telenor har en slags langsiktig relasjon forhold.
+
+251
+00:39:57,390 --> 00:40:00,830
+De vet at i fremtiden vil det være mange muligheter til å samarbeide.
+
+252
+00:40:04,310 --> 00:40:10,430
+Unitech vet at hvis de ikke holder det de lover, så er det sannsynlig at Telenor ikke vil samarbeide i fremtiden.
+
+253
+00:40:12,230 --> 00:40:21,150
+Poenget er at en denne type relasjon gjør at Unitech tenker at selv om det er fristende å bare stikke av med pengene,
+
+254
+00:40:21,830 --> 00:40:23,830
+så vil vi da ødelegge vår relasjon til Telenor,
+
+255
+00:40:24,310 --> 00:40:33,310
+og vi vil ikke få muligheten til å samarbeide med med Telenor i fremtiden, og fra den profitten som vi kan få i det partnere taper.
+
+256
+00:40:34,390 --> 00:40:40,390
+Det er på en måte. Ideen i.
+
+257
+00:40:45,510 --> 00:40:49,340
+I den kursboka som jeg har skrevet, så er det kapittel ni Gjentatte interaksjoner.
+
+258
+00:40:52,860 --> 00:40:56,460
+Dette kalles på fagspråket relasjonelle kontrakter.
+
+259
+00:40:57,020 --> 00:41:03,460
+Det er ikke en kontrakt man kan håndheve der, men er på en måte en måte å få til et samarbeid som ikke er avhengig av en.
+
+260
+00:41:05,860 --> 00:41:10,420
+En håndhevbar kontrakt, men er avhengig av at man har en relasjon hvor den relasjonen har en verdi i fremtiden,
+
+261
+00:41:10,900 --> 00:41:15,300
+sånn at man kan gi hverandre insentiver til å ikke lure hverandre fordi man vil opprettholde en god relasjon.
+
+262
+00:41:24,260 --> 00:41:30,220
+Så anta at det finnes veldig mange mulige lisenser. Muligheter for Unitech og Telenor å samarbeide om i fremtiden.
+
+263
+00:41:31,660 --> 00:41:33,620
+Med 90 procent sannsynlighet er det en ny mulighet,
+
+264
+00:41:35,140 --> 00:41:38,780
+og etter den muligheten så er det 99 procent sannsynlighet at det er en ny mulighet og sånn og så videre,
+
+265
+00:41:39,660 --> 00:41:44,540
+sånn at de potensielt kan samarbeide inn i evigheten. Selvfølgelig, I praksis vil det være slutt,
+
+266
+00:41:45,100 --> 00:41:51,560
+men la oss holde det enkelt og bare anta antatt at det alltid er 90 procent sannsynlighet for at ting kan finne en ny mulighet.
+
+267
+00:41:54,760 --> 00:42:00,880
+Og de da gjentar det samme spillet Telenor først investerer, så velger Hunitech og skaffer lisensen.
+
+268
+00:42:04,040 --> 00:42:08,800
+Hvis det fungerte bra, så vil Telenor investere i den andre lisensen.
+
+269
+00:42:10,320 --> 00:42:14,320
+Unitech velger å skaffe lisensen eller ikke, og så videre. Alt dette kan potensielt.
+
+270
+00:42:16,080 --> 00:42:22,080
+Dette foregår helt til med sannsynlighet ti procent. At det ikke er mer mulighet til å samarbeide bra rundt.
+
+271
+00:42:26,480 --> 00:42:30,000
+Så her kan man anta at Telenor kanskje vil følge denne strategien at de investerer.
+
+272
+00:42:31,040 --> 00:42:33,600
+Så lenge Unis ikke har holdt det de lovet i fortiden.
+
+273
+00:42:36,560 --> 00:42:43,480
+Hvis Unitech har brutt det de lovet, så vil de på en måte tenke at Unitech ikke er til å stole på og vil.
+
+274
+00:42:46,270 --> 00:42:56,310
+Ikke investere mer. Okay, så la oss nå se på insentivene til Unitech.
+
+275
+00:42:56,830 --> 00:43:12,350
+Gitt at Telenor oppfører seg på den måten. Hvis Unitech alltid leverer lisensen i fremtiden, så vil de i forventning tjene 05:50 fra lisens en.
+
+276
+00:43:13,910 --> 00:43:22,350
+Med 90 procent sannsynlighet er det en lisens to, hvor de også tjener 50. Ved 95 procent sannsynlighet igjen så er det 50 mer og så videre.
+
+277
+00:43:23,830 --> 00:43:29,590
+Hmmm. Denne type geometrisk sum har en veldig enkel formel.
+
+278
+00:43:31,550 --> 00:43:35,070
+Dere trenger ikke å bruke denne formelen til eksamen hvis dere ikke vil.
+
+279
+00:43:36,230 --> 00:43:39,550
+Det holder å bare sette opp dette uten å bruke denne formelen.
+
+280
+00:43:39,910 --> 00:43:52,720
+Men men, det er en veldig enkel formel som gjør gir et konkret svar som i dette tilfellet er 500, så verdien til forholdet til Telenor er verdt 500.
+
+281
+00:43:53,800 --> 00:43:58,400
+På grunnteksten, det er all mulige fremtidige muligheter til samarbeid.
+
+282
+00:44:01,120 --> 00:44:13,880
+Hvis de bryter det de lover, så vil de miste denne fremtidige profitten, og det er grunnen til at de kanskje vil holde det de lover.
+
+283
+00:44:14,520 --> 00:44:25,800
+Selv om Telenor ikke kan saksøke dem. Så med disse tallene.
+
+284
+00:44:30,280 --> 00:44:37,760
+Nå må dere huske disse tallene for å kunne svare på dette. Det burde det burde stått til tallene her, men prøv å huske disse tallene.
+
+285
+00:44:40,760 --> 00:44:47,880
+Dette er verdien av forholdet. Dette er spillet med disse insentivene.
+
+286
+00:44:49,200 --> 00:44:58,760
+Med disse tallene har United insentiver til å levere lisens nummer én eller ikke, så dere kan snakke sammen om det i pausen.
+
+287
+00:44:59,400 --> 01:01:01,620
+Og så tar vi å diskutere. Okay, så siste mulighet til å svare det er det.
+
+288
+01:01:01,780 --> 01:01:10,460
+Men jeg har ulike insentiver. Er denne relasjonen sterk nok til at mine mekanismer i timer til å levere lisensen?
+
+289
+01:01:15,180 --> 01:01:30,260
+Det gjenstår noen svar til. Ja.
+
+290
+01:01:31,900 --> 01:01:40,060
+Det riktige svaret er ja. Det gjør jeg ikke.
+
+291
+01:01:40,180 --> 01:01:45,580
+At United kan tjene på å ikke levere lisens én er 50 fordi.
+
+292
+01:01:48,300 --> 01:01:51,860
+Vi kan stikke unna med de 100, men da mister vi også profitten på 50.
+
+293
+01:01:52,220 --> 01:01:56,060
+Så det er 50 som er fristelsen for dem å stikke av hver 50.
+
+294
+01:01:57,940 --> 01:02:02,220
+Da mister de forholdet til Telenor. Dette tapet tilsvarer.
+
+295
+01:02:03,980 --> 01:02:09,780
+Her er det litt annerledes enn 11I stad, fordi det er på en måte de fremtidige.
+
+296
+01:02:11,150 --> 01:02:20,390
+nå kunne ha tatt med. Og kunne tatt med 50 her, da det ville vært at de tjener 100 ved å stikke av, og så taper de 50 først.
+
+297
+01:02:21,070 --> 01:02:33,430
+Da hadde det blitt 100. Så verdien av relasjonen til Telenor er veldig høy i dette tilfellet for Unitech.
+
+298
+01:02:33,910 --> 01:02:37,390
+De har mange muligheter til fremtidig samarbeid hvor de kan kan tjene mye.
+
+299
+01:02:38,070 --> 01:02:41,510
+Fristelsen ved å stikke av og tjene 50 er ikke så høy.
+
+300
+01:02:43,590 --> 01:02:52,030
+Så i det tilfellet her, så har Unitech insentiver til å levere, selv om Telenor ikke kan saksøke dem på grunn av relasjonen.
+
+301
+01:02:56,590 --> 01:03:01,830
+Hva med lisens nummer to? Vil de levere lisenser nummer to?
+
+302
+01:03:07,310 --> 01:03:31,070
+Gjerne diskutert sammen før dere. føler dere svarer. Ja.
+
+303
+01:03:34,350 --> 01:03:42,590
+Det er også insentiver til å levere lisens nummer to. Når lisens nummer to kommer, så er fremtiden helt lik.
+
+304
+01:03:45,390 --> 01:03:53,590
+Det er fortsatt. Fristelsen er 50. Den fremtidige relasjonen til Telenor er fortsatt like høy.
+
+305
+01:03:54,470 --> 01:03:58,390
+Det er fordi vi har antatt at de kan fortsette inn i evigheten,
+
+306
+01:03:58,750 --> 01:04:02,510
+og det er alltid 90 procent sannsynlighet for at de får en ny mulighet til å samarbeide.
+
+307
+01:04:03,550 --> 01:04:10,190
+I praksis så kan det hende at framtidig samarbeid går ned hvis man har andre antagelser,
+
+308
+01:04:11,830 --> 01:04:19,750
+men under disse punktene her, så vil verdien av relasjonen forbli den samme på lisens to,
+
+309
+01:04:19,910 --> 01:04:28,430
+lisens tre, lisens fire og så videre, sånn at de vil alltid ha insentiv til å fortsette å levere, og Telenor kan alltid stole på de.
+
+310
+01:04:32,870 --> 01:04:33,750
+Så når fungerer dette?
+
+311
+01:04:34,190 --> 01:04:43,310
+Det har på en måte allerede kanskje at dere har forstått de tre tingene som påvirker om, ifølge denne teorien om en relasjon fungerer eller ikke.
+
+312
+01:04:45,070 --> 01:04:51,790
+Det fungerer hvis relasjonen gevinsten ved å bryte avtalen er mindre enn forventet verdi av forholdet av relasjonen.
+
+313
+01:04:54,830 --> 01:04:58,910
+Så dette tallet 50 er fristelsen ved å bryte avtalen.
+
+314
+01:05:00,230 --> 01:05:01,590
+Da mister man hele fremtidige relasjonen,
+
+315
+01:05:02,710 --> 01:05:10,600
+som er avhengig av sannsynligheten for at det er fremtidige mulige samarbeidsmuligheter og gevinsten ved dette samarbeidet.
+
+316
+01:05:12,760 --> 01:05:23,800
+Så det er tre grunner. Det er tre ting som kan gjøre at denne relasjonen blir sterk i denne, ifølge denne teorien.
+
+317
+01:05:24,160 --> 01:05:27,760
+Det ene er hvis fristelsen ved å bryte avtaler er lav.
+
+318
+01:05:29,040 --> 01:05:32,560
+Det andre er at sannsynligheten for å fortsette å samarbeide er høy.
+
+319
+01:05:33,080 --> 01:05:43,920
+Og det tredje er at verdien av dette samarbeidet er høyt. Så hvis de tre tingene holder, så har man en solid relasjon, ifølge den teorien.
+
+320
+01:05:44,680 --> 01:05:48,520
+Selvfølgelig, det er veldig mange ting ved relasjoner som dette ikke fanger opp,
+
+321
+01:05:49,160 --> 01:05:57,960
+men i hvert fall i mitt hode så fanger det opp noe essensielt ved mer relasjoner hvis man har måte.
+
+322
+01:05:59,560 --> 01:06:03,480
+Hvis ikke relasjonen gir deg noe så veldig mye på en måte, men ikke får så mye ut av det,
+
+323
+01:06:03,880 --> 01:06:10,440
+så har man, er man kanskje mer fristet til å til å bryte avtaler og bare droppe den relasjonen.
+
+324
+01:06:13,040 --> 01:06:17,520
+Eller hvis man vet at dette er siste gangen vi kommer til å samarbeide.
+
+325
+01:06:20,280 --> 01:06:27,120
+Så kan det ofte være større sannsynlighet at en av partene ikke holder sin del av avtalen enn hvis og
+
+326
+01:06:27,200 --> 01:06:32,160
+når man vet at man kommer til å møte hverandre og ha mye muligheter til å samarbeide i fremtiden.
+
+327
+01:06:42,080 --> 01:06:51,120
+Okay, så det vi kaller relasjonelle kontrakter er på en måte ikke noe, bare noe som skjer i steder hvor man ikke kan bruke kontrakter i det hele tatt.
+
+328
+01:06:52,360 --> 01:07:01,240
+Relasjoner er viktige i i forretningsverdenen i et hvilket som helst land, også i Norge hvor.
+
+329
+01:07:03,630 --> 01:07:08,270
+Typisk så går man ikke til domstolene med en gang noen bryter i en samtale, men man på en måte.
+
+330
+01:07:08,950 --> 01:07:20,110
+Kanskje. Man kommer med en annen slags konsekvens innad i relasjonen, sånn at hvis noen ikke betaler fakturaer,
+
+331
+01:07:20,550 --> 01:07:23,950
+eller så kanskje leverer man ikke neste gang, for eksempel. Veldig mange ting.
+
+332
+01:07:24,670 --> 01:07:27,470
+Konsekvenser. Så man kan på en måte ha innad i en relasjon.
+
+333
+01:07:28,230 --> 01:07:35,630
+Det trenger ikke å være som i vårt tilfelle, at Telenor slutter å samarbeide for alltid med Unitech, men det kan være mindre konsekvenser,
+
+334
+01:07:36,270 --> 01:07:42,270
+så man kan da gjøre på en måte gjøre innad i sin relasjon for å gi hverandre insentiver til å til å faktisk levere.
+
+335
+01:07:50,510 --> 01:07:55,630
+Vi skal tenke på det. I ekstreme tilfeller hvor noen bryter en avtale, så slutter relasjonen helt.
+
+336
+01:07:56,470 --> 01:08:01,040
+Det er på en måte det mest. Det er den største konsekvensen man kan gi.
+
+337
+01:08:02,280 --> 01:08:07,160
+Hvis ikke det er nok til å gi hverandre insentiver til å samarbeide, så vil ikke noe av dette gjøre det heller.
+
+338
+01:08:08,600 --> 01:08:25,440
+Men, men, i praksis vil det være mindre. Mindre konsekvenser enn å faktisk å trekke seg fra samarbeidet totalt avhengig av hva som er problemet.
+
+339
+01:08:32,640 --> 01:08:37,640
+Okay, så vi har antatt at det alltid er 90 procent sannsynlighet for at man får en ny kontrakt.
+
+340
+01:08:40,040 --> 01:08:49,400
+Hva hvis det er nøyaktig tre lisenser? Det er bare tre lisenser i India som er mulig for Telenor og Unitech å samarbeide om.
+
+341
+01:08:50,320 --> 01:08:55,600
+Når dere har gjort det så er det ikke flere muligheter enn det.
+
+342
+01:08:59,870 --> 01:09:06,750
+Diskuter sammen. Hvor mange tenker dere at de kommer til å klare å samarbeide om når de ikke kan saksøke hverandre?
+
+343
+01:09:07,550 --> 01:09:13,990
+De har på en måte kun denne relasjonen. Tror dere at dere at de klarer å samarbeide i alle tre lisensene?
+
+344
+01:09:15,870 --> 01:09:20,950
+Kanskje bare to At samarbeidet bryter sammen etter to lisenser? Eller er det bare én?
+
+345
+01:09:21,150 --> 01:09:28,750
+Eller? Eller ingen? Selvfølgelig, dette er et empirisk spørsmål, men dere kan også tenke på det med økonomisk teori.
+
+346
+01:09:30,910 --> 01:09:38,070
+Hvis dere bruker denne teorien som jeg har presentert, hva vil vi se da?
+
+347
+01:09:39,110 --> 01:10:32,640
+Så snakk en del sammen om om dette. Og tenk litt på det. Men jeg vet at det er morsomt når man ser hva.
+
+348
+01:10:35,200 --> 01:10:49,960
+Nei, det er det ikke. Okay, det er enten null eller to.
+
+349
+01:10:51,680 --> 01:10:57,600
+Så langt. Det er gode svar.
+
+350
+01:11:03,240 --> 01:11:09,840
+Dette er riktig svar, avhengig av hvor. Man bruker teorien.
+
+351
+01:11:10,400 --> 01:11:18,560
+Akkurat sånn som jeg har satt den opp, eller om man antar at teorien ikke stemmer helt med virkeligheten.
+
+352
+01:11:23,800 --> 01:11:31,760
+La meg vise dere mine hva teorien sier som er null.
+
+353
+01:11:33,240 --> 01:11:37,680
+La meg forklare det på dette bildet i stedet for.
+
+354
+01:11:40,120 --> 01:11:48,000
+Så problemet her er at i siste perioden i lisens nummer tre, så vet Unitech at det ikke er noen flere muligheter til å samarbeide med Telenor,
+
+355
+01:11:49,080 --> 01:11:58,410
+så de har ikke det insentivet lenger den relasjonen lenger som insentiv til å faktisk levere, så de har insentiver til å.
+
+356
+01:12:01,050 --> 01:12:08,730
+Stikke av med 100. Fordi relasjonen til Telenor er ikke lenger verdt noe, fordi det vil ikke være noen flere muligheter til å samarbeide.
+
+357
+01:12:10,450 --> 01:12:13,810
+Så det er hvorfor ingen av dere sier tre.
+
+358
+01:12:14,530 --> 01:12:22,730
+Fordi dette i den tredje lisensen så har man dette problemet at at det Det er ikke noe fremtidig relasjon lenger,
+
+359
+01:12:23,370 --> 01:12:29,930
+og derfor vil ikke Telenor investere heller i lisensiere hvis de forstår at Unitech har det insentivet.
+
+360
+01:12:32,570 --> 01:12:43,130
+Det var med lisens nummer to. Hvis Unitech forstår at Telenor ikke kommer til å stole på dem i lisens tre,
+
+361
+01:12:44,490 --> 01:12:53,240
+så vil de allerede her forstå at det er ikke noe mer fremtid i samarbeidet Fordi det kommer ikke til.
+
+362
+01:12:53,560 --> 01:12:58,720
+Selv om det er denne muligheten, så kommer de ikke til å samarbeide om lisens tre, fordi de kan ikke stole på hverandre her.
+
+363
+01:12:59,560 --> 01:13:03,160
+Så Unitark har insentiver allerede her til å stikke av med 100.
+
+364
+01:13:05,920 --> 01:13:16,880
+Og hvis Telenor forstår dette, forstår at jeg forstår at dette kommer til å skje, så vil Telenor være forsiktig med å investere allerede i lisens to.
+
+365
+01:13:19,840 --> 01:13:24,640
+Og man kan gjøre akkurat det samme argumentet på lisens en at hvis Unitech forstår alt dette,
+
+366
+01:13:25,800 --> 01:13:29,360
+at tilliten egentlig har brutt sammen allerede i lisens to,
+
+367
+01:13:29,600 --> 01:13:37,720
+så vil de tenke at vi bare stikker av med 900 allerede her i stedet for å levere, fordi dette kommer ikke til å skje.
+
+368
+01:13:39,880 --> 01:13:45,000
+Hvis Telenor er hyper rasjonell og forstår alt dette, så vil Telenor heller ikke investere i den første lisensen.
+
+369
+01:13:47,760 --> 01:13:49,280
+Så hvis man anvender denne teorien.
+
+370
+01:13:52,530 --> 01:14:02,010
+Og antar at begge partene er rasjonelle, så vil de ikke ha mulighet til å samarbeide i det hele tatt når man vet at det er et endepunkt det er.
+
+371
+01:14:02,930 --> 01:14:08,530
+Det er et en siste samarbeidsmulighet hvor de ikke lenger kan samarbeide etter.
+
+372
+01:14:09,010 --> 01:14:15,050
+Da vil hele samarbeidet bryte sammen. Det er teorien i praksis.
+
+373
+01:14:16,250 --> 01:14:21,690
+Når man lar folk spille sånne type spill i laboratorium, i eksperimenter og sånt,
+
+374
+01:14:22,370 --> 01:14:29,610
+så ser man at folk ikke er så rasjonelle som teorien vil tilsi, og at de faktisk,
+
+375
+01:14:30,330 --> 01:14:37,450
+selv om de vet at det er en sluttdato, et siste spill hvor det ikke er noe mer muligheter til å spille,
+
+376
+01:14:37,770 --> 01:14:41,650
+så vil de gjerne samarbeide litt i starten, og så vil samarbeidet brytes ned mot slutten.
+
+377
+01:14:43,290 --> 01:14:50,130
+Så her er det både teori, det teorien tilsier og hvordan folk oppfører seg i virkeligheten samsvarer ikke.
+
+378
+01:14:50,850 --> 01:14:58,450
+Men det som er sant i de eksperimentene er at man at samarbeidet har en tendens til å bryte sammen mot slutten.
+
+379
+01:15:02,050 --> 01:15:06,170
+Sånn at både A og C er på en måte riktig svar.
+
+380
+01:15:06,450 --> 01:15:08,890
+C er kanskje det riktige, mest riktige svaret empirisk.
+
+381
+01:15:09,770 --> 01:15:16,370
+Det teoretiske svaret er A, Og kanskje heldigvis er vi ikke så hyper rasjonelle at A er riktig svar.
+
+382
+01:15:17,690 --> 01:15:27,250
+Sånn at. Jeg startet med å anta at det alltid var 90 procent sannsynlighet for en ny samarbeidsmulighet, som kanskje er veldig rar antagelser,
+
+383
+01:15:27,810 --> 01:15:35,970
+fordi vi må jo anta at de kan samarbeide for alltid, på en måte potensielt, og det vil jo alltid være en sluttdato.
+
+384
+01:15:36,810 --> 01:15:42,570
+Et siste, en siste mulighet. Men så lenge ikke partene er så hyper rasjonelle,
+
+385
+01:15:43,090 --> 01:15:48,340
+så vil noen kanskje i praksis klare å opprettholde et samarbeid, selv om man vet at det er en sluttdato.
+
+386
+01:15:52,420 --> 01:16:01,940
+Noen spør meg om. Dette er akkurat det som jeg sa.
+
+387
+01:16:06,180 --> 01:16:09,980
+Okay, så dette illustrerer at man det som kalles sluttspill problemet.
+
+388
+01:16:11,220 --> 01:16:14,300
+Selv langvarige relasjoner tar slutt, og ofte mot slutten,
+
+389
+01:16:14,700 --> 01:16:20,300
+så kan man se en tendens til at relasjonen forverrer seg fordi man på en måte bryr seg mindre om å prise hverandre,
+
+390
+01:16:20,940 --> 01:16:27,620
+fordi man vet at man skal være til slutt hver til sitt. Ikke noe man kan kjenne seg igjen i i alle mulige slags forhold.
+
+391
+01:16:29,180 --> 01:16:33,940
+At mot slutten så kan tilliten bry seg.
+
+392
+01:16:35,540 --> 01:16:45,260
+Og det er kanskje nettopp da man trenger den formelle kontrakten for å sørge for at man kan faktisk stole på hverandre når relasjonen går mot slutten.
+
+393
+01:16:53,860 --> 01:17:03,540
+Og det var det som skjedde i India, at Telenor skjønte at forholdet med Iran Tech ikke hadde en fremtid, og de gikk til domstolene.
+
+394
+01:17:06,780 --> 01:17:13,420
+Så at det i praksis er det kanskje sånn at man ikke trenger. Så lenge man har gode forretningsrelasjoner trenger man ikke å gå til domstolene.
+
+395
+01:17:13,900 --> 01:17:20,580
+Men når de bryter sammen, så er kanskje det da man trenger domstolene eller faktisk håndheve.
+
+396
+01:17:24,940 --> 01:17:30,740
+Okay, så relasjoner er som jeg har sagt, viktige i forretningslivet generelt.
+
+397
+01:17:33,580 --> 01:17:41,740
+Man kan, men man kan se for seg at relasjoner vil være ekstra viktige i land hvor domstolene er dysfunksjonelle, sånn som India.
+
+398
+01:17:44,490 --> 01:17:52,570
+Så bare. Et interessant spørsmål Er det sånn at forretningsrelasjoner er viktigere i India enn enn i Norge?
+
+399
+01:17:53,050 --> 01:18:01,370
+Jeg har ikke et veldig konkret svar på dette, men i hvert fall det er hvis man leser beskrivelser av hvordan hvordan gjør.
+
+400
+01:18:01,850 --> 01:18:07,810
+Hvordan gjøre forretninger i India? Og så videre. Så, så er det veldig ofte at de peker på at relasjoner er viktige.
+
+401
+01:18:10,850 --> 01:18:17,370
+Så der står det for eksempel Indias kollektiv culture, which means relationships or the number one factor in success.
+
+402
+01:18:21,050 --> 01:18:25,690
+Manus in India as a short term transaksjon of genetic and find success, but not for long.
+
+403
+01:18:26,450 --> 01:18:30,490
+A better strategy is to improve longer success through focus on building relationships.
+
+404
+01:18:32,170 --> 01:18:39,650
+Så at. Relasjoner er sett på som veldig viktige i forretningslivet i India.
+
+405
+01:18:42,410 --> 01:18:48,490
+Her er et annet sitat. Dette er fra sånne blogger som snakker om business, kultur og sånt.
+
+406
+01:18:50,690 --> 01:18:56,730
+India is a relationship marked relationships in India or the veritable pillars of the business translack,
+
+407
+01:18:57,290 --> 01:19:00,210
+transaction and highly based on trust and continuolation.
+
+408
+01:19:08,570 --> 01:19:15,650
+Den ultimate relasjonen er selvfølgelig familie, og i India så er opptil 70 procent av forretningene i India familieeid.
+
+409
+01:19:16,810 --> 01:19:22,330
+Hvorfor er familie bra? Fordi man vet at med familie så kommer man til å møte dem igjen.
+
+410
+01:19:22,930 --> 01:19:28,290
+Man har en relasjon allerede. Man kan bruke den relasjonen til å skape tillit i forretninger.
+
+411
+01:19:29,130 --> 01:19:32,770
+Også i Norge så har man også familiebedrifter.
+
+412
+01:19:34,090 --> 01:19:39,940
+Men, men. Kanskje sannsynligvis i mye mindre grad enn i India, fordi man kan stole på hverandre ved hjelp av kontrakter.
+
+413
+01:19:40,380 --> 01:19:45,060
+Man trenger ikke en eksisterende relasjon nødvendigvis for å kunne stole på hverandre.
+
+414
+01:19:47,620 --> 01:19:56,740
+Så hvis disse familiemedlemmene måtte lure hverandre, så er konsekvensene ikke bare at de ikke vil gjøre forretninger med hverandre mer,
+
+415
+01:19:57,100 --> 01:20:04,860
+men også at de vil ødelegge den familierelasjonen og alt det innebærer.
+
+416
+01:20:07,620 --> 01:20:17,140
+Sånn at det i land med dysfunksjonelle domstoler, så kan man se for seg at familie er veldig mye mer viktigere i forretningslivet.
+
+417
+01:20:21,500 --> 01:20:27,220
+Her er et annet sitat hvor man ser på på en måte det å bringe noen inn i bringe inn en ny forretningspartner,
+
+418
+01:20:28,100 --> 01:20:31,300
+som å inkludere en person inn i familien.
+
+419
+01:20:38,980 --> 01:20:46,860
+Og dette kan selvfølgelig være et problem for bedrifter fra for eksempel Norge, som skal da komme inn i indiske markedet uten å ha de relasjonene.
+
+420
+01:20:49,020 --> 01:20:53,060
+Så sannsynligvis. For norske bedrifter som skal inn i India, så må de tenke på dette og hvordan skape.
+
+421
+01:20:54,020 --> 01:21:07,060
+Hvordan skaper man disse relasjonene? Okay, la oss nå ta noen diskusjonsspørsmål for å se om dere forstår denne teorien om relasjonelle kontrakter.
+
+422
+01:21:08,740 --> 01:21:09,660
+Og dere skal da selvfølgelig.
+
+423
+01:21:10,860 --> 01:21:18,660
+Dette er en av de teoriene som dere skal kunne anvende på eksamen, og veldig ofte så vil det på en måte det med relasjoner,
+
+424
+01:21:19,380 --> 01:21:22,860
+og også det med omdømme som er et annet enn hva vi skal se på, har veldig mye å si i praksis.
+
+425
+01:21:24,420 --> 01:21:28,140
+At det er noe som dere kan trekke på i veldig mange eksamensbesvarelser.
+
+426
+01:21:31,460 --> 01:21:36,710
+Og ikke bare det rene juridiske. Og man har en håndhevbar kontrakt eller ikke.
+
+427
+01:21:40,390 --> 01:21:51,750
+Okay, så første spørsmål til dere. Anta at Telenor Junior kan velge en liten lisens eller en stor lisens som det første de samarbeider om.
+
+428
+01:21:53,270 --> 01:22:01,390
+Burde de velger en liten eller en stor og hvorfor? Tenk på en liten lisens betyr at Telenor investerer mindre.
+
+429
+01:22:02,830 --> 01:22:12,030
+Det koster mindre for junior å skaffe lisensen. Så hvis du ser sammen nå, så vil jeg ha en del argumenter opp og opp og skjønner.
+
+430
+01:22:40,060 --> 01:22:48,540
+Grunnen til at vi har sånne diskusjonsoppgaver. Det er for å pushe dere til å faktisk aktivt være engasjert i materialet.
+
+431
+01:22:49,420 --> 01:22:53,620
+Dere lærer ikke ved å se på det jeg snakker, Dere lærer av å snakke selv og tenke selv.
+
+432
+01:22:54,100 --> 01:23:00,940
+Men bruk muligheten til å faktisk snakke med hverandre og for å utvikle deres egen forståelse.
+
+433
+01:23:49,500 --> 01:23:51,620
+Jeg kan kommentere på disse to som allerede har kommet opp.
+
+434
+01:23:53,780 --> 01:23:58,620
+Hvis man velger en liten lisens vil den fremtidige kontantstrømmen være større, og det vil være mindre lønnsomt å bryte avtalen.
+
+435
+01:23:59,220 --> 01:24:06,780
+Dette er veldig fint poeng. Verdien av relasjonen er de fremtidige samarbeidsmulighetene.
+
+436
+01:24:08,660 --> 01:24:13,140
+Hvis man tar de den store samarbeidsmuligheten først.
+
+437
+01:24:16,180 --> 01:24:22,340
+Og kun har de mindre framfor seg, så kanskje, så vil på en måte verdien av det fremtidige forholdet være lavere.
+
+438
+01:24:25,420 --> 01:24:31,140
+Selvfølgelig må man ha insentiver til å faktisk samarbeide i de fremtidige store kontraktene, så det er ikke helt åpenbart.
+
+439
+01:24:32,740 --> 01:24:36,020
+Men, men, det er i hvert fall veldig godt poeng. Det andre poenget.
+
+440
+01:24:38,060 --> 01:24:53,980
+Det andre andre er egentlig det samme poenget. Ser vi, om jeg forstår det andre poenget her.
+
+441
+01:25:07,180 --> 01:25:15,660
+Jeg er litt usikker om jeg forstår denne, men mener at et av argumentene med stor lisens er at da kan man teste kanskje teste forholdet med en gang.
+
+442
+01:25:15,860 --> 01:25:20,300
+Da har man på en måte tilliten nok. Villigheten til å.
+
+443
+01:25:23,540 --> 01:25:27,500
+Drive hverandre til å gjøre et stort oppdrag, så vet man at man kan stole på hverandre fremover.
+
+444
+01:25:28,740 --> 01:25:35,190
+Jeg vet ikke om det. Er det mange. Svaret på dette er ikke helt åpenbart, fordi det på en måte.
+
+445
+01:25:39,230 --> 01:25:48,510
+Det er litt avhengig av om man tenker at gjør man den store kontrakten senere, men det har man da virkelig tillit til hverandre på en måte?
+
+446
+01:25:48,870 --> 01:25:56,350
+Eller? Det å pushe den store kontrakten mot slutten gjør at man får det sluttspillproblemet på en måte, sånn at.
+
+447
+01:25:59,630 --> 01:26:12,350
+Det er ikke helt åpenbart at dette spørsmålet. Det er et argument for liten dissens som dere ikke har har nevnt,
+
+448
+01:26:13,230 --> 01:26:21,870
+som er det med United sine insentiver til å stikke av hvis de starter med noe smått eller noe?
+
+449
+01:26:22,070 --> 01:26:27,310
+Investerer en mindre sum, så er det mindre insentiver for juniors til å stikke av.
+
+450
+01:26:29,120 --> 01:26:32,400
+med det fordi det er mindre penger involvert. Så.
+
+451
+01:26:36,040 --> 01:26:41,840
+Det, i tillegg til det poenget med fremtidige samarbeidsmuligheter, tilsier at kanskje man burde ta en liten lisens først.
+
+452
+01:26:46,000 --> 01:26:48,800
+Og med de store lisensene kanskje man. Det er ikke et spørsmål her da,
+
+453
+01:26:48,880 --> 01:26:59,840
+men kanskje man burde splitte opp de store lisensene i mindre samarbeidsblokker hvis man kan gjøre det fordi de store lisensene er et problem,
+
+454
+01:27:00,200 --> 01:27:04,960
+uansett om man tar det først eller sist. De er insentivene til å stikke av størst.
+
+455
+01:27:10,840 --> 01:27:16,320
+Er noe mer spørsmål? Eller kommentarer med det?
+
+456
+01:27:23,160 --> 01:27:28,550
+For å svare på et spørsmål må man da trekke på På eksamen, må man trekke på på teorien.
+
+457
+01:27:29,430 --> 01:27:39,750
+Det er ikke nødvendigvis et. Klart og entydig svar, men dere vil da bli vurdert på om dere forstår teorien.
+
+458
+01:27:40,310 --> 01:27:43,670
+Om dere bruker teorien på en på en riktig måte til å til å diskutere dette.
+
+459
+01:27:49,270 --> 01:27:53,510
+Så her er mitt eksempel. Svar. Det er egentlig stort sett det jeg har sagt.
+
+460
+01:28:05,390 --> 01:28:08,470
+Når fristelsen til tiltak er høyere.
+
+461
+01:28:09,470 --> 01:28:16,990
+Hvis man går for en stor refleks enn en liten pose. Okay, et annet.
+
+462
+01:28:20,070 --> 01:28:25,040
+Mulig scenario er at man får økt konkurranse i indisk telecom, som fører til at.
+
+463
+01:28:27,760 --> 01:28:39,240
+Unitech og Telenor får redusert profitt. Bør Telenor stole mer eller mindre på Unitech når konkurransen øker?
+
+464
+01:28:40,760 --> 01:28:45,360
+Diskuter dette sammen. Eventuelt tenk på deg selv og kom med deres tanker.
+
+465
+01:28:46,240 --> 01:28:53,280
+Dette er heller ikke et svar hvor det er ett enkelt spørsmål hvor det er ett klart svar, men du kan fint bruke å finne argumenter på begge sider.
+
+466
+01:31:01,590 --> 01:31:06,670
+Okay, veldig bra, så det har kommet opp det på en måte som er på vei til å være mitt hovedpoeng.
+
+467
+01:31:10,070 --> 01:31:14,390
+Lavere fortjeneste gjør at samarbeidet og forholdet blir mindre verdifullt, sånn at.
+
+468
+01:31:18,920 --> 01:31:24,080
+Hmmm. Verdien av relasjonen er på en måte den profitten de kan skape sammen.
+
+469
+01:31:25,040 --> 01:31:33,520
+Hvis det er økt konkurranse i telekommarkedet, kanskje de klarer å skape mindre profitt sammen, og da er Unitech mer fristet til å stikke av.
+
+470
+01:31:36,480 --> 01:31:41,000
+På den annen side kan man si at kan man på en måte si at ja, men hvis det er økt konkurranse kanskje?
+
+471
+01:31:41,800 --> 01:31:44,240
+Eller dette kanskje et annet argument på mindre egentlig.
+
+472
+01:31:46,960 --> 01:31:53,560
+At junior kan da stikke av og samarbeide med noen av de andre, eller det er flere andre muligheter en også.
+
+473
+01:31:54,080 --> 01:32:01,480
+Man kan også tenke på hva gjør dette med outside options, altså andre muligheter til begge sider.
+
+474
+01:32:03,200 --> 01:32:10,920
+Det er flere mer konkurranser, kanskje en mulighet til å fortelle North noe på en måte, uten å samarbeide med noen andre enn Unitech og så videre.
+
+475
+01:32:12,080 --> 01:32:17,200
+Så sannsynligvis er det flest argumenter for mindre. Dette tilbudet.
+
+476
+01:32:21,440 --> 01:32:31,080
+Så hvis man kan sette det opp med taleksempel, så la oss si at fortjenesten går fra 100 til 50 og de deler fortjenesten,
+
+477
+01:32:31,640 --> 01:32:43,080
+så vil Unitech sitte igjen med 25 per lisens, og verdien av forholdet til Telenor vil være 225 istedenfor 450.
+
+478
+01:32:44,760 --> 01:32:47,800
+Så verdien av denne relasjonen er å ha på halvparten. Så.
+
+479
+01:32:51,760 --> 01:32:59,040
+Det gir Unitech større fristelser til å bare stikke av med pengene, istedenfor å faktisk fortsette samarbeidet med Telenor.
+
+480
+01:33:04,840 --> 01:33:19,250
+Spørsmål? Her er et annet interessant spørsmål det handler om Hvordan deler man de Investeringskostnadene til å opprette dette felles selskapet.
+
+481
+01:33:23,170 --> 01:33:25,170
+Dette er spørsmålet om hva Telenor burde velge.
+
+482
+01:33:28,690 --> 01:33:36,610
+Hvis spørsmålet er, kan vi stole på Unitech hvor de velger sånn at begge betaler halvparten av startkostnadene i investeringene,
+
+483
+01:33:38,730 --> 01:33:44,490
+eller at Telenor betaler hele startkostnaden mot at de får dem mer i fortjeneste per lisens.
+
+484
+01:33:48,130 --> 01:33:57,770
+Fem Mer fortjeneste per lisens er lik 50, så at begge disse alternativene gir like mye profitt hvis de klarer å samarbeide.
+
+485
+01:33:58,690 --> 01:34:05,210
+Spørsmålet er hvilken av disse gjøre gjøre det mest sannsynlig at de klarer å faktisk samarbeide og kan stole på hverandre.
+
+486
+01:35:07,640 --> 01:35:11,080
+Hmmm. Det som har kommet opp er du. Hmmm.
+
+487
+01:35:11,920 --> 01:35:14,840
+Hvis du betaler halvparten av kostnadene, vil vi begge ha insentiver til å fortsette å samarbeide.
+
+488
+01:35:18,080 --> 01:35:25,120
+Det er riktig eller eller i hvert fall det er større sannsynlighet for at det gir.
+
+489
+01:35:27,800 --> 01:35:32,760
+Unitech høyere insentiver, men Telenor mindre insentiver til å samarbeide.
+
+490
+01:35:37,400 --> 01:35:43,680
+Og poenget her er ikke hvor mye man har betalt eller ikke, men det er hvordan fremtiden ser ut.
+
+491
+01:35:46,640 --> 01:35:51,960
+Eller man kan også tenke seg i en annen modell at hvor mye man investerer i et forhold sier noe,
+
+492
+01:35:53,240 --> 01:35:58,760
+gir informasjon om hvorvidt man er planlagt å samarbeide over lang tid eller ikke.
+
+493
+01:36:00,160 --> 01:36:05,520
+Men det det er ikke noe som denne teorien dekker.
+
+494
+01:36:05,920 --> 01:36:09,880
+Det som vår teori dekker er hvordan man deler profitten.
+
+495
+01:36:11,530 --> 01:36:20,290
+Hvis Junitech har en mindre andel av profitten i fremtiden, så vil relasjonen til Telenor være mindre verdt for dem.
+
+496
+01:36:21,650 --> 01:36:24,330
+Det at man man sier at Telenor skal ha mer av profitten.
+
+497
+01:36:25,810 --> 01:36:32,810
+Det kan være en dårlig ide hvis man ikke stoler på Unitech, for det gjør at Unitech sitter igjen med mindre av relasjonen av profitten fra relasjonen.
+
+498
+01:36:35,370 --> 01:36:42,810
+Så hvis man gjør dette, så kan svært unitech større fristelser for å stikke av, fordi verdien av relasjonen for yuan går ned.
+
+499
+01:36:44,010 --> 01:36:50,010
+Verdien av relasjonen for Telenor går opp, så Unika Giritech kan stole mer på Telenor.
+
+500
+01:36:51,010 --> 01:36:54,890
+Så hvis problemet var at Unitech ikke stort stolte på Telenor, så kunne dette vært en god ide.
+
+501
+01:36:56,810 --> 01:37:08,130
+Hvis problemet er motsatt, så kanskje man heller kunne tenke seg at okay, vi krever at Unitech betaler alt mot at de får mer av profitten.
+
+502
+01:37:10,460 --> 01:37:16,060
+Det kan være et verktøy for å øke tilliten hvis problemet er at Telenor ikke stoler på din etikk.
+
+503
+01:37:25,500 --> 01:37:33,980
+Og så det som ikke er i den teorien er på en måte det. Den informasjonen som ligger i det at man investerer I1I1 relasjon.
+
+504
+01:37:34,780 --> 01:37:41,100
+Hvis man er villig til å investere mye penger i en relasjon, så sier det noe til den andre parten om at her mener vi alvor.
+
+505
+01:37:41,380 --> 01:37:49,700
+Her har vi tenkt til å vise man at hvis man har tenkt til å bare stikke av ved første mulige mulige mulighet,
+
+506
+01:37:50,740 --> 01:37:52,500
+så gir det ikke mening å investere masse i relasjonen.
+
+507
+01:37:53,140 --> 01:38:03,020
+Hvis man tenker seg en langsiktig forhold, en langsiktig relasjon, så så kan det gi mening å investere masse i å starte opp relasjonen,
+
+508
+01:38:03,700 --> 01:38:13,460
+sånn at det at man er villig til å investere i og sette opp samarbeidet kan på en måte signalisere noe, men det er ikke noe som den enkle teorien.
+
+509
+01:38:16,540 --> 01:38:19,900
+Som jeg har satt opp vil gi oss.
+
+510
+01:38:20,140 --> 01:38:27,740
+Det krever en mer avansert teori, hvor man har forskjellig informasjon om hvorvidt den andre er villig eller ikke villig til å samarbeide.
+
+511
+01:38:29,300 --> 01:38:34,500
+Men jeg bare nevner det, for for å si at det er mer ting man kan diskutere.
+
+512
+01:38:35,340 --> 01:38:38,100
+Det vil ikke være forventet å diskutere det akkurat det på eksamen.
+
+513
+01:38:57,540 --> 01:39:08,650
+Men okay, la oss diskutere de de to siste mulighetene For å måtte gjøre forretninger uten kontrakter.
+
+514
+01:39:09,610 --> 01:39:13,850
+Vi skal være. Vi skal gå gjennom det mye, mye raskere.
+
+515
+01:39:14,490 --> 01:39:18,570
+Det ene er omdømmet. Det er også diskutert i kapittel ni.
+
+516
+01:39:22,610 --> 01:39:25,930
+Så det omdømmet er på en måte. Det er noe annet enn relasjoner.
+
+517
+01:39:26,450 --> 01:39:30,930
+Relasjoner handler om relasjoner mellom to personer eller to bedrifter.
+
+518
+01:39:31,810 --> 01:39:41,290
+Omdømme handler om. Hvordan markedet som helhet ser på, ser på deg eller hva er det?
+
+519
+01:39:41,450 --> 01:39:46,890
+På en måte? Telenor, for eksempel, kan kontakte andre selskaper som har samarbeidet med Unitech for å se om.
+
+520
+01:39:47,370 --> 01:39:57,770
+Er du til å stole på eller ikke? Det kan fungere fordi de gir dem informasjon om at er faktisk Unitech til å stole på,
+
+521
+01:39:58,890 --> 01:40:05,570
+og de gir også det at fremtidige forretningspartnere kan ta kontakt med Telenor og høre.
+
+522
+01:40:05,850 --> 01:40:06,970
+Hvordan er det å samarbeide med Unitech?
+
+523
+01:40:07,610 --> 01:40:16,730
+Kan gi Unitech insentiver til å faktisk behandle Telenor på en bra måte, fordi de vet at fremtidige, selv om ikke de skal samarbeide mer med Telenor,
+
+524
+01:40:17,130 --> 01:40:20,410
+Så kanskje er det andre utenlandske selskaper som har lyst til å samarbeide med Unitech,
+
+525
+01:40:20,810 --> 01:40:24,410
+og de vil snakke med Telenor for å høre om de er til å stole på eller ikke.
+
+526
+01:40:26,050 --> 01:40:30,370
+Så omdømme er en veldig lignende mekanisme som relasjoner,
+
+527
+01:40:31,970 --> 01:40:44,490
+men det handler om ting som går på en måte som ikke bare er via den enkelte relasjon, men som er informasjon som kan spres via markedet.
+
+528
+01:40:52,450 --> 01:40:56,370
+Så for å tenke på omdømmeinsentivene til Unitech,
+
+529
+01:40:56,810 --> 01:41:05,020
+så kan man se for seg at kanskje Telenor har en troverdig måte å informere andre selskaper om at Unitech har brutt løftet sitt.
+
+530
+01:41:07,860 --> 01:41:16,460
+Om du ikke forstår dette, kan de være villig til å levere lisensen og ikke miste sitt omdømme, selv om de ikke skal samarbeide mer med Telenor.
+
+531
+01:41:19,620 --> 01:41:31,660
+For eksempel om de taper to 100 på grunn av tapt omdømme, så vil de ikke stikke av med pengene selv om dette er siste samarbeidsmulighet.
+
+532
+01:41:37,100 --> 01:41:38,260
+For at omdømmet skal fungere.
+
+533
+01:41:38,620 --> 01:41:47,700
+Vi skal snakke mer om omdømme i neste forelesninger, når vi skal skal fortelle dere akkurat hvordan dere skal snakke om omdømme på eksamen.
+
+534
+01:41:48,940 --> 01:41:50,980
+Men for at det skal fungere, så må Telenor ha.
+
+535
+01:41:55,060 --> 01:42:01,570
+For det første insentiver til å informere andre om det som skjedde, og andre må kunne stole på den informasjonen de får.
+
+536
+01:42:02,050 --> 01:42:10,050
+Og så videre. Så dette med omdømme er et informasjonsproblem. Og det er akkurat hvordan omdømmet fungerer.
+
+537
+01:42:10,410 --> 01:42:13,930
+Det er på en måte ikke helt åpenbart. Det kan jo være at kun etikk har et godt omdømme.
+
+538
+01:42:14,690 --> 01:42:18,250
+På et samarbeid med indiske bedrifter, men ikke med utenlandske bedrifter. Så.
+
+539
+01:42:21,330 --> 01:42:26,290
+Ja, vi skal ikke gå veldig dypt i hvordan omdømmet fungerer, men vi skal se.
+
+540
+01:42:27,170 --> 01:42:36,050
+Jeg kommer til å gi dere noen faktorer som dere skal kunne diskutere på eksamen for å tenke om omdømmet kan eller ikke kan være viktig i en setting.
+
+541
+01:42:38,450 --> 01:42:47,090
+Det som er litt interessant er at på disse bloggene så står det ofte at omdømme er en mindre viktig faktor i India enn relasjoner.
+
+542
+01:42:48,290 --> 01:43:01,180
+Hvorfor? Det vet jeg ikke. Kanskje er det at det er mindre informasjonsflyt eller Mindre mulighet for å vite hvordan.
+
+543
+01:43:03,740 --> 01:43:07,940
+Hvordan omdømmet til det selskapet er, eller akkurat hvorfor det?
+
+544
+01:43:08,260 --> 01:43:18,500
+Det vet jeg ikke, men. Siste poenget som vi skal kjapt gå gjennom det siste minuttet er vertikal integrasjon.
+
+545
+01:43:20,060 --> 01:43:26,380
+Telenor kunne jo bare kjøpt opp Unitech, så hadde vi sluppet å bruke Contract for å stole på Unitech.
+
+546
+01:43:26,860 --> 01:43:36,420
+Men Unitech ville det ha vært en del av selskapet. De kunne ikke gjort i denne settingen fordi de måtte samarbeide med en faktisk indisk bedrift.
+
+547
+01:43:37,300 --> 01:43:41,060
+Men for eksempel i Thailand så gjorde de dette.
+
+548
+01:43:44,260 --> 01:43:51,500
+Hmm. Interessant resultat. I indiske delstater med tregere domstoler er selskaper mer vertikalt integrerte,
+
+549
+01:43:52,300 --> 01:44:00,260
+som tyder på at vertikal integrasjon er en En respons på at det er vanskelig å håndheve kontrakter.
+
+550
+01:44:01,700 --> 01:44:06,220
+Da har du transaksjoner innad i bedriften istedenfor å benytte deg av kontrakter på tvers av bedrifter.
+
+551
+01:44:08,140 --> 01:44:17,460
+Og du er kanskje den mest kjente Eksempelet på dette er Tata, som er den største bedriften i India hvor de opererer i alle disse sektorene,
+
+552
+01:44:18,420 --> 01:44:21,740
+Og det finner du ikke i et land som Norge hvor man kan håndheve kontrakter.
+
+553
+01:44:22,380 --> 01:44:25,500
+Finner du ikke et selskap som opererer i så mange forskjellige bedrifter?
+
+554
+01:44:26,460 --> 01:44:30,060
+Eurospace. Infrastruktur. Telekom. IT, metaller,
+
+555
+01:44:31,060 --> 01:44:47,460
+biler og sannsynligvis grunnen til at Tata er så suksessfull er at de kan på en måte de kan benytte seg av transaksjoner innad i konsernet,
+
+556
+01:44:48,060 --> 01:44:51,860
+istedenfor å bruke kontrakter som det da ville vært vanskelig å håndheve.
+
+557
+01:44:54,820 --> 01:44:55,940
+Og Tata er da også en familie.
+

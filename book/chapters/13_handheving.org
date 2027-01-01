@@ -1,0 +1,316 @@
+** Strategisk håndheving
+:PROPERTIES:
+:CUSTOM_ID: handheving
+:END:
+
+# KILDER: lec04 (2025-09-09) ~[00:25:47–00:36:00] inspeksjonsspillet bank vs. hvitvasker
+#   (stråselskap vs. reelt selskap), normalform-tall {hvitvasker, bank}: (stråselskap,
+#   overvåk stråselskap)=(−1,1); (annet, overvåk stråselskap)=(1,−1); (annet, overvåk
+#   annet)=(−2,2); (stråselskap, overvåk annet)=(2,−2). Ved 50–50: stråselskap +0,5 vs
+#   annet −0,5 → optimum 2/3 stråselskap, 1/3 annet (hvitvasker indifferent). "Tett alle
+#   hull"; smurfing (grense $10 000 → bunching på $9 999); risikobasert = sanns. × beløp
+#   (DNB). lec03 (2025-09-02): David (lastebilsjåfør) tilsto hvitvasking men nektet å si
+#   hvem som stod bak (visste neppe); politiet fikk telefonen hans, en politimann gikk inn
+#   i rollen som David → tok bakmenn i nettverket. 5 % til David, 16 mill. Slide 1ml.org:
+#   Youssef/Lava Jato (tilståelsesavtale → verdens største korrupsjonsskandale); COMMENT
+#   "does not work if repeated game". Slide 2aml.org: inspeksjonsfigurene + Grimstad-sitat.
+# FANGENS DILEMMA: matrisen (fengselsår 3/6/1/10) er flyttet til Spillteori-foundationen
+#   (eksempelboksen "Fangens dilemma", NAME: fangens-dilemma); her lenkes det bare dit.
+# AVKLART (Henrik 2026-08-16): ch13 = kun de to spillteori-mekanismene. Incidence ("hvem
+#   betaler for AML") → Marked; bankinsentiver (§49/§50) → Optimal avskrekking; beviskrav
+#   holdes utenfor boka (arbeidskrav).
+
+#+begin_chapterorientationbox
+
+*Grunnlag som brukes:*
+- [[#spillteori][Spillteori]]
+- [[#rettslige-insentiver][Rettslige insentiver]]
+
+*Læringsmål:*
+bruke spillteori til å analysere det strategiske samspillet mellom en håndhever og dem som
+tilpasser seg kontrollen, og anvende det på nye håndhevingsproblemer.
+
+#+end_chapterorientationbox
+
+*Typer spørsmål du bør kunne svare på*
+
+#+begin_questionblock
+
+- Hvordan bør en håndhever med begrensede ressurser fordele kontrollen, slik at den ikke
+  lett kan omgås?
+- Hvordan kan myndighetene bryte opp et kriminelt samarbeid uten å gripe inn utenfra?
+
+#+end_questionblock
+
+#+ATTR_HTML: :data-activation-id sh-1 :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: I et spill uten likevekt i rene strategier (som straffesparket) er den beste strategien å:
+
+#+OPTION: a
+Velge én fast handling og holde seg til den
+
+#+OPTION: b :correct t
+Randomisere mellom handlingene, slik at motparten ikke kan forutsi og utnytte valget
+
+#+OPTION: c
+Alltid gjøre det motsatte av forrige gang
+
+#+OPTION: d
+Velge handlingen som gir høyest gevinst dersom motparten ikke reagerer
+
+#+CORRECT_EXPLANATION:
+Riktig. Når ingen ren strategi er en likevekt, kan enhver forutsigbar handling utnyttes av
+motpartens beste svar. Løsningen er en *blandet strategi* – å randomisere – slik at
+motparten ikke kan tilpasse seg. Det er nettopp dette en håndhever må gjøre i
+inspeksjonsspillet.
+
+#+INCORRECT_EXPLANATION:
+Ikke helt. Poenget med et spill som straffesparket er at enhver forutsigbar handling kan
+utnyttes av motparten. Da er svaret å randomisere – en blandet strategi – ikke å binde seg
+til én handling.
+#+end_activationquestion
+
+I [[#rettslige-insentiver][Rettslige insentiver]] tok vi oppdagelsessannsynligheten
+\(P\) for gitt. Men \(P\) er ikke gitt utenfra – den er resultatet av hvordan
+håndheveren velger å kontrollere, og lovbryteren tilpasser seg denne kontrollen. Det
+gjør håndhevingen til et spill: en fast, forutsigbar kontrollregel kan alltid utnyttes,
+fordi lovbryteren finner det beste svaret på den. Dette kapittelet bruker spillteorien fra
+[[#spillteori][Spillteori]] på to trekk håndheveren har. Det første: å randomisere
+kontrollen, slik at lovbryteren ikke kan forutsi hvor kontrollen faller. Det andre: å
+bryte opp samarbeidet mellom medskyldige ved å gjøre det lønnsomt å tyste.
+
+*** Inspeksjonsspillet: å oppdage kriminalitet
+
+En håndhever med begrensede ressurser kan ikke kontrollere alt og må velge hvor
+oppmerksomheten skal ligge. Lovbryteren kan på sin side velge hvordan og hvor han begår
+lovbruddet. Poenget er at uansett hvilken fast kontrollregel håndheveren velger, kan
+lovbryteren svare på den: konsentreres kontrollen om ett sted, flytter lovbruddet seg dit
+kontrollen ikke er. Det gjør oppdagelse til et spill. Eksempelboksen under viser mekanismen
+konkret på en bank som bekjemper hvitvasking.
+
+#+ATTR_HTML: :data-title AML-inspeksjon: bank randomiserer kontroll
+#+begin_examplebox
+En bank med begrenset kontrollkapasitet skal bekjempe hvitvasking (AML – /anti-money
+laundering/). Hvitvaskeren kan flytte penger gjennom et *stråselskap* (billig og enkelt)
+eller et *reelt selskap* (dyrere, men vanskeligere å avdekke), og banken må velge hvor den
+legger oppmerksomheten. Sett opp møtet i normalform: hvitvaskeren velger metode, banken
+velger hvilken type den overvåker mest. Utfallene er oppgitt som (utfall hvitvasker, utfall
+bank) – begge vil ha høyest mulig tall:
+
+#+ATTR_HTML: :class matrix
+|                          | Bank: overvåk stråselskap | Bank: overvåk reelt selskap |
+|--------------------------+---------------------------+-----------------------------|
+| Hvitvasker: stråselskap  | (−1, 1)                   | (2, −2)                     |
+| Hvitvasker: reelt selskap | (1, −1)                  | (−2, 2)                     |
+
+Legg merke til at reelt selskap gir −2 når det avdekkes: det er en dyrere metode å
+hvitvaske gjennom, så det svir mer for hvitvaskeren å bli tatt der.
+
+Spillet har ingen likevekt i rene strategier – akkurat som straffesparket i
+[[#spillteori][Spillteori]]. Enhver fast bankregel blir utnyttet: overvåker banken alltid
+stråselskap, velger hvitvaskeren reelt selskap (og får 1); da vil banken heller overvåke
+reelt selskap; men da lønner stråselskap seg (2); og så videre. Løsningen er en *blandet
+strategi* – banken må randomisere.
+
+Men hvor mye på hver? Deler banken oppmerksomheten 50–50, blir hvitvaskerens forventede
+utfall \(0{,}5\cdot(-1) + 0{,}5\cdot 2 = +0{,}5\) via stråselskap, mot
+\(0{,}5\cdot 1 + 0{,}5\cdot(-2) = -0{,}5\) via reelt selskap. Da lønner stråselskap seg
+klart, og all hvitvasking flyter dit. Banken må derfor overvåke den billige metoden
+mer. Kalibrerer vi vekten slik at hvitvaskeren blir indifferent mellom metodene, blir
+svaret her å bruke 2/3 av kontrollen på stråselskap og 1/3 på reelt selskap. Da finnes
+ingen vei utenom: alle metodene er like ulønnsomme.
+#+end_examplebox
+
+Den generelle regelen følger av dette: overvåk mest der det er billigst og enklest å
+begå lovbruddet, for det er dit lovbruddet ellers vil søke. Og enda viktigere – ikke la
+noen kanal stå helt uten kontroll. Finnes det ett hull, én måte å begå lovbruddet på uten
+risiko, vil alt flyttes dit, og hele kontrollarbeidet er bortkastet.
+
+Hvor bør så kontrollen settes inn? Etter *risiko*, forstått som sannsynlighet ganger beløp –
+ikke sannsynlighet alene: ressursene bør gå dit lovbruddene er mest alvorlige. En stor, men
+mindre sannsynlig, sak kan gi en høyere forventet avdekket verdi enn en liten, nesten sikker en,
+og lar håndheveren påføre lovbryteren en større kostnad. Dette er den *risikobaserte*
+tilnærmingen til kontroll.
+
+#+ATTR_HTML: :data-title Smurfing og risikobasert kontroll
+#+begin_examplebox
+*Smurfing.* Rapporterer banken automatisk alle transaksjoner over 10 000 dollar, er
+hvitvaskerens beste svar å legge seg like under – å flytte 9 999 dollar av gangen. Det
+etterlater et tydelig spor: unormalt mange transaksjoner akkurat på 9 999.
+
+*Risiko = sannsynlighet × beløp.* Et innskudd på 100 kroner med 50 % sannsynlighet for
+hvitvasking gir en forventet avdekket verdi på \(0{,}5 \times 100 = 50\) kroner, mens et
+eiendomssalg på 10 millioner med bare 10 % sannsynlighet gir \(0{,}1 \times 10\,000\,000 =
+1\) million. Da bør man sjekke eiendomssalget – der kan man påføre hvitvaskingsnettverket
+en langt større kostnad, selv om innskuddet er mer sannsynlig hvitvasking.
+#+end_examplebox
+
+Den samme inspeksjonslogikken gjelder langt utenfor AML: skatterevisjon,
+innsidehandelovervåking og tollkontroll står overfor samme problem – en motpart som
+tilpasser seg en forutsigbar kontroll.
+
+*** Fangens dilemma og lempning: å bryte samarbeid
+
+Kriminelt samarbeid kan ikke støtte seg på domstolene – ulovlige avtaler kan ikke
+tvangsfullbyrdes – så det hviler på privat håndheving og tillit mellom de medskyldige.
+Lempning angriper denne private håndhevingen ved å gjøre det lønnsomt å tyste, slik at
+samarbeidet bryter sammen.
+
+Mekanismen er *fangens dilemma* (se [[fangens-dilemma][eksempelet i Spillteori]]). To
+medskyldige er tatt, og bevisene rekker bare til en mild dom hvis begge tier. Hver av dem
+tilbys /lempning/ – strafferabatt eller immunitet – mot å forklare seg. Da gjelder samme
+logikk som i spillet: uansett hva den andre gjør, lønner det seg å tyste, så begge tyster –
+selv om begge ville vært bedre tjent med å tie. Taushet er ikke stabil; hver frykter at den
+andre snakker først. Lempning utnytter akkurat dette. Håndheveren trenger ikke å bryte opp
+samarbeidet utenfra; det er nok å gjøre det individuelt lønnsomt å forlate det.
+
+#+ATTR_HTML: :data-title Å få hvitvaskere til å snakke
+#+begin_examplebox
+Det tydeligste eksempelet er korrupsjonsskandalen /Lava Jato/ i Brasil. Tilståelsesavtalen
+til hvitvaskeren Alberto Youssef ga bevis som impliserte et stort antall brasilianske
+politikere, i det som ble verdens hittil største korrupsjonssak. Ved å få den sentrale
+hvitvaskeren til å snakke, raknet et helt nettverk.
+#+end_examplebox
+
+Lempning har likevel en viktig begrensning. Fangens dilemma slår til i et /ettstegsspill/.
+Er de kriminelle bundet sammen i en gjentatt relasjon – et nettverk der man møtes igjen,
+der tystere straffes og lojalitet lønner seg – kan tausheten holde likevel, av samme grunn
+som samarbeid kan opprettholdes uten domstoler (se [[#omdomme][Omdømme og gjentatte
+interaksjoner]]). Lempning virker best mot løsere samarbeid, og svakere der relasjonen og
+omdømmet mellom de medskyldige er sterkt.
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-handheving
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+- Håndheving er et spill: en fast, forutsigbar kontrollregel kan alltid utnyttes, fordi
+  lovbryteren best-responderer på den.
+- I inspeksjonsspillet må håndheveren randomisere kontrollen for å holde lovbryteren
+  indifferent, overvåke mest der det er billigst å begå lovbruddet, og ikke la noen kanal
+  stå helt uten kontroll (ett hull → alt arbeidet bortkastet).
+- Kontrollen bør settes inn etter risiko = sannsynlighet × beløp, ikke etter
+  sannsynlighet alene.
+- Fangens dilemma forklarer lempning: gjør man det individuelt lønnsomt å tyste, bryter
+  det kriminelle samarbeidet sammen av seg selv.
+
+*** Eksamensoppgaver
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-handheving
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+ATTR_HTML: :data-question-id handheving-eq1
+#+begin_examquestion
+#+EXAM_TITLE: Lønner et system mot butikktyveri seg?
+#+PROPERTY: chapter 13
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 20
+#+PROPERTY: release 2026-09-01
+
+En dagligvarekjede vurderer å innføre et system som automatisk oppdager og stanser mistenkelig
+atferd ved selvbetjente kasser i sanntid. Diskuter, ved hjelp av økonomisk teori, hvilke faktorer
+som vil avgjøre om det er lønnsomt for kjeden å investere i et slikt system.
+
+#+begin_goodanswer
+Et godt svar sammenligner kostnaden ved systemet med nytten for kjeden, og – helt
+sentralt – drøfter hvordan systemet påvirker tyvenes insentiver. Nytten kommer
+både direkte (stanser pågående tyveri før varene er ute, altså senker gevinsten
+\(G\)) og indirekte (hever oppdagelsessannsynligheten \(P\), slik at færre forsøk i det
+hele tatt lønner seg, jf. \((1-P)G > PT\)). Et sterkt svar ser at systemet kan være
+lønnsomt selv om det ikke avdekker et eneste tyveri, dersom det avskrekker godt nok,
+og trekker inn den strategiske tilpasningen: når kjeden endrer overvåkingen, endrer
+tyvene strategi (f.eks. deler opp tyveriet under en kontrollgrense). Et svar som bare
+teller avdekkede tyverier mot kostnaden, uten å drøfte insentivene, er ufullstendig.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker teorien om rasjonelle kriminelle og en enkel nytte-kostnadsanalyse.
+
+*Rammen.* Anta at kjeden må dekke 100 % av tapene. Da lønner systemet seg dersom
+kostnaden ved det er lavere enn verdien av tyveriet det forhindrer. En tyv
+forsøker seg når \((1-P)G > PT\), der \(G\) er gevinsten, \(P\) oppdagelses-
+sannsynligheten og \(T\) straffen.
+
+*To virkningskanaler.* Systemet reduserer tyveriet på to måter:
+- /Direkte/ – ved å stanse tyveriet før varene er ute, senkes \(G\).
+- /Indirekte/ – ved å oppdage og varsle raskt heves \(P\). Begge gjør at færre forsøk
+  tilfredsstiller \((1-P)G > PT\).
+
+*Talleksempel.* Anta at systemet stanser 1 200 tyveriforsøk verdt 500 kroner hver,
+og at ytterligere 1 800 forsøk aldri gjennomføres fordi de ikke lenger er lønnsomme.
+Da er systemet lønnsomt hvis kostnaden er lavere enn
+\((1\,200 + 1\,800)\cdot 500 = 1{,}5\) millioner. Merk at de 1 800 avskrekkede forsøkene
+teller med, selv om de aldri «avdekkes».
+
+*Strategisk tilpasning.* Effekten holder seg ikke fast over tid: når kjeden endrer
+overvåkingen, tilpasser tyvene seg. Sjekker systemet automatisk alle kurver med
+uskannede varer over 2 000 kroner, kan tyvene dele opp tyveriet i mindre beløp. Verdien av
+systemet avhenger derfor av hvor lett det er å omgå.
+
+*Konklusjon.* Lønnsomheten avgjøres av (i) kostnaden ved systemet, (ii) hvor mye det
+hever \(P\) og senker \(G\), (iii) hvor mange forsøk som dermed avskrekkes, og (iv) hvor
+lett tyvene kan tilpasse seg. Et system kan være lønnsomt uten å avdekke et eneste
+tyveri, dersom avskrekkingen er sterk nok.
+#+end_examplesolution
+#+end_examquestion
+
+
+#+ATTR_HTML: :data-question-id handheving-eq2
+#+begin_examquestion
+#+EXAM_TITLE: Screening eller lempning mot prissamarbeid?
+#+PROPERTY: chapter 13
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 25
+#+PROPERTY: release 2026-11-25
+
+Tre store sementprodusenter har over tid delt markedet mellom seg: hver er fast
+leverandør til sin egen byggevarekjede, og de har unngått å underby hverandre.
+Konkurransetilsynet vil bekjempe et slikt prissamarbeid og vurderer to tilnærminger.
+Den ene er å rette etterforskningen mot mønstre som kan avsløre samarbeid — for
+eksempel markeder der én leverandør alltid betjener den samme kunden og alltid vinner
+anbudene. Den andre er en ordning der det første selskapet som melder fra om
+samarbeidet, slipper straff. Hvilke faktorer avgjør hvilken tilnærming som er mest
+effektiv? Diskuter ved hjelp av økonomisk teori.
+
+#+begin_goodanswer
+Et godt svar bruker [[#nka][nytte-kostnadsanalyse]] og veier gevinsten ved økt avskrekking mot kostnaden for hver tilnærming. Screeningen analyseres med [[#spillteori][spillteori]]: aktørene kan tilpasse seg (la vinneren variere), så den er mer effektiv når tilpasningen er dyr å koordinere eller lett å oppdage. Lempningen øker avskrekkingen ved å gi den enkelte et insentiv til å angi – den virker når den forventede straffen en aktør slipper ved å melde fra, overstiger verdien av fortsatt samarbeid.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker [[#nka][nytte-kostnadsanalyse]]. Den reelle gevinsten ved begge tilnærmingene er mindre samarbeid, og dermed et mindre samfunnsøkonomisk tap fra overprisingen – men den gevinsten kommer utelukkende gjennom /avskrekking/. Hvilke faktorer som avgjør hvilken tilnærming som er mest effektiv, er dermed de som bestemmer hvor mye hver tilnærming øker avskrekkingen, samt de reelle ressursene de krever.[fn:: En student som leser «effektiv» snevrere – hvilken tilnærming som avskrekker samarbeid mest – kan også få god uttelling. Men den fulle lesningen, der også de reelle ressursene tilnærmingen krever teller med, er den sterkeste.]
+
+*Screening: nytten begrenses av at kartellet tilpasser seg.* Svakheten ved screening er at kartellet kan tilpasse seg selve mønsteret tilsynet leter etter: retter screeningen søkelyset mot markeder der «alltid samme leverandør vinner anbudet», kan de tre svare med å la vinneren rullere – bytte på hvem som vinner fra gang til gang – slik at mønsteret forsvinner og markedet ser konkurranseutsatt ut. Hvor mye avskrekking screeningen kjøper, beror derfor på hvor kostbar denne tilpasningen er for kartellet. Kartellet velger den billigste måten å organisere seg på:
+
+- /Fast markedsdeling:/ nær gratis å drive, men screeningen avslører «alltid samme vinner» – si 90 % sjanse for gebyr 100, altså forventet straff 90.
+- /Rullering:/ koster si 25 å koordinere (et rullerende mønster kan ikke avtales stilltiende), men ser konkurranseutsatt ut – si forventet straff bare 20. Samlet: 45.
+
+Kartellet velger det billigste (45). To ting følger. For det første avhenger avskrekkingen screeningen gir av kostnaden ved kartellets billigste mottrekk – her 45, den samlede byrden kartellet ikke slipper unna, enten den tas som forventet straff eller som utgifter til å skjule seg. For det andre skaper screeningen en reell samfunnskostnad utover tilsynets egen etterforskning: de 25 kartellet bruker på å koordinere rulleringen er bortkastede ressurser for samfunnet. (Dette gjelder bare de kartellene som fortsetter å samarbeide.) Faktorene som avgjør om screening er en effektiv tilnærming er derfor: oppdagelsessannsynligheten etter at kartellet har tilpasset seg; kartellets kostnad ved å omgå screeningen; og tilsynets kostnad ved å drive den.
+
+*Lempning: aktørene gis insentiv til å angi.* Lempningen avskrekker ved å øke oppdagelsessannsynligheten \(P\): når hver deltaker vet at en medskyldig kan tjene på å melde fra, blir det farligere for alle å være med i kartellet. Den gir den som angir først, strafferabatt. En aktør melder fra når gevinsten ved det overstiger det den gir fra seg:
+
+\[ \underbrace{P\,T}_{\text{forventet straff man slipper}} \;>\; \underbrace{V}_{\text{verdien av fortsatt samarbeid}}. \]
+
+Si at oppdagelsessannsynligheten er \(P = 0{,}3\) og gebyret \(T = 1500\), så forventet straff er \(P\,T = 450\). Verdien av fortsatt samarbeid – overprisingen ganget med hvor lenge kartellet varer – er si \(V = 350\). Siden \(450 > 350\), lønner det seg å angi, og lempningen virker. Faktorene som avgjør om lempning er en effektiv tilnærming er derfor: den forventede straffen (\(P\) og \(T\)); verdien av fortsatt samarbeid \(V\); antall deltakere (jo flere, desto større sjanse for at minst én har \(P\,T > V\)); og tilsynets kostnad ved å drive ordningen.
+#+end_examplesolution
+#+end_examquestion
+
+#+ATTR_HTML: :data-question-id handheving-eq3
+#+begin_examquestion
+#+EXAM_TITLE: Antihvitvasking (AML)
+#+PROPERTY: chapter 13
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 25
+# release past-dated: øvingen er alt gjennomgått; sett til faktisk dato om den spores
+#+PROPERTY: release 2026-12-15
+#+PROPERTY: oving aml
+#+INCLUDE: "../../assignments/questions/.gen/aml.question.org"
+#+begin_goodanswer
+#+INCLUDE: "../../assignments/questions/.gen/aml.goodanswer.org"
+#+end_goodanswer
+#+begin_examplesolution
+#+INCLUDE: "../../assignments/questions/.gen/aml.examplesolution.org"
+#+end_examplesolution
+#+end_examquestion

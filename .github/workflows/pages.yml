@@ -1,0 +1,158 @@
+name: Publish course site
+
+# Assembles the Rettsøkonomi student site from its canonical sources
+# (docs/course.json + slides/reveal/ + assignments/ + book/) and
+# publishes it to the gh-pages branch, which GitHub Pages serves. Nothing
+# generated is committed on main; gh-pages is rewritten from scratch each run
+# (single orphan commit), so the published decks never drift from slides/reveal/.
+#
+# NB: the push trigger below filters on paths, which GitHub cannot evaluate for a
+# force-push that rewrites main to an unrelated root commit (e.g. a history squash) —
+# that push is silently skipped. After such a rewrite, trigger a rebuild manually via
+# the workflow_dispatch "Run workflow" button, or with any ordinary descendant commit.
+#
+# CI rebuilds the textbook every run (Emacs → book/book-html.html) so exam
+# solutions are date-gated as of the build day; pandoc renders the øvinger,
+# and headless Chromium renders the NotebookLM PDFs (course book +
+# per-øving) from HTML — no texlive needed.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "docs/**"
+      - "slides/reveal/**"
+      - "slides/fetch-kit.sh"
+      - "assignments/**"
+      - "book/**"
+      - "build/**"
+      - "ai/notebooklm/**"
+      - "exams/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:        # manual "Run workflow" button
+  schedule:
+    # Weekly rebuild (Mon 02:00 UTC = 04:00 CEST summer; 03:00 CET in winter)
+    # publishes date-gated content -- chiefly each eksamensoving SOLUTION, whose
+    # release dates fall on the MONDAY lecture where the solution is covered. Runs
+    # early Monday UTC (04:00 Oslo, before the 10:00 lecture) so the release date
+    # has arrived and the solution is live for the lecture day, not a day late.
+    # Lecture deck .html files are always live by URL; only their roadmap
+    # "Lysbilder" chip is date-gated, and the client-side slide_release reveals the
+    # button at lecture time. Any push to main also triggers a rebuild, so mid-week
+    # edits (and a lecture-day push) deploy immediately without waiting for the run.
+    - cron: "0 2 * * 1"   # Monday 04:00 CEST
+
+permissions:
+  contents: write           # needed to push the gh-pages branch
+
+concurrency:
+  group: publish-course-site
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Full history (not a depth-1 shallow clone) so build_notebooklm.py can
+          # read each source's last-commit date via `git log` for the NotebookLM
+          # index "Updated" column. Shallow would make every file look edited now.
+          fetch-depth: 0
+
+      - name: Fetch shared slide toolkit (teach-kit → slides/reveal)
+        # The reveal poll toolkit (poll.js, theme.css, config.js, transcript.js,
+        # vote.html, lib/) is NOT committed here — it lives in the public
+        # github.com/hsigstad/teach-kit and is pulled in at build time (tracks teach-kit@main).
+        # Must run before the site is assembled so the decks' sibling files exist
+        # when slides/reveal/ is copied to _site/decks/.
+        run: bash slides/fetch-kit.sh
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # Cache the downloaded .deb archives for the apt toolchain (emacs + pandoc)
+      # so runs skip the multi-hundred-MB download. First-party
+      # actions/cache, and continue-on-error so a cache miss/error can NEVER block
+      # the deploy — the install step below always runs the real apt-get regardless.
+      # A prior attempt with a third-party action broke the deploy; this design
+      # cannot. Speed-up only; correctness unaffected.
+      - name: Cache apt .deb archives
+        uses: actions/cache@v4
+        continue-on-error: true
+        with:
+          path: ~/.apt-archives
+          key: apt-${{ runner.os }}-v1-${{ hashFiles('.github/workflows/pages.yml') }}
+          restore-keys: |
+            apt-${{ runner.os }}-v1-
+
+      - name: Install pandoc + emacs
+        # emacs (+ org-contrib for ox-extra :ignore:) builds the textbook and
+        # expands the book's #+INCLUDE directives before pandoc converts it. pandoc
+        # renders the øvinger to markdown/HTML. The NotebookLM PDFs
+        # (course book + per-øving) are produced by headless Chromium
+        # (build_notebooklm.html_to_pdf / md_to_pdf), which is why NO texlive is
+        # needed here anymore — google-chrome-stable is preinstalled on the
+        # ubuntu-latest runner.
+        #
+        # Seed apt's archive dir from the restored cache (if any), install as
+        # usual (apt skips downloading any .deb already present), then copy the
+        # freshly downloaded .debs back for next run. Every cp is guarded so a
+        # cache miss just means a normal, full apt-get — the deploy still succeeds.
+        run: |
+          sudo cp ~/.apt-archives/*.deb /var/cache/apt/archives/ 2>/dev/null || true
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            pandoc emacs-nox elpa-org-contrib
+          mkdir -p ~/.apt-archives
+          cp /var/cache/apt/archives/*.deb ~/.apt-archives/ 2>/dev/null || true
+
+      - name: Install Python build deps
+        # pymupdf renders each slide (from the lecture's slides PDF) to a PNG for the
+        # per-lecture reading page (studentsite.render_reading_page). Without it the
+        # reading pages are silently skipped.
+        run: python3 -m pip install --quiet pymupdf
+
+      - name: Build the textbook (Emacs → book/book-html.html)
+        working-directory: build
+        continue-on-error: true   # a failed book build shouldn't break the deploy; add_book falls back to the last-good mirrored book
+        run: |
+          rm -f ../book/book-html.html   # so a failed build leaves no stale/partial file
+          ./export_to_html.sh --gate     # STUDENT build: date-gate exam solutions (release per #+PROPERTY: release, as-of today)
+
+      - name: Assemble the site
+        env:
+          ELE_PUBLIC: "1"   # open-access build: strip the displayed institutional course code (keeps hosting URLs)
+        run: python3 build/build_site.py --assemble _site
+
+      # Warm cache of the prior build's NotebookLM outputs + manifest, so the
+      # (expensive) book/øving/deck PDFs are regenerated only when their sources
+      # change. restore-keys falls back to the newest nblm-v2-* cache; the exact
+      # per-SHA key just makes each run save its own snapshot. Bump v2→v3 if the
+      # annotate_slides renderer changes in a way the per-deck signatures miss.
+      - name: Warm cache of NotebookLM sources
+        uses: actions/cache@v4
+        with:
+          path: nblm-cache
+          key: nblm-v2-${{ github.sha }}
+          restore-keys: |
+            nblm-v2-
+      - name: Build NotebookLM source files (incremental → nblm-cache)
+        run: |
+          mkdir -p nblm-cache
+          python3 build/build_notebooklm.py --out nblm-cache
+      - name: Place NotebookLM sources into the site
+        run: |
+          mkdir -p _site/notebooklm
+          cp -a nblm-cache/. _site/notebooklm/
+          rm -f _site/notebooklm/.build_manifest.json
+
+      - name: Publish to gh-pages
+        run: |
+          cd _site
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name="deploy" -c user.email="deploy@localhost" \
+              commit -q -m "Deploy course site from ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages:gh-pages

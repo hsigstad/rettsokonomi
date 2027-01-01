@@ -1,0 +1,60 @@
+# Include manifest for the Rettsøkonomi book. Parts (*) group the chapters (**).
+# PREVIEW STATE: all chapters included so the structure renders. Chapters other
+# than the authored ones (01, 02, 11, 12) are placeholder skeletons ([...] tokens)
+# — see docs/book_build_plan.md.
+
+* Om kurset og boka
+:PROPERTIES:
+:CUSTOM_ID: meta
+:END:
+
+#+INCLUDE: "chapters/01_om_kurset_eksamen.org"
+#+INCLUDE: "chapters/02_om_boka.org"
+#+INCLUDE: "chapters/03_ki_eksamensforberedelse.org"
+
+* Grunnlag
+:PROPERTIES:
+:CUSTOM_ID: grunnlag
+:END:
+
+#+INCLUDE: "foundations/04_velferd_nka.org"
+#+INCLUDE: "foundations/05_marked.org"
+#+INCLUDE: "foundations/06_rettslige_insentiver.org"
+#+INCLUDE: "foundations/07_spillteori.org"
+#+INCLUDE: "foundations/08_asymmetrisk_info.org"
+#+INCLUDE: "foundations/09_omdomme_gjentatte.org"
+#+INCLUDE: "foundations/10_nash_forhandlinger.org"
+
+* Strafferett
+:PROPERTIES:
+:CUSTOM_ID: strafferett
+:END:
+
+#+INCLUDE: "chapters/11_straffbart.org"
+#+INCLUDE: "chapters/12_avskrekking.org"
+#+INCLUDE: "chapters/13_handheving.org"
+
+* Kontraktsrett
+:PROPERTIES:
+:CUSTOM_ID: kontraktsrett
+:END:
+
+#+INCLUDE: "chapters/14_kontrakter_hvorfor.org"
+#+INCLUDE: "chapters/15_kontrakter_effektive.org"
+#+INCLUDE: "chapters/16_forretninger_uten_kontrakter.org"
+
+* Sivilprosess
+:PROPERTIES:
+:CUSTOM_ID: prosess
+:END:
+
+#+INCLUDE: "chapters/17_forlik_soksmaal.org"
+#+INCLUDE: "chapters/18_sivilprosess_insentiver.org"
+#+INCLUDE: "chapters/19_advokatmarkedet.org"
+
+* Oppsummering
+:PROPERTIES:
+:CUSTOM_ID: avslutning
+:END:
+
+#+INCLUDE: "chapters/20_oppsummering.org"

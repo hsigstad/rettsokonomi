@@ -1,0 +1,693 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anti-korrupsjon: Kongsberg i Romania · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- Ported 2026-08-23 from lectures/04-contract/5romania.tex (org COMMENT frames excluded). Content unchanged, Norwegian.
+     Images vendored into assets/ with romania_ prefix; .pdf figures (issue3,
+     repeated, network2, subcontractor) converted via pdftoppm -r 200. Every
+     Diskusjon / Mentimeter ask-the-room moment is a live poll (data-poll ids
+     prefixed romania_). See deck-authoring.md for flags. -->
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Cover: full-bleed hero image + overlaid title card -->
+    <section class="cover" data-background-image="assets/romania-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard">
+        <div class="course">Rettsøkonomi · Kontrakt</div>
+        <h1>Anti-korrupsjon</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <!-- ===== Lesing ===== -->
+    <section>
+      <h2>Lesing</h2>
+      <ul>
+        <li><a href="../book.html#forretninger-uten-kontrakter">Kapittel 16: Forretninger uten kontrakter</a></li>
+      </ul>
+    </section>
+
+    <!-- ============ Case: Kongsberg i Romania ============ -->
+    <section class="center"><h2>Case: Kongsberg i Romania</h2></section>
+
+    <section>
+      <h2>Kongsberg Gruppen</h2>
+      <img src="assets/romania_kongsberg_logo.svg" alt="KONGSBERG" style="width:40%;max-width:400px">
+      <p>Norsk statskontrollert teknologiselskap med fokus på forsvarsindustrien</p>
+    </section>
+
+    <section>
+      <img src="assets/romania_army.jpg" alt="Soldater med militært kommunikasjonsutstyr" style="max-height:480px;max-width:90%">
+      <p>Mellom 1999–2008 leverte Kongsberg kommunikasjonsutstyr til myndighetene i Romania for 1,4 milliarder kroner.</p>
+    </section>
+
+    <section>
+      <img src="assets/romania_bribe.jpg" alt="Bestikkelse" style="max-height:480px;max-width:90%">
+      <p>Dessverre viste det seg at Kongsbergs salgssjef i Romania hadde oppnådd kontraktene ved å <strong>bestikke</strong> rumenske myndigheter.</p>
+    </section>
+
+    <section>
+      <h2>Kongsbergs salgssjef i Romania</h2>
+      <figure class="img-omitted" data-file="romania_sekkelsten2.png" aria-label="Kongsbergs salgssjef"><figcaption>Bilde utelatt i åpen versjon · kilde: Dagens Næringsliv (reportasje)</figcaption><!--teach:img <img src="assets/romania_sekkelsten2.png" alt="Kongsbergs salgssjef" style="max-height:520px;max-width:90%">
+      <p class="src">kilde: <a href="https://www.dn.no/magasinet/dokumentar/kongsberg-gruppen/dag-tore-sekkelsten/romania/vapenselgerens-hemmelighet/2-1-998997">reportasje i Dagens Næringsliv</a></p> --></figure>
+    </section>
+
+    <section>
+      <h2>Mulige konsekvenser for selskapet</h2>
+      <ul>
+        <li>Kostbar etterforskning</li>
+        <li>Negativ medieomtale</li>
+        <li>Straffe- og sivilrettslig ansvar</li>
+        <li>Eksklusjon fra offentlige anskaffelser i Norge, EU og USA</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Strafferettslig ansvar</h2>
+      <ul>
+        <li>Bestikkelse av utenlandske tjenestemenn er en forbrytelse i Norge (Straffeloven §387)</li>
+        <li>Kongsberg er strafferettslig ansvarlig for handlinger begått av deres representanter (foretaksstraff, Straffeloven §27)</li>
+      </ul>
+    </section>
+
+    <section>
+      <img src="assets/romania_fcpa.jpg" alt="Foreign Corrupt Practices Act" style="max-height:520px;max-width:90%">
+      <p>Sterke antikorrupsjonslover i USA</p>
+      <p>De fleste store norske selskaper følger FCPA</p>
+    </section>
+
+    <!-- Diskusjon → open brainstorm (compliancesjef) -->
+    <section><div class="pollmount" data-poll="romania_compliance_selgere"></div></section>
+
+    <section>
+      <h2>Den enkleste løsningen: Ikke operere i Romania</h2>
+      <p class="big">«Å tro at et norsk selskap kunne vinne kontrakter i Romania uten å bruke uetiske metoder er naivt»</p>
+      <p class="src"><em>Kongsbergs salgssjef</em></p>
+    </section>
+
+    <!-- ============ Hvordan fungerer korrupsjon? ============ -->
+    <section class="center"><h2>Hvordan fungerer korrupsjon?</h2></section>
+
+    <section>
+      <div class="cols">
+        <div class="col-wide" style="text-align:left">
+          <p class="big">Du vil sikre en kontrakt for Kongsberg ved å bestikke den rumenske forsvarsministeren.</p>
+        </div>
+        <div style="flex:0 0 38%">
+          <img src="assets/romania_defensemin.png" alt="Rumensk forsvarsminister" style="max-height:600px;max-width:100%">
+          <p class="src">Illustrasjon · AI-generert, fiktiv person</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>En mulig tilnærming</h2>
+      <div class="cols">
+        <div class="col-wide" style="text-align:left">
+          <ol>
+            <li>Avtal et møte med ham</li>
+            <li>Si: «Vi ønsker å selge fly til hæren, er det en måte vi kan få dette til?»</li>
+            <li>Håp at han svarer: «Selvfølgelig, bare gi meg en koffert med penger»</li>
+            <li>Gi ham kofferten, og kontrakten er din!</li>
+          </ol>
+        </div>
+        <div style="flex:0 0 32%">
+          <img src="assets/romania_defensemin.png" alt="Rumensk forsvarsminister" style="max-height:440px;max-width:100%">
+          <p class="src">Illustrasjon · AI-generert, fiktiv person</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mentimeter → prediksjon Ja/Nei -->
+    <section><div class="pollmount" data-poll="romania_naiv_fungere"></div></section>
+
+    <!-- Diskusjon → open brainstorm -->
+    <section><div class="pollmount" data-poll="romania_hva_galt"></div></section>
+
+    <section>
+      <h2>Problem 1: Ministeren kan frykte at det er en felle</h2>
+      <figure class="img-omitted" data-file="romania_abscam.png" aria-label="Abscam-skandalen"><figcaption>Bilde utelatt i åpen versjon · Foto: FBI, ABSCAM-operasjonen (1979)</figcaption><!--teach:img <img src="assets/romania_abscam.png" alt="Abscam-skandalen" style="max-height:500px;max-width:90%"> --></figure>
+      <p>Undercover FBI-agent som utgir seg for å være saudiarabisk sjeik og bestikker en amerikansk politiker (Abscam-skandalen)</p>
+      <p class="src">Foto: FBI, ABSCAM-operasjonen (1979)</p>
+    </section>
+
+    <section>
+      <h2>Problem 2: Han kan frykte at du vil ta opp samtalen</h2>
+      <ol>
+        <li>For å utpresse ham i fremtiden</li>
+        <li>For å gi til påtalemyndighetene som en del av en tilståelsesavtale</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Problem 3: Kan du stole på han?</h2>
+      <p class="big">Etter å ha akseptert bestikkelsen, kan ministeren bryte løftet om å gi deg kontrakten.</p>
+    </section>
+
+    <section>
+      <h2>Bestikkelsesspillet</h2>
+      <img src="assets/romania_issue3.png" alt="Bestikkelsesspillet" style="max-height:480px;max-width:90%">
+      <ul>
+        <li>Kongsbergs verdi av kontrakten = 250</li>
+        <li>Ministerens verdi av å gi kontrakten til en venn = 50</li>
+      </ul>
+    </section>
+
+    <!-- Mentimeter → quiz med fasit (Nei) -->
+    <section><div class="pollmount" data-poll="romania_faa_kontrakt"></div></section>
+
+    <section>
+      <h2>Svar</h2>
+      <ul>
+        <li><strong>Nei</strong></li>
+        <li>Etter å ha mottatt bestikkelsen, foretrekker ministeren fortsatt å gi kontrakten til en venn</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Relatert problem</h2>
+      <blockquote>Plutselig banker noen på døren og sier «jeg er ministerens bestevenn, hvis jeg ikke får en andel så stanser hele prosjektet».</blockquote>
+      <p class="src"><em>Kongsbergs salgssjef</em></p>
+    </section>
+
+    <section>
+      <h2>Oppsummering</h2>
+      <p class="big"><strong>Tillit</strong> er et grunnleggende problem ved bestikkelser</p>
+    </section>
+
+    <!-- Diskusjon → open brainstorm -->
+    <section><div class="pollmount" data-poll="romania_tillit_losning"></div></section>
+
+    <section>
+      <h2>Mulige løsninger</h2>
+      <ol>
+        <li>Skriv en kontrakt med ministeren</li>
+        <li>Unngå «forsinket utveksling»</li>
+        <li>Bygg et langsiktig forhold til ministeren</li>
+        <li>Stol på ministerens <em>omdømme</em></li>
+      </ol>
+      <aside class="notes">
+        Et forslag som kan komme fra salen: bruk en <strong>tredjepart til å håndheve</strong>
+        den korrupte avtalen. Den klassiske varianten er mafiaen (Gambetta,
+        <em>The Sicilian Mafia: The Business of Private Protection</em>): der staten ikke vil
+        håndheve en ulovlig avtale, kan noen andre selge håndheving, og et omdømme for vold
+        gjør trusselen «hold avtalen – ellers …» troverdig.
+
+        Poenget å lande: en tredjepart <em>løser</em> ikke tillitsproblemet, den <em>flytter</em>
+        det. (1) Det regres­serer ett nivå opp – hvorfor stole på mafiaen? Håndheveren fungerer
+        bare hvis den selv er i et gjentatt spill med et omdømme å beskytte. (2) Det skaper ny
+        hold-up / utpressing: en voldelig tredjepart kan kreve sin andel – akkurat
+        «bestevenn»-slide­n, i sterkeste form.
+
+        Varianter uten vold, verdt å kontrastere: en omdømmebasert <strong>mellommann</strong>
+        som handler gjentatte ganger med begge sider i et lukket miljø og håndhever via
+        <em>ekskludering</em> (Bernstein, diamantbransjen – jf. megleren i øving 7); gjensidige
+        <strong>gisler/kompromat</strong>; eller <strong>escrow</strong> (jf. forrige slide).
+        Rammen: lovlige kontrakter håndheves av statens voldsmonopol; en ulovlig avtale må
+        privat gjenskape en håndhevingsteknologi – vold, omdømme/ekskludering eller gisler – og
+        alle bunner til slutt ut i at <em>noen</em> er i et gjentatt spill.
+      </aside>
+    </section>
+
+    <section>
+      <h2>Mulige løsninger</h2>
+      <ol>
+        <li><s>Skriv en kontrakt med ministeren</s></li>
+        <li>Unngå «forsinket utveksling»
+          <ul>
+            <li>I teorien kunne ministeren signert kontrakten idet han mottar kofferten.</li>
+            <li>I praksis går ikke dette: offentlige anskaffelser krever en formell anbudsprosess som må manipuleres for at Kongsberg skal vinne.</li>
+            <li>Et mulig alternativ er escrow, der en tredjepart holder pengene til kontrakten er tildelt. Men hva hindrer tredjeparten fra å stikke av med pengene? Omdømme gir tredjeparten insentiver bare dersom Kongsberg eller ministeren kan gjøre dette kjent — noe de ikke kan uten å avsløre korrupsjonen.</li>
+          </ul>
+        </li>
+        <li>Bygg et langsiktig forhold til ministeren</li>
+        <li>Stol på ministerens <em>omdømme</em></li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Mulige løsninger</h2>
+      <ol>
+        <li><s>Skriv en kontrakt med ministeren</s></li>
+        <li><s>Unngå «forsinket utveksling»</s></li>
+        <li>Bygg et langsiktig forhold til ministeren
+          <ul>
+            <li>Lite sannsynlig at det vil fungere siden forsvarsministeren skiftes ut hvert fjerde år</li>
+          </ul>
+        </li>
+        <li>Stol på ministerens <em>omdømme</em></li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Mulige løsninger</h2>
+      <ol>
+        <li><s>Skriv en kontrakt med ministeren</s></li>
+        <li><s>Unngå «forsinket utveksling»</s></li>
+        <li><s>Bygg et langsiktig forhold til ministeren</s></li>
+        <li>Stol på ministerens <em>omdømme</em>
+          <ul>
+            <li>Dette kan fungere hvis du kan gjøre det offentlig kjent at ministeren ikke holdt sitt løfte</li>
+            <li>Men ved å gjøre dette offentlig må Kongsberg innrømme at de forsøkte å bestikke ham</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Mulige løsninger</h2>
+      <ol>
+        <li><s>Skriv en kontrakt med ministeren</s></li>
+        <li><s>Unngå «forsinket utveksling»</s></li>
+        <li><s>Bygg et langsiktig forhold til ministeren</s></li>
+        <li><s>Stol på ministerens <em>omdømme</em></s></li>
+      </ol>
+    </section>
+
+    <!-- Diskusjon → open brainstorm (leder til agenter) -->
+    <section><div class="pollmount" data-poll="romania_lykkes_bestikke"></div></section>
+
+    <section>
+      <h2>Løsning: Bruke <strong>agenter</strong></h2>
+      <blockquote>Agenten er selve inngangsnøkkelen for et selskap som mangler de nødvendige forbindelsene til politikere og toppbyråkrater som tar beslutninger, og som har makt til å påvirke hvem som vinner store kontrakter.</blockquote>
+      <p class="src"><em>Kongsbergs salgssjef</em></p>
+    </section>
+
+    <section>
+      <h2>Agentene er del av et nettverk av relasjoner</h2>
+      <svg viewBox="0 0 960 540" role="img" aria-label="Et nettverk av relasjoner: din agent er koblet til beslutningstakere, og når forsvarsministeren gjennom mellomliggende ledd" style="width:74%;max-width:900px;height:auto;font-family:inherit">
+        <line x1="83" y1="49" x2="220" y2="72" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="83" y1="49" x2="104" y2="208" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="83" y1="49" x2="254" y2="197" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="220" y1="72" x2="104" y2="208" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="220" y1="72" x2="254" y2="197" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="409" y1="95" x2="526" y2="66" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="409" y1="95" x2="372" y2="225" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="409" y1="95" x2="552" y2="206" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="526" y1="66" x2="693" y2="73" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="526" y1="66" x2="552" y2="206" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="693" y1="73" x2="887" y2="47" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="693" y1="73" x2="698" y2="222" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="693" y1="73" x2="820" y2="120" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="887" y1="47" x2="838" y2="208" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="887" y1="47" x2="820" y2="120" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="104" y1="208" x2="254" y2="197" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="104" y1="208" x2="86" y2="340" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="254" y1="197" x2="372" y2="225" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="254" y1="197" x2="253" y2="344" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="372" y1="225" x2="415" y2="332" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="552" y1="206" x2="698" y2="222" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="552" y1="206" x2="555" y2="362" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="698" y1="222" x2="838" y2="208" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="698" y1="222" x2="697" y2="354" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="838" y1="208" x2="837" y2="325" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="838" y1="208" x2="820" y2="120" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="86" y1="340" x2="121" y2="484" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="86" y1="340" x2="150" y2="470" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="253" y1="344" x2="415" y2="332" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="253" y1="344" x2="256" y2="444" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="415" y1="332" x2="555" y2="362" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="415" y1="332" x2="397" y2="485" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="555" y1="362" x2="697" y2="354" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="555" y1="362" x2="586" y2="465" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="697" y1="354" x2="837" y2="325" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="697" y1="354" x2="586" y2="465" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="697" y1="354" x2="729" y2="474" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="697" y1="354" x2="854" y2="461" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="837" y1="325" x2="854" y2="461" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="121" y1="484" x2="256" y2="444" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="121" y1="484" x2="150" y2="470" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="256" y1="444" x2="397" y2="485" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="256" y1="444" x2="150" y2="470" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="397" y1="485" x2="586" y2="465" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="586" y1="465" x2="729" y2="474" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <line x1="729" y1="474" x2="854" y2="461" stroke="#cdd2da" stroke-width="1.1" stroke-dasharray="4 4"/>
+        <circle cx="83" cy="49" r="8" fill="#aeb6c2"/><circle cx="83" cy="47" r="2.7" fill="#f4f6f8"/><path d="M78.6,54.0 C78.6,50.0 80.8,49.4 83,49.4 C85.3,49.4 87.4,50.0 87.4,54.0 Z" fill="#f4f6f8"/>
+        <circle cx="220" cy="72" r="10" fill="#aeb6c2"/><circle cx="220" cy="69" r="3.4" fill="#f4f6f8"/><path d="M214.4,78.4 C214.4,73.4 217.1,72.6 220,72.6 C222.7,72.6 225.4,73.4 225.4,78.4 Z" fill="#f4f6f8"/>
+        <circle cx="409" cy="95" r="9" fill="#aeb6c2"/><circle cx="409" cy="92" r="3.1" fill="#f4f6f8"/><path d="M403.7,100.2 C403.7,95.7 406.1,94.9 409,94.9 C411.1,94.9 413.6,95.7 413.6,100.2 Z" fill="#f4f6f8"/>
+        <circle cx="526" cy="66" r="8" fill="#aeb6c2"/><circle cx="526" cy="64" r="2.7" fill="#f4f6f8"/><path d="M521.1,71.0 C521.1,67.0 523.3,66.3 526,66.3 C527.8,66.3 529.9,67.0 529.9,71.0 Z" fill="#f4f6f8"/>
+        <circle cx="693" cy="73" r="8" fill="#aeb6c2"/><circle cx="693" cy="71" r="2.7" fill="#f4f6f8"/><path d="M689.0,78.0 C689.0,74.0 691.1,73.4 693,73.4 C695.6,73.4 697.8,74.0 697.8,78.0 Z" fill="#f4f6f8"/>
+        <circle cx="887" cy="47" r="9" fill="#aeb6c2"/><circle cx="887" cy="45" r="3.1" fill="#f4f6f8"/><path d="M882.3,53.0 C882.3,48.5 884.7,47.8 887,47.8 C889.7,47.8 892.2,48.5 892.2,53.0 Z" fill="#f4f6f8"/>
+        <circle cx="104" cy="208" r="8" fill="#aeb6c2"/><circle cx="104" cy="206" r="2.7" fill="#f4f6f8"/><path d="M99.5,213.3 C99.5,209.3 101.6,208.6 104,208.6 C106.1,208.6 108.3,209.3 108.3,213.3 Z" fill="#f4f6f8"/>
+        <circle cx="254" cy="197" r="9" fill="#aeb6c2"/><circle cx="254" cy="195" r="3.1" fill="#f4f6f8"/><path d="M249.3,202.7 C249.3,198.2 251.7,197.5 254,197.5 C256.8,197.5 259.2,198.2 259.2,202.7 Z" fill="#f4f6f8"/>
+        <circle cx="372" cy="225" r="10" fill="#aeb6c2"/><circle cx="372" cy="222" r="3.4" fill="#f4f6f8"/><path d="M366.7,231.0 C366.7,226.0 369.4,225.2 372,225.2 C375.0,225.2 377.7,226.0 377.7,231.0 Z" fill="#f4f6f8"/>
+        <circle cx="552" cy="206" r="12" fill="#aeb6c2"/><circle cx="552" cy="202" r="4.1" fill="#f4f6f8"/><path d="M544.9,213.2 C544.9,207.2 548.1,206.3 552,206.3 C554.9,206.3 558.1,207.2 558.1,213.2 Z" fill="#f4f6f8"/>
+        <circle cx="698" cy="222" r="9" fill="#aeb6c2"/><circle cx="698" cy="220" r="3.1" fill="#f4f6f8"/><path d="M693.0,227.9 C693.0,223.4 695.5,222.7 698,222.7 C700.5,222.7 702.9,223.4 702.9,227.9 Z" fill="#f4f6f8"/>
+        <circle cx="838" cy="208" r="9" fill="#aeb6c2"/><circle cx="838" cy="205" r="3.1" fill="#f4f6f8"/><path d="M833.1,213.2 C833.1,208.7 835.5,208.0 838,208.0 C840.5,208.0 843.0,208.7 843.0,213.2 Z" fill="#f4f6f8"/>
+        <circle cx="86" cy="340" r="8" fill="#aeb6c2"/><circle cx="86" cy="337" r="2.7" fill="#f4f6f8"/><path d="M81.9,344.5 C81.9,340.5 84.1,339.9 86,339.9 C88.6,339.9 90.7,340.5 90.7,344.5 Z" fill="#f4f6f8"/>
+        <circle cx="253" cy="344" r="11" fill="#aeb6c2"/><circle cx="253" cy="341" r="3.7" fill="#f4f6f8"/><path d="M247.3,350.6 C247.3,345.1 250.3,344.2 253,344.2 C256.5,344.2 259.4,345.1 259.4,350.6 Z" fill="#f4f6f8"/>
+        <circle cx="415" cy="332" r="10" fill="#aeb6c2"/><circle cx="415" cy="330" r="3.4" fill="#f4f6f8"/><path d="M409.8,338.5 C409.8,333.5 412.5,332.7 415,332.7 C418.1,332.7 420.8,333.5 420.8,338.5 Z" fill="#f4f6f8"/>
+        <circle cx="555" cy="362" r="10" fill="#aeb6c2"/><circle cx="555" cy="359" r="3.4" fill="#f4f6f8"/><path d="M549.2,368.3 C549.2,363.3 551.9,362.5 555,362.5 C557.5,362.5 560.2,363.3 560.2,368.3 Z" fill="#f4f6f8"/>
+        <circle cx="697" cy="354" r="9" fill="#aeb6c2"/><circle cx="697" cy="352" r="3.1" fill="#f4f6f8"/><path d="M692.4,359.9 C692.4,355.4 694.9,354.7 697,354.7 C699.9,354.7 702.3,355.4 702.3,359.9 Z" fill="#f4f6f8"/>
+        <circle cx="837" cy="325" r="11" fill="#aeb6c2"/><circle cx="837" cy="322" r="3.7" fill="#f4f6f8"/><path d="M830.5,331.5 C830.5,326.0 833.5,325.1 837,325.1 C839.6,325.1 842.6,326.0 842.6,331.5 Z" fill="#f4f6f8"/>
+        <circle cx="121" cy="484" r="10" fill="#aeb6c2"/><circle cx="121" cy="481" r="3.4" fill="#f4f6f8"/><path d="M115.0,490.0 C115.0,485.0 117.7,484.2 121,484.2 C123.3,484.2 126.0,485.0 126.0,490.0 Z" fill="#f4f6f8"/>
+        <circle cx="256" cy="444" r="12" fill="#aeb6c2"/><circle cx="256" cy="441" r="4.1" fill="#f4f6f8"/><path d="M249.8,451.8 C249.8,445.8 253.0,444.9 256,444.9 C259.8,444.9 263.0,445.8 263.0,451.8 Z" fill="#f4f6f8"/>
+        <circle cx="397" cy="485" r="9" fill="#aeb6c2"/><circle cx="397" cy="483" r="3.1" fill="#f4f6f8"/><path d="M392.5,491.0 C392.5,486.5 394.9,485.8 397,485.8 C400.0,485.8 402.4,486.5 402.4,491.0 Z" fill="#f4f6f8"/>
+        <circle cx="586" cy="465" r="8" fill="#aeb6c2"/><circle cx="586" cy="463" r="2.7" fill="#f4f6f8"/><path d="M582.1,470.3 C582.1,466.3 584.2,465.6 586,465.6 C588.7,465.6 590.9,466.3 590.9,470.3 Z" fill="#f4f6f8"/>
+        <circle cx="729" cy="474" r="10" fill="#aeb6c2"/><circle cx="729" cy="472" r="3.4" fill="#f4f6f8"/><path d="M723.5,480.6 C723.5,475.6 726.2,474.8 729,474.8 C731.8,474.8 734.5,475.6 734.5,480.6 Z" fill="#f4f6f8"/>
+        <circle cx="854" cy="461" r="11" fill="#aeb6c2"/><circle cx="854" cy="458" r="3.7" fill="#f4f6f8"/><path d="M848.1,467.8 C848.1,462.3 851.0,461.5 854,461.5 C857.2,461.5 860.2,462.3 860.2,467.8 Z" fill="#f4f6f8"/>
+        <circle cx="150" cy="470" r="12" fill="#aeb6c2"/><circle cx="150" cy="467" r="4.1" fill="#f4f6f8"/><path d="M143.4,477.4 C143.4,471.4 146.6,470.5 150,470.5 C153.4,470.5 156.6,471.4 156.6,477.4 Z" fill="#f4f6f8"/>
+        <circle cx="820" cy="120" r="12" fill="#aeb6c2"/><circle cx="820" cy="117" r="4.1" fill="#f4f6f8"/><path d="M813.4,127.4 C813.4,121.4 816.6,120.5 820,120.5 C823.4,120.5 826.6,121.4 826.6,127.4 Z" fill="#f4f6f8"/>
+        </svg>
+      <blockquote>De beste agentene hadde bekjentskaper på politisk nivå [...] Agenten må ivareta nettverket sitt. Det handler om relasjonsbygging</blockquote>
+      <p class="src"><em>Kongsbergs salgssjef</em></p>
+    </section>
+
+    <section>
+      <h2>En agent med gjentatte interaksjoner med ministeren</h2>
+      <img src="assets/romania_repeated.png" alt="Gjentatte interaksjoner mellom agent og minister" style="max-height:520px;max-width:90%">
+    </section>
+
+    <section>
+      <h2>Et nettverk av relasjoner</h2>
+      <svg viewBox="0 0 960 540" role="img" aria-label="Et nettverk av relasjoner: din agent når forsvarsministeren gjennom ett mellomledd (to ledd unna)" style="width:74%;max-width:900px;height:auto;font-family:inherit">
+        <line x1="140" y1="445" x2="90" y2="330" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="140" y1="445" x2="250" y2="470" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="140" y1="445" x2="350" y2="420" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="90" y1="330" x2="235" y2="300" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="90" y1="330" x2="120" y2="180" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="250" y1="470" x2="350" y2="420" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="350" y1="420" x2="235" y2="300" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="235" y1="300" x2="390" y2="265" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="235" y1="300" x2="300" y2="200" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="120" y1="180" x2="250" y2="95" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="250" y1="95" x2="430" y2="110" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="300" y1="200" x2="250" y2="95" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="300" y1="200" x2="470" y2="180" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="470" y1="180" x2="390" y2="265" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="430" y1="110" x2="470" y2="180" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="390" y1="265" x2="600" y2="185" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="470" y1="180" x2="600" y2="185" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="600" y1="185" x2="660" y2="330" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="600" y1="185" x2="720" y2="210" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="720" y1="210" x2="905" y2="250" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="905" y1="250" x2="880" y2="390" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="660" y1="330" x2="880" y2="390" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="720" y1="210" x2="825" y2="120" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="905" y1="250" x2="825" y2="120" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="660" y1="330" x2="720" y2="210" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="660" y1="330" x2="700" y2="460" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="700" y1="460" x2="880" y2="390" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="700" y1="460" x2="540" y2="470" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="540" y1="470" x2="350" y2="420" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="540" y1="470" x2="660" y2="330" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="250" y1="95" x2="600" y2="185" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="120" y1="180" x2="390" y2="265" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="430" y1="110" x2="720" y2="210" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="250" y1="470" x2="540" y2="470" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="90" y1="330" x2="390" y2="265" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="500" y1="360" x2="390" y2="265" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="500" y1="360" x2="660" y2="330" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="500" y1="360" x2="350" y2="420" stroke="#cdd2da" stroke-width="1.2" stroke-dasharray="5 5"/>
+        <line x1="140" y1="445" x2="500" y2="360" stroke="#3a3f4a" stroke-width="3.0"/>
+        <line x1="500" y1="360" x2="825" y2="120" stroke="#3a3f4a" stroke-width="3.0"/>
+        <circle cx="90" cy="330" r="8" fill="#aeb6c2"/><circle cx="90" cy="327.8" r="2.7" fill="#f4f6f8"/><path d="M85.5,335.3 C85.5,331.3 87.6,330.6 90,330.6 C92.1,330.6 94.3,331.3 94.3,335.3 Z" fill="#f4f6f8"/>
+        <circle cx="235" cy="300" r="11" fill="#aeb6c2"/><circle cx="235" cy="296.9" r="3.7" fill="#f4f6f8"/><path d="M228.8,307.3 C228.8,301.8 231.7,300.8 235,300.8 C237.9,300.8 240.9,301.8 240.9,307.3 Z" fill="#f4f6f8"/>
+        <circle cx="120" cy="180" r="8" fill="#aeb6c2"/><circle cx="120" cy="177.8" r="2.7" fill="#f4f6f8"/><path d="M115.5,185.3 C115.5,181.3 117.6,180.6 120,180.6 C122.1,180.6 124.3,181.3 124.3,185.3 Z" fill="#f4f6f8"/>
+        <circle cx="300" cy="200" r="9" fill="#aeb6c2"/><circle cx="300" cy="197.5" r="3.1" fill="#f4f6f8"/><path d="M295.0,205.9 C295.0,201.4 297.3,200.7 300,200.7 C302.3,200.7 304.9,201.4 304.9,205.9 Z" fill="#f4f6f8"/>
+        <circle cx="250" cy="95" r="9" fill="#aeb6c2"/><circle cx="250" cy="92.5" r="3.1" fill="#f4f6f8"/><path d="M245.0,100.9 C245.0,96.4 247.3,95.7 250,95.7 C252.3,95.7 254.9,96.4 254.9,100.9 Z" fill="#f4f6f8"/>
+        <circle cx="430" cy="110" r="8" fill="#aeb6c2"/><circle cx="430" cy="107.8" r="2.7" fill="#f4f6f8"/><path d="M425.5,115.3 C425.5,111.3 427.6,110.6 430,110.6 C432.1,110.6 434.3,111.3 434.3,115.3 Z" fill="#f4f6f8"/>
+        <circle cx="390" cy="265" r="11" fill="#aeb6c2"/><circle cx="390" cy="261.9" r="3.7" fill="#f4f6f8"/><path d="M383.8,272.3 C383.8,266.8 386.7,265.8 390,265.8 C392.9,265.8 395.9,266.8 395.9,272.3 Z" fill="#f4f6f8"/>
+        <circle cx="600" cy="185" r="12" fill="#aeb6c2"/><circle cx="600" cy="181.6" r="4.1" fill="#f4f6f8"/><path d="M593.3,192.9 C593.3,186.9 596.4,185.9 600,185.9 C603.1,185.9 606.5,186.9 606.5,192.9 Z" fill="#f4f6f8"/>
+        <circle cx="660" cy="330" r="10" fill="#aeb6c2"/><circle cx="660" cy="327.2" r="3.4" fill="#f4f6f8"/><path d="M654.4,336.6 C654.4,331.6 657.0,330.8 660,330.8 C662.6,330.8 665.4,331.6 665.4,336.6 Z" fill="#f4f6f8"/>
+        <circle cx="350" cy="420" r="9" fill="#aeb6c2"/><circle cx="350" cy="417.5" r="3.1" fill="#f4f6f8"/><path d="M345.0,425.9 C345.0,421.4 347.3,420.7 350,420.7 C352.3,420.7 354.9,421.4 354.9,425.9 Z" fill="#f4f6f8"/>
+        <circle cx="250" cy="470" r="10" fill="#aeb6c2"/><circle cx="250" cy="467.2" r="3.4" fill="#f4f6f8"/><path d="M244.4,476.6 C244.4,471.6 247.0,470.8 250,470.8 C252.6,470.8 255.4,471.6 255.4,476.6 Z" fill="#f4f6f8"/>
+        <circle cx="720" cy="210" r="11" fill="#aeb6c2"/><circle cx="720" cy="206.9" r="3.7" fill="#f4f6f8"/><path d="M713.8,217.3 C713.8,211.8 716.7,210.8 720,210.8 C722.9,210.8 725.9,211.8 725.9,217.3 Z" fill="#f4f6f8"/>
+        <circle cx="905" cy="250" r="9" fill="#aeb6c2"/><circle cx="905" cy="247.5" r="3.1" fill="#f4f6f8"/><path d="M900.0,255.9 C900.0,251.4 902.3,250.7 905,250.7 C907.3,250.7 909.9,251.4 909.9,255.9 Z" fill="#f4f6f8"/>
+        <circle cx="880" cy="390" r="11" fill="#aeb6c2"/><circle cx="880" cy="386.9" r="3.7" fill="#f4f6f8"/><path d="M873.8,397.3 C873.8,391.8 876.7,390.8 880,390.8 C882.9,390.8 885.9,391.8 885.9,397.3 Z" fill="#f4f6f8"/>
+        <circle cx="700" cy="460" r="10" fill="#aeb6c2"/><circle cx="700" cy="457.2" r="3.4" fill="#f4f6f8"/><path d="M694.4,466.6 C694.4,461.6 697.0,460.8 700,460.8 C702.6,460.8 705.4,461.6 705.4,466.6 Z" fill="#f4f6f8"/>
+        <circle cx="540" cy="470" r="8" fill="#aeb6c2"/><circle cx="540" cy="467.8" r="2.7" fill="#f4f6f8"/><path d="M535.5,475.3 C535.5,471.3 537.6,470.6 540,470.6 C542.1,470.6 544.3,471.3 544.3,475.3 Z" fill="#f4f6f8"/>
+        <circle cx="470" cy="180" r="9" fill="#aeb6c2"/><circle cx="470" cy="177.5" r="3.1" fill="#f4f6f8"/><path d="M465.0,185.9 C465.0,181.4 467.3,180.7 470,180.7 C472.3,180.7 474.9,181.4 474.9,185.9 Z" fill="#f4f6f8"/>
+        <circle cx="500" cy="360" r="15" fill="#aeb6c2"/><circle cx="500" cy="360" r="15" fill="none" stroke="#3a3f4a" stroke-width="2.2" opacity="0.9"/><circle cx="500" cy="355.8" r="5.1" fill="#f4f6f8"/><path d="M491.6,369.9 C491.6,362.4 495.5,361.1 500,361.1 C503.9,361.1 508.1,362.4 508.1,369.9 Z" fill="#f4f6f8"/>
+        <circle cx="140" cy="445" r="30" fill="#3676c4"/><circle cx="140" cy="445" r="30" fill="none" stroke="#ffffff" stroke-width="2.2" opacity="0.9"/><circle cx="140" cy="436.6" r="10.2" fill="#fff"/><path d="M123.2,464.8 C123.2,449.8 131.0,447.2 140,447.2 C147.8,447.2 156.2,449.8 156.2,464.8 Z" fill="#fff"/>
+        <circle cx="825" cy="120" r="30" fill="#d1495b"/><circle cx="825" cy="120" r="30" fill="none" stroke="#ffffff" stroke-width="2.2" opacity="0.9"/><circle cx="825" cy="111.6" r="10.2" fill="#fff"/><path d="M808.2,139.8 C808.2,124.8 816.0,122.2 825,122.2 C832.8,122.2 841.2,124.8 841.2,139.8 Z" fill="#fff"/>
+        <defs><marker id="rnar" markerWidth="9" markerHeight="9" refX="6" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#333"/></marker></defs>
+        <path d="M140,506 L140,479" stroke="#333" stroke-width="2.2" fill="none" marker-end="url(#rnar)"/>
+        <text x="140" y="528" text-anchor="middle" font-size="25" font-weight="600" fill="#1f2430">Din agent</text>
+        <text x="648" y="42" font-size="25" font-weight="600" fill="#1f2430">Forsvarsministeren</text>
+        <path d="M818.0,52.0 L821.2,83.2" stroke="#333" stroke-width="2.2" fill="none" marker-end="url(#rnar)"/>
+        </svg>
+      <p>«Du har mellomliggende agenter og flere ledd det går igjennom.»</p>
+    </section>
+
+    <section>
+      <h2>Kongsbergs agent</h2>
+      <img src="assets/romania_retired_general.jpg" alt="Kongsbergs rumenske agent" style="max-height:480px;max-width:80%">
+      <p>En pensjonert rumensk general med sterke politiske forbindelser.</p>
+      <p class="src">Illustrasjon · AI-generert, fiktiv person</p>
+    </section>
+
+    <section>
+      <h2>Et problem til ….</h2>
+      <p><strong>Agent:</strong> «Gi meg en koffert med penger, så skal jeg bestikke ministeren»</p>
+      <p class="big">Hvordan kan du være sikker på at agenten faktisk bestikker ministeren?</p>
+    </section>
+
+    <!-- Diskusjon → open brainstorm -->
+    <section><div class="pollmount" data-poll="romania_stole_agent"></div></section>
+
+    <section>
+      <h2>Enkel løsning: Signer en kontrakt</h2>
+      <img src="assets/romania_retired_general.jpg" alt="Kongsbergs rumenske agent" style="max-height:300px;max-width:70%">
+      <blockquote>Dette var rådgivningsoppdrag for at jeg skulle gi råd til denne norske partneren i Romania [...] Det var en lovlig kontrakt og selvfølgelig ble jeg betalt for det arbeidet jeg gjorde.</blockquote>
+      <p class="src"><em>Kongsbergs rumenske agent</em> · Illustrasjon (AI-generert, fiktiv person)</p>
+    </section>
+
+    <section>
+      <h2>«No cure, no pay»</h2>
+      <blockquote>Alle agentavtalene som Sekkelsten inngikk på vegne av Kongsberg i Romania, var basert på prinsippet om «no cure, no pay». Først når leveransen var i boks, fikk agenten penger.</blockquote>
+      <p class="src"><em>Dagens Næringsliv</em></p>
+    </section>
+
+    <section>
+      <h2>Bonus: Du trenger ikke å vite om bestikkelser</h2>
+      <blockquote>Agentene sendte ikke eposter hvor de fortalte hvem som var deres venner og bekjente [...] Vi vet at de deler av sin fortjeneste, men lukker ørene for den typen kunnskap</blockquote>
+      <p class="src"><em>Kongsbergs salgssjef</em></p>
+    </section>
+
+    <section>
+      <h2>Bonus: Du trenger ikke å vite om bestikkelser</h2>
+      <p><strong>Bra for deg:</strong> Du kan hevde at du trodde agenten bare drev med «lobbyvirksomhet»</p>
+      <p><strong>Bra for agenten:</strong> Du får ingen bevis du kan bruke til utpressing</p>
+    </section>
+
+    <section>
+      <h2>Men uvitenhet er ingen unnskyldning</h2>
+      <ul>
+        <li>Å ikke vite om bestikkelsene er ingen unnskyldning!</li>
+        <li>Nesten 90 % av sakene under Foreign Corrupt Practices Act involverer handlinger begått av tredjeparter</li>
+      </ul>
+      <p class="src"><a href="https://fcpa.stanford.edu/statistics-analytics.html?tab=4">kilde</a></p>
+    </section>
+
+    <section>
+      <h2>United States v. Bourke</h2>
+      <blockquote>«Det ble aldri bevist at Bourke hadde noen kunnskap om at en bestikkelse fant sted. Han betalte aldri noen bestikkelser direkte. Snarere baserte Bourkes domfellelse seg på ett enkelt faktum: Bourke burde ha visst at en tredjepart bestakk andre for å sikre avtalen, og at dette ville være et brudd på FCPA.»</blockquote>
+      <p class="src"><a href="https://www.clearspeed.com/vendors-can-put-risk-fcpa-actions-learning-cases-involving-third-parties/">kilde</a></p>
+    </section>
+
+    <section>
+      <h2>Men vanskelig å kontrollere oppførselen til tredjeparter</h2>
+      <blockquote>Vi kan be dem undertegne på at de ikke skal gi til beslutningstagere, men de kan gjøre det likevel</blockquote>
+      <p class="src"><em>Kongsbergs salgssjef</em></p>
+    </section>
+
+    <!-- Diskusjon → open brainstorm (compliancesjef, tredjeparter) -->
+    <section><div class="pollmount" data-poll="romania_compliance_tredjepart"></div></section>
+
+    <section>
+      <h2>Mulig løsning</h2>
+      <p>Ikke signer slike kontrakter med agenter</p>
+      <p><strong>Varselstegn:</strong></p>
+      <ul>
+        <li>Agenter med politiske forbindelser</li>
+        <li>«No cure, no pay»-kontrakter</li>
+        <li>Store summer brukt på agenter</li>
+        <li>Ingen dokumentasjon om agentens «konsulentarbeid»</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Kongsbergs økonomiavdeling hadde godkjent utbetalingene</h2>
+      <blockquote>Kongsberg hadde betalt 180 millioner kroner i honorarer til agentselskaper i skatteparadiser uten å stille spørsmål [...] Utbetalingene ble attestert av Sekkelstens overordnede og utført av økonomiavdelingen i Kongsberg [...] På det meste fikk agentene nærmere 20 prosent av verdien på kontrakten som ble inngått mellom Kongsberg og de rumenske myndighetene.</blockquote>
+      <p class="src"><em>Dagens Næringsliv</em></p>
+      <p>Dette burde være enkelt å unngå!</p>
+    </section>
+
+    <section>
+      <h2>Kongsbergs compliance-innsats</h2>
+      <p>Rundt 2004:</p>
+      <ul>
+        <li>Kongsberg opprettet en ny markedsavdeling for å kontrollere og godkjenne agentene</li>
+        <li>Agentenes honorarer måtte være under ti prosent, helst lavere</li>
+        <li>Overføringer til skatteparadis-selskaper ble ikke lenger tillatt</li>
+      </ul>
+    </section>
+
+    <!-- ============ Fungerte dette? ============ -->
+    <section class="center"><h2>Fungerte dette?</h2></section>
+
+    <!-- Diskusjon → open brainstorm -->
+    <section><div class="pollmount" data-poll="romania_forbud_agenter"></div></section>
+
+    <section>
+      <h2>Løsning: Bruk av underleverandører</h2>
+      <img src="assets/romania_subcontractor.png" alt="Bruk av underleverandører" style="max-height:340px;max-width:80%">
+      <blockquote>Bestikkelsene måtte finne nye veier [...] Man kunne sette ut deler av leveransen lokalt i landet, til lokale leverandører. Og betale litt mer for tjenesten, mot at de betalte x antall personer.</blockquote>
+      <p class="src"><em>Kongsbergs salgssjef</em></p>
+    </section>
+
+    <section>
+      <h2>Løsning: Bruk av underleverandører</h2>
+      <figure class="img-omitted" data-file="romania_omnilogic.png" aria-label="Omnilogic"><figcaption>Bilde utelatt i åpen versjon · Logo: Omnilogic</figcaption><!--teach:img <img src="assets/romania_omnilogic.png" alt="Omnilogic" style="max-height:340px;max-width:80%"> --></figure>
+      <blockquote>Den rumenske softwareleverandøren Omnilogic skulle uansett være en del av leveransen til departementet. Honorarer til agenter [...] kunne isteden føres som kostnader til utstyr fra underleverandøren. Kostnader for software er det fineste hvis du vil endre noe. Du kan ikke si om det kostet 100 millioner eller 200 millioner.</blockquote>
+      <p class="src"><em>Kongsbergs salgssjef</em></p>
+    </section>
+
+    <section>
+      <h2>Hvordan sikre at Omnilogic bestikker ministeren</h2>
+      <ul>
+        <li>Signer en kontrakt med Omnilogic om at prisen på programvaren vil være 200 millioner hvis Kongsberg får kontrakten</li>
+        <li>Omnilogic har da sterke insentiver til å bestikke ministeren for å gi Kongsberg kontrakten</li>
+        <li>Omnilogic kan igjen inngå kontrakter med politisk tilknyttede agenter som kan bestikke ministeren</li>
+      </ul>
+      <p class="fragment"><strong>Men:</strong> en slik kontrakt – inngått før anbudet er vunnet, med en pris kalibrert for å skjule bestikkelsen – er uvanlig og mistenkelig, og en domstol ville neppe håndhevet den. Uten den håndhevbare lenken agentkontrakten hadde, må tilliten igjen hvile på relasjon og gjentatte interaksjoner – underleverandør-ruten er et dårligere substitutt.</p>
+    </section>
+
+    <!-- Diskusjon → open brainstorm (compliancesjef, underleverandører) -->
+    <section><div class="pollmount" data-poll="romania_unnga_underlev"></div></section>
+
+    <section>
+      <h2>En løsning</h2>
+      <ul>
+        <li>Ikke bruk lokale underleverandører</li>
+        <li>Spesielt ikke for ting som er vanskelige å verdsette, som software</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Varselsignaler for underleverandører</h2>
+      <ul>
+        <li>Overprising</li>
+        <li>Manglende relevant erfaring</li>
+        <li>Nytt firma</li>
+        <li>Manglende informasjon om
+          <ul>
+            <li>Firmas historie</li>
+            <li>Eierne</li>
+            <li>Deres utgifter</li>
+          </ul>
+        </li>
+        <li>Uetisk rykte</li>
+        <li>Politisk tilknyttet</li>
+        <li>Motsetter seg revisjonsklausuler</li>
+        <li>Betalinger i kontanter</li>
+      </ul>
+      <p class="src">(liste fra compliance-manualer)</p>
+    </section>
+
+    <section>
+      <h2>Eksempel på manglende relevant erfaring</h2>
+      <div class="imgrow" style="flex-direction:column;gap:12px">
+        <img src="assets/india_unitech.png" alt="Unitech" style="max-height:180px;max-width:60%">
+        <figure class="img-omitted" data-file="romania_unitech2.png" aria-label="Unitech-oppslag"><figcaption>Bilde utelatt i åpen versjon · Illustrasjon: Unitech</figcaption><!--teach:img <img src="assets/romania_unitech2.png" alt="Unitech-oppslag" style="max-height:220px;max-width:80%"> --></figure>
+      </div>
+      <p>Telenor i India inngikk partnerskap med en <strong>eiendomsutvikler</strong></p>
+    </section>
+
+    <!-- ============ Insentiver for selgere ============ -->
+    <section class="center"><h2>Insentiver for selgere</h2></section>
+
+    <section>
+      <h2>Salgssjefen ble feiret</h2>
+      <blockquote>[Jeg gir deg en bonus] for din utrolige innsats, utholdenhet og pågangsmot i arbeidet med å sikre bedriften nok en kontrakt i Romania</blockquote>
+      <p class="src"><em>salgssjefens sjef</em></p>
+    </section>
+
+    <section>
+      <figure class="img-omitted" data-file="romania_sekkelsten2.png" aria-label="Kongsbergs salgssjef"><figcaption>Bilde utelatt i åpen versjon · kilde: Dagens Næringsliv (reportasje)</figcaption><!--teach:img <img src="assets/romania_sekkelsten2.png" alt="Kongsbergs salgssjef" style="max-height:480px;max-width:80%"> --></figure>
+      <blockquote>Jeg kom fra BI og verden virket ren, med «markedshjulet» og alt det der. Jeg tenkte at det er jo et statseid selskap. Og det er jo jurister der. Det er sånn ting gjøres. De har vel ting på stell.</blockquote>
+    </section>
+
+    <section>
+      <h2>Toppledelsen blir klar over bestikkelsene</h2>
+      <blockquote>Det er grunn til sterk bekymring for at lovovertredelser kan ha skjedd</blockquote>
+      <p class="src"><em>Kongsbergs compliancesjef i internt brief</em></p>
+    </section>
+
+    <section>
+      <h2>Ingen konsekvenser for salgssjefen</h2>
+      <figure class="img-omitted" data-file="romania_sekkelsten2.png" aria-label="Kongsbergs salgssjef"><figcaption>Bilde utelatt i åpen versjon · kilde: Dagens Næringsliv (reportasje)</figcaption><!--teach:img <img src="assets/romania_sekkelsten2.png" alt="Kongsbergs salgssjef" style="max-height:300px;max-width:70%"> --></figure>
+      <p>– En av sjefene ringte meg og sa: «Du må komme på mitt kontor. Jeg må kjefte litt på deg, men mener det ikke».</p>
+      <p>Sekkelsten sier han fikk beskjed om å komme seg på compliance-kurs og bli strengere på etikk.</p>
+      <p>– Det var ut av døren og business as usual, sier Sekkelsten og ler godt.</p>
+    </section>
+
+    <section>
+      <h2>Insentiver for selgere</h2>
+      <p>Selgere trenger insentiver for å sikre kontrakter på lovlige måter</p>
+      <p><strong>Viktige elementer i compliance-programmer:</strong></p>
+      <ul>
+        <li>Klare standarder fra toppledelsen («tonen fra toppen»)</li>
+        <li>Etiske retningslinjer</li>
+        <li>Intern kontroll</li>
+        <li>Disiplinærprosedyrer</li>
+        <li>…</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Slutten på historien</h2>
+      <ul>
+        <li>Økokrim fikk et varsel og startet etterforskning</li>
+        <li>Kongsberg slapp unna ved å skylde på salgssjefen</li>
+        <li>Salgssjefen ble fengslet for «å handle mot Kongsbergs interesser» (grovt utroskap)</li>
+      </ul>
+      <p class="src"><a href="https://www.dn.no/magasinet/dokumentar/kongsberg-gruppen/dag-tore-sekkelsten/romania/vapenselgerens-hemmelighet/2-1-998997">Hele reportasjen</a></p>
+    </section>
+
+    <!-- ============ Konklusjon ============ -->
+    <section class="center"><h2>Konklusjon</h2></section>
+
+    <section>
+      <h2>Konklusjon</h2>
+      <p>Økonomisk analyse har hjulpet oss med å designe en antikorrupsjonsstrategi</p>
+      <p>Vi har også sett en økonomisk forklaring på hvorfor du kan holdes ansvarlig for bestikkelser betalt av tredjeparter uten din viten</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();   // adds the "Vis transkript" toggle when the deck has a transcript
+</script>
+</body>
+</html>

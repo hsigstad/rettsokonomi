@@ -1,0 +1,298 @@
+{
+  "_about": "Images listed here are AI-generated — produced by prompting an image generator — used in place of third-party stock photos so the slide decks carry no third-party image rights. (Prompt-generated images are generally not themselves copyrightable; they are included as rights-free replacements, not claimed as authored originals.) To regenerate when generators improve: feed an image's `prompt` to a generator, then overwrite the file (and its `reused_as` copies). Keep an entry's `prompt` in sync if you re-make the image. This file also records that these assets are AI-generated.",
+  "generator": "ChatGPT (OpenAI) — default image generation on a Plus account, December 2026",
+  "generated": "2026-12-31",
+  "style_note": "Generated from each image's `prompt` directly (no shared style preamble). `aspect` describes the output, not necessarily an input constraint.",
+  "images": {
+    "ov8_diamond_dealer.jpg": {
+      "prompt": "Realistisk, dokumentarisk foto fra handelsgulvet i the Diamond Dealers Club i New York (47th Street-distriktet) — handlere ved bord som undersøker diamanter med lupe under arbeidslamper. Autentisk, mangfoldig forsamling; ingen karikatur eller stereotypi.",
+      "aspect": "16:9",
+      "note": "Generert des. 2026 (ChatGPT). NYC Diamond Dealers Club; autentisk og mangfoldig, ingen karikatur."
+    },
+    "ov8_handshake.jpg": {
+      "prompt": "Realistisk nærbilde av to diamanthandlere som besegler en avtale med et håndtrykk over et bord med diamanter og lupe — avtale uten skriftlig kontrakt (tillit/omdømme). Her er håndtrykket poenget, ikke en klisjé.",
+      "aspect": "16:9",
+      "note": "Generert des. 2026 (ChatGPT). NYC Diamond Dealers Club; autentisk og mangfoldig, ingen karikatur."
+    },
+    "ov8_ddc_deal.jpg": {
+      "prompt": "Realistisk, dokumentarisk foto fra the Diamond Dealers Club i New York — to handlere som avslutter en handel ved et loupe-opplyst bord. Autentisk, mangfoldig miljø (noen ortodokse jødiske handlere kan naturlig forekomme); formidler tillits-/omdømmebasert handel. Ingen karikatur eller stereotypi.",
+      "aspect": "16:9",
+      "note": "Generert des. 2026 (ChatGPT). NYC Diamond Dealers Club; autentisk og mangfoldig, ingen karikatur."
+    },
+    "advokat_agentavtale.jpg": {
+      "prompt": "Et realistisk, nøytralt nærbilde av en signert «agentavtale» på et skrivebord med en penn, der en klausul om «success fee» / «no cure, no pay» (provisjon kun ved inngått kontrakt) er synlig på dokumentet. Dempet, formelt kontormiljø. Ingen personer, ansikter, flagg, logoer eller klisjeer.",
+      "aspect": "3:2",
+      "note": "Generert des. 2026 (ChatGPT). Konseptbilde (agentavtale-dokument med «no cure, no pay»/success-fee-klausul); erstatter foto av en virkelig person."
+    },
+    "ov8_polished.jpg": {
+      "prompt": "A single cut and polished round brilliant diamond seen from the side, sparkling facets, studio product shot on a clean white background.",
+      "aspect": "3:2",
+      "note": "Generert des. 2026 (ChatGPT)."
+    },
+    "ov8_rough.jpg": {
+      "prompt": "A small handful of rough, uncut translucent diamond crystals resting in an open palm, dark table background, close-up photo.",
+      "aspect": "3:2",
+      "note": "Generert des. 2026 (ChatGPT)."
+    },
+    "india_spectrum.jpg": {
+      "prompt": "Et realistisk, naturlig fotografi av mobil-/telekommunikasjonsmaster over en indisk by. Vanlig, udramatisk motiv; unngå klisjeer, flagg og landemerker.",
+      "aspect": "3:2",
+      "note": "Generert des. 2026 (ChatGPT). Realistisk indisk bylandskap, ingen klisjeer."
+    },
+    "india_businessindia.jpg": {
+      "prompt": "Et realistisk, naturlig fotografi av to kolleger/forretningspartnere i India i en avslappet, men engasjert arbeidssamtale ved en pult på et moderne kontor — f.eks. mens de ser på en laptop eller noen dokumenter sammen. Formidle tillit og samarbeid over tid, ikke en enkelt transaksjon. Unngå klisjeer (håndtrykk, flagg, landemerker) og stereotypier. (Skal utfylle, ikke gjenta, chai-møtebildet på forrige slide.)",
+      "aspect": "3:2",
+      "note": "Generert des. 2026 (ChatGPT). Realistisk indisk kontor; samarbeid, ikke håndtrykk-klisjé."
+    },
+    "mixer.png": {
+      "prompt": "En nøytral, pedagogisk flat infografikk som viser mekanikken i en kryptovaluta-mikser: bitcoin-mynter fra flere ulike adresser sendes inn i en sentral «mikser»-/blander-boks og kommer ut igjen fordelt på nye adresser, slik at den direkte sporbarheten mellom avsender og mottaker forsvinner. Enkle ikoner (mynter, piler, en blander) i blått/grått/svart på hvit bakgrunn; rent skjematisk diagram.",
+      "aspect": "2:1",
+      "note": "Generert des. 2026 (ChatGPT). Nøytralt skjematisk diagram (norsk); hvitvaskingskonteksten ligger i slide-teksten."
+    },
+    "romania_defensemin.png": {
+      "prompt": "A painterly official portrait of a middle-aged male government defence minister in a dark navy suit and tie, standing in a formal office with bookshelves, an oil portrait and a draped flag behind him; generic, not any specific real person.",
+      "aspect": "2:3",
+      "note": "Prompt reconstructed by Claude. AI generation; used as 'the Romanian defence minister'."
+    },
+    "used_car_dealer.jpg": {
+      "prompt": "A smiling middle-aged male used-car salesman in a slightly loud checked blazer, gesturing toward a row of used cars on a Norwegian car lot — faintly untrustworthy charm. A sign on the dealership building reads «BRUKTBILER». Several cars have bright yellow starburst stickers with over-the-top claims: «SOM NY!», «KUPP!», «EU-GODKJENT», «LAV KM». Overcast Nordic daylight, red-white-and-blue bunting overhead. Photorealistic.",
+      "note": "Norwegian-localized regeneration (ChatGPT, 2027-01-01); replaced the earlier US-signage version.",
+      "aspect": "16:9",
+      "reused_as": [
+        "advokat_used_car_dealer.jpg",
+        "prosess_used_car_dealer.jpg",
+        "oppsum_used_car_dealer.jpg",
+        "ov7_used_car_dealer.jpg"
+      ]
+    },
+    "shipping.jpg": {
+      "prompt": "A large oil/product tanker at sea under a grey sky, no visible name or company markings.",
+      "aspect": "16:9"
+    },
+    "ov6_tankskip.jpg": {
+      "prompt": "A crude-oil tanker underway on open water, bow wave, overcast, no name on the hull.",
+      "aspect": "16:9"
+    },
+    "ov6_tanker_accident.jpg": {
+      "prompt": "A tanker listing after a maritime accident, oil sheen on the water, response boats nearby.",
+      "aspect": "16:9"
+    },
+    "seilbat.jpg": {
+      "prompt": "A single-mast sailboat on a Norwegian fjord, mountains behind, calm water.",
+      "aspect": "16:9"
+    },
+    "prosess_war.jpg": {
+      "prompt": "A modern main battle tank on a training field under grey sky, no insignia.",
+      "aspect": "16:9"
+    },
+    "prosess_crash.jpg": {
+      "prompt": "Two cars after a minor collision at an intersection, crumpled bumpers, no injuries, Nordic street.",
+      "aspect": "16:9",
+      "reused_as": [
+        "oppsum_crash.jpg"
+      ]
+    },
+    "politi.jpg": {
+      "prompt": "A Norwegian police officer's uniform shoulder and badge, close-up (POLITI patch, Norwegian lion crest).",
+      "aspect": "16:9"
+    },
+    "prison.jpg": {
+      "prompt": "A dim prison corridor seen through steel bars, cold light.",
+      "aspect": "16:9"
+    },
+    "MnA.jpg": {
+      "prompt": "Two businessmen in suits shaking hands over a conference table, interlocking-gears motif subtly in the background (merger concept).",
+      "aspect": "16:9"
+    },
+    "steal_laptop.jpg": {
+      "prompt": "A hooded figure slipping a laptop into a bag in a dim office, theft in progress.",
+      "aspect": "16:9"
+    },
+    "lawandecon.jpg": {
+      "prompt": "A judge's wooden gavel resting beside stacks of coins and a set of scales on a desk, warm light (law + economics).",
+      "aspect": "16:9"
+    },
+    "prosess_mexico2.jpg": {
+      "prompt": "A judge's gavel on a bench with a neutral courtroom backdrop and scales of justice (no national flag or crest).",
+      "aspect": "16:9",
+      "reused_as": [
+        "advokat_mexico2.jpg"
+      ]
+    },
+    "romania_bribe.jpg": {
+      "prompt": "An open briefcase full of banded cash bills handed across a desk, dim lighting (bribery).",
+      "aspect": "16:9"
+    },
+    "romania_army.jpg": {
+      "prompt": "Soldiers in generic military uniforms with no identifiable national insignia operating tactical field communications equipment: a backpack radio with antenna, a field comms post with radio racks, cables, headsets and laptops, under camouflage netting outdoors. Documentary feel.",
+      "aspect": "16:9"
+    },
+    "india_india.jpg": {
+      "prompt": "Conceptual illustration of judicial delay in India: a lone robed lawyer standing at the foot of a colossal mountain of red-cloth-bound legal files stretching up out of frame, a giant slow clock behind. Sense of endless backlog and waiting. Muted modern editorial style, dimmed blue + red accents, no text or logos, wide landscape.",
+      "aspect": "16:9"
+    },
+    "advokat_used_car_dealer.jpg": {
+      "alias_of": "used_car_dealer.jpg",
+      "note": "Byte-identical duplicate saved under a deck-specific name; AI provenance = the canonical entry."
+    },
+    "oppsum_used_car_dealer.jpg": {
+      "alias_of": "used_car_dealer.jpg",
+      "note": "Byte-identical duplicate saved under a deck-specific name; AI provenance = the canonical entry."
+    },
+    "ov7_used_car_dealer.jpg": {
+      "alias_of": "used_car_dealer.jpg",
+      "note": "Byte-identical duplicate saved under a deck-specific name; AI provenance = the canonical entry."
+    },
+    "prosess_used_car_dealer.jpg": {
+      "alias_of": "used_car_dealer.jpg",
+      "note": "Byte-identical duplicate saved under a deck-specific name; AI provenance = the canonical entry."
+    },
+    "advokat_mexico2.jpg": {
+      "alias_of": "prosess_mexico2.jpg",
+      "note": "Byte-identical duplicate saved under a deck-specific name; AI provenance = the canonical entry."
+    },
+    "oppsum_crash.jpg": {
+      "alias_of": "prosess_crash.jpg",
+      "note": "Byte-identical duplicate saved under a deck-specific name; AI provenance = the canonical entry."
+    },
+    "kontrakt.jpg": {
+      "prompt": "A modern business contract on a clean desk: a crisp printed multi-page agreement with a sleek fountain pen resting across it, a subtly blurred contemporary office in the background, soft natural daylight. Photorealistic, professional corporate mood suggesting a deal being formalized. No readable text, no logos, no people. Landscape.",
+      "aspect": "16:9"
+    },
+    "hvitvasking.jpg": {
+      "prompt": "A worn metal briefcase lying open on a plain dark surface, neatly packed with tight bundles of generic unmarked banknotes (no recognizable currency, faces, numbers or text). Dramatic low-key side lighting, soft shadow, clean minimal dark background. Photorealistic, editorial financial-crime mood suggesting hidden or laundered money. No logos, no readable text, no people. Landscape.",
+      "aspect": "16:9"
+    },
+    "india_family.jpg": {
+      "prompt": "A warm candid documentary photograph of a multigenerational Indian family running their family business together — grandfather, parents and adult children working side by side in their fabric/retail shop, goods and ledgers around them, genuine collaboration. Natural daylight. No text, no logos, no identifiable public figures.",
+      "aspect": "16:9"
+    },
+    "romania_retired_general.jpg": {
+      "prompt": "A dramatic low-key photograph of an anonymous man in near-silhouette — backlit, face and details lost in shadow, only a rim-lit outline visible. Military dress uniform with a peaked officer's cap and faint epaulettes and medal ribbons. Moody, cinematic, a powerful figure whose identity is hidden. Dark neutral background. No readable text, no identifiable insignia, no recognizable face. A representation, not a real person.",
+      "aspect": "3:4"
+    },
+    "india_india_market.jpg": {
+      "prompt": "A busy South-Asian street market, stalls and crowds, warm daylight.",
+      "aspect": "16:9"
+    },
+    "india_business_meeting.jpg": {
+      "prompt": "A warm, relationship-focused business conversation in India: colleagues talking over chai (clay kulhad cups) with samosas in a sunlit office, genuine rapport and trust rather than a formal Western handshake. Natural light, candid.",
+      "aspect": "3:2"
+    },
+    "romania_fcpa.jpg": {
+      "prompt": "Photorealistic, documentary style. A thick legal statute book lying on a dark wooden desk in a law office. The book's cover reads, in large clear embossed gold capital letters, exactly: \"FCPA\", and beneath it in smaller letters: \"Foreign Corrupt Practices Act\". A judge's wooden gavel rests beside the book; a United States flag stands softly out of focus in the background. Warm, serious, formal lighting. The lettering must be sharp, correctly spelled and legible. No other text anywhere in the image.",
+      "aspect": "16:9"
+    },
+    "lastebil.jpg": {
+      "prompt": "Photorealistic, wide documentary shot. A lone truck driver at a rainy Nordic logistics depot, seen from behind so his face is not visible, standing small in the frame beside his parked lorry. Rows of trucks and loading docks around him, wet tarmac reflecting grey overcast light, glancing at a phone in his hand. Anonymous — we never see his face. Muted tones, no readable brand names.",
+      "aspect": "16:9"
+    },
+    "direktorsvindel.png": {
+      "prompt": "Semi-realistisk, nøytral illustrasjon av direktørsvindel/fakturasvindel: en forretningsperson sett bakfra ved en pult, foran en skjerm med en falsk e-post «Haster – betalingsinstruks» fra «daglig leder» med et nytt kontonummer og et beløp. Ingen gjenkjennelig virkelig person, ingen ekte logoer eller merkevarer.",
+      "aspect": "16:9",
+      "note": "Generert des. 2026. Konseptbilde som viser MEKANIKKEN i direktørsvindel (falsk betalingsinstruks på skjerm), erstatter droppet portrett av et privat bedrageri-offer (escofin.png). Ingen gjenkjennelig person."
+    },
+    "advokat_vlantana.jpg": {
+      "prompt": "Semi-realistisk redaksjonell illustrasjon i dempet tegneseriestil, for en rettsøkonomi-forelesning om å gi fra seg et rettskrav under press. På et nøkternt bakrom sitter en sliten lastebilsjåfør i arbeidsklær og signerer et dokument ved et skrivebord; på den andre siden skyver en dresskledd leder en konvolutt med kontanter mot ham og peker på signaturlinjen. Sjåføren ser trøtt og oppgitt ut. Gjennom et vindu bak dem står en parkert trailer. Stemningen formidler en skjev avtale — kontanter nå i bytte mot å gi fra seg retten til å gå til domstolene. Generiske figurer, ingen gjenkjennelige eller karikerte personer, ingen etnisk stereotypi. Ingen lesbar tekst, ingen logoer eller merkenavn. Dempet fargepalett.",
+      "aspect": "16:9",
+      "note": "Generert des. 2026 (ChatGPT). Vlantana-saken: sjåfører fikk utbetalt lønn mot å signere avkall på å forfølge kravet i retten; illustrerer den ufordelaktige avtalen inngått under press. Erstatter et løst relatert Commons-foto av en vegkontroll."
+    },
+    "ov8_ddc.jpg": {
+      "prompt": "Semi-realistisk redaksjonell illustrasjon i dempet tegneseriestil, for en rettsøkonomi-forelesning om omdømmebasert håndheving. Interiøret i en gammeldags handelsklubb for diamanthandlere med mørkt tresjpanel. På veggen henger en oppslagstavle; godt synlig er et innrammet portrettfoto av et medlem festet, markert som en offentlig uthenging (rød ramme). To–tre velkledde klubbmedlemmer står med ryggen til og ser på det oppslåtte bildet. Generiske figurer, ingen gjenkjennelige eller karikerte personer, ingen etnisk eller religiøs stereotypi. Ingen lesbar tekst, ingen logoer eller merkenavn. Dempet fargepalett.",
+      "aspect": "16:9",
+      "note": "Generert des. 2026 (ChatGPT). Diamanthandlerklubb (Kjennetegn 1: Plakater): et medlem som ikke etterlever voldgift får bildet sitt hengt opp offentlig; illustrerer omdømmesanksjon. Erstatter DDCs fasadeskilt."
+    },
+    "oving9-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert dekkbilde for eksamensøving 9 (Patenttroll): en troll under en steinbru klamrer til forseglede patentruller og krever «bompenger» av dresskledd næringsliv som krysser brua. Gjenbrukt som patenttroll-case-illustrasjon i intro-dekket (erstatter et stock-bilde)."
+    },
+    "advokat-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert full-bleed forsidebilde (dekkbilde) for advokat-dekket."
+    },
+    "india-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert full-bleed forsidebilde (dekkbilde) for india-dekket."
+    },
+    "ki_eksamen-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert full-bleed forsidebilde (dekkbilde) for ki_eksamen-dekket."
+    },
+    "mna-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert full-bleed forsidebilde (dekkbilde) for oving6-dekket."
+    },
+    "omdomme-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert full-bleed forsidebilde (dekkbilde) for omdomme-dekket."
+    },
+    "oppsummering-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert full-bleed forsidebilde (dekkbilde) for oppsummering-dekket."
+    },
+    "oving10-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert full-bleed forsidebilde (dekkbilde) for oving10-dekket."
+    },
+    "oving5_solution-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert full-bleed forsidebilde (dekkbilde) for oving5-dekket."
+    },
+    "oving7-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert full-bleed forsidebilde (dekkbilde) for oving7-dekket."
+    },
+    "oving8-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert full-bleed forsidebilde (dekkbilde) for oving8-dekket."
+    },
+    "prosess-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert full-bleed forsidebilde (dekkbilde) for prosess-dekket."
+    },
+    "rokke-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert full-bleed forsidebilde (dekkbilde) for rokke-dekket."
+    },
+    "romania-opener.png": {
+      "aspect": "16:9",
+      "note": "AI-generert full-bleed forsidebilde (dekkbilde) for romania-dekket."
+    },
+    "lyspaere.png": {
+      "aspect": "transparent",
+      "note": "Generert jan. 2026 (ChatGPT). Glødende gul lyspære med transparent bakgrunn (PNG alpha) for lysbildet «En ny måte å tenke på» i intro-dekket; symboliserer en ny idé. Erstatter et stock-klipart-ikon; transparent så den sitter rent på enhver lysbildebakgrunn."
+    },
+    "rock_scissor.png": {
+      "aspect": "transparent",
+      "note": "Generert jan. 2026 (ChatGPT). To hender som spiller stein-saks-papir (stein mot saks), transparent bakgrunn med varm glød. For lysbildet «Samme type spill som stein, saks, papir» i aml-dekket (blandet strategi i overvåkingsspillet). Erstatter en stock-illustrasjon."
+    },
+    "sykkel.jpg": {
+      "aspect": "16:9",
+      "note": "Generert jan. 2026 (ChatGPT). Syklist nærmer seg et gangfelt (ikke oppe på stripene ennå) mens en bil kommer langs veien — lysbildet «Har bilen vikeplikt?» i intro-dekket. Erstatter et stock 3D-bilde."
+    },
+    "trille2.jpg": {
+      "aspect": "16:9",
+      "note": "Generert jan. 2026 (ChatGPT). Samme syklist har gått av og triller sykkelen over gangfeltet som fotgjenger mens bilen står og venter — lysbildet «Syklistens insentiv». Matchende par med sykkel.jpg. Erstatter et stock-bilde."
+    },
+    "ov7_mna.png": {
+      "aspect": "16:9",
+      "note": "AI-generert av Henrik. Isometrisk illustrasjon av to selskaper (blått + grønt) som fusjonerer til ett, med piler — for M&A/oving6-dekket."
+    },
+    "build/pwa/book-cover.jpg": {
+      "aspect": "3:4",
+      "note": "AI-generert bok-/app-omslag for kurset (ChatGPT). Justisens vektskål over et fjordlandskap med tinghus og havn, og en person ved et veiskille. Ikke et lysbilde og ikke et tredjeparts bokomslag — kursets eget AI-omslag. Ordrett generasjonsprompt ikke lagret. Hovedbilde: build/pwa/book-cover-phone.jpg og de genererte build/pwa/-ikonene + splash-skjermene er beskjæringer/nedskaleringer av dette."
+    },
+    "build/pwa/book-cover-phone.jpg": {
+      "aspect": "3:4",
+      "note": "AI-generert kursomslag (ChatGPT) — portrett-/telefonbeskjæring av build/pwa/book-cover.jpg (samme bilde)."
+    },
+    "prosess_forlik.png": {
+      "aspect": "16:9",
+      "note": "AI-generert av Henrik. Full-bleed bakgrunn for forlik-slide i prosess.html (håndtrykk over signert kontrakt, justisvekt i bakgrunnen, venstre negativt rom for tittel). Eneste ikke-opener-bakgrunn i ELE-dekkene; bekreftet AI av Henrik."
+    },
+    "butikken.jpg": {
+      "aspect": "16:9",
+      "note": "AI-generated (Henrik, Jan 2027); generic grocery-store checkout, replaces a Rema 1000 press photo."
+    }
+  }
+}

@@ -1,0 +1,2660 @@
+1
+00:00:36,270 --> 00:00:39,830
+[Transcrição gerada automaticamente. Podem ter sido aplicadas edições para maior clareza.]
+Og da er tre så viktig. Så velkommen til valgkurset i rettsøkonomi!
+
+2
+00:00:42,270 --> 00:00:47,670
+Det er veldig kult at det er så mange som har valgt dette kurset. La meg begynne å fortelle litt om meg selv.
+
+3
+00:00:47,950 --> 00:00:53,070
+Og så skal jeg fortelle selvfølgelig om kurset, og vi begynner med selve undervisningen.
+
+4
+00:00:54,550 --> 00:01:00,470
+Jeg heter Henrik, jeg er på Institutt for samfunnsøkonomi, Jeg er samfunnsøkonom.
+
+5
+00:01:01,550 --> 00:01:05,430
+Det vil si at jeg kan mest om økonomidelen i rettsøkonomi.
+
+6
+00:01:06,670 --> 00:01:14,670
+Men jeg er. Jeg har ikke en. Jeg har ikke en utdanning innen jus, men jeg er veldig interessert i jus og studerer det fra siden.
+
+7
+00:01:15,590 --> 00:01:26,390
+Fra mitt økonomiske ståsted. Så min forskning handler om å forstå hvordan rettssystemet fungerer og sånn ut fra ut fra et økonomisk ståsted.
+
+8
+00:01:27,950 --> 00:01:29,350
+Og jeg synes juss er veldig fascinerende.
+
+9
+00:01:30,350 --> 00:01:39,110
+Men hvis det er noen veldig spesifikke ting innen norsk jus, for eksempel, så er det ikke sikkert at jeg kan alle detaljene sånn at jeg.
+
+10
+00:01:40,470 --> 00:01:46,030
+Men jeg vil veldig gjerne finne ut av ting. Hvis det er ting som er ting som jeg ikke vet.
+
+11
+00:01:46,430 --> 00:01:50,870
+Men innen samfunnsøkonomi så kan dere regne med som en ekspert.
+
+12
+00:01:51,350 --> 00:02:00,430
+Okay? La meg fortelle litt om hva rets økonomi er Først samfunnsøkonomi.
+
+13
+00:02:04,070 --> 00:02:09,310
+Er studiet av insentiver og markeder og hvordan folk oppfører seg basically.
+
+14
+00:02:12,710 --> 00:02:20,430
+Og at en annen del av samfunnsøkonomien som handler om hva som er bra, som er det normative spørsmålet Hva er et godt utfall?
+
+15
+00:02:22,150 --> 00:02:27,590
+Hvordan måler man om folk har det bedre enn de gjør eller ikke? Så det er de to delene av samfunnsøkonomi.
+
+16
+00:02:28,990 --> 00:02:33,910
+Og merk at dette er ikke nødvendigvis noe nødvendigvis noe med penger å gjøre, altså økonomi.
+
+17
+00:02:34,430 --> 00:02:38,590
+Samfunnsøkonomi handler om insentiver som kan være penger, penge incentiver,
+
+18
+00:02:39,030 --> 00:02:45,310
+men kan også være alle andre typer insentiver, også insentiver som rettssystemet skaper.
+
+19
+00:02:48,270 --> 00:02:51,750
+Og rettsøkonomi er da samfunnsøkonomi anvendt på jus,
+
+20
+00:02:54,270 --> 00:03:01,200
+så rettsøkonomien bruker samfunnsøkonomi i økonomisk teori til å forstå hvordan rettsregler påvirker menneskers atferd,
+
+21
+00:03:01,600 --> 00:03:11,960
+hvordan det påvirker markeder og for å klare den systematisk metode for å tenke på hvilke regler som er gode eller dårlige.
+
+22
+00:03:13,360 --> 00:03:18,280
+Så hva er en god regel? Og så hvordan burde en regel tolkes?
+
+23
+00:03:19,160 --> 00:03:26,520
+Sånne type spørsmål kan man bruke samfunnsøkonomiske metoder til å til å tenke på.
+
+24
+00:03:29,440 --> 00:03:34,200
+Så jeg tror sammenlignet med for de av dere som har en del tradisjonelle jussfag,
+
+25
+00:03:34,640 --> 00:03:44,720
+så vil rettsøkonomien forhåpentligvis gi dere en ny måte å forstå og tolke loven på, som dere ikke får i de mer tradisjonelle jusfagene.
+
+26
+00:03:47,680 --> 00:03:52,320
+Jeg tenker på rettsøkonomi som et kompliment til til tradisjonelle jussfag.
+
+27
+00:03:55,420 --> 00:03:58,340
+Kurset vil bli casebasert. Vi starter alltid med en case,
+
+28
+00:03:59,260 --> 00:04:08,540
+og så denne casen vil da motivere hva slags økonomisk teori som vi trenger og hvordan vi vil starte med casen og og vi vil etterpå.
+
+29
+00:04:10,620 --> 00:04:17,540
+Underveis vil jeg trekke inn det som er pensum og vise dere hvordan pensum skal anvendes på en case.
+
+30
+00:04:21,100 --> 00:04:24,780
+Eksempler på case vi skal dekke. Vi skal dekke hvitvasking. Hvordan bekjempe hvitvasking?
+
+31
+00:04:27,820 --> 00:04:30,820
+Vi skal snakke om hvordan man designer effektive kontrakter.
+
+32
+00:04:31,580 --> 00:04:35,060
+Var gode klausuler i kontrakter, bl.a.
+
+33
+00:04:35,580 --> 00:04:39,220
+Shipping kontrakter. Amina.
+
+34
+00:04:43,020 --> 00:04:48,220
+Vi skal snakke om Hvordan driver man forretninger hvis kontrakter er vanskelige å håndheve, som for eksempel i India?
+
+35
+00:04:52,340 --> 00:05:00,380
+Vi skal ha en ganske stor del om sivilprosess. Vi skal snakke om Hvorfor skjer rettssaker, hvordan kan man unngå det og hvordan håndterer man det?
+
+36
+00:05:03,060 --> 00:05:15,020
+Hva er sannsynlige utfall av forliksforhandlinger og hvordan påvirker sivilprosessen insentivene til å overholde loven?
+
+37
+00:05:17,580 --> 00:05:26,700
+Dette er blant annet en case som er en ganske. Nylig case som vi skal snakke om som et eksempel.
+
+38
+00:05:29,540 --> 00:05:36,860
+Et annet eksempel Patenttroll. Og vi skal også snakke om markedet for advokattjenester.
+
+39
+00:05:39,700 --> 00:05:46,540
+Hvordan kontrakter med advokater fungerer og ikke fungerer, og hvordan hvordan dette markedet fungerer.
+
+40
+00:05:50,020 --> 00:05:53,620
+Og enda flere case som jeg ikke har listet opp enda. Men bare for å gi dere en liten smakebit.
+
+41
+00:05:59,180 --> 00:06:02,820
+Organisering av kurset. Så på pensumlista så er det denne.
+
+42
+00:06:03,260 --> 00:06:07,180
+Det var et lite bilde. Rettsøkonomi. En eksamensrettet innføring.
+
+43
+00:06:09,620 --> 00:06:14,020
+Den er fortsatt på pensum, og det er for de som har kjøpt den så er ikke det et dårlig kjøp.
+
+44
+00:06:15,180 --> 00:06:22,140
+Men jeg har i tillegg gjennom sommeren utviklet en egen bok for kurset som da.
+
+45
+00:06:22,780 --> 00:06:29,420
+Planen er at neste år så skal den boka erstatte denne offisielle pensumboka i år.
+
+46
+00:06:29,820 --> 00:06:35,980
+Kan dere anbefale dere å lese den boka som er fortsatt under utvikling, så jeg kommer til å oppdatere den underveis.
+
+47
+00:06:39,220 --> 00:06:45,180
+Det som er fordelen med denne kursboka er at den følger forelesningene veldig tett.
+
+48
+00:06:46,140 --> 00:06:49,430
+Det er akkurat det samme, samme som vi diskuterer i forelesningene.
+
+49
+00:06:50,070 --> 00:06:57,550
+Det er en del ting som ikke dekkes i denne boka som vi dekker i forelesning, for eksempel typer,
+
+50
+00:06:58,110 --> 00:07:06,990
+spesifikke case og anvendelser og sånne ting, Sånn at hvis dere vil, så kan dere egentlig bare droppe denne boka og bare lese kursboka det.
+
+51
+00:07:07,670 --> 00:07:15,230
+Det er et safe valg for eksamen. Men det skader ikke å lese denne boka også.
+
+52
+00:07:17,350 --> 00:07:21,670
+Så la meg bare vise hvordan. Hvordan det?
+
+53
+00:07:26,830 --> 00:07:34,910
+Hvordan den kursboka ser ut. Så kan dere kanskje ha sett.
+
+54
+00:07:35,150 --> 00:07:38,510
+Er det også en hjemmeside for kurset? Hmmm.
+
+55
+00:07:39,110 --> 00:07:43,710
+Jeg skal snakke litt mer om den. Etterpå skal vi se hvordan boka ser ut der.
+
+56
+00:07:48,980 --> 00:07:50,380
+Så den boka er i HTML.
+
+57
+00:07:50,900 --> 00:08:03,860
+Det er en webside man kan printe den ut hvis man vil, men det anbefales egentlig å bruke den via et nettbrett eller via browseren eller via mobilen,
+
+58
+00:08:05,500 --> 00:08:08,900
+for da er det lettere å søke rundt i den og klikke rundt på linker og sånt.
+
+59
+00:08:10,420 --> 00:08:14,940
+Men hvis dere liker en fysisk bok, så kan dere selvfølgelig bare trykke der og lese den.
+
+60
+00:08:22,020 --> 00:08:26,940
+Ja, jeg kan jo snakke litt om denne siden også, noe som er akkurat noe som er der.
+
+61
+00:08:29,420 --> 00:08:35,060
+Vi bruker selvfølgelig Canvas til annonseringer og sånn, og det vil ligge ute på Canvas.
+
+62
+00:08:37,900 --> 00:08:43,580
+Alt det som vi som jeg må ha på Canvas, som forelesningsplaner og alt mulig ligger der.
+
+63
+00:08:44,260 --> 00:08:50,810
+Men jeg synes det er mye enklere å oppdatere denne hjemmesiden med for eksempel slides.
+
+64
+00:08:51,690 --> 00:08:59,010
+Slides vil kun ligge på denne hjemmesiden og ikke på Canvas, og da åpner man dem som HTML.
+
+65
+00:09:02,890 --> 00:09:07,170
+De vil legges ut her. Og her ser dere leseliste lista også.
+
+66
+00:09:08,650 --> 00:09:12,330
+Dette er de tilsvarende kapitlene i den fysiske pensumboka.
+
+67
+00:09:14,890 --> 00:09:19,090
+Dette er en plan vi kommer sikkert til å ha.
+
+68
+00:09:19,250 --> 00:09:26,730
+Vi kommer helt sikkert til å begynne på dette allerede i dag, så dette kommer til å justere seg litt underveis, så denne blir da oppdatert.
+
+69
+00:09:30,050 --> 00:09:33,450
+Her finner dere også ting som tidligere eksamen og eksamensøving.
+
+70
+00:09:34,170 --> 00:09:41,210
+Jeg har ikke kommet hit ennå, det kommer etter hvert. Hmm.
+
+71
+00:09:44,010 --> 00:09:45,850
+Ja, det er litt tidlig å snakke om dette allerede, men.
+
+72
+00:09:48,330 --> 00:09:58,130
+For i kurset så anbefaler vi å bruke Notebook LM som er BI sin øy som Bay betaler for, og alle har tilgang til det.
+
+73
+00:10:00,610 --> 00:10:04,170
+Jeg har lagt ut her alle filene som dere kan laste opp i Notebook LM.
+
+74
+00:10:05,290 --> 00:10:06,410
+Det er for eksempel hele boka.
+
+75
+00:10:06,730 --> 00:10:12,970
+Så en av fordelene med å skrive en bok selv er at da kan dere bare laste opp hele boka i Notebook, LM og alt det dere da.
+
+76
+00:10:13,130 --> 00:10:15,890
+Hvis det er ting dere lurer på angående boka, så kan dere,
+
+77
+00:10:16,130 --> 00:10:21,570
+hvis dere vil interagere web med boka via Notebook LM istedenfor å lese den selv selvfølgelig.
+
+78
+00:10:22,090 --> 00:10:29,530
+Anbefaler å lese den selv, men hvis det er ting som dere ikke skjønner, eller ting som dere som kanskje ikke er,
+
+79
+00:10:30,610 --> 00:10:38,850
+som trenger mer forklaring eller trenger å se connections mellom forskjellige deler av boka eller eller hva det skulle være,
+
+80
+00:10:39,050 --> 00:10:47,490
+så kan det være Notebook eller den kan være en god ressurs, må man spørre i notebook, ellers så vil man alltid få.
+
+81
+00:10:50,690 --> 00:10:52,730
+Få vite hvor dette kommer fra i boka for eksempel,
+
+82
+00:10:53,410 --> 00:10:59,250
+sånn at det er mindre sannsynlighet for at Notebook LM hallusinerer enn for eksempel hvis man bare spør.
+
+83
+00:10:59,530 --> 00:11:03,490
+Chat gpt og chat gpt vil hun da svare.
+
+84
+00:11:04,130 --> 00:11:09,610
+Generelt om rettsøkonomi. Ikke nødvendigvis basert på mitt kurs.
+
+85
+00:11:10,810 --> 00:11:17,490
+Når dere laster opp disse filene, som er på en måte. Det er også tidligere eksamener, hvordan man skal svare på eksamener og så videre,
+
+86
+00:11:17,770 --> 00:11:22,130
+så vil den hvite notebook eleven da vite hva som forventes på eksamen?
+
+87
+00:11:23,450 --> 00:11:27,250
+Hva er typiske eksamensspørsmål du kan? Dere kan spørre noen foreldre om å generere eksamen.
+
+88
+00:11:27,690 --> 00:11:30,810
+Spørsmål til dere om et spesifikt tema for å trene dere selv.
+
+89
+00:11:31,370 --> 00:11:39,170
+Dere kan spørre noen på kvelden til å til å gi dere kommentarer på svarene deres, og den har da.
+
+90
+00:11:42,210 --> 00:11:45,250
+Dokumenter her som som som forteller dem.
+
+91
+00:11:45,610 --> 00:11:49,530
+Hva er kriteriene på eksamen, sånn at dere får tilbakemeldinger som da er eksamensrelevant?
+
+92
+00:11:52,090 --> 00:11:58,530
+Sånn at når dere bruker AI for dette kurset, så anbefaler vi å bruke en ordbok eller med å laste opp alle disse filene som ligger der.
+
+93
+00:12:02,130 --> 00:12:05,770
+Selvfølgelig, det er veldig på eksamen, så får dere ikke bruke AI,
+
+94
+00:12:06,970 --> 00:12:13,330
+så når dere jobber med dette så må dere ikke falle i den fella å bare la AI inn få svare for dere.
+
+95
+00:12:14,290 --> 00:12:22,130
+Da kommer dere til å ha problemer på eksamen, Så bruk AI på en måte som hjelper dere hjelper dere med å få ting inn i hodet,
+
+96
+00:12:23,130 --> 00:12:32,250
+ikke for å unngå å lære ting, men bruk det som et læringsstøtte og ikke som en som en replacement for læring.
+
+97
+00:12:42,410 --> 00:12:46,610
+Det er egentlig stort sett det som er på denne siden.
+
+98
+00:12:48,370 --> 00:12:53,050
+Tror det. Kommer til å oppdatere denne siden, det kommer.
+
+99
+00:12:53,330 --> 00:13:15,130
+Kanskje det kommer flere ting etterhvert. Så dette er da det jeg fortalte om nettsiden og hva Notebook eller.
+
+100
+00:13:19,850 --> 00:13:23,570
+Forelesningsplanen vi skal begynne å snakke om. Strafferett.
+
+101
+00:13:25,130 --> 00:13:28,970
+Økonomisk kriminalitet. Ikke bare økonomisk kriminalitet.
+
+102
+00:13:29,610 --> 00:13:36,730
+Vi skal snakke i dag om Om salg av narkotika. Videre om anti antihvitvasking.
+
+103
+00:13:37,580 --> 00:13:44,300
+Det er en del av strafferettstemaet. Så går vi over på kontrakter og håndhevelse av kontrakter.
+
+104
+00:13:47,100 --> 00:13:54,780
+Tvisteløsning. Og deretter har vi oppsummert. Så vi dekker ikke alle områdene av Av loven.
+
+105
+00:13:55,740 --> 00:14:01,100
+For det første så ville ikke det vært mulig å dekke alt på ett semester,
+
+106
+00:14:01,580 --> 00:14:08,300
+og for det andre så er det et et kurs i på master som dere da skal kunne velge også.
+
+107
+00:14:08,820 --> 00:14:16,300
+Det er valgt ut kurs på master, og så er det obligatorisk for jus masteren som da dekker andre temaer, sånn at det skal ikke være.
+
+108
+00:14:17,140 --> 00:14:20,860
+Det skal være under 30 procent overlapp mellom dette kurset og det masterkurset.
+
+109
+00:14:21,740 --> 00:14:30,460
+Så det masterkurset dekker for eksempel erstatningsrett som ikke har her, selskapsrett som vi heller ikke har her og konkurranserett.
+
+110
+00:14:32,460 --> 00:14:40,500
+Så hvis dere liker dette kurset og dere skal gå på master på BI, så er det mulighet til å velge den det masterkurset som en.
+
+111
+00:14:41,620 --> 00:14:53,780
+Og da få andre områder av loven dekket. Vi vil bruke økonomisk teori, men vil ikke bruke det for det selv.
+
+112
+00:14:53,980 --> 00:14:58,500
+Oppgitt. Vi bruker det vi trenger, så det er et relativt begrenset.
+
+113
+00:15:01,500 --> 00:15:07,820
+Antall teorier. Velferdsteori Hvordan nytte kostnadsanalyse er det vi kommer til å bruke aller, aller mest?
+
+114
+00:15:08,740 --> 00:15:13,460
+Markedsteori og miljø. Vi kommer ikke til å ha veldig komplisert spillteori.
+
+115
+00:15:14,500 --> 00:15:20,500
+Vi kommer til å holde det så enkelt som mulig for å kunne, men for å kunne dekke de temaene vi skal allikevel.
+
+116
+00:15:23,060 --> 00:15:28,540
+Bare si ifra hvis dere har noen spørsmål underveis. Jeg får lyset mitt i øynene, så jeg ser ikke.
+
+117
+00:15:36,320 --> 00:15:40,560
+Det blir eksamensøvinger. De er ikke obligatoriske og dere trenger ikke.
+
+118
+00:15:40,880 --> 00:15:53,160
+Dere skal ikke levere de inn, men det anbefales veldig sterkt å jobbe med de uten å se på svarene først, og vi vil diskutere de i forelesning sammen.
+
+119
+00:15:54,000 --> 00:15:59,440
+Dere må passe på at dere at dere øver det. Prøver dere på dem før vi diskuterer løsningen i forelesningen.
+
+120
+00:16:01,640 --> 00:16:06,880
+Første eksamensøving er ikke ute ennå, men jeg kommer til å legge den ut straks.
+
+121
+00:16:09,880 --> 00:16:18,680
+Så dere oppfordres til å jobbe i det. Kan godt gjerne jobbe i grupper hvis dere vil, men det organiserer dere selv.
+
+122
+00:16:19,960 --> 00:16:22,800
+Dette er den aller beste måten å øve seg til eksamen på.
+
+123
+00:16:23,000 --> 00:16:27,920
+Hvis dere ikke bruker den muligheten, men ser svarene først, det er veldig lett å svare på de når du ser svarene.
+
+124
+00:16:29,040 --> 00:16:34,930
+Så hvis du ikke benytter muligheten til å jobbe med dem før de ser svarene, så bruker du opp den muligheten.
+
+125
+00:16:35,890 --> 00:16:39,610
+Det er ikke så veldig mange tidligere eksamener heller å øve på, sånn at hver.
+
+126
+00:16:40,490 --> 00:16:44,210
+Pass på at dere faktisk bruker disse eksamens øvingene til å øve til eksamen.
+
+127
+00:16:48,170 --> 00:16:51,450
+Og at dere ikke ber om hjelp veldig raskt.
+
+128
+00:16:51,810 --> 00:16:54,970
+Dere må jobbe litt med det selv, så har du hodene deres.
+
+129
+00:16:55,330 --> 00:16:59,650
+Arbeider du og ikke bare gir opp med en gang og bare ber om å ha hjelp?
+
+130
+00:17:03,650 --> 00:17:13,650
+Eksamen er tre timers skriftlig eksamen. En eksamen kommer til å være en case som ikke er en av de casene som dere har sett i forelesning.
+
+131
+00:17:14,130 --> 00:17:22,050
+Det kommer til å være en helt ny case, men selvfølgelig fra området strafferett, kontraktsrett eller sivilprosess som er de områdene vi dekker.
+
+132
+00:17:23,290 --> 00:17:27,490
+Men det kan være om noe helt annet. For eksempel i forelesning snakker vi om hvitvasking.
+
+133
+00:17:28,930 --> 00:17:33,490
+På eksamen kan det komme innsidehandel, som er et tema som vi kanskje ikke har snakket om i hele tatt.
+
+134
+00:17:36,490 --> 00:17:40,050
+Det betyr at jeg prøver å lære dere. Her er noe.
+
+135
+00:17:40,810 --> 00:17:42,250
+Det er noe som ikke er så lett.
+
+136
+00:17:42,650 --> 00:17:53,330
+Det er en overførbar ferdighet, en generell ferdighet, en generell evne til å analysere nye, helt nye case med økonomisk teori.
+
+137
+00:17:55,290 --> 00:18:01,090
+Det hjelper ikke å lære dere å pugge casene vi snakker om i forelesning, fordi dere får ikke dem på eksamen.
+
+138
+00:18:02,210 --> 00:18:06,690
+Dere må skjønne de casene vi snakker om i forelesning og klarer å bruke de samme teknikkene,
+
+139
+00:18:07,210 --> 00:18:10,330
+de samme innsiktene, de samme teoriene på en helt ny case.
+
+140
+00:18:11,850 --> 00:18:16,130
+Det er veldig. Det betyr ikke at dere ikke skal følge med i forelesning fordi dere ikke får de casene på eksamen.
+
+141
+00:18:18,810 --> 00:18:27,170
+Forelesningene vil være deres mulighet til å jobbe og tilegne dere den den ferdigheten som dere da må bruke på en helt ny case eksamen.
+
+142
+00:18:30,680 --> 00:18:42,080
+Så dette er ikke et puggefag. Dette er et fag for å trene opp en ferdighet, og man får å trene opp en ferdighet så må man gjøre det.
+
+143
+00:18:42,480 --> 00:18:49,240
+Så det er veldig, veldig viktig at man øver på eksamens relevante oppgaver gjennom semesteret sånn at man får denne ferdigheten.
+
+144
+00:18:53,240 --> 00:18:58,320
+Som dere ser så tar jeg videoopptak. Jeg kommer til å fortsette å gjøre det så lenge folk møter opp i forelesning.
+
+145
+00:18:59,080 --> 00:19:04,920
+Hvis jeg føler at folk ikke møter opp i forelesning fordi de ser på video i stedet, kanskje jeg slutter med å ta opptak.
+
+146
+00:19:07,680 --> 00:19:12,360
+Fordi jeg tenker at det er viktig, egentlig for deres egen skyld, at dere møter i forelesningen.
+
+147
+00:19:12,960 --> 00:19:13,520
+Så det på en måte.
+
+148
+00:19:14,880 --> 00:19:25,040
+Jeg vil ikke oppmuntre til å ikke møte opp i forelesning, men jeg tenker det er veldig nyttig å ha videoopptakene, blant annet fordi da kan vi.
+
+149
+00:19:26,040 --> 00:19:34,040
+Hmmm. Vi kan ta tekstene fra det jeg snakker nå og og og sende de til notebook eller f.eks.
+
+150
+00:19:34,520 --> 00:19:37,280
+Sånn at The Notebook eleven vil vite akkurat hva jeg sa i forelesningen,
+
+151
+00:19:38,160 --> 00:19:44,360
+sånn at dere kan gå tilbake og se Hva var det han egentlig sa i forelesningen?
+
+152
+00:19:45,200 --> 00:19:48,480
+I tillegg til selvfølgelig slides og boka.
+
+153
+00:19:53,200 --> 00:19:57,000
+Hvis dere vil møte med bare send en e-post eller melding på melding på Canvas.
+
+154
+00:20:03,560 --> 00:20:09,880
+Før vi går til dette eksemplet, er det noen spørsmål om kurset organiseringen av kurset eller er det noe eksamen?
+
+155
+00:20:15,640 --> 00:20:19,120
+Nå var jeg litt usikker på om du viste oss hvor vi finner den der boka på nettet.
+
+156
+00:20:21,840 --> 00:20:27,200
+Hvis du går inn på Canvas så er det en link på når du går rett inn i kurset.
+
+157
+00:20:28,960 --> 00:20:33,360
+På kurssiden på Canvas er det en link rett til både til den hjemmesiden og tydelig til boka.
+
+158
+00:20:36,920 --> 00:20:40,200
+Det burde kanskje være en tydeligere link til boka på kurssiden.
+
+159
+00:20:43,200 --> 00:20:56,560
+Du kan vel legge til det? Var mere spørsmål.
+
+160
+00:21:07,240 --> 00:21:15,120
+Så dette er et veldig enkelt eksempel. Det har lite med forretninger og eller bi å gjøre, men det er et veldig enkelt eksempel.
+
+161
+00:21:15,920 --> 00:21:23,240
+For at dere skal forstå hva rettsøkonomi handler om, og at det kan anvendes på alt mulig, også på en.
+
+162
+00:21:24,080 --> 00:21:29,360
+Syklister. Okay, så se for dere den situasjonen her.
+
+163
+00:21:29,680 --> 00:21:33,400
+Det kommer. Det kommer en bil her og du kommer hjem på sykkel. Hmmm.
+
+164
+00:21:35,200 --> 00:21:42,720
+Er det noen som vet reglene her? Hvem har bilen? Vikeplikt for sykkelen på samme måte som for fotgjengere eller ikke.
+
+165
+00:21:45,400 --> 00:21:48,800
+For å svare på dette. Jeg kommer til å bruke sånne interaktive.
+
+166
+00:21:51,880 --> 00:21:59,200
+Tools. Så hvis dere kan prøve å scanne QR koden hvis dere ikke får til å scanne den, så si ifra så kan dere svare.
+
+167
+00:22:07,120 --> 00:22:16,920
+Meg. De. Fleste syklister har.
+
+168
+00:22:20,240 --> 00:22:23,710
+Veldig bra. Svaret er en nei.
+
+169
+00:22:25,790 --> 00:22:35,990
+Bilen har ikke vikeplikt i denne situasjonen, sånn at i prinsippet kan bilen bare kjøre på.
+
+170
+00:22:37,590 --> 00:22:42,550
+Jeg vet ikke helt hva som ville skjedd hvis hvis syklisten hadde kjørt over og blitt påkjørt,
+
+171
+00:22:44,670 --> 00:22:48,830
+men i hvert fall sannsynligvis, ville i hvert fall bilistene vært ansvarlig i den situasjonen.
+
+172
+00:22:52,830 --> 00:23:00,430
+Okay? Og så er det spørsmålet til dere som er det mer interessant spørsmålet Er dette en god regel at bilen ikke har vikeplikt for syklist?
+
+173
+00:23:01,790 --> 00:23:10,270
+Og da vil jeg at dere skal snakke sammen med den eller de dere sitter ved siden av, og finne gode argumenter for eller mot.
+
+174
+00:23:10,950 --> 00:23:15,150
+Dere kan legge inn her hvor mange argumenter dere vil på begge sider.
+
+175
+00:23:15,430 --> 00:23:18,070
+Dere trenger å velge en side, men prøv å pynte på gode argumenter.
+
+176
+00:23:20,830 --> 00:23:26,510
+For at det er en god regel og argumenter for mot at det er en god regel, så bruk litt tid på det.
+
+177
+00:23:28,510 --> 00:23:33,110
+Det er hyggelig å tenke på. Jeg tenkte at det er en god del.
+
+178
+00:23:35,350 --> 00:23:39,150
+Syklister, men det. Er.
+
+179
+00:23:41,470 --> 00:23:44,550
+Kanskje. Ikke.
+
+180
+00:23:54,390 --> 00:24:03,430
+Så vanskelig å si det selv. Jeg. Tenker at det er greit at det er større skader.
+
+181
+00:24:07,710 --> 00:24:16,990
+Og det var veldig viktig. Fordi det er der jeg lærer.
+
+182
+00:24:17,270 --> 00:24:27,470
+gården har vi fått mennesker. Da kan det være en fordel hvis det plutselig dukker opp noe særlig.
+
+183
+00:24:27,950 --> 00:24:31,590
+Flink du er! Det er så vanskelig.
+
+184
+00:24:34,790 --> 00:24:40,550
+Det er ikke så mye jeg kan klare å gjøre så bra, og så går det.
+
+185
+00:24:41,070 --> 00:24:44,270
+Det er. Ikke så mye.
+
+186
+00:24:49,910 --> 00:24:54,070
+Hastighet. Og så må. Jeg.
+
+187
+00:24:54,230 --> 00:24:57,470
+Detektiv. Det blir litt flere flere her.
+
+188
+00:24:58,390 --> 00:25:10,430
+Det er bra for da. Har du mulighet til å slå på begge skjermene?
+
+189
+00:25:11,750 --> 00:25:15,830
+Ja, han hadde ikke bare.
+
+190
+00:25:16,070 --> 00:25:24,790
+å. Prøve.
+
+191
+00:25:25,710 --> 00:25:30,630
+Du er rett og slett. Fordi det var veldig hyggelig.
+
+192
+00:25:31,070 --> 00:25:34,870
+Hvis du trykker på sensor og så får du en voldsom debatt.
+
+193
+00:25:36,150 --> 00:25:49,750
+Det var ikke noe særlig for å slå av og på. Jeg har sett sms på pc'en, så kan jeg få det til.
+
+194
+00:25:49,950 --> 00:25:53,470
+Jeg prøver å skru av, men det gikk.
+
+195
+00:25:57,230 --> 00:26:03,110
+Veldig bra, og det var en glede å se. Forsvinner litt jeg er det bare litt etter litt til.
+
+196
+00:26:06,590 --> 00:26:09,990
+Det hele tatt. Det er stort sett bra, men hvis.
+
+197
+00:26:12,230 --> 00:26:21,470
+Jeg skulle har. Du det?
+
+198
+00:26:22,310 --> 00:26:28,510
+Hva bør du droppe? Fordi du har jo en liten stund så er det masse som flytter seg og du vil sjekke.
+
+199
+00:26:31,950 --> 00:26:35,230
+Det for du har jo virkelig vært kjedelig. Sliter du såret?
+
+200
+00:26:35,550 --> 00:26:39,470
+Sikkert? Jeg vet ikke hva. Vikeplikt. Alt Å gå på sykkelfelt.
+
+201
+00:26:40,310 --> 00:26:46,430
+Jeg vet ikke om jeg får det jeg kan se i pausen. Om jeg går ut på den andre. Nei, det er bare tull.
+
+202
+00:26:49,270 --> 00:26:55,710
+Okay? Veldig bra. Hmmm, dette.
+
+203
+00:26:56,110 --> 00:27:03,750
+La meg la meg gå. Snakke gjennom noen av dem, og så skal jeg se hvilke av de som er økonomiske argumenter og hvilke som ikke er det første.
+
+204
+00:27:04,230 --> 00:27:08,550
+Fordi syklistene er nærmere en bil som. Kan du få hjul av skjermen?
+
+205
+00:27:09,870 --> 00:27:20,020
+Nei, sorry. Ja, fordi syklistene er nærmere en bil enn en gående person.
+
+206
+00:27:20,460 --> 00:27:24,380
+Derfor er det en god regel. Alle med hjul har en god følger, samme regler.
+
+207
+00:27:24,900 --> 00:27:28,580
+Dette er kanskje et typisk argument.
+
+208
+00:27:32,300 --> 00:27:36,220
+Som er helt greit fordi okay, det klassifiseres som en type kjøretøy.
+
+209
+00:27:36,940 --> 00:27:42,500
+Det er derfor så burde der ha den regelen. Men så dette sier ikke nødvendigvis.
+
+210
+00:27:43,260 --> 00:27:47,780
+Er det en god regel eller ikke i praksis? Hva er utfallet av det?
+
+211
+00:27:47,940 --> 00:27:48,940
+Må du. Men men det på en måte.
+
+212
+00:27:50,620 --> 00:27:59,620
+Dette er et typisk sånn juridisk argument at det er en god regel fordi det følger jussen, eller følger det på en måte man tenker jussen burde.
+
+213
+00:28:02,180 --> 00:28:05,140
+Hvor du sier eller på grunn av ryggen med en bil, for eksempel.
+
+214
+00:28:08,340 --> 00:28:15,980
+Hvis man skal forandre dette til et mer økonomisk argument, så er det på en måte med å forklare hvorfor det å ha hjul har noe å si på en måte.
+
+215
+00:28:17,460 --> 00:28:22,460
+Kanskje for eksempel at det at man har hjul betyr at man kan komme veldig raskere og komme veldig raskt.
+
+216
+00:28:22,660 --> 00:28:27,940
+For eksempel sånn at der det vil være vanskelig for bilen å se at man kommer.
+
+217
+00:28:30,180 --> 00:28:33,540
+Det kan være et mer økonomisk argument med en runde med hjul.
+
+218
+00:28:34,220 --> 00:28:38,260
+Hvorfor er det å ha hjul bortover bordet man ikke har vikeplikt for de som har hjul?
+
+219
+00:28:38,540 --> 00:28:45,140
+Jo, fordi med hjul, de kommer fort. God regel ja.
+
+220
+00:28:45,420 --> 00:28:48,980
+Sykkelen kan. Syklisten kan opptre uforsvarlig, så det på en måte det samme. Litt det samme regelen.
+
+221
+00:28:49,420 --> 00:28:53,380
+Samme grunnen er at syklisten kan jo vise.
+
+222
+00:28:54,340 --> 00:28:59,620
+Hvis den bilen har vikeplikt, så kan du syklisten komme i mye større fart enn de gjør.
+
+223
+00:29:04,820 --> 00:29:09,700
+Som da bringer oss til en del med dårlige. Altså, det fungerer jo ikke sånn i praksis, og i praksis så følges ikke denne regelen.
+
+224
+00:29:10,180 --> 00:29:15,140
+Bilene pleier å stoppe for syklister, som egentlig er litt merkelig når de ikke egentlig trenger å gjøre det.
+
+225
+00:29:16,140 --> 00:29:20,100
+Hmmm. Hvorfor føles ikke regelen?
+
+226
+00:29:21,620 --> 00:29:26,580
+Hmmm. En grunn til at regelen Kanskje ikke.
+
+227
+00:29:26,980 --> 00:29:30,420
+Eller hvorfor føles den ikke det? Det kan være interessant å høre hva dere tenker.
+
+228
+00:29:30,660 --> 00:29:38,980
+Altså hvorfor følges ikke denne regelen? Alle som har vært ute og sykler, så vet jeg at bilene pleier å stoppe.
+
+229
+00:29:41,180 --> 00:29:47,660
+En årsak kan jo være at det tar lenger tid å gå av sykkelen og så gå over, og det skjønner også den som kjører bilen,
+
+230
+00:29:48,340 --> 00:29:51,740
+sånn at de aksepterer at det er greit at jeg stopper, eller en person kan sykle over.
+
+231
+00:29:52,260 --> 00:29:55,820
+Det er på en måte som det er litt lagt opp da kanskje. Veldig bra.
+
+232
+00:29:56,100 --> 00:30:05,780
+Veldig bra. Så hvis hvis bilen ikke hadde stoppet, så da ville syklisten ha gått av sykkelen og med en gang ha blitt fotgjenger, Da må bilen stoppe.
+
+233
+00:30:08,020 --> 00:30:08,900
+Da må vi vente lenge.
+
+234
+00:30:10,140 --> 00:30:19,700
+Syklisten også bruker lengre tid, så det det er på en måte det ville ført til at begge parter mister tid, sånn at man har funnet ut.
+
+235
+00:30:19,820 --> 00:30:23,660
+På en eller annen måte har man funnet ut at for å spare tid på begge sider,
+
+236
+00:30:24,020 --> 00:30:28,140
+så dropper vi den regelen Vi forholder oss forholder oss ikke til den regelen.
+
+237
+00:30:34,100 --> 00:30:41,820
+Men det var også et problem at veldig mange vet ikke at det er regelen en gang, at bilen har vikeplikt.
+
+238
+00:30:43,460 --> 00:30:47,980
+Og det kan jo være farlig at hvis noen biler, noen bilister som faktisk følger reglene bare kjører på,
+
+239
+00:30:48,540 --> 00:30:53,900
+og man som syklist tror at bilen kom til å stoppe. Hmmm okay.
+
+240
+00:30:54,180 --> 00:31:00,180
+Så dette er på en måte det jeg har snakket om nå er på en måte en del. Hva er økonomiske argumenter?
+
+241
+00:31:00,740 --> 00:31:06,670
+Altså hvordan er det bilen og syklisten oppfører seg som følge av reglene.
+
+242
+00:31:07,150 --> 00:31:15,510
+De fungerer ikke i praksis. Hvorfor gjør de ikke det? Og så er det om det er en god eller dårlig regel.
+
+243
+00:31:17,470 --> 00:31:19,550
+La oss anta at regelen hadde blitt fulgt.
+
+244
+00:31:21,390 --> 00:31:26,150
+Så kan man argumentere at det ville vært en dårlig dårlig regel, nettopp fordi folk da ville syklistene bare godta sykkelen.
+
+245
+00:31:28,150 --> 00:31:36,510
+Begge parter ville tape tid sånn at begge sider ville, ville ville ha kommet dårligere ut.
+
+246
+00:31:37,670 --> 00:31:48,710
+Så det er en dårlig regel, Men siden de ikke følges. Så så har man funnet en måte ut av det på som man ikke man ikke kan, ikke mister tid.
+
+247
+00:31:53,310 --> 00:32:01,950
+Så dette er da mitt økonomiske argument for at bilen skal ha vikeplikt, er at hvis man ikke har vikeplikt, så vil syklisten gå av.
+
+248
+00:32:02,030 --> 00:32:09,470
+Sykkelen din må vente enda lenger. Som gjør at begge mister tid.
+
+249
+00:32:12,350 --> 00:32:16,470
+Men de har også vært inne på at dette følges. Ikke i praksis i praksis.
+
+250
+00:32:17,510 --> 00:32:21,390
+Det er ikke alltid at dette skjer, men dette er et potensielt økonomisk argument.
+
+251
+00:32:22,910 --> 00:32:29,190
+Ikke fordi det har noe med penger å gjøre, men fordi man veier opp nytten og ulempen med regelen.
+
+252
+00:32:29,630 --> 00:32:36,230
+Og ser at hvis begge to begge sider bruker mer mer tid, det ville vært verre for alle.
+
+253
+00:32:36,630 --> 00:32:39,710
+Det er et velferdsargument. Økonomisk argument.
+
+254
+00:32:42,670 --> 00:32:46,750
+Så selv om det ikke er noen penger inne i bildet her, så må man fortsatt bruke nytte kostnadsanalyse,
+
+255
+00:32:47,630 --> 00:32:51,230
+som er det vi egentlig gjør her for å vurdere om det er gode eller ikke.
+
+256
+00:32:54,790 --> 00:32:58,590
+Og selvfølgelig insentiver til å gå sykle.
+
+257
+00:32:58,990 --> 00:33:06,170
+Insentiver til å kjøre fort eller sakte. Alt dette er innenfor samfunnsøkonomi trenger ikke å ha noe med pengene.
+
+258
+00:33:07,410 --> 00:33:08,450
+For at jeg har samfunnsøkonomien.
+
+259
+00:33:09,290 --> 00:33:15,330
+Kan man kan bruke samfunnsøkonomi til å tenke på det, sånn at vi kan bruke samfunnsøkonomi til og tenke på alle områder av jusen,
+
+260
+00:33:15,690 --> 00:33:21,610
+tenke på hvilke insentiver de disse reglene skaper og hva som er gode regler.
+
+261
+00:33:23,210 --> 00:33:32,850
+Så det vi gjorde nå kan man, kan man bruke på alle mulige økonomiske regler, og vi skal trene dere til å til å gjøre det på en ordentlig måte.
+
+262
+00:33:34,290 --> 00:33:42,090
+De har ikke gjort det. Jeg gjorde ikke dette på en ordentlig måte, men vi skal introdusere de verktøyene, så det trenger ikke å gjøre dette.
+
+263
+00:33:44,850 --> 00:33:53,850
+Sånn som økonomer. Så samfunnsøkonomi er da to deler.
+
+264
+00:33:54,730 --> 00:33:58,570
+Positiv teori. Atferd. Hvordan folk oppfører oppfører seg. Hva?
+
+265
+00:33:59,530 --> 00:34:04,940
+Hvordan er det en regel, for eksempel får folk til å oppføre seg? Det andre er normativ analyse.
+
+266
+00:34:05,380 --> 00:34:09,300
+Hva er bra? Er det en god eller dårlig regel som man da typisk må gjøre dette først?
+
+267
+00:34:09,540 --> 00:34:15,060
+Tenke på Hvordan er det denne regelen påvirker atferd, og så må man se om det utfallet er godt eller ikke.
+
+268
+00:34:19,980 --> 00:34:24,620
+Jeg vil gjerne vite bittelitt om dere, så hvis dere kan bruke bittelitt tid til å fylle ut denne kartleggingsundersøkelsen,
+
+269
+00:34:25,860 --> 00:34:29,900
+det går veldig fort, så hadde det vært veldig nyttig.
+
+270
+00:35:46,970 --> 00:35:51,570
+Mens dere følger fyller ut. Hvis noen er ferdig med å fylle ut og har noen spørsmål, eller så kan vi ta det.
+
+271
+00:36:27,290 --> 00:36:31,770
+De som er ferdig med undersøkelsen. Rekk opp hånda. Okay, så da fortsetter vi.
+
+272
+00:36:32,330 --> 00:36:35,290
+Okay, så nå går vi rett på første tema som er strafferett.
+
+273
+00:36:37,330 --> 00:36:44,130
+Vi bruker dette eksempelet om narkotikasalg, fordi for det første er det noe som alle kan forholde seg til.
+
+274
+00:36:45,810 --> 00:36:51,410
+For det andre så er det noe som da snakkes om i den fysiske pensumboka, som er offisiell pensumbok.
+
+275
+00:36:52,890 --> 00:36:56,700
+Og for det tredje så er det faktisk ganske mye interessant økonomi i narkotikamarkedet.
+
+276
+00:37:02,220 --> 00:37:05,220
+Okay, så det store spørsmålet er Burde salg av narkotika?
+
+277
+00:37:06,020 --> 00:37:12,460
+Det kanaliseres? Det er på en måte noe som er blitt. Det er ikke en sentral debatt i Norge, men men på en måte det er.
+
+278
+00:37:13,380 --> 00:37:23,020
+Det er folk som mener at ja, for eksempel cannabis selges på polet regulerte former i stedet for at de selges.
+
+279
+00:37:24,060 --> 00:37:29,060
+Folk må gjøre noe selv. Hmmm.
+
+280
+00:37:31,140 --> 00:37:36,900
+Så det er da spørsmålet til dere som jeg vil først, så vil jeg.
+
+281
+00:37:37,660 --> 00:37:45,140
+Interessant å vite Hvor mange er det som mener ja nå, så kan vi se hva dere mener etter at vi har diskutert det.
+
+282
+00:37:47,740 --> 00:37:51,380
+Se for dere cannabis på Vinmonopolet. Sånn.
+
+283
+00:37:53,810 --> 00:37:56,850
+Som. En positiv.
+
+284
+00:38:00,810 --> 00:38:09,090
+Hjelper. Ja, det er bra der.
+
+285
+00:38:09,450 --> 00:38:14,170
+Det er ikke. Det de fleste mener.
+
+286
+00:38:14,450 --> 00:38:19,450
+Nei, men det er også noen som mener ja, så dette er ikke et helt søkt spørsmål.
+
+287
+00:38:23,570 --> 00:38:28,410
+Dere får ikke mer mulighet til å svare på det. Det interessante spørsmålet er hvorfor hvorfor ikke?
+
+288
+00:38:29,730 --> 00:38:37,090
+Og her vil jeg at dere skal da snakke sammen med de dere sitter ved siden av, og komme på gode argumenter for eller imot?
+
+289
+00:38:38,330 --> 00:38:44,490
+Dere kan gjerne finne på både argumenter for og argumenter mot å legge inn så mange argumenter som mulig.
+
+290
+00:38:48,010 --> 00:39:00,840
+Og så skal vi snakke om det etter Etter pausen sa at dere har nå 6 minutter til å snakke sammen og finne på mange gode argumenter som mulig og se på.
+
+291
+00:39:01,120 --> 00:39:04,840
+Se på det som allerede er oppe, sånn at dere ikke bare skriver det samme som allerede er der,
+
+292
+00:39:05,200 --> 00:39:10,320
+sånn at vi får en god liste etter pausen til å da diskutere. Så vær så god.
+
+293
+00:39:19,120 --> 00:39:27,000
+Trygg. På at du ikke har noe.
+
+294
+00:39:30,200 --> 00:39:35,760
+Imot at du skal være med. Det er ikke så Det skal ikke så mye til for.
+
+295
+00:39:39,200 --> 00:39:46,800
+At du også er det. Det. Eneste du gjør er å svare.
+
+296
+00:39:49,600 --> 00:39:52,720
+Nei, jeg tror det er sånn jeg tror de første. Det er ikke det.
+
+297
+00:39:58,040 --> 00:40:07,560
+100 procent. Du kan søke kunnskap hvordan du har det, men det er forskjell på å søke om det var et legemiddel.
+
+298
+00:40:12,080 --> 00:40:17,160
+Og det var det. Nå er det ikke noe sånn at det er her det skal skje.
+
+299
+00:40:18,960 --> 00:40:28,040
+Her er det i hvert fall en. Litt større mengde, så det er også interessant å se om.
+
+300
+00:40:30,480 --> 00:40:34,400
+Det er et. Meget beskyttelses nettverk.
+
+301
+00:40:38,520 --> 00:40:42,840
+Det tror jeg ikke. Så tror jeg. Det.
+
+302
+00:40:46,160 --> 00:40:49,840
+Er ganske. Så det er.
+
+303
+00:40:53,000 --> 00:40:56,560
+Ikke. Så vanskelig.
+
+304
+00:41:06,240 --> 00:41:10,280
+Det er. Bare å legge.
+
+305
+00:41:13,440 --> 00:41:18,040
+Til. Det er det. Men jeg skjønner jo det selv nå.
+
+306
+00:41:19,120 --> 00:41:24,280
+Ja, jeg tror dette ser ut til å bruke folk.
+
+307
+00:41:28,280 --> 00:41:34,360
+Som har. Dukket opp.
+
+308
+00:41:34,800 --> 00:41:38,640
+For det er sånn det er. Ja, det er den greia.
+
+309
+00:41:39,280 --> 00:41:50,440
+Det er ikke. Den er ikke det verste man kan se ut.
+
+310
+00:41:54,240 --> 00:42:06,000
+Til å ha det godt med. Kanskje det var som å stikke av, men jeg kan.
+
+311
+00:42:10,160 --> 00:42:19,360
+Slå fast litt av det viktigste av alt. Men du vet ikke hva som skjedde den gangen du.
+
+312
+00:42:22,920 --> 00:42:27,880
+Vanligvis. Tar det opp.
+
+313
+00:42:29,080 --> 00:42:35,120
+Det mangler noe. Noen av de sentrale argumentene for legalisering mangler deg fortsatt, sånn at du bare tenker litt mer på den siden.
+
+314
+00:42:36,240 --> 00:42:42,880
+Skatt Sør. Du tenker på det. Som skjedde på jobben din.
+
+315
+00:42:45,040 --> 00:43:00,280
+Selv om det er bra med økonomiske argumenter som. At det er mer makt, så er det bare du som er i 20 minutter når det kommer til det der.
+
+316
+00:43:02,120 --> 00:43:14,360
+Eller det er fordi da har du plutselig ikke regulert noe spesielt dersom du virkelig tror at du tar av.
+
+317
+00:43:14,960 --> 00:43:18,400
+Så hvis du trenger det med det samme, og kanskje plutselig motsatt.
+
+318
+00:43:20,960 --> 00:43:23,960
+Det er vanskelig å si.
+
+319
+00:43:25,440 --> 00:43:28,680
+Det er normalt. Generelt. Jeg føler meg mye bedre.
+
+320
+00:43:32,920 --> 00:43:38,160
+Hvis du drar i skatt. Mens.
+
+321
+00:43:40,440 --> 00:43:48,890
+Du ser på prosjektet. Du har ikke møtt meg.
+
+322
+00:43:51,530 --> 00:43:57,810
+Der de. Siste årene har aldri vært der.
+
+323
+00:44:01,090 --> 00:44:07,490
+Du skal ha mye tid og masse. Du blir ikke større enn noen andre plutselig.
+
+324
+00:44:10,330 --> 00:44:14,250
+Det var en litt mer konkret eksamen.
+
+325
+00:44:15,810 --> 00:44:21,330
+Ja, det tror jeg. Ja, det er det som er annerledes også.
+
+326
+00:44:21,530 --> 00:44:25,170
+Fordi det er veldig, veldig tydelig hvordan du ser det for andre.
+
+327
+00:44:25,850 --> 00:44:33,410
+Til alminnelig bruk og ikke på en måte jeg. Tror det har vært farlig.
+
+328
+00:44:34,210 --> 00:44:41,880
+Så dere kan ta pause nå? Det kan selvfølgelig komme flere argumenter under pausen hvis dere vil, men jeg kan få pause og fra møtet.
+
+329
+00:44:42,280 --> 00:44:46,520
+Ikke tenk så mye på sykehuset. Ikke det at.
+
+330
+01:00:54,610 --> 01:00:58,530
+Men nå kan jeg ta det jeg skal kjøpe når jeg skulle.
+
+331
+01:01:02,250 --> 01:01:07,050
+Jeg har oppsummere litt av det dere skrev.
+
+332
+01:01:07,810 --> 01:01:11,690
+Jeg klager at det er noe feil med denne bloggen, men ikke alle.
+
+333
+01:01:12,410 --> 01:01:13,410
+Jeg skal fikse det som jeg skal gjøre.
+
+334
+01:01:15,370 --> 01:01:23,690
+Jeg har skrevet opp min oppsummering, kostnader ved kriminalisering, at varene kan være utrygge og man vet ikke helt hva man får.
+
+335
+01:01:25,210 --> 01:01:29,210
+Tapte skatteinntekter. Mindre tilgjengelig på medisinsk bruk.
+
+336
+01:01:30,530 --> 01:01:31,770
+Mindre. Jeg kaller det konsumentoverskudd.
+
+337
+01:01:33,850 --> 01:01:42,810
+Dette er et samfunnsøkonomi begrep som kanskje noen kjenner til at hvis tanken er at hvis man kjøper det, så er det nok at man vil ha det.
+
+338
+01:01:44,010 --> 01:01:48,290
+Hvis man antar at folk er rasjonelle, sånn som en økonom, vil jeg anta, så kan man tenke at ja,
+
+339
+01:01:48,450 --> 01:01:55,090
+hvis de kjøper det, så er det vel verdt det da, at de får helseskader eller avhengighet siden de liker dette.
+
+340
+01:01:56,330 --> 01:02:03,250
+Det er et Jeg tror ikke folk er så rasjonelle, men man kan argumentere for at ja, dette er noe folk liker.
+
+341
+01:02:07,530 --> 01:02:14,240
+Noen skrev politi og jeg skrevøkt annen kriminalitet muligens.
+
+342
+01:02:17,120 --> 01:02:23,000
+Noen har skrevet kriminelle gjenger og så videre. Hadde visst kriminelle gjenger hvis de kunne selge narkotika på en måte.
+
+343
+01:02:23,200 --> 01:02:28,160
+De kun selger cannabis. Hvis det er det de driver med, så er ikke det et problem å ha større kriminelle gjenger.
+
+344
+01:02:28,560 --> 01:02:39,760
+Men hvis vi driver med annen kriminalitet, eller at kriminaliteten i seg selv fører til at salget fører til annen kriminalitet,
+
+345
+01:02:41,040 --> 01:02:45,200
+som man vet for eksempel vold hvis noen ikke betaler det de skal.
+
+346
+01:02:46,520 --> 01:02:49,640
+De kan ikke gå til domstolene for å håndheve den kontrakten.
+
+347
+01:02:50,600 --> 01:02:58,600
+De må ty til vold. Det er masse vold som er knyttet knyttet til salg av narkotika som da kommer sammen.
+
+348
+01:02:58,920 --> 01:03:02,440
+Det som er en grunn til at man ikke liker ikke med den gjengen.
+
+349
+01:03:03,840 --> 01:03:08,560
+Du kan jo tenke deg at det er annen type kriminalitet som de også da, når det går masse penger fra.
+
+350
+01:03:10,170 --> 01:03:14,370
+salg av narkotika, så kan de begynne med annen type kriminalitet på toppen.
+
+351
+01:03:15,810 --> 01:03:19,410
+Man kan se for seg noen historier online. Det er ikke først og fremst våpen.
+
+352
+01:03:23,330 --> 01:03:28,930
+Jeg har satt opp dette som en. Kostnader ved legalisering er på en måte først og fremst knyttet til økt bruk.
+
+353
+01:03:30,010 --> 01:03:33,210
+Normalisering. Det kan bli billigere.
+
+354
+01:03:37,090 --> 01:03:41,570
+Lettere å begynne, kanskje hvis det er lovlig og kan føre til alle mulige helseproblemer.
+
+355
+01:03:42,410 --> 01:03:48,170
+Avhengighet. Man kan liste opp flere. Problemer med økt bruk.
+
+356
+01:03:48,850 --> 01:03:54,490
+For eksempel de som blir avhengige, kanskje begår kriminalitet for å finansiere konsumet sitt.
+
+357
+01:03:56,570 --> 01:04:00,370
+Man kan begå kriminalitet i rus.
+
+358
+01:04:02,050 --> 01:04:07,760
+Mange kostnader knyttet til leder bruk som dere ikke listet opp, men som dere kanskje så får dere.
+
+359
+01:04:08,040 --> 01:04:13,000
+Når dere er skrev økt bruk er kostnaden. Økt bruk i seg selv er ingen kostnad.
+
+360
+01:04:15,520 --> 01:04:18,920
+Så grunnen til at økt bruk er et problem må være fordi det fører til høye kostnader.
+
+361
+01:04:21,560 --> 01:04:26,040
+Som dere ser nå så har jeg satt opp en tabell med kostnader på hver side.
+
+362
+01:04:27,440 --> 01:04:30,960
+Dette er på en måte det jeg mener med en nytte kostnadsanalyse.
+
+363
+01:04:32,640 --> 01:04:40,320
+Vi kommer til å være mer presis, men dette er på en måte det basically det verktøyet vi kommer til å til å jobbe med.
+
+364
+01:04:41,000 --> 01:04:45,080
+Vi veier. Her er det kostnader på begge sider, men man kunne hatt nytte på en side og kostnader.
+
+365
+01:04:45,440 --> 01:04:50,840
+På den annen side, her er det bare kostnader uansett. Det er ikke så mye nyttig uansett hva man gjør.
+
+366
+01:04:52,400 --> 01:04:57,800
+Det er mindre. Man kunne jo flytte seg til at noe er nytt, da man kunne flytte skatteinntekter over på nytte her.
+
+367
+01:05:00,880 --> 01:05:05,240
+For eksempel. Men her er det lettere å se på og se bare kostnader på hver sin side.
+
+368
+01:05:05,600 --> 01:05:11,440
+Og så om man burde legalisere eller ikke, vil det være en avveining av Er disse kostnadene høyere enn disse kostnadene?
+
+369
+01:05:13,480 --> 01:05:18,880
+Vi skal nå prøve å tenke på tenke på disse forskjellige postene her.
+
+370
+01:05:19,840 --> 01:05:26,320
+Hvor høye de kan være. Vi skal ikke komme med en konklusjon, men vi skal tenke på hvilke.
+
+371
+01:05:27,520 --> 01:05:32,640
+Hvilke faktorer. For eksempel er det som påvirker om bruken økes eller ikke?
+
+372
+01:05:36,240 --> 01:05:40,400
+Det er noen kostnader som det er en kostnad som dere har glemt her.
+
+373
+01:05:41,640 --> 01:05:45,200
+For noen som vil en veldig stor kostnad som dere har som vi har glemt.
+
+374
+01:05:45,800 --> 01:05:53,920
+Er det noen som vil ta en siste sjanse? Kostnader i forbindelse med fengsel.
+
+375
+01:05:54,360 --> 01:06:07,040
+Veldig bra. Hvis man ser på populasjonen som er i norske fengsler, så jeg vet ikke tallet, men jeg ser på meg.
+
+376
+01:06:07,680 --> 01:06:13,600
+Blant de så er det sikkert mellom 20 og 50 procent som sitter der og får en narkotikadom.
+
+377
+01:06:14,560 --> 01:06:28,600
+Salg av narkotika. Hvis man da legaliserer salg så vil de ikke fremover, og sannsynligvis de som sitter i fengsel rekruttert om sårbare barn.
+
+378
+01:06:30,200 --> 01:06:35,280
+Man vil slippe det slipper at folk rekrutteres inn i kriminalitet fordi det er mye penger,
+
+379
+01:06:35,680 --> 01:06:39,280
+mye penger å tjene i å selge narkotika og så ender de opp i fengsel.
+
+380
+01:06:44,000 --> 01:06:53,480
+Er det noen flere punkter som vi vil ha med? Eller? Som sagt flere kostnader knyttet til økt bruk og kan ruste opp.
+
+381
+01:07:02,960 --> 01:07:08,320
+Okay. Vi skal som sagt jobbe litt videre med spesielt dette punktet.
+
+382
+01:07:08,960 --> 01:07:14,360
+Hvordan kan vi tenke på om. Legalisering fører til økt bruk eller ikke?
+
+383
+01:07:14,880 --> 01:07:18,160
+At man må tenke på hvordan markedet fungerer for narkotika. Man kan.
+
+384
+01:07:19,920 --> 01:07:20,080
+Men først,
+
+385
+01:07:20,360 --> 01:07:30,400
+la meg bare gå gjennom slides her for å knytte dette til til det som er i boka og det jeg har gjort her er en basically nytte kostnadsanalyse.
+
+386
+01:07:32,000 --> 01:07:35,640
+Det knyttes til det som heter velferdsteori i boka.
+
+387
+01:07:41,200 --> 01:07:45,040
+Dette er fra den pensumboka. Veldig enkelt eksempel.
+
+388
+01:07:49,360 --> 01:07:55,680
+Man har et bibliotek som er her borte. Det er bare to mennesker som bor i denne på dette stedet.
+
+389
+01:07:55,920 --> 01:08:00,100
+Det er Peder og Marthe. Peder har 20 minutter og Martha har 10 minutter.
+
+390
+01:08:03,800 --> 01:08:15,040
+Pareto effektivitet betyr at man setter biblioteket det stedet sånn at et sted, sånn at det er mulig å flytte det uten å flytte det,
+
+391
+01:08:16,000 --> 01:08:21,160
+sånn at man kan gjøre en av få kortere vei for en av dem, uten at den andre får lengre vei.
+
+392
+01:08:22,160 --> 01:08:29,240
+Det er Pareto effektivitet jeg kan lese i boka akkurat det Definisjonen.
+
+393
+01:08:29,800 --> 01:08:37,240
+Det er en situasjon hvor ingen kan få det bedre uten at noen får det verre. Samfunnsøkonomer tenker at det er Hva bor du?
+
+394
+01:08:39,080 --> 01:08:44,400
+Samfunnet burde befinne seg på et sånt sted. Hvis det er mulig å gjøre sånn at noen får det bedre uten at noen får det verre,
+
+395
+01:08:44,640 --> 01:08:53,760
+så burde man gjøre det sånn at hvis man ikke har et Pareto effektivt samfunn, så burde man kanskje gjøre noe med det.
+
+396
+01:08:54,880 --> 01:09:01,520
+En Pareto effektivitet. Det kan være mange mulige Pareto effektive plasseringer av dette biblioteket.
+
+397
+01:09:02,480 --> 01:09:07,160
+Man kan se for seg at biblioteket er helt nærme Peder og veldig langt unna marthe.
+
+398
+01:09:07,640 --> 01:09:13,920
+Det er fortsatt Pareto effektivitet, for det er umulig å gjøre det bedre for Marthe uten at Peder får det verre.
+
+399
+01:09:15,040 --> 01:09:21,720
+Sånn at det kan være masse ulikhet selv om man har en pareto effektiv situasjon.
+
+400
+01:09:23,040 --> 01:09:28,120
+Det betyr at man burde ikke kun se på Pareto effektivitet og tenke at da er det bra.
+
+401
+01:09:28,760 --> 01:09:38,880
+Man må ofte se på ulikhet fordeling. Er dette.
+
+402
+01:09:40,240 --> 01:09:42,800
+Dette er litt urettferdig. Martha. Veldig kort vei, men bedre.
+
+403
+01:09:44,120 --> 01:09:52,320
+Det er fortsatt Pareto effektivt fordi det er ikke mulig og at man lager kortere vei på Pedern uten at det går ut over Marte.
+
+404
+01:09:58,350 --> 01:10:04,110
+En Pareto forbedring er at noen får det bedre uten at noen andre får det dårligere.
+
+405
+01:10:05,590 --> 01:10:11,150
+Nå starter med biblioteket. Her oppe. Flytter du nærmere Marthe uten at det blir lengre unna for Peder.
+
+406
+01:10:13,230 --> 01:10:22,350
+Det er en Pareto forbedring, og da nærmer man seg et Pareto effektivt samfunn, så det ønsker man.
+
+407
+01:10:22,630 --> 01:10:27,990
+Hvis man er samfunnsøkonom. Tenke meg at en Pareto forbedring er bra. Det vil du kan.
+
+408
+01:10:28,270 --> 01:10:35,150
+Jo, man kan jo tenkes at at det ikke er bra, fordi man kan argumentere at det ikke er bra, fordi det blir jo mer ulikhet der.
+
+409
+01:10:37,790 --> 01:10:41,350
+Bedre får det ikke verre. Men Marte får det bedre som allerede hadde det.
+
+410
+01:10:41,550 --> 01:10:44,270
+Hadde kort vei til biblioteket, og man kan argumentere for at.
+
+411
+01:10:46,830 --> 01:10:51,630
+Selv om noen får det bedre uten at noen får det verre, så vil man ikke ha det fordi det øker ulikheten i samfunnet.
+
+412
+01:10:52,030 --> 01:10:57,200
+Det er legitimt, men typisk samfunnsøkonomer vil tenke at det er greit.
+
+413
+01:10:58,280 --> 01:11:03,480
+Så lenge ikke noen andre får det verre, så er det greit at de rike blir rikere uten å hvis de fattige blir fattigere.
+
+414
+01:11:04,640 --> 01:11:13,560
+Men det går det an å diskutere. Og man kan være uenig i det.
+
+415
+01:11:14,800 --> 01:11:21,440
+Jeg tenker at at i enkelte tilfeller så vil jeg være personlig uenig i at du i en.
+
+416
+01:11:21,960 --> 01:11:29,040
+Å flytte biblioteket sånn at de. Som lever biblioteket får det enda bedre uten at.
+
+417
+01:11:31,520 --> 01:11:35,040
+De som har lang vei ikke får noe bedre. Det føles litt urettferdig.
+
+418
+01:11:37,960 --> 01:11:41,120
+Men dette er i hvert fall definisjonen som dere må kunne.
+
+419
+01:11:43,920 --> 01:11:56,120
+Det viktigste velferdsbegrepet er kalorikskriteriet. Det er det som vi bruker implisitt når vi snakker om kost nytte analyse kalorikkte kriteriet.
+
+420
+01:11:56,640 --> 01:12:05,640
+Så. Hmmm. Så ser man etter en situasjon hvor man bare minimerer summen av distansene.
+
+421
+01:12:07,320 --> 01:12:12,120
+Dette er kalorikkteffektiv fordi fem pluss 1520.
+
+422
+01:12:13,360 --> 01:12:16,600
+Den maksimale distansen som de det går til sammen.
+
+423
+01:12:17,160 --> 01:12:20,720
+Det er minimert her, så det er også Pareto effektivt.
+
+424
+01:12:21,080 --> 01:12:32,760
+Men det er kaloriks. Og når man flytter biblioteket herfra til hiet, så reduserer man den totale tidsbruken på å gå til biblioteket i samfunnet.
+
+425
+01:12:34,040 --> 01:12:41,680
+Og det vil man ha på samme måte her. En Pareto forbedring vil vel alltid oppfylle det kriteriet, vil det ikke det?
+
+426
+01:12:43,240 --> 01:12:48,840
+En Pareto forbedring? Jeg oppfyller kalorikskriterie, men det er ikke bare Pareto forbedringer som oppfyller.
+
+427
+01:12:49,200 --> 01:12:56,470
+Det blir det vel? Ja, riktig så kalorix er svakere enn Pareto.
+
+428
+01:12:56,910 --> 01:13:01,510
+Så hvis du ikke likte Pareto så liker du heller ikke kalorix fordi Kalorix er et er.
+
+429
+01:13:04,030 --> 01:13:08,270
+Her kan man flytte. Her kan man.
+
+430
+01:13:08,710 --> 01:13:12,750
+Her blir. Blir det verre for Marthe.
+
+431
+01:13:14,750 --> 01:13:18,270
+Så dette er faktisk ikke en Pareto forbedring fordi Marte får det verre.
+
+432
+01:13:18,910 --> 01:13:24,150
+En av de får det verre, men det er en kalorif forbedring fordi summen av distansen går ned.
+
+433
+01:13:26,390 --> 01:13:29,990
+Den som tjener på det Peder tjener 15 minutter, tjener mer enn det.
+
+434
+01:13:30,150 --> 01:13:35,170
+Marte taper. Marthe taper 5 minutter.
+
+435
+01:13:35,630 --> 01:13:40,390
+Peder tjener 15 minutter og etter kalorikskriteriet så vil man ha det.
+
+436
+01:13:41,750 --> 01:13:49,190
+I dette tilfellet her så har vi bare listet opp kostnadene på hver side, uten å tenke over hvem er det som betaler de kostnadene.
+
+437
+01:13:50,550 --> 01:13:58,350
+det er forskjellige personer som betaler for. De som betaler kostnader ved fengsel.
+
+438
+01:13:58,710 --> 01:14:02,030
+Det er på en måte skattebetalerne for fengselsplassen, men også de som sitter i fengsel.
+
+439
+01:14:04,430 --> 01:14:14,270
+De som betaler denne kostnaden er de som blir avhengige eller får helseproblemer eller hjerneskader, eller så videre.
+
+440
+01:14:15,110 --> 01:14:20,310
+Så her har vi på en måte regnet ut kostnadene og nytten, og målt de opp mot hverandre,
+
+441
+01:14:20,710 --> 01:14:24,350
+uten å tenke på at det er forskjellige personer som betaler de forskjellige kostnadene.
+
+442
+01:14:25,390 --> 01:14:31,630
+Og det er det samme vi gjør her. Her bare summerer man opp distansen uten å tenke på hvem det er som betaler.
+
+443
+01:14:32,390 --> 01:14:43,110
+Hvem er det som for lengre eller kortere veien til biblioteket? Sånn at når vi gjør dette her, bruker vi implisitt kalt og fix it hjelp.
+
+444
+01:14:46,750 --> 01:14:54,780
+Og vi skal snakke. En god del mer om dette i neste forelesning om dette er et godt kriterium eller ikke.
+
+445
+01:14:59,100 --> 01:15:06,060
+Så kald og rikskriteriet er at en rettsregel eller en eller annen regel skal gjennomføres hvis og bare hvis.
+
+446
+01:15:06,300 --> 01:15:10,780
+Vinnerne vinner mer enn taperne taper. Hvis den totale nytten i samfunnet går opp.
+
+447
+01:15:14,500 --> 01:15:18,420
+I rettsøkonomi så er dette det kriteriet. Vi kommer stort sett til å bruke.
+
+448
+01:15:20,620 --> 01:15:24,540
+Hvorfor? Fordi det er enkelt. Man bare summerer opp nytten og kostnadene.
+
+449
+01:15:25,020 --> 01:15:27,100
+Eller. I praksis kan det være veldig vanskelig.
+
+450
+01:15:27,500 --> 01:15:35,260
+Det er vanskelig å vite hvor store kostnadene og nytten er, Men, men, i hvert fall prinsipielt, så er det veldig enkelt.
+
+451
+01:15:39,980 --> 01:15:47,830
+Og hvis man skulle brukt Pareto kriteriet for eksempel, så måtte man på en måte kun innført de reglene som ikke har noen tapere.
+
+452
+01:15:48,630 --> 01:15:56,910
+Da ville det vært veldig mye, veldig få nye regler man kunne ha innført. Sånn at Pareto kriteriet er vanskelig å bruke i praksis.
+
+453
+01:15:57,310 --> 01:16:03,230
+Da vil man ende med et samfunn som ikke forandrer seg, fordi det er umulig å gjøre sånn at alle blir kompensert sånn at alle får det bedre.
+
+454
+01:16:04,150 --> 01:16:10,830
+Man er på en måte man må akseptere at noen får det verre iblant, og kanskje neste gang så får de det bedre.
+
+455
+01:16:12,030 --> 01:16:19,950
+Hmmm, vi skal diskutere dette og. Men men det er kontroversielt likevel, og vi skal diskutere dette masse.
+
+456
+01:16:20,350 --> 01:16:23,750
+Neste forelesning om det er et godt kriterium eller ikke.
+
+457
+01:16:27,510 --> 01:16:36,910
+Så hvis det er en kaloriksforbedring, hvis kalorikskriteriet er tilfredsstilt, så kan vinnerne i teorien kompensere taperne.
+
+458
+01:16:40,350 --> 01:16:46,430
+Her så kunne det bedre for eksempel betalt en sum til Marthe sånn at Marthe synes jeg denne flyttingen er grei.
+
+459
+01:16:47,870 --> 01:16:56,150
+La oss si 5 minutter ekstra til biblioteket. Det koster Marthe 100 kr hver gang hun ønsker å gå på biblioteket.
+
+460
+01:16:56,710 --> 01:17:00,150
+P De bare betaler de sånn at du da får begge deler.
+
+461
+01:17:01,110 --> 01:17:06,350
+I prinsippet kan man se for seg at man gjennomfører en rettsregel, og så ser man at ja, det er man taper her.
+
+462
+01:17:06,510 --> 01:17:12,670
+La oss kompensere de taperne. La oss legge inn en skatt på det vinnerne og overføre til taperne så man kunne gjort det.
+
+463
+01:17:12,750 --> 01:17:22,470
+Men det ville i praksis være kanskje ganske vanskelig å gjøre da, til man legaliserer salget av cannabis, og så tar man en.
+
+464
+01:17:25,430 --> 01:17:31,310
+Overføring fra. Man kunne jo sett for seg det i dette tilfellet, at de som blir avhengige får en kompensasjon,
+
+465
+01:17:31,910 --> 01:17:39,590
+eller de som ble avhengige på grunn av legaliseringen får noe kompensasjon eller noe sånt.
+
+466
+01:17:46,100 --> 01:17:52,020
+Men dette kalorikskriteriet krever ikke at denne kompensasjonen faktisk skjer, så det er viktig.
+
+467
+01:17:56,260 --> 01:18:00,860
+Okay, så her har jeg på en måte de gode argumentene for at man likevel bruker dette kriteriet.
+
+468
+01:18:02,060 --> 01:18:06,780
+Dette er fra den pensumboka. Første poenget her.
+
+469
+01:18:06,940 --> 01:18:12,420
+Jeg vet ikke helt om jeg er enig i dette. Men dette er fra den pensumboka hvor det står.
+
+470
+01:18:12,620 --> 01:18:18,940
+Over tid ser vi at tendens til at prosjekter som oppfyller kalori kriteriet også innebærer en likere fordeling av ressurser og godene.
+
+471
+01:18:20,260 --> 01:18:25,460
+Jeg vet ikke hvor de har dette fra, og jeg vet ikke om det er noe forskning som viser det eller ikke.
+
+472
+01:18:26,900 --> 01:18:32,620
+Så jeg setter spørsmålstegn der. Dette andre poenget er viktigere at man har generelle utjevningstiltak,
+
+473
+01:18:33,620 --> 01:18:41,750
+f.eks skatte og trygdesystemene som brukes til å sørge for at det er ingen som taper hele tiden, men at hvis man kommer under et visst nivå,
+
+474
+01:18:42,030 --> 01:18:49,710
+så har man et generelt trygdesystem for å fange opp de som på en måte alltid er tapere i en sånn type reformer,
+
+475
+01:18:51,150 --> 01:18:59,110
+sånn at man kan tenke at så lenge man øker kaka hver gang man gjennomfører en ny regel, så øker man nytten i samfunnet.
+
+476
+01:18:59,950 --> 01:19:06,950
+Det kan være noen tapere, men hvis noen taper veldig mye så vil det bli fanget opp av det til trygdesystemet eller.
+
+477
+01:19:09,790 --> 01:19:20,070
+Sånn at man kan på en måte tenke på effektivitet, øke produktiviteten i samfunnet som et separat punkt fra fordeling.
+
+478
+01:19:22,110 --> 01:19:27,990
+Dette er kanskje det beste argumentet for at man kan bruke kalorikskriteriet og nytte kostnadseffektivt.
+
+479
+01:19:30,830 --> 01:19:37,950
+Det tredje punktet er jeg allerede da at det ville vært veldig vanskelig å sette for seg et annet kriterium, hvis man skulle sørge for at alle.
+
+480
+01:19:39,250 --> 01:19:43,410
+Mhm. Alle fikk det bedre for hver ny rettsregel som Stortinget skulle.
+
+481
+01:19:46,250 --> 01:19:52,930
+Kunne vedta, så hadde det vært veldig, veldig vanskelig. Noen spørsmål?
+
+482
+01:19:55,410 --> 01:20:00,050
+Ja, det der er jo et kriterie. Det sier vel ikke noe i seg selv om hva som er rettferdig.
+
+483
+01:20:01,250 --> 01:20:09,250
+Det er vel heller at de i rent hypotetisk kunne på en måte blitt rettferdig, at det var vinnerne kunne overføre til taperne og kompensere dem.
+
+484
+01:20:09,410 --> 01:20:15,090
+Men dette behøver vel ikke skje? Så det på samme måte som Pareto en Pareto forbedring,
+
+485
+01:20:15,490 --> 01:20:21,610
+så sier det ikke noe om om hva som på en måte er rettferdig og hva som er bra, men bare at det er effektivt da.
+
+486
+01:20:22,090 --> 01:20:30,650
+Ja, det sier noe som det sier. Om det øker total nytte i samfunnet reduserer totale kostnadene.
+
+487
+01:20:31,370 --> 01:20:34,010
+Men det sier ikke om hvem som betaler kostnadene eller hvem som får nytten.
+
+488
+01:20:34,330 --> 01:20:39,650
+Og det kan være at en regel fører til at de rikere blir rikere og de fattige blir fattigere,
+
+489
+01:20:40,450 --> 01:20:48,770
+og at det likevel kalorireskriteriet sier ja, fordi de rike, de rikere, de tjener så mye på det.
+
+490
+01:20:48,970 --> 01:20:53,010
+Så det er ikke så mye sånn at det kaller vi ikke, sier Siri.
+
+491
+01:20:53,290 --> 01:20:57,650
+Ja, sånn at det skal vi snakke om neste neste uke.
+
+492
+01:20:58,010 --> 01:21:03,770
+Og det der kan være noen ganger veldig problematisk å kun lene seg på kalorinskriteriet og se at nytten er høyere enn kostnadene.
+
+493
+01:21:06,330 --> 01:21:08,730
+Hvis det er sånn alt er like viktig som vi liker å ha debatter som blir.
+
+494
+01:21:23,170 --> 01:21:30,210
+Det en annen grunn til at vi bruker det i dette kurset, er at hvis vi skal snakke om rettsregler som er på en måte,
+
+495
+01:21:30,450 --> 01:21:34,330
+for eksempel hva er gode klausuler i en kontrakt, eller.
+
+496
+01:21:36,850 --> 01:21:41,970
+Hmmm. Hvordan burde man best effektivt kjempe bekjempe kriminalitet som har fordeling?
+
+497
+01:21:42,730 --> 01:21:49,370
+Kanskje det med kriminalitet har jo fordelingshensyn fordi de som begår kriminalitet kanskje er fattigere, for eksempel.
+
+498
+01:21:51,970 --> 01:22:01,570
+Vi skal snakke mest om økonomisk kriminalitet. Hvitvasking, for eksempel, er typisk av profesjonelle utøvere.
+
+499
+01:22:04,010 --> 01:22:10,410
+Det er ikke de fattigste som går inn i hvitvaskingsyrker, sånn at.
+
+500
+01:22:13,690 --> 01:22:19,170
+Min tanke er i hvert fall at de fleste anvendelsene i dette kurset så vil vi ikke ha store fordelingsspørsmål.
+
+501
+01:22:21,450 --> 01:22:30,450
+Hvis man skulle anvendt kalori kriteriet på hvordan man skal designe skolesystemet eller helsesystemet i Norge, så er det veldig, veldig problematisk.
+
+502
+01:22:31,890 --> 01:22:34,370
+Og det skal vi se neste uke hvor ille det kan gå.
+
+503
+01:22:36,130 --> 01:22:42,330
+hvis man skal analysere det på hvordan vi kan bruke det til å tenke på hvordan gode kontrakter utformes.
+
+504
+01:22:44,050 --> 01:22:49,090
+Hvordan bør det erstatningsretten utformes? Så er det typisk mye mindre problematisk.
+
+505
+01:22:49,930 --> 01:22:53,170
+I hvert fall. I hvert fall sånn som jeg tenker.
+
+506
+01:22:54,250 --> 01:22:56,010
+Og dere kan selvfølgelig være uenige i det.
+
+507
+01:23:01,610 --> 01:23:10,810
+To nytte kostnadsanalyse er basically bare at man regner ut fordelene og teller opp fordelene og ulempene, og ser om fordelene er høyere enn ulempene.
+
+508
+01:23:11,690 --> 01:23:15,090
+Er det sånn at de som tjener på den nye regelen, de tjener mer enn de som taper taper?
+
+509
+01:23:16,730 --> 01:23:23,770
+Hvis ja, så er nytten høyere enn kostnadene, og kategoriskriteriet er der opprettholdt.
+
+510
+01:23:25,530 --> 01:23:29,450
+Og da vil man da kanskje.
+
+511
+01:23:32,330 --> 01:23:40,170
+Ha den nye regelen, Men man burde som sagt også ta en analyse av hvordan det påvirker ulikhet i samfunnet som et separat punkt.
+
+512
+01:23:43,650 --> 01:23:51,930
+Det som er viktig er at man må telle opp alle nytten og kostnadene, selv de som ikke er så enkle å måle i penger, som for eksempel helseproblemer.
+
+513
+01:23:54,930 --> 01:23:59,810
+Det er vanskelig å vite hvor mye. Hva er penge kostnadene ved en hjerneskade?
+
+514
+01:24:03,210 --> 01:24:07,770
+Så til praksis så kan det være områder hvor det er vanskelig å gjøre en full kost nytte analyse,
+
+515
+01:24:08,730 --> 01:24:16,610
+men da burde vi på en måte ikke ignorere de områdene hvor man ikke kan sette et sette et konkret tall og må
+
+516
+01:24:16,810 --> 01:24:22,370
+prøve å finne ut på en eller annen måte hvordan Hva er det på en måte verdien av disse helseproblemene,
+
+517
+01:24:23,330 --> 01:24:30,490
+kostnadene for hva kostnaden er for helsesystemet er ganske enkelt, men det er også kostnader for de som faktisk får en hjerneskade.
+
+518
+01:24:34,490 --> 01:24:44,730
+Kan være veldig store. Så det vi har gjort her er en nyttig kostnadsanalyse av narkotikasalg.
+
+519
+01:24:48,130 --> 01:24:51,930
+Dette er mer eller mindre de samme lista. Domstol.
+
+520
+01:24:52,890 --> 01:24:59,330
+Glemte vi å skrive opp her? Selvfølgelig masse rettssaker og sånn i tillegg som koster mye.
+
+521
+01:25:01,010 --> 01:25:05,970
+Hmmm. Her har vi ikke tatt med tapte skatteinntekter.
+
+522
+01:25:13,970 --> 01:25:22,810
+Dette er på en måte en tabell. Vi har litt flere ting. En viktig poeng er at kostnadene ved fengsel.
+
+523
+01:25:23,290 --> 01:25:29,090
+Det inkluderer frihetsberøvelsen. Det er en straff, selvfølgelig, at man sitter i fengsel,
+
+524
+01:25:30,170 --> 01:25:35,690
+men det skal også regnes med som en kostnad for den kriminelle, og det skal regnes opp i dette regnestykket her.
+
+525
+01:25:36,090 --> 01:25:43,170
+Det er ikke bare kostnadene ved å drive fengsel som skal være med, det er også kostnadene for de kriminelle som da må lide seg gjennom det.
+
+526
+01:25:44,810 --> 01:25:54,010
+Jeg spør om noe hvis man liksom. Når man bruker en nytte kostnadsanalyse, er det kun på en måte et potensielt prosjekt i et vakuum,
+
+527
+01:25:54,450 --> 01:25:57,850
+Eller kan det være også at man bruker det ved to gjensidig utelukkende prosjekter?
+
+528
+01:25:58,290 --> 01:26:02,410
+At man tar inn det andre alternativet under som en kostnad, for eksempel?
+
+529
+01:26:02,730 --> 01:26:05,850
+Eller hvordan funker det? Man kan jo absolutt se for seg at okay, vi skal.
+
+530
+01:26:08,930 --> 01:26:17,250
+Vi skal. Lage nye lov på et eller annet vis.
+
+531
+01:26:17,370 --> 01:26:21,010
+Selskapsrett. Så da har man to alternativer, og så ser man hvilken av de nye Mest nytte.
+
+532
+01:26:24,810 --> 01:26:28,050
+Så absolutt. Man kan ha mange alternativer man sammenligner.
+
+533
+01:26:36,330 --> 01:26:38,930
+Det er billig. Jeg setter veldig pris på at folk er aktive. Så veldig bra.
+
+534
+01:26:44,170 --> 01:26:48,010
+Okay, så det store spørsmålet er hvor mye påvirker legalisering narkotikabruk?
+
+535
+01:26:49,130 --> 01:26:55,130
+Selvfølgelig, man kan si se til andre land som har gjort det på cannabis for eksempel, men la oss si man ikke hadde hatt det.
+
+536
+01:26:57,370 --> 01:27:03,330
+Hva er mer økonomisk teori? Vil på en måte si oss om bruken av narkotika.
+
+537
+01:27:04,490 --> 01:27:07,610
+Hva er det som påvirker om denne effekten blir høy eller lav?
+
+538
+01:27:10,650 --> 01:27:13,890
+Og for å tenke på det så trenger vi en modell av narkotikamarkedet.
+
+539
+01:27:15,570 --> 01:27:21,610
+Men kanskje før jeg. Gir dere svaret, så skal jeg gi dere muligheten til å diskutere.
+
+540
+01:27:23,130 --> 01:27:32,250
+Hvilke faktorer tenker dere? påvirker påvirker om denne bruken blir mye høyere eller om den ikke blir så mye.
+
+541
+01:27:32,850 --> 01:27:36,450
+Så snart litt sammen, og så tar vi dette sammen i en kopp. Rekk opp hånda.
+
+542
+01:27:38,090 --> 01:27:43,410
+Vil jeg høre hva dere tenker først før jeg gir dere mitt svar? Jeg trenger noen å.
+
+543
+01:27:48,810 --> 01:27:51,970
+Snakke. Med.
+
+544
+01:27:52,730 --> 01:28:09,810
+Jeg tror det er. Ganske lett å få til alt som ikke.
+
+545
+01:28:13,850 --> 01:28:18,290
+Er lett å forstå. Hvor mange prosent sitter i fengsel?
+
+546
+01:28:21,770 --> 01:28:28,210
+Men det er sånn jeg Kommunal og modernisering. I dag er det ikke lenger forbruk av salt.
+
+547
+01:28:28,930 --> 01:28:38,890
+Det er det samme som at. Det er en viss prosent, men da blir det umulig å få tak i hva?
+
+548
+01:28:41,170 --> 01:28:45,010
+Det er. Det er interessant å se og høre på.
+
+549
+01:28:47,450 --> 01:28:54,610
+Og så vidt jeg kan se. Det er mye som gjelder.
+
+550
+01:28:57,450 --> 01:29:04,010
+Hvis du fjerner de. Men det var litt. Jeg mener at det er faktisk på en måte ikke se på sånn.
+
+551
+01:29:06,370 --> 01:29:14,010
+Det er ikke sant. Det er det noen som har. Men. Det er litt sånn du skal se.
+
+552
+01:29:14,650 --> 01:29:17,330
+Da må man skille dem fra hverandre. Hva vi vurderer.
+
+553
+01:29:19,490 --> 01:29:29,280
+Det er faktorer som påvirker om det som om denne økte bruken blir veldig mye over folk til å bruke veldig mye mer, eller kanskje ikke så mye mer enn.
+
+554
+01:29:32,440 --> 01:30:02,040
+Bare tenker jeg. Når jeg skal se om noen andre resultater.
+
+555
+01:30:13,760 --> 01:30:19,560
+Vil ikke være noe veldig avansert økonomisk teori eller noe sånt, siden selv om jeg sier at jeg skal huske å bruke litt teori her.
+
+556
+01:30:21,760 --> 01:30:25,120
+Ja, det er kanskje noe med sosiale normer.
+
+557
+01:30:25,920 --> 01:30:36,280
+Det er sett på som okay, og like bra som det vil være om dette allerede er normalisert på en måte fra før.
+
+558
+01:30:37,840 --> 01:30:44,000
+Om det at det blir legalisert gjør at det blir mer normalisert eller mer okay måte,
+
+559
+01:30:45,840 --> 01:30:50,080
+For eksempel røyking av tobakk er på en måte legalisert, men det er ikke det beste.
+
+560
+01:30:50,640 --> 01:30:54,440
+Selv om noen dager så er det ikke så mange som røyker likevel, fordi det er ikke en.
+
+561
+01:30:55,280 --> 01:30:58,480
+Det er ikke noe normalt lenger, men det vil det.
+
+562
+01:30:58,960 --> 01:30:59,800
+Hvordan påvirker disse normene?
+
+563
+01:31:00,160 --> 01:31:07,680
+Det er på en måte noe som ikke kommer som vil være viktig, men det er ikke noe som jeg som økonom kan si så veldig mye om.
+
+564
+01:31:10,040 --> 01:31:18,920
+Det er litt utenfor samfunnsøkonomer kan prøve seg å snakke om normer og modeller på normer og sånn, men det er ikke.
+
+565
+01:31:19,840 --> 01:31:22,440
+Det er ikke der vi er best. Men veldig bra.
+
+566
+01:31:22,920 --> 01:31:30,120
+Nå er det flere ting, men jeg tenkte på dette med at for eksempel hvis man snakker om legalisering av cannabis,
+
+567
+01:31:32,600 --> 01:31:38,560
+at i narkotikamarkedet, så vil det være et annet rusmiddel som tar over markedet.
+
+568
+01:31:40,240 --> 01:31:44,800
+Altså at du legaliserer en ting. Men siden det på en måte er lett tilgjengelig,
+
+569
+01:31:45,880 --> 01:31:50,640
+så vil det for de kriminelle være et annet marked som blir mye større da for eksempel kokain
+
+570
+01:31:51,320 --> 01:31:55,400
+eller andre rusmidler som allerede som har store konsekvenser med større konsekvenser.
+
+571
+01:31:58,280 --> 01:32:01,440
+Så det er på en måte. Det hadde jeg ikke listet opp her, men men på en måte.
+
+572
+01:32:03,120 --> 01:32:10,880
+Hvorvidt er det sånn at at at når de kriminelle mister dette markedet, så vil de pushe andre annen type narkotika?
+
+573
+01:32:13,320 --> 01:32:21,470
+Det er et veldig interessant spørsmål, og det er nok noe som Økonomer kunne ha hatt noe å si om.
+
+574
+01:32:21,870 --> 01:32:27,870
+Jeg tør ikke å komme med en økonomisk analyse av det på stående fot, men men.
+
+575
+01:32:28,190 --> 01:32:33,150
+Men det er absolutt et veldig. Interessant poeng.
+
+576
+01:32:36,790 --> 01:32:41,230
+Det er ikke det jeg kom til å si etterpå, men det var egentlig et veldig interessant.
+
+577
+01:32:43,190 --> 01:32:47,350
+Er det flere? Okay?
+
+578
+01:32:55,350 --> 01:33:02,030
+Takk. Siden tilgjengeligheten trolig vil øke, så vil trolig prisen synke,
+
+579
+01:33:02,710 --> 01:33:09,470
+som fører til at etterspørselen øker og konsumet totalt blir større, og derfor vil det bli trolig bra.
+
+580
+01:33:10,270 --> 01:33:12,790
+Så det er på en måte en veldig viktig faktor.
+
+581
+01:33:13,110 --> 01:33:21,720
+Hvordan vil det påvirke prisen på hvis det blir billigere og folk mer råd til å bruke det hvis det blir dyrere.
+
+582
+01:33:22,320 --> 01:33:29,400
+Folk får folk mye å gjøre. Og det er ikke det jeg skal snakke mest om.
+
+583
+01:33:29,640 --> 01:33:38,160
+Hvordan tror vi at det påvirker prisen? Men jo, selvfølgelig litt vanskelig å si, siden det er avhengig av hvor høye skatter man legger på det.
+
+584
+01:33:42,000 --> 01:33:47,320
+Men. Det man kanskje.
+
+585
+01:33:48,240 --> 01:33:52,760
+La meg, la meg. La meg ta denne analysen på. Mer tanker.
+
+586
+01:33:54,480 --> 01:33:58,600
+Veldig bra så langt. Jeg skal snakke om akkurat det med prisen, så jeg venter den.
+
+587
+01:34:03,560 --> 01:34:11,960
+Okay, så jeg skal nå snakke om narkotikamarkedet og bruke markedsanalyse til å tenke på hvordan.
+
+588
+01:34:13,710 --> 01:34:17,230
+En legalisering vil påvirke dette markedet.
+
+589
+01:34:20,270 --> 01:34:26,870
+Det er da vi dekker mange kapitler her på en gang på første forelesning.
+
+590
+01:34:29,910 --> 01:34:33,350
+Dette er ting som vi kommer til å komme tilbake til hele tiden.
+
+591
+01:34:33,670 --> 01:34:41,630
+Alle disse grunnlagskapitlene kommer vi til å bruke gjennom hele semesteret, så hvis dere ikke henger med nå, så er det ikke et stort problem vi har.
+
+592
+01:34:41,790 --> 01:34:46,390
+Dere har god tid til å lære dere disse teoriene, og nå har vi dekket velferdsteori og dekker vi markedsteori?
+
+593
+01:34:47,430 --> 01:34:57,070
+Nå er det på en måte kun spillteori vi nesten ikke har dekket av det som er den økonomiske teorien, sånn at det kommer veldig mye økonomisk teori nå.
+
+594
+01:34:57,230 --> 01:35:04,390
+For vi trenger. Vi trenger alle disse teoriene til å diskutere det vi skal, men vi kommer til å øve oss på dem gjennom hele semesteret.
+
+595
+01:35:05,510 --> 01:35:15,430
+Det at det kommer veldig mye nå, og dere burde lese disse kapitlene allerede nå, men dere har tid til å øve dere på dyr og det vi skal gjøre.
+
+596
+01:35:15,670 --> 01:35:16,870
+Teorien i seg selv er ikke så vanskelig.
+
+597
+01:35:17,190 --> 01:35:25,190
+Det som er vanskelig er å anvende dem, og det er det vi skal bruke resten av semesteret til å lære å gjøre og anvende disse teoriene i nye settinger.
+
+598
+01:35:27,790 --> 01:35:31,830
+Det er kanskje sett. Et sånt bilde før.
+
+599
+01:35:33,750 --> 01:35:38,750
+Dette er sånn man ser for seg kompetitive markeder. Mengde her.
+
+600
+01:35:39,070 --> 01:35:43,070
+Mengde narkotika solgt. Pris her. Dette er tilbudet.
+
+601
+01:35:44,790 --> 01:35:49,550
+Hvis prisen er høy, så vil de som selger narkotika tilby.
+
+602
+01:35:49,870 --> 01:35:54,990
+Vel. Fordi la oss si det koster.
+
+603
+01:35:57,150 --> 01:36:02,830
+Det er dyrt å skaffe narkotika til Norge smuglet over, og det blir dyrere og dyrere jo mer du.
+
+604
+01:36:05,710 --> 01:36:10,600
+Får inn. Så etter hvert så trenger du en høy pris for å være villig til å importere store mengder.
+
+605
+01:36:13,800 --> 01:36:18,480
+Etterspørselen ville gå ned. Hvis prisen er høy, så vil man ha lav etterspørsel.
+
+606
+01:36:19,200 --> 01:36:27,320
+Hvis prisen er lav, får man høy etterspørsel, og markedet må jo være sånn at tilbud er lik etterspørsel,
+
+607
+01:36:28,240 --> 01:36:32,360
+og da ender man opp med en mengde som er i dette krysset og en pris.
+
+608
+01:36:34,280 --> 01:36:39,920
+Så kan man se for seg de fleste kompetitive markeder. Narkotika.
+
+609
+01:36:41,120 --> 01:36:47,600
+Cannabis vil sannsynligvis være ganske godt beskrevet av det, selv om det er et illegalt marked.
+
+610
+01:36:52,880 --> 01:36:58,120
+Og det som er det veldig viktige konseptet er det som påvirker veldig mye.
+
+611
+01:36:58,600 --> 01:37:05,600
+Hvordan denne bruken forandrer seg er det vi kaller elastisiteten til både tilbud og etterspørsel.
+
+612
+01:37:07,400 --> 01:37:11,150
+Dette er tilbudet. Uelastisk tilbud.
+
+613
+01:37:12,510 --> 01:37:19,870
+Hvis prisene går opp så klarer de ikke, Så tilbyr ikke de som selger narkotika mye mer enn narkotika.
+
+614
+01:37:20,590 --> 01:37:25,670
+La oss si der. Det er på en måte en begrenset mengde narkotika mulig å få tak i.
+
+615
+01:37:28,110 --> 01:37:34,830
+Og hvis det er høyere priser, klarer ikke å skaffe mer. Dette virker kanskje litt usannsynlig.
+
+616
+01:37:35,390 --> 01:37:37,630
+Sannsynligvis er det ganske elastisk, sånn at hvis prisene går opp,
+
+617
+01:37:37,750 --> 01:37:42,950
+så klarer de å alltid å skaffe mer, fordi da er det mer mulighet til å tjene penger.
+
+618
+01:37:44,630 --> 01:37:48,750
+Så uten at jeg er en ekspert på narkotikamarkedet, vil det tenke at det er ganske elastisk tilbud,
+
+619
+01:37:49,270 --> 01:37:53,990
+men at jo høyere prisen blir, jo mer de får betalt, jo mer tilbyr de.
+
+620
+01:37:57,710 --> 01:38:01,870
+Samme på etterspørsel. Dette er uelastisk etterspørsel.
+
+621
+01:38:04,590 --> 01:38:11,340
+Det betyr at hvis man øker Hvis man hadde visst prisene går opp, så vil ikke konsumet gå veldig mye ned.
+
+622
+01:38:13,260 --> 01:38:16,740
+Se for dere folk som er helt avhengig av narkotika.
+
+623
+01:38:17,300 --> 01:38:27,420
+De kjøper det uansett pris, for eksempel. Men det kan også være folk som responderer på på pris.
+
+624
+01:38:28,060 --> 01:38:35,100
+De kjøper kun cannabis hvis prisen er god. Dette er dielast en elastisk etterspørsel.
+
+625
+01:38:36,220 --> 01:38:40,500
+Hvis prisen går ned, så kjøper man mye mindre av det, fordi man kan heller bruke pengene på andre ting.
+
+626
+01:38:43,860 --> 01:38:55,980
+Så hvordan en legalisering påvirker økt bruk har er veldig avhengig av hvordan disse kurvene på etterspørsel og tilbud ser ut.
+
+627
+01:39:00,300 --> 01:39:03,660
+Så man kan se for seg at etterspørsel etter narkotika ser litt sånn ut.
+
+628
+01:39:03,780 --> 01:39:11,430
+Det er ganske mange som må ha det uansett. De er avhengige, men det er også en del som kjøper det hvis de har råd som ikke er avhengig enda.
+
+629
+01:39:22,430 --> 01:39:33,430
+Nå skal vi nå snakke om hvordan kriminalisering påvirker dette markedet, og da må vi dekke til kapittel som dere også må lese.
+
+630
+01:39:33,630 --> 01:39:39,150
+Dette er korte kapitler i kursboka. Vi kommer til å bruke det igjen og igjen.
+
+631
+01:39:44,950 --> 01:39:49,550
+Når vi tenker på straff, så er det stort sett i Norge,
+
+632
+01:39:49,870 --> 01:40:00,670
+og i rettsøkonomien så er det det allmennpreventive hensyn man straffer fordi man vil gjøre at man vil prøve å unngå at folk begår kriminalitet,
+
+633
+01:40:02,670 --> 01:40:07,950
+ikke nødvendigvis for å hevne seg, men for å sette et eksempel.
+
+634
+01:40:08,550 --> 01:40:18,150
+Hvis du gjør dette som ikke er lov, så får du en straff. Det er også andre grunner for straff, for eksempel forvaring i fengsel.
+
+635
+01:40:18,590 --> 01:40:23,630
+Du må ansette de farlige menneskene. Låser inne.
+
+636
+01:40:25,030 --> 01:40:35,030
+Det er en annen grunn. Det kan være restitusjon å prøver å på en måte å utdanne de kriminelle til å til et annet liv etterpå.
+
+637
+01:40:36,470 --> 01:40:45,510
+Men det vi skal tenke mest på er allmennprevensjon. Hvordan skaper straff insentiver til å ikke begå eller begå kriminalitet?
+
+638
+01:40:51,990 --> 01:41:00,950
+Vi tenker på lovbrytere som rasjonelle. De begår et lovbrudd hvis de tjener på det.
+
+639
+01:41:03,980 --> 01:41:12,260
+Man kan diskutere om det hvor rasjonelle lovbrytere er, men det er i hvert fall det som er typisk, det økonomer starter med.
+
+640
+01:41:13,100 --> 01:41:18,140
+Sånne som meg antar at folk er rasjonelle. Vi.
+
+641
+01:41:20,220 --> 01:41:24,500
+La oss si at G er gevinsten. Det er det de tjener på å selge narkotika for eksempel.
+
+642
+01:41:25,540 --> 01:41:32,100
+PR. Sannsynlighet for å bli tatt så de får beholde den gevinsten med med sannsynlighet en minus.
+
+643
+01:41:32,500 --> 01:41:38,420
+P for en er 100 procent og p er da, la oss si sannsynlighet for at dette er noll komma 01:10 procent.
+
+644
+01:41:38,980 --> 01:41:43,740
+Da blir det noll komma ni, så de får beholde det med en viss sannsynlighet hvis de ikke blir tatt.
+
+645
+01:41:44,300 --> 01:41:49,180
+Men hvis de blir tatt så må de få en straff tre ganger sånn og.
+
+646
+01:41:49,740 --> 01:42:02,460
+Og vi antar at de. Er det vi kaller risiko nøytrale, så de tenker på sannsynligheten for en Bot på 100 null.
+
+647
+01:42:02,780 --> 01:42:11,460
+Med ti procent sannsynlighet er verdt ti null. Det er en ganske streng antagelse, men vi kommer til å bruke den i hele kurset.
+
+648
+01:42:11,740 --> 01:42:18,700
+Vi antar som hovedregel at folk er risikonøytrale fordi det bare gjør matematikken enklere.
+
+649
+01:42:19,900 --> 01:42:25,100
+Vi vil ikke ha veldig komplisert matematikk her. Dette er den mest kompliserte matematikken vi kommer til å se.
+
+650
+01:42:27,700 --> 01:42:34,580
+Hvis folk er mer risikovillig, vil de eller ikke, så vil de på en måte Det som vil forandre seg.
+
+651
+01:42:34,700 --> 01:42:39,020
+Er det de som er mer risikovillige, de vil begå mer kriminalitet. De er ikke så skremt av en straff.
+
+652
+01:42:39,980 --> 01:42:45,700
+Hvis folk er veldig risikoaverse, de er veldig redd for risikoer, så vil de bruke mindre penger.
+
+653
+01:42:47,580 --> 01:42:48,300
+Så det er ikke så veldig vanskelig.
+
+654
+01:42:48,700 --> 01:42:56,980
+Hvis vi antar begynner å anta at folk har forskjellige risikopreferanser, men matematisk så blir det de blir styrt.
+
+655
+01:42:58,130 --> 01:43:07,090
+Okay. Så det vi antar er at disse lovbryterne, potensielle lovbryterne er rasjonelle.
+
+656
+01:43:07,690 --> 01:43:13,650
+De begår denne kriminaliteten hvis det de tjener i forventning er høyere enn det kostnadene er.
+
+657
+01:43:13,890 --> 01:43:27,090
+Forventet straff. Så det er vår modell på kriminelle, og den passer kanskje best for kriminalitet som er begått for økonomisk vinning.
+
+658
+01:43:28,290 --> 01:43:35,290
+Kanskje ikke kriminalitet begått i affekt, for eksempel, men noen som selger narkotika.
+
+659
+01:43:35,970 --> 01:43:39,530
+Kanskje det er tid til å tenke seg om om akkurat det. Hva kan jeg tjene på dette?
+
+660
+01:43:39,730 --> 01:43:52,050
+Hva er sannsynligheten har blitt tatt og hva er straffen hvis jeg blir tatt? Okay, Eksempel Jenny vurderer å selge narkotika.
+
+661
+01:43:53,330 --> 01:44:02,170
+Hun kan tjene 100 null på det Hun antar at sannsynligheten for å bli tatt er 20 procent ganske høy, og da må du betale en bot.
+
+662
+01:44:02,410 --> 01:44:07,850
+La oss si det er bot og ikke fengsel, fordi da slipper vi å regne om fengsel i penger.
+
+663
+01:44:10,890 --> 01:44:14,610
+Spørsmål til dere? Lønner det seg eller ikke for Jenny?
+
+664
+01:44:15,050 --> 01:44:47,370
+Tror dere kommer til å gjøre det eller ikke. 30 060.
+
+665
+01:44:52,730 --> 01:44:55,130
+Ja, hvis hun er risikoen.

@@ -1,0 +1,48 @@
+#+TITLE: Skatteunndragelse
+#+SUBTITLE: Eksempelsvar
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+# SINGLE SOURCE: the book (ch. 12) pulls the two blocks below into its
+# exam-question boxes via build/inject_oving.py, and the student site renders
+# them as boxes. The question text is single-sourced from skatteunndragelse.org.
+# Keep sub-points as *bold lead-ins* (not ** headings). Edit HERE, not in the book.
+
+Hvorfor bør et stort unndratt beløp og en unndragelse som er vanskelig å oppdage føre til
+økt straff? (Se oppgaveteksten for lagmannsrettens begrunnelse og straffeloven § 379.)
+
+#+begin_goodanswer
+Et godt svar bygger på teorien om den rasjonelle lovbryteren: skatt unndras når forventet
+gevinst overstiger forventet straff, \((1-P)G > PT\). Formålet med straffen er avskrekking –
+unndragelsen skal ikke lønne seg – så straffen \(T\) må være høyere nettopp når fristelsen er
+større: når det unndratte beløpet \(G\) er stort, eller når oppdagelsessannsynligheten \(P\)
+er lav. Et sterkt svar viser dette med et lite talleksempel og knytter de to lovbestemte
+momentene direkte til \(G\) (betydelig beløp) og \(P\) (vanskelig å oppdage).
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker teorien om den rasjonelle lovbryteren. En person unndrar skatt når forventet gevinst
+overstiger forventet straff:
+\[ (1-P)\,G > P\,T, \]
+der \(G\) er spart skatt, \(P\) er sannsynligheten for å bli oppdaget og \(T\) straffen.
+Straffens formål er avskrekking: unndragelsen skal ikke lønne seg. For at den ikke skal lønne
+seg, må \(T\) settes så høyt at ulikheten ikke er oppfylt – og det kreves en høyere \(T\) jo
+større \(G\) er, og jo lavere \(P\) er.
+
+*Talleksempel.* Se på tre unndragelser:
+- A: spart skatt \(G = 100\), oppdagelse \(P = 0{,}10\).
+- B: spart skatt \(G = 100\), oppdagelse \(P = 0{,}01\).
+- C: spart skatt \(G = 1\,000\), oppdagelse \(P = 0{,}10\).
+
+For å avskrekke må \((1-P)G \le PT\), altså \(T \ge (1-P)G / P\):
+- A: \(T \ge (0{,}90 \times 100)/0{,}10 = 900\).
+- B: \(T \ge (0{,}99 \times 100)/0{,}01 = 9\,900\).
+- C: \(T \ge (0{,}90 \times 1\,000)/0{,}10 = 9\,000\).
+
+*Tolkning.* Både et større unndratt beløp (C mot A) og en lavere oppdagelsessannsynlighet (B
+mot A) krever en langt strengere straff for å avskrekke. Nettopp derfor skjerper både
+lagmannsretten og straffeloven § 379 straffen når beløpet er betydelig og unndragelsen er
+gjort vanskelig å oppdage: begge momentene øker fristelsen, og forventet straff \(P\,T\) må opp
+tilsvarende.
+#+end_examplesolution

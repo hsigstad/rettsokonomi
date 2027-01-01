@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksamensøving 5: Innleie av tankskip · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<!-- Eksamensøving 5, Innleie av tankskip (bareboat-charter). Kontraktsrett. In-class
+     discussion deck: question + progressive hints + a live poll at every ask-the-room
+     moment. HINTS ONLY — the deck stops before the worked conclusion (moral hazard /
+     minstekostnadsprinsippet); students work the answer themselves, and the løsning
+     deck (oving5_solution.html) is released the week after. Reveal port of the legacy
+     beamer assignments/4shipping_slides.org, faithful to assignments/questions/
+     bareboat.org. Menti slots → live polls (ids prefixed ov6_). -->
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Cover: full-bleed hero image (shared with the solution deck) + overlaid title card -->
+    <section class="cover" data-background-image="assets/oving5_solution-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard tc-tl">
+        <div class="course">Rettsøkonomi · Eksamensøving 5</div>
+        <h1>Innleie av tankskip</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <section>
+      <img src="assets/ov6_tankskip.jpg" alt="Tankskip" style="width:90%;max-width:1150px">
+      <p><strong>Bareboat-charter</strong> = skipet leies ut uten mannskap eller utstyr.</p>
+    </section>
+
+    <section class="center">
+      <p>Du er rådgiver i et internasjonalt shippingselskap som vurderer å inngå en langsiktig <strong>bareboat-charter</strong> (leie) av et tankskip fra et rederi. Det leietakende selskapet er ansvarlig for driften, inkludert bemanning, drivstoff og alle operative kostnader.</p>
+    </section>
+
+    <section class="center">
+      <h2>Oppgave 1</h2>
+      <p class="big">Din sjef mener at det kan være fordelaktig å inkludere en klausul som gjør <strong>rederiet</strong> ansvarlig for <strong>vedlikeholdet</strong> av tankskipet gjennom hele kontraktsperioden.</p>
+      <p>Foreta en økonomisk analyse av forslaget. Hva vil du svare sjefen?</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov6_teori"></div></section>
+
+    <section>
+      <h2>Hint: Nytte-kostnadsanalyse</h2>
+      <p>Still opp en nytte-kostnadsanalyse av å flytte ansvaret: hvordan påvirker ansvarsfordelingen de <strong>totale</strong> kostnadene ved vedlikehold og drift?</p>
+    </section>
+
+    <section>
+      <h2>Hint: Tenk gjennom et talleksempel</h2>
+      <p>Sett tall på hva vedlikeholdet koster for reder og for leietaker, og still opp en nytte-kostnads-analyse av å flytte ansvaret.</p>
+      <p class="eq">Hvor havner de totale kostnadene?</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov6_vedlikehold_lavest"></div></section>
+
+    <section>
+      <h2>Hint: Insentiver</h2>
+      <p>Ansvarsfordelingen bestemmer ikke bare hvem som <em>betaler</em> — den påvirker også hvordan partene <strong>opptrer</strong>. Tenk gjennom hvordan valget av ansvarlig part endrer atferden.</p>
+    </section>
+
+    <section>
+      <img src="assets/ov6_tanker_accident.jpg" alt="Tankskipulykke" style="width:90%;max-width:1150px">
+      <p class="big">Hvem burde betale for dette?</p>
+    </section>
+
+    <section class="center">
+      <h2>Oppgave 2</h2>
+      <p class="big">Under kontraktsperioden kan det skje ulykker som kollisjoner, forlis og grunnstøting.</p>
+      <p>Hvilke faktorer påvirker hvem som burde bære kostnadene ved slike ulykker? Forklar ved hjelp av økonomisk teori.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov6_ulykke_faktorer"></div></section>
+
+    <section>
+      <h2>Hint: Samme rammeverk</h2>
+      <p>Bruk samme rammeverk som i Oppgave 1 — nytte-kostnadsanalyse og insentiver. Hvilke faktorer avgjør hvor de <strong>totale</strong> kostnadene ved ulykker og forebygging blir lavest?</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov6_kollisjon_ansvar"></div></section>
+
+    <section>
+      <h2>Hint: Sett tall på det</h2>
+      <p>Sett gjerne tall på: hva forsiktighet koster, hvor mye den reduserer risikoen, og hva en ulykke koster.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov6_reder_ansvar"></div></section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();
+</script>
+</body>
+</html>

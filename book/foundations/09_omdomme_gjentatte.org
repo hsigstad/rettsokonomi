@@ -1,0 +1,215 @@
+** Omdømme og gjentatte interaksjoner
+:PROPERTIES:
+:CUSTOM_ID: omdomme
+:END:
+
+#+begin_foundationorientationbox
+
+*Introduserer:*
+- Gjentatte interaksjoner og hvorfor de endrer atferd
+- Omdømme som privat håndhevingsmekanisme
+- Selvhåndhevende avtaler (samarbeid uten domstol)
+
+*Brukes i:*
+- [[#forretninger-uten-kontrakter][Forretninger uten kontrakter]]
+- [[#effektive-kontrakter][Effektive kontrakter]]
+
+#+end_foundationorientationbox
+
+Å håndheve en avtale gjennom domstolene er ofte kostbart og usikkert: en sak kan
+ta årevis, bevisene kan svikte, motparten kan gå konkurs slik at dommen ikke lar
+seg inndrive, og motparten kan sitte i et land der en norsk dom er lite verdt.
+Likevel blir de fleste avtaler holdt. Grunnen er ofte at partene har
+noe å tape på å bryte dem, uavhengig av hva en domstol måtte gjøre. Vi ser her på
+to slike private håndhevingsmekanismer: *gjentatte interaksjoner* (verdien av en
+fortsatt relasjon disiplinerer) og *omdømme* (frykten for et markedsbredt tap av
+tillit disiplinerer). Begge bygger på [[#spillteori][Spillteori]].
+
+*** Gjentatte spill: samarbeid uten kontrakt
+:PROPERTIES:
+:CUSTOM_ID: gjentatte-spill
+:END:
+
+Se på en enkelt handel isolert. En part kan ofte tjene på å svikte – levere
+dårligere enn avtalt, la være å betale, stikke av med en forskuddsbetaling. Er
+handelen en engangshendelse, er det lite som holder ham tilbake. Men de fleste
+forretningsforhold er ikke engangshendelser: de samme partene handler igjen og
+igjen. Da må den kortsiktige gevinsten ved å svikte veies mot verdien av å
+beholde relasjonen – all den framtidige fortjenesten som forsvinner hvis
+motparten trekker seg. Når relasjonen er verdifull nok, lønner det seg å holde
+avtalen selv om ingen domstol tvinger deg. En slik avtale kaller vi en
+*relasjonell kontrakt*: den håndheves ikke av retten, men av trusselen om at
+samarbeidet tar slutt.
+
+For å avgjøre om relasjonen er verdifull nok, trenger vi å tallfeste den.
+Fortjenesten fra fortsatt samarbeid teller med, men en handel lenger fram teller
+mindre, fordi det er mindre sikkert at man kommer dit: vi vekter hver framtidig
+handel med sannsynligheten for at forholdet fortsatt består da.
+
+# Nøytralt foundations-eksempel (regel 4): egen leverandør–kunde-illustrasjon med
+# egne tall (20/30/0,8 → 80), IKKE Telenor-lisenstallene (50/500) som hører til
+# Forretninger uten kontrakter. Tallene er illustrative, ikke fra slide.
+#+ATTR_HTML: :data-title Lønner det seg for leverandøren å levere som avtalt?
+#+begin_examplebox
+En leverandør selger varer til en fast kunde og tjener \(20\) på hver leveranse
+når han leverer som avtalt. Han kan svikte én gang – kutte kvaliteten i det
+stille – og tjene \(30\) ekstra på den ene leveransen. Men da mister han kunden,
+og relasjonen er over. Sannsynligheten for at forholdet fortsetter til en ny
+leveranse er \(0{,}8\).
+
+Verdien av å beholde relasjonen er fortjenesten fra alle framtidige leveranser,
+vektet med sjansen for å nå dem:
+
+\[ 0{,}8 \cdot 20 + 0{,}8^2 \cdot 20 + 0{,}8^3 \cdot 20 + \dots = \frac{0{,}8}{1-0{,}8}\cdot 20 = 80. \]
+
+Leverandøren holder avtalen så lenge
+
+\[ \underbrace{30}_{\text{gevinst ved brudd}} < \underbrace{80}_{\text{verdi av relasjonen}}. \]
+
+Siden \(30 < 80\), lønner det seg å levere som avtalt. Legg merke til at det ikke
+finnes noen kontrakt eller domstol i regnestykket – det er tapet av framtidig
+samarbeid som disiplinerer.
+#+end_examplebox
+
+Regnestykket peker på tre forhold som avgjør om en relasjonell kontrakt holder.
+En relasjonell kontrakt er mer sannsynlig å fungere når
+
+1. den kortsiktige gevinsten ved å bryte avtalen er lav,
+2. sannsynligheten for nye samarbeidsmuligheter er høy, og
+3. verdien av samarbeidet er høy.
+
+Endres ett av tallene slik at gevinsten ved brudd overstiger verdien av
+relasjonen, forsvinner samarbeidet. Blir varen i eksempelet så lukrativ å jukse
+med at engangsgevinsten stiger til \(90\), er \(90 > 80\), og leverandøren
+svikter.
+
+I praksis håndheves slike relasjoner sjelden med en rettssak. Den foretrukne
+reaksjonen på et løftebrudd er en form for *gjengjeldelse* innenfor forholdet:
+manglende betaling møtes med stans i leveransene, sen levering med forsinket
+betaling, dårlig ytelse med delvis betaling. Partene bruker uformelle midler i
+stedet for håndhevbare regler.
+
+# Foundations-eget generisk-men-ekte eksempel (ikke fra omdømme-slidene) — den
+# relasjonelle arbeidskontrakten; valgt av Henrik som andre illustrasjon.
+#+ATTR_HTML: :data-title Den skjønnsmessige bonusen
+#+begin_examplebox
+Den samme mekanismen forklarer et vanlig trekk ved arbeidslivet: den
+*skjønnsmessige bonusen*. En arbeidsgiver ønsker at de ansatte skal stå på, men
+innsats er ofte lett å se og vanskelig å bevise – en domstol kan ikke etterprøve
+om noen «gjorde en god jobb». En kontrakt som binder innsatsen, lar seg derfor
+ikke håndheve. I stedet lover bedriften uformelt en årlig bonus til dem som
+yter, uten at løftet er rettslig bindende.
+
+Ordningen holder seg selv oppe fra begge sider. Den ansatte står på fordi en
+svikt i innsatsen setter framtidige bonuser på spill. Og bedriften betaler
+bonusen den strengt tatt ikke er tvunget til å betale, fordi et løftebrudd ville
+få de ansatte til å slutte å tro på ordningen – og da forsvinner nettopp den
+innsatsen bonusen skulle kjøpe. Verdien av det fortsatte forholdet disiplinerer
+begge parter, helt uten en domstol.
+#+end_examplebox
+
+**** Sluttspillproblemet
+
+Mekanismen hviler på at det finnes en framtid å beskytte. Men hva om relasjonen
+har en *kjent slutt*? Anta at kunden i eksempelet skal legge ned virksomheten
+etter en siste, avtalt leveranse. I den siste runden har leverandøren ingenting
+mer å tape – relasjonen er uansett over – så han svikter. Kunden forstår dette på
+forhånd og vil ikke handle på vanlige vilkår i siste runde. Men da blir nest
+siste runde i praksis den nye «siste» runden, og samme resonnement gjentar seg.
+Ved *baklengs induksjon* (se [[#spillteori][Spillteori]]) forplanter problemet
+seg bakover, og i teoriens rene form bryter samarbeidet helt sammen.
+
+#+ATTR_HTML: :data-title Nær slutten svikter tilliten
+#+begin_intuitionbox
+Selv langvarige forhold tar slutt, og nær slutten forverres de ofte. Så lenge
+relasjonen er sterk, har partene lite behov for en kontrakt – trusselen om å
+miste hverandre er nok. Det er mot slutten, når det ikke lenger finnes en
+framtid å sette på spill, at partene må ty til en formell, rettslig håndhevbar
+kontrakt. I laboratorieeksperimenter samarbeider folk riktignok ofte et stykke på
+vei selv i spill med kjent slutt, så i praksis bryter samarbeidet gjerne sammen
+gradvis mot slutten, ikke fra første runde.
+#+end_intuitionbox
+
+*** Omdømme og selvhåndhevelse
+:PROPERTIES:
+:CUSTOM_ID: omdomme-selvhandhevelse
+:END:
+
+En relasjonell kontrakt disiplinerer bilateralt: den ene parten holdes i sjakk
+av å kunne miste den andre. Omdømme utvider samme logikk til hele markedet. Nå
+er det ikke bare denne ene motparten som kan trekke seg, men alle framtidige
+motparter, dersom de får vite at du sviktet. Selv i møte med en fremmed du aldri
+skal handle med igjen, kan du ha grunn til å holde avtalen – for å bevare et
+omdømme som er verdt mer enn engangsgevinsten.
+
+Omdømme gir deg insentiver til å holde en avtale når fire vilkår er oppfylt:
+
+1. et avtalebrudd blir offentlig kjent,
+2. fristelsen ved å bryte avtalen er lav,
+3. et brudd fører til et stort tap av omdømme, og
+4. omdømmet ditt er viktig for deg.
+
+#+ATTR_HTML: :data-title Kredittscore og AirBnB: de fire vilkårene
+#+begin_examplebox
+*Kredittscore.* Du har insentiver til å betale tilbake gjelden din fordi
+(1) et mislighold blir offentlig kjent – andre banker får vite det gjennom
+kredittopplysningen; (2) fristelsen er lav dersom gjelden er liten; (3) et
+mislighold gir et stort omdømmetap – kredittscoren din faller kraftig; og
+(4) omdømmet er viktig for deg fordi du vil trenge nye lån i framtiden. Legg
+merke til at ingen domstol trengs: trusselen om en lav score er nok.
+
+*AirBnB.* Nøyaktig samme fire vilkår forklarer hvorfor en vert ikke svindler
+gjestene sine: svindelen (1) blir offentlig kjent gjennom vurderingene,
+(2) gir liten gevinst på den ene gjesten, (3) fører til dårlige vurderinger
+som skremmer bort framtidige gjester, og (4) rammer et omdømme verten bryr seg
+om fordi han vil fortsette å leie ut.
+#+end_examplebox
+
+Fordi omdømme virker gjennom informasjon, avhenger det av at informasjonen faktisk
+flyter. Bruddet må bli synlig – gjennom vurderinger, media eller referanser – og
+markedet må stole på den som formidler det.
+
+Omdømme trenger ikke handle om å holde avtaler. En aktør kan også tjene på et
+omdømme for andre egenskaper – for eksempel at en kriminell er villig til å
+bruke vold mot sine fiender, eller at en forretningsmann er rask til å gå til
+søksmål. Logikken er den samme: det lønner seg å bære en kostnad i dag for å
+opprettholde et rykte som gir uttelling senere. Søksmålsomdømmet kommer tilbake i
+[[#forlik-soksmaal][Forlik og søksmål]].
+# beyond source — Escobar er navngitt på slide (escobar.png); transkriptet sier
+# generisk «voldskriminalitet». Holdt generisk her; bekreft med Henrik.
+# Diamant-casen (Bernstein 1992) er flyttet til Forretninger uten kontrakter
+# (Henriks avgjørelse) — foundation hviler nå på kredittscore/AirBnB.
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-omdomme
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+
+- Avtaler kan holdes uten domstol når partene har noe å tape på å bryte dem. To
+  private mekanismer gjør dette: gjentatte interaksjoner og omdømme.
+- I en relasjonell kontrakt holdes avtalen så lenge den kortsiktige gevinsten
+  ved å bryte den er mindre enn verdien av å beholde relasjonen. Den er mer
+  sannsynlig når (1) gevinsten ved brudd er lav, (2) sannsynligheten for nye
+  samarbeidsmuligheter er høy, og (3) verdien av samarbeidet er høy.
+- En kjent slutt undergraver samarbeidet: ved baklengs induksjon forplanter
+  sviktet seg bakover. Derfor trengs den formelle kontrakten særlig mot slutten
+  av et forhold.
+- Omdømme utvider logikken fra én motpart til hele markedet. Det disiplinerer
+  når (1) brudd blir offentlig kjent, (2) fristelsen ved brudd er lav, (3) brudd
+  gir et stort omdømmetap, og (4) omdømmet er viktig for aktøren.
+- Relasjon virker bilateralt (én kjent motpart), omdømme virker markedsbredt
+  (også overfor fremmede). Omdømme forutsetter at informasjon om brudd faktisk
+  når markedet og blir trodd.
+
+*** Kilder
+:PROPERTIES:
+:UNNUMBERED: t
+:END:
+
+- At gjentatte interaksjoner kan opprettholde samarbeid uten kontrakt, stammer fra Friedman (1971).
+- Selvhåndhevende avtaler ble analysert av Telser (1980); at forretninger i praksis holdes oppe av relasjoner mer enn av kontrakter, viste Macaulay (1963).
+- At omdømme kan disiplinere gjennom en prispremie i markedet, kommer fra Klein og Leffler (1981).
+
+Fullstendige referanser finnes i [[#referanser][Referanser]].

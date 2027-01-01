@@ -1,0 +1,6 @@
+{
+  "_README": "Copy to build/branding.local.json (gitignored) to produce a BRANDED build of this site — e.g. with your institution's course code. With no branding.local.json present, the build is neutral/open-access (what CI publishes) and the book title 'Rettsøkonomi' is used as-is. Fields: code = course code shown in the per-slide chip and app name; code_spaced = its spaced form for the landing title (defaults to code); goatcounter = optional analytics slug override.",
+  "code": "COURSE-CODE",
+  "code_spaced": "COURSE CODE",
+  "goatcounter": "your-analytics-slug"
+}

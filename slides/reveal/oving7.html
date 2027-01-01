@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksamensøving 7: Diamanter · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- Eksamensøving 7, Diamanter (omdømme og relasjonskontrakter). In-class deck:
+     question + progressive hints + a live poll at every ask-the-room moment.
+     HINTS ONLY — the deck names the two mekanismer (omdømme, relasjonskontrakter)
+     and gives leading questions per kjennetegn, but does NOT walk through the
+     worked answer and has no joint-solving closer. The full walkthrough lives in
+     oving7_solution.html (gated). Modern reveal port of the question portion of
+     assignments/6diamanter_slides.org. -->
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Cover: full-bleed hero image (shared with the solution deck) + overlaid title card -->
+    <section class="cover" data-background-image="assets/oving7-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard">
+        <div class="course">Rettsøkonomi · Eksamensøving 7</div>
+        <h1>Diamanter</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Omdømme og relasjonskontrakter · Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Diamanter</h2>
+      <div class="cols">
+        <div style="text-align:center;flex:1">
+          <img src="assets/ov8_rough.jpg" alt="Rådiamanter" style="max-height:360px;max-width:100%">
+          <p class="caption">Rådiamanter</p>
+        </div>
+        <div style="text-align:center;flex:1">
+          <img src="assets/ov8_polished.jpg" alt="Slipte diamanter" style="max-height:360px;max-width:100%">
+          <p class="caption">Slipte diamanter</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Diamantbørser («bourses»)</h2>
+      <img src="assets/ov8_diamond_exchanges.jpg" alt="Diamantbørsen i Antwerpen (Beurs voor Diamanthandel)" style="width:90%;max-width:1150px">
+      <p class="src">Foto: Mark Ahsmann / Wikimedia Commons (CC BY-SA 3.0)</p>
+      <p>Ubehandlede diamanter selges på 28 registrerte diamantbørser i verden. Kjøpere polerer diamantene og selger dem videre til forhandlere.</p>
+    </section>
+
+    <section>
+      <h2>Diamond Dealers Club i New York</h2>
+      <img src="assets/ov8_diamond_dealer.jpg" alt="Diamond Dealers Club" style="width:90%;max-width:1150px">
+      <p>Siden det tar 30–60 dager å polere og videreselge diamantene, tillater avtalene typisk at kjøperen kan betale etter 60 dager.</p>
+    </section>
+
+    <section>
+      <h2>Diamanthandlere bruker ikke kontrakter</h2>
+      <img src="assets/ov8_handshake.jpg" alt="Håndtrykk" style="width:80%;max-width:1000px">
+      <blockquote>Et håndtrykk ledsaget av ordene «mazel and broche» skaper en «bindende avtale».</blockquote>
+      <p class="src">Bernstein (1992)</p>
+    </section>
+
+    <section>
+      <h2>Diamanthandlere bruker ikke kontrakter</h2>
+      <ul>
+        <li>Klubbmedlemmer må sende alle tvister til klubbens voldgiftssystem.</li>
+        <li>Hvis et medlem tar en tvist til domstolene, blir han bøtelagt eller utvist fra klubben.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Kjennetegn 1: Plakater</h2>
+      <img src="assets/ov8_ddc.jpg" alt="Klubbmedlemmer ser på bildet av et uthengt medlem på oppslagstavla" style="width:75%;max-width:950px">
+      <p>Hvis en voldgiftsbeslutning ikke etterleves, blir et bilde av det ikke-etterlevende medlemmet hengt opp på et godt synlig sted i klubbens lokaler.</p>
+    </section>
+
+    <section>
+      <h2>Kjennetegn 2: Dominert av én etnisk gruppe</h2>
+      <img src="assets/ov8_ddc_deal.jpg" alt="Ortodokse jøder i diamanthandelen" style="width:90%;max-width:1150px">
+      <p>Handelen har tradisjonelt vært dominert av ortodokse jøder.</p>
+    </section>
+
+    <section>
+      <h2>Kjennetegn 3: Mellommenn</h2>
+      <figure class="img-omitted" data-file="ov8_diamon_brokers.png" aria-label="Diamantmeglere"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Israeli Diamond Industry (en.israelidiamond.co.il)</figcaption><!--teach:img <img src="assets/ov8_diamon_brokers.png" alt="Diamantmeglere" style="width:80%;max-width:1000px"> --></figure>
+      <p>Handelene skjer ofte via mellommenn (meglere).</p>
+      <p class="src">Faksimile: Israeli Diamond Industry (en.israelidiamond.co.il)</p>
+    </section>
+
+    <section>
+      <h2>Kjennetegn 4: Nettverk</h2>
+      <figure class="img-omitted" data-file="ov8_network.png" aria-label="Forhandlernes nettverk"><figcaption>Bilde utelatt i åpen versjon</figcaption><!--teach:img <img src="assets/ov8_network.png" alt="Forhandlernes nettverk" style="width:90%;max-width:1150px"> --></figure>
+      <p>En forhandlers nettverk anses som en av de viktigste faktorene for suksess.</p>
+    </section>
+
+    <section>
+      <h2>Fire kjennetegn (Bernstein 1992)</h2>
+      <ol>
+        <li>Hvis en voldgiftsbeslutning ikke etterleves innen 10 dager, blir beslutningen og et bilde av det ikke-etterlevende medlemmet lagt ut på et synlig sted i klubbens lokaler.</li>
+        <li>Handelen har tradisjonelt vært dominert av én etnisk gruppe (ortodokse jøder).</li>
+        <li>Handelene skjer ofte via mellommenn (meglere).</li>
+        <li>En forhandlers nettverk anses som en av de viktigste faktorene for suksess.</li>
+      </ol>
+      <p>Forklar hvordan disse fire egenskapene kan bidra til å lette handel i fravær av formelle kontrakter. Bruk økonomisk teori.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov8_plakater"></div></section>
+    <section><div class="pollmount" data-poll="ov8_etnisk"></div></section>
+    <section><div class="pollmount" data-poll="ov8_meglere"></div></section>
+    <section><div class="pollmount" data-poll="ov8_nettverk"></div></section>
+
+    <section>
+      <h2>Hint: to mekanismer uten kontrakter</h2>
+      <p>Aktører kan ha insentiver til å overholde avtaler <em>uten</em> kontrakter gjennom:</p>
+      <ol>
+        <li><strong>Omdømmehensyn</strong></li>
+        <li><strong>Relasjonelle kontrakter</strong></li>
+      </ol>
+      <p>Prøv å knytte hvert av de fire kjennetegnene til en av disse.</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();
+</script>
+</body>
+</html>

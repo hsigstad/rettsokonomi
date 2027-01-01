@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case: Forretninger i India · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- Ported 2026-08-23 from lectures/04-contract/2india.tex (org COMMENT frames and beamer \note speaker notes excluded).
+     Content unchanged, Norwegian. PDF game-tree figures (telenor.pdf,
+     instantaneous*.pdf) converted to PNG via pdftoppm -r 200 and vendored into
+     assets/ with india_ prefix. telenor.pdf (game tree) vendored as
+     india_telenor_game.png to avoid clashing with the telenor.png news clip
+     (india_telenor.png). See deck-authoring.md for flags.
+     2026-09-21: merged in del II (formerly relasjonskontrakter.html, from
+     3relations.tex) so the whole India case is one deck. Del I's trailing
+     "Måter å drive forretning" summary (dup of del II's Løsning-3 lead-in) and
+     del II's own title slide were dropped at the seam. Both sessions 7 & 8 in
+     course.json point here; relasjonskontrakter.html is now unused. -->
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Cover: full-bleed hero image + overlaid title card -->
+    <section class="cover" data-background-image="assets/india-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard tc-tl">
+        <div class="course">Rettsøkonomi · Kontraktsrett</div>
+        <h1>Case: Forretninger i India</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <!-- ===== Lesing ===== -->
+    <section>
+      <h2>Lesing</h2>
+      <ul>
+        <li><a href="../book.html#forretninger-uten-kontrakter">Kapittel 16: Forretninger uten kontrakter</a></li>
+        <li><a href="../book.html#spillteori">Kapittel 7: Spillteori</a></li>
+        <li><a href="../book.html#omdomme">Kapittel 9: Omdømme og gjentatte interaksjoner</a></li>
+      </ul>
+    </section>
+
+    <!-- ===== India: verdens største land ===== -->
+    <section>
+      <h2>India: Verdens største land</h2>
+      <img src="assets/india_india_market.jpg" alt="India-markedet" style="max-height:520px;max-width:90%">
+    </section>
+
+    <section>
+      <figure class="img-omitted" data-file="india_fastest1.png" aria-label="Fastest growing"><figcaption>Bilde utelatt i åpen versjon · Faksimile: The Economist</figcaption><!--teach:img <img src="assets/india_fastest1.png" alt="Fastest growing" style="width:90%;max-width:1150px"> --></figure>
+      <p class="src" style="text-align:right">The Economist (2022)</p>
+    </section>
+
+    <section>
+      <figure class="img-omitted" data-file="india_fastest2.png" aria-label="Fastest growing"><figcaption>Bilde utelatt i åpen versjon · Illustrasjon: The Economist</figcaption><!--teach:img <img src="assets/india_fastest2.png" alt="Fastest growing" style="max-height:560px;max-width:92%"> --></figure>
+      <p class="src" style="text-align:right">The Economist (2022)</p>
+    </section>
+
+    <section>
+      <figure class="img-omitted" data-file="india_fdi1.png" aria-label="Foreign direct investment"><figcaption>Bilde utelatt i åpen versjon · Faksimile: TFIPOST (tfipost.com)</figcaption><!--teach:img <img src="assets/india_fdi1.png" alt="Foreign direct investment" style="width:90%;max-width:1150px"> --></figure>
+      <p class="src" style="text-align:right">tfipost.com</p>
+    </section>
+
+    <section>
+      <figure class="img-omitted" data-file="india_fdi2.png" aria-label="Foreign direct investment"><figcaption>Bilde utelatt i åpen versjon · Illustrasjon: TFIPOST (tfipost.com)</figcaption><!--teach:img <img src="assets/india_fdi2.png" alt="Foreign direct investment" style="max-height:560px;max-width:92%"> --></figure>
+      <p class="src" style="text-align:right">tfipost.com</p>
+    </section>
+
+    <section>
+      <figure class="img-omitted" data-file="india_norge_india.png" aria-label="Norske selskaper i India"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Aftenposten</figcaption><!--teach:img <img src="assets/india_norge_india.png" alt="Norske selskaper i India" style="max-height:500px;max-width:90%"> --></figure>
+      <p>Norske selskaper strømmer til India</p>
+      <p class="src" style="text-align:right">Aftenposten</p>
+    </section>
+
+    <section>
+      <h2>Telenor ønsket å utvide til India i 2008</h2>
+      <figure class="img-omitted" data-file="india_telenor.png" aria-label="Telenor til India"><figcaption>Bilde utelatt i åpen versjon · Logo: Telenor</figcaption><!--teach:img <img src="assets/india_telenor.png" alt="Telenor til India" style="max-height:500px;max-width:90%"> --></figure>
+    </section>
+
+    <section>
+      <h2>Telenor trengte en lisens for å operere</h2>
+      <img src="assets/india_spectrum.jpg" alt="Spektrumlisens" style="max-height:500px;max-width:90%">
+    </section>
+
+    <section>
+      <div class="imgrow" style="flex-wrap:wrap;gap:16px">
+        <img src="assets/india_unitech.png" alt="Unitech" style="max-height:200px">
+        <figure class="img-omitted" data-file="india_unitech2.png" aria-label="Unitech"><figcaption>Bilde utelatt i åpen versjon · Illustrasjon: Unitech</figcaption><!--teach:img <img src="assets/india_unitech2.png" alt="Unitech" style="max-height:280px"> --></figure>
+      </div>
+      <p>Telenor inngikk samarbeid med Unitech, Indias største eiendomsutvikler</p>
+      <ul><li>Unitech hadde fått en 2G-lisens i 2008</li></ul>
+    </section>
+
+    <section>
+      <h2>Telenor + Unitech = Uninor</h2>
+      <figure class="img-omitted" data-file="india_uninor2.png" aria-label="Uninor"><figcaption>Bilde utelatt i åpen versjon · Logo: Uninor</figcaption><!--teach:img <img src="assets/india_uninor2.png" alt="Uninor" style="max-height:500px;max-width:90%"> --></figure>
+    </section>
+
+    <section>
+      <h2>Korrupsjon: Unitech hadde bestukket teleministeren</h2>
+      <svg viewBox="0 0 620 440" role="img" aria-label="Skjema over den paastatte 2G-ordningen: ikke-kvalifiserte selskaper (Unitech, Swan Telecom) bestakk teleministeren, som tildelte 2G-lisenser til underpris; selskapene solgte eierandeler videre til utenlandske selskaper med stor gevinst" style="width:62%;max-width:760px;height:auto;font-family:inherit;font-size:16px">
+        <defs>
+          <marker id="g2a" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="8" refY="7" orient="auto"><path d="M0,0 L13,7 L0,14 z" fill="#555"/></marker>
+        </defs>
+        <rect x="179" y="16" width="262" height="62" rx="10" fill="#f6f7f9" stroke="#12508f" stroke-width="2"/>
+        <text x="310" y="41" text-anchor="middle" fill="#1a1a1a" font-weight="700">Teleminister (A. Raja)</text>
+        <text x="310" y="63" text-anchor="middle" fill="#5c6070" font-size="13">tildeler 2G-lisenser (2008, til 2001-pris)</text>
+        <rect x="179" y="178" width="262" height="66" rx="10" fill="#f6f7f9" stroke="#12508f" stroke-width="2"/>
+        <text x="310" y="205" text-anchor="middle" fill="#1a1a1a" font-weight="700">Unitech / Swan Telecom</text>
+        <text x="310" y="227" text-anchor="middle" fill="#5c6070" font-size="13">ikke kvalifiserte selskaper</text>
+        <rect x="179" y="346" width="262" height="64" rx="10" fill="#f6f7f9" stroke="#12508f" stroke-width="2"/>
+        <text x="310" y="372" text-anchor="middle" fill="#1a1a1a" font-weight="700">Utenlandske selskaper</text>
+        <text x="310" y="394" text-anchor="middle" fill="#5c6070" font-size="13">Telenor, Etisalat</text>
+        <line x1="250" y1="178" x2="250" y2="84" stroke="#555" stroke-width="2.4" marker-end="url(#g2a)"/>
+        <text x="242" y="134" text-anchor="end" fill="#12508f" font-weight="700" font-size="14">① Bestikkelse</text>
+        <line x1="370" y1="82" x2="370" y2="176" stroke="#555" stroke-width="2.4" marker-end="url(#g2a)"/>
+        <text x="379" y="126" text-anchor="start" fill="#12508f" font-weight="700" font-size="14">② Lisens til</text>
+        <text x="379" y="144" text-anchor="start" fill="#12508f" font-weight="700" font-size="14">underpris</text>
+        <line x1="310" y1="244" x2="310" y2="344" stroke="#555" stroke-width="2.4" marker-end="url(#g2a)"/>
+        <text x="322" y="290" text-anchor="start" fill="#12508f" font-weight="700" font-size="14">③ Selger eierandeler</text>
+        <text x="322" y="308" text-anchor="start" fill="#12508f" font-weight="700" font-size="14">videre → stor gevinst</text>
+      </svg>
+      <p class="src">Forenklet skjema av den påståtte ordningen. Alle de tiltalte ble frifunnet i 2017.</p>
+    </section>
+
+    <section>
+      <h2>Høyesterett kansellerte lisensen</h2>
+      <img src="assets/india_india_supreme.jpg" alt="Indias høyesterett" style="max-height:500px;max-width:90%">
+      <p class="src">Foto: Subhashish Panigrahi / Wikimedia Commons (CC BY-SA 4.0)</p>
+      <p>Lisensen hadde blitt ulovlig utstedt mot bestikkelser</p>
+    </section>
+
+    <section>
+      <div class="imgrow" style="flex-direction:column;align-items:center;gap:14px">
+        <figure class="img-omitted" data-file="india_telenor_lawsuit.png" aria-label="Telenor-søksmål"><figcaption>Bilde utelatt i åpen versjon · <a href="https://corporatelawreporter.com/telenor-files-14-billion-lawsuit-unitech/">Faksimile: Corporate Law Reporter</a></figcaption><!--teach:img <img src="assets/india_telenor_lawsuit.png" alt="Telenor-søksmål" style="max-width:70%;max-height:none"> --></figure>
+      </div>
+      <blockquote>«Lovligheten og gyldigheten av lisensene var et grunnleggende vilkår i […] avtalen mellom Telenor og Unitech»</blockquote>
+    </section>
+
+    <section>
+      <h2>Telenors krav</h2>
+      <ul>
+        <li>Unitech hadde lovet å skaffe lisensen i bytte mot at Telenor investerte i Uninor</li>
+        <li>Siden Unitechs lisens ble trukket tilbake, var det et kontraktsbrudd</li>
+        <li>Telenor saksøkte Unitech for 14 milliarder dollar</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Det eneste problemet …</h2>
+      <img src="assets/india_india.jpg" alt="Saksmengde og forsinkelser i indiske domstoler" style="max-height:460px;max-width:90%">
+      <ul>
+        <li>India har 50 millioner ubehandlede saker</li>
+        <li>Det tar fire år å håndheve en kontrakt (Verdensbanken, 2019)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>India har eksepsjonelt trege domstoler</h2>
+      <figure class="img-omitted" data-file="india_wb_days.png" aria-label="Dager for å håndheve en kontrakt"><figcaption>Bilde utelatt i åpen versjon · <a href="https://www.worldbank.org/">Kilde: Verdensbanken (Doing Business)</a></figcaption><!--teach:img <img src="assets/india_wb_days.png" alt="Dager for å håndheve en kontrakt" style="max-height:480px;max-width:90%"> --></figure>
+      <p class="src" style="text-align:right">Verdensbanken, Rao (2020)</p>
+    </section>
+
+    <section>
+      <div class="imgrow" style="flex-direction:column;align-items:center;gap:18px">
+        <figure class="img-omitted" data-file="india_oldest_case1.png" aria-label="Eldste sak"><figcaption>Bilde utelatt i åpen versjon · Faksimile: The Times of India</figcaption><!--teach:img <img src="assets/india_oldest_case1.png" alt="Eldste sak" style="max-width:80%;max-height:none"> --></figure>
+        <figure class="img-omitted" data-file="india_oldest_case2.png" aria-label="Eldste sak"><figcaption>Bilde utelatt i åpen versjon · Foto: The Times of India</figcaption><!--teach:img <img src="assets/india_oldest_case2.png" alt="Eldste sak" style="max-height:380px;max-width:88%"> --></figure>
+      </div>
+      <p class="src" style="text-align:right">The Times of India (2023)</p>
+    </section>
+
+    <section>
+      <h2>Verdensbankens rangering: Håndhevelse av kontrakter</h2>
+      <table style="margin:0 auto">
+        <tbody>
+          <tr><td>…</td><td></td></tr>
+          <tr><td>160.</td><td>Syria</td></tr>
+          <tr><td>161.</td><td>Laos</td></tr>
+          <tr><td>162.</td><td>Benin</td></tr>
+          <tr><td>163.</td><td><strong>India</strong></td></tr>
+          <tr><td>164.</td><td>Sri Lanka</td></tr>
+          <tr><td>165.</td><td>Burkina Faso</td></tr>
+          <tr><td>…</td><td></td></tr>
+          <tr><td>190.</td><td>Øst-Timor</td></tr>
+        </tbody>
+      </table>
+      <p class="src" style="text-align:right">Verdensbanken (2018)</p>
+    </section>
+
+    <section>
+      <h2>Slutten på historien</h2>
+      <ul><li>Telenor inngår forlik med Unitech til en verdi <strong>langt</strong> under 14 milliarder dollar</li></ul>
+    </section>
+
+    <section>
+      <div class="imgrow" style="flex-direction:column;align-items:center;gap:18px">
+        <figure class="img-omitted" data-file="india_slutt1.png" aria-label="Forlik"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Aftenposten, 2017</figcaption><!--teach:img <img src="assets/india_slutt1.png" alt="Forlik" style="max-width:80%;max-height:none"> --></figure>
+        <figure class="img-omitted" data-file="india_slutt2.png" aria-label="Forlik"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Aftenposten, 2017</figcaption><!--teach:img <img src="assets/india_slutt2.png" alt="Forlik" style="max-height:360px;max-width:88%"> --></figure>
+      </div>
+      <p class="src" style="text-align:right">Aftenposten (2017)</p>
+    </section>
+
+    <!-- ===== En enkel modell ===== -->
+    <section>
+      <h2>En enkel modell</h2>
+      <ul>
+        <li>Telenor velger om de skal investere 100 med Unitech</li>
+        <li>Unitech velger deretter å skaffe en lisens til kostnad 50</li>
+        <li>Med lisensen kan de tjene 250
+          <ul><li>Telenor får 150 og Unitech får 100</li></ul>
+        </li>
+        <li>Alternativt kan Unitech velge å stjele de 100 Telenor investerte</li>
+      </ul>
+      <p><em>NB: Dette er ikke en korrekt modell av hva som faktisk skjedde</em></p>
+    </section>
+
+    <section>
+      <h2>Spillet</h2>
+      <img src="assets/india_telenor_game.png" alt="Spilltre: Telenor og Unitech" style="max-height:500px;max-width:90%">
+      <p class="src">Spilltre og baklengs induksjon: se <a href="../book.html#spillteori">Kapittel 7: Spillteori</a></p>
+    </section>
+
+    <!-- ===== Mentimeter: bør Telenor investere? → Svar ===== -->
+    <section><div class="pollmount" data-poll="india_bor_investere"></div></section>
+
+    <section>
+      <h2>Svar</h2>
+      <ul>
+        <li>Nei</li>
+        <li>Unitech har insentiver til å stjele de 100 Telenor investerte</li>
+      </ul>
+    </section>
+
+    <!-- ===== Diskusjon: hvordan bør Telenor organisere seg? → liste ===== -->
+    <section><div class="pollmount" data-poll="india_organisere"></div></section>
+
+    <section>
+      <h2>Måter å drive forretning i India på</h2>
+      <ol>
+        <li>Unngå «forsinket utveksling»</li>
+        <li>Oppgi en utenlandsk jurisdiksjon i kontrakten</li>
+        <li>Bygg et langsiktig forhold med Unitech</li>
+        <li>Finn partnere med godt omdømme</li>
+        <li>Kjøp Unitech (vertikal integrasjon)</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Måter å drive forretning i India på</h2>
+      <ol>
+        <li><strong>Unngå «forsinket utveksling»</strong></li>
+        <li>Angi en utenlandsk jurisdiksjon i kontrakten</li>
+        <li>Bygg et langsiktig forhold med Unitech</li>
+        <li>Finn partnere med godt rykte</li>
+        <li>Kjøp Unitech (vertikal integrasjon)</li>
+      </ol>
+    </section>
+
+    <!-- ===== Løsning 1: Unngå forsinket utveksling ===== -->
+    <section class="center"><h2>Løsning 1: Unngå forsinket utveksling</h2></section>
+
+    <section>
+      <h2>Forsinket utveksling</h2>
+      <img src="assets/india_telenor_game.png" alt="Spilltre: forsinket utveksling" style="max-height:460px;max-width:90%">
+      <ul>
+        <li>Først investerer Telenor</li>
+        <li><strong>Deretter</strong> skaffer Unitech lisensen</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Umiddelbar utveksling</h2>
+      <p><strong>Anta</strong></p>
+      <ul>
+        <li>Unitech velger først om de skal skaffe lisensen for 50</li>
+        <li>Deretter velger Telenor om de skal kjøpe lisensen fra Unitech for 100</li>
+        <li>Telenor investerer deretter 100 og tjener 250</li>
+        <li>Hvis Telenor ikke kjøper lisensen, kan Unitech bruke den og tjene 40</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Umiddelbar utveksling</h2>
+      <img src="assets/india_instantaneous1.png" alt="Umiddelbar utveksling — spilltre" style="max-height:500px;max-width:90%">
+    </section>
+
+    <section>
+      <h2>Umiddelbar utveksling</h2>
+      <img src="assets/india_instantaneous.png" alt="Umiddelbar utveksling — spilltre" style="max-height:500px;max-width:90%">
+    </section>
+
+    <section>
+      <h2>Fungerer dette virkelig?</h2>
+      <ul>
+        <li>Transaksjoner er aldri «umiddelbare»</li>
+        <li>Det er to alternativer
+          <ol>
+            <li>Telenor betaler først Unitech, deretter overleverer Unitech lisensen</li>
+            <li>Unitech overleverer først lisensen, deretter betaler Telenor</li>
+          </ol>
+        </li>
+        <li>Begge disse alternativene er «forsinket utveksling»</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Hvis Telenor betaler først</h2>
+      <img src="assets/india_instantaneous3.png" alt="Telenor betaler først — spilltre" style="max-height:500px;max-width:90%">
+    </section>
+
+    <section>
+      <h2>Hvis Unitech leverer lisensen først</h2>
+      <img src="assets/india_instantaneous4.png" alt="Unitech leverer først — spilltre" style="max-height:500px;max-width:90%">
+    </section>
+
+    <!-- ===== Diskusjon: hvordan løse problemet? → Escrow ===== -->
+    <section><div class="pollmount" data-poll="india_lose_problem"></div></section>
+
+    <section>
+      <h2>En løsning: Deponering / Escrow</h2>
+      <svg viewBox="0 0 760 420" role="img" aria-label="Deponering/escrow: en uavhengig tredjepart holder pengene til utvekslingen faktisk skjer" style="width:72%;max-width:840px;height:auto;font-family:inherit">
+        <defs><marker id="amb" markerWidth="11" markerHeight="11" refX="7" refY="5" orient="auto"><path d="M0,0 L11,5 L0,10 z" fill="#3676c4"/></marker><marker id="amg" markerWidth="11" markerHeight="11" refX="7" refY="5" orient="auto"><path d="M0,0 L11,5 L0,10 z" fill="#5c6070"/></marker></defs>
+        <rect x="250" y="26" width="260" height="82" rx="12" fill="#eef3fb" stroke="#3676c4" stroke-width="2.4"/>
+        <ellipse cx="276" cy="72" rx="15" ry="5.2" fill="#e3b341" stroke="#b9892a" stroke-width="1"/><ellipse cx="276" cy="66" rx="15" ry="5.2" fill="#e3b341" stroke="#b9892a" stroke-width="1"/><ellipse cx="276" cy="60" rx="15" ry="5.2" fill="#e3b341" stroke="#b9892a" stroke-width="1"/>
+        <text x="300" y="60" font-size="18" font-weight="600" fill="#1f2430">Uavhengig tredjepart</text>
+        <text x="300" y="80" font-size="13" fill="#5c6070">holder pengene til utvekslingen skjer</text>
+        <rect x="36" y="300" width="210" height="74" rx="12" fill="#f6f7f9" stroke="#9aa3af" stroke-width="1.6"/><text x="141.0" y="337.0" text-anchor="middle" font-size="19" font-weight="600" fill="#1f2430">Kjøper</text>
+        <rect x="514" y="300" width="210" height="74" rx="12" fill="#f6f7f9" stroke="#9aa3af" stroke-width="1.6"/><text x="619.0" y="337.0" text-anchor="middle" font-size="19" font-weight="600" fill="#1f2430">Selger</text>
+        <path d="M150,300 C170,210 210,152 286,124" fill="none" stroke="#3676c4" stroke-width="2.4" marker-end="url(#amb)"/>
+        <text x="12" y="188" font-size="16" fill="#1f2430" style="paint-order:stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">1. Overfører pengene</text>
+        <path d="M514,348 L256,348" fill="none" stroke="#5c6070" stroke-width="2.4" marker-end="url(#amg)"/>
+        <text x="385" y="320" text-anchor="middle" font-size="16" fill="#1f2430" style="paint-order:stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">2. Leverer varen</text>
+        <path d="M476,124 C552,152 594,206 606,284" fill="none" stroke="#3676c4" stroke-width="2.4" marker-end="url(#amb)"/>
+        <text x="748" y="188" text-anchor="end" font-size="16" fill="#1f2430" style="paint-order:stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">3. Utbetaler pengene</text>
+        </svg>
+    </section>
+
+    <section>
+      <h2>Deponering brukes for eksempel når du kjøper eiendom</h2>
+      <svg viewBox="0 0 760 420" role="img" aria-label="Deponering/escrow: en uavhengig tredjepart holder pengene til utvekslingen faktisk skjer" style="width:72%;max-width:840px;height:auto;font-family:inherit">
+        <defs><marker id="amb" markerWidth="11" markerHeight="11" refX="7" refY="5" orient="auto"><path d="M0,0 L11,5 L0,10 z" fill="#3676c4"/></marker><marker id="amg" markerWidth="11" markerHeight="11" refX="7" refY="5" orient="auto"><path d="M0,0 L11,5 L0,10 z" fill="#5c6070"/></marker></defs>
+        <rect x="250" y="26" width="260" height="82" rx="12" fill="#eef3fb" stroke="#3676c4" stroke-width="2.4"/>
+        <ellipse cx="276" cy="72" rx="15" ry="5.2" fill="#e3b341" stroke="#b9892a" stroke-width="1"/><ellipse cx="276" cy="66" rx="15" ry="5.2" fill="#e3b341" stroke="#b9892a" stroke-width="1"/><ellipse cx="276" cy="60" rx="15" ry="5.2" fill="#e3b341" stroke="#b9892a" stroke-width="1"/>
+        <text x="300" y="60" font-size="18" font-weight="600" fill="#1f2430">Megler (meglerkonto)</text>
+        <text x="300" y="80" font-size="13" fill="#5c6070">tredjeparten ved eiendomskjøp</text>
+        <rect x="36" y="300" width="210" height="74" rx="12" fill="#f6f7f9" stroke="#9aa3af" stroke-width="1.6"/><text x="141.0" y="337.0" text-anchor="middle" font-size="19" font-weight="600" fill="#1f2430">Kjøper</text>
+        <rect x="514" y="300" width="210" height="74" rx="12" fill="#f6f7f9" stroke="#9aa3af" stroke-width="1.6"/><text x="619.0" y="337.0" text-anchor="middle" font-size="19" font-weight="600" fill="#1f2430">Selger</text>
+        <path d="M150,300 C170,210 210,152 286,124" fill="none" stroke="#3676c4" stroke-width="2.4" marker-end="url(#amb)"/>
+        <text x="12" y="188" font-size="16" fill="#1f2430" style="paint-order:stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">1. Betaler kjøpesummen</text>
+        <path d="M514,348 L256,348" fill="none" stroke="#5c6070" stroke-width="2.4" marker-end="url(#amg)"/>
+        <text x="385" y="320" text-anchor="middle" font-size="16" fill="#1f2430" style="paint-order:stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">2. Overleverer nøklene</text>
+        <path d="M316,362 L330,348 L344,362 Z" fill="#c7cdd6"/><rect x="320" y="362" width="20" height="13" fill="#c7cdd6"/><rect x="327" y="366" width="6" height="9" fill="#8b93a1"/>
+        <path d="M476,124 C552,152 594,206 606,284" fill="none" stroke="#3676c4" stroke-width="2.4" marker-end="url(#amb)"/>
+        <text x="748" y="188" text-anchor="end" font-size="16" fill="#1f2430" style="paint-order:stroke" stroke="#fff" stroke-width="3.5" stroke-linejoin="round">3. Utbetaler til selger</text>
+        </svg>
+    </section>
+
+    <section>
+      <h2>Hvordan Telenor og Unitech kan bruke deponering</h2>
+      <img src="assets/india_instantaneous5.png" alt="Deponering — spilltre" style="max-height:500px;max-width:90%">
+    </section>
+
+    <section>
+      <h2>Hvordan Telenor og Unitech kan bruke deponering</h2>
+      <img src="assets/india_instantaneous6.png" alt="Deponering — spilltre" style="max-height:500px;max-width:90%">
+    </section>
+
+    <section>
+      <h2>Deponering kan ikke brukes med forsinket utveksling</h2>
+      <img src="assets/india_telenor_game.png" alt="Forsinket utveksling — spilltre" style="max-height:520px;max-width:90%">
+    </section>
+
+    <!-- ===== Forsinket utveksling: finans ===== -->
+    <section>
+      <h2>Eksempel på forsinket utveksling: Finans</h2>
+      <ol>
+        <li>Banken låner et selskap penger</li>
+        <li>Selskapet betaler tilbake etter fem år</li>
+      </ol>
+      <p>Siden kontrakter er vanskelige å håndheve, vil vi forvente at det er vanskelig å få lån i India.</p>
+    </section>
+
+    <section>
+      <h2>Eksempel på forsinket utveksling: Finans</h2>
+      <table style="margin:0 auto">
+        <thead>
+          <tr><th></th><th>Innenlandsk kreditt til den private sektoren</th><th>Typisk rente på selskapets lån</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>India</strong></td><td>55 % av BNP</td><td>8,7 %</td></tr>
+          <tr><td><strong>Norge</strong></td><td>166 % av BNP</td><td>2,3 %</td></tr>
+        </tbody>
+      </table>
+      <p class="src" style="text-align:right">Verdensbanken</p>
+    </section>
+
+    <section>
+      <p class="big">Rao (2020) fant at raskere domstoler i India fører til mer banklån og tilgang til kreditt</p>
+    </section>
+
+    <section>
+      <h2>Måter å drive forretning i India på</h2>
+      <ol>
+        <li>Unngå «forsinket utveksling»</li>
+        <li><strong>Angi en utenlandsk jurisdiksjon i kontrakten</strong></li>
+        <li>Bygg et langsiktig forhold med Unitech</li>
+        <li>Finn partnere med godt omdømme</li>
+        <li>Kjøp Unitech (vertikal integrasjon)</li>
+      </ol>
+    </section>
+
+    <!-- ===== Løsning 2: Angi en utenlandsk jurisdiksjon ===== -->
+    <section class="center"><h2>Løsning 2: Angi en utenlandsk jurisdiksjon</h2></section>
+
+    <section>
+      <img src="assets/india_singapore.jpg" alt="Singapore International Commercial Court" style="max-height:460px;max-width:90%">
+      <p class="src">Foto: Jacklee / Wikimedia Commons (CC BY-SA 3.0)</p>
+      <blockquote>«Each party irrevocably submits to the exclusive jurisdiction of the Singapore International Commercial Court all disputes arising out of or in connection with the present contract.»</blockquote>
+    </section>
+
+    <section>
+      <h2>Voldgift</h2>
+      <figure class="img-omitted" data-file="india_singapore_arbitration.png" aria-label="Voldgift i Singapore"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Business Standard</figcaption><!--teach:img <img src="assets/india_singapore_arbitration.png" alt="Voldgift i Singapore" style="max-height:480px;max-width:90%"> --></figure>
+      <p class="src" style="text-align:right">Business Standard</p>
+    </section>
+
+    <!-- ===== Løsning 3: Langsiktige relasjoner ===== -->
+    <section class="center"><h2>Løsning 3: Langsiktige relasjoner</h2></section>
+
+    <section>
+      <h2>Måter å drive forretning i India på</h2>
+      <ol>
+        <li>Unngå «forsinket utveksling»</li>
+        <li>Angi en utenlandsk jurisdiksjon i kontrakten</li>
+        <li><strong>Bygg et langsiktig forhold med Unitech</strong></li>
+        <li>Finn partnere med godt omdømme</li>
+        <li>Kjøp Unitech (vertikal integrasjon)</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Spilltre</h2>
+      <img src="assets/india_telenor_game.png" alt="Spilltre: Telenor og Unitech" style="max-height:520px;max-width:90%">
+    </section>
+
+    <section>
+      <h2>Verdien av et langsiktig forhold</h2>
+      <ul>
+        <li>Anta at Unitech og Telenor har utviklet et langsiktig forhold</li>
+        <li>I fremtiden vil det være mange muligheter for samarbeid</li>
+        <li>Hvis Unitech ikke leverer lisensene, vil forholdet bli ødelagt</li>
+        <li>Hvis forholdet er verdifullt vil Unitech ha insentiver til å levere lisensen</li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <p class="big">Gjentatt spill og relasjonelle kontrakter</p>
+      <p class="caption muted">Kursboka: <a href="../book.html#omdomme"><em>Kapittel 9: Omdømme og gjentatte interaksjoner</em></a> · <a href="../book.html#forretninger-uten-kontrakter"><em>Kapittel 16: Forretninger uten kontrakter</em></a></p>
+    </section>
+
+    <section>
+      <h2>Spilltre</h2>
+      <img src="assets/india_telenor_game.png" alt="Spilltre: Telenor og Unitech" style="max-height:520px;max-width:90%">
+    </section>
+
+    <section>
+      <h2>Forutsetninger</h2>
+      <p><strong>Anta at det for hver lisens gjelder:</strong></p>
+      <ul>
+        <li>Telenor investerer <strong>100</strong></li>
+        <li>Unitech skaffer lisensen til en kostnad på <strong>50</strong></li>
+        <li>Lisensen gir <strong>250</strong> i verdi — Telenor får <strong>150</strong>, Unitech får <strong>100</strong></li>
+        <li>Unitech tjener dermed netto <strong>100 − 50 = 50</strong> per lisens</li>
+        <li>Med <strong>90 %</strong> sannsynlighet dukker det opp en ny lisens å samarbeide om</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Et gjentatt spill</h2>
+      <img src="assets/india_telenor_repeated.png" alt="Gjentatt spill: Telenor og Unitech" style="max-height:520px;max-width:90%">
+    </section>
+
+    <section>
+      <h2>Strategier</h2>
+      <p><strong>Anta at Telenor investerer i</strong></p>
+      <ul>
+        <li>Lisens 2 hvis Unitech har levert Lisens 1</li>
+        <li>Lisens 3 hvis Unitech har levert Lisens 1 og 2</li>
+        <li>Lisens 4 hvis Unitech har levert Lisens 1, 2 og 3</li>
+        <li>Lisens 5 hvis Unitech har levert Lisens 1, 2, 3 og 4</li>
+        <li>…</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Verdien av forholdet for Unitech</h2>
+      <p>Hvis Unitech alltid leverer lisensen, tjener de</p>
+      <ul>
+        <li>50 fra Lisens 1</li>
+        <li>50 fra Lisens 2 med 90 % sannsynlighet</li>
+        <li>50 fra Lisens 3 med 90 % × 90 % sannsynlighet</li>
+        <li>50 fra Lisens 4 med 90 % × 90 % × 90 % sannsynlighet</li>
+        <li>…</li>
+      </ul>
+      <p>Totalt</p>
+      <p class="eq">50 + 0,9 × 50 + 0,9² × 50 + 0,9³ × 50 + …</p>
+      <p class="eq">= (1 / (1 − 0,9)) × 50 = 500</p>
+    </section>
+
+    <section>
+      <h2>Et gjentatt spill</h2>
+      <img src="assets/india_telenor_repeated.png" alt="Gjentatt spill: Telenor og Unitech" style="max-height:520px;max-width:90%">
+    </section>
+
+    <!-- Mentimeter: har Unitech insentiver til å levere Lisens 1? → Svar (Ja) -->
+    <section><div class="pollmount" data-poll="relasjon_levere_lisens1"></div></section>
+
+    <section>
+      <h2>Svar</h2>
+      <ul>
+        <li>Ja</li>
+        <li>Ved å ikke levere kan Unitech stjele de 100 i stedet for å tjene netto 50 — en engangsgevinst på <strong>50</strong></li>
+        <li>Men da mister Unitech forholdet til Telenor</li>
+        <li>Dette tapet tilsvarer <span class="eq" style="display:inline">0,9 × 50 + 0,9² × 50 + … = 450</span></li>
+        <li>Siden 50 &lt; 450, foretrekker Unitech å levere Lisens 1</li>
+      </ul>
+    </section>
+
+    <!-- Mentimeter: har Unitech insentiver til å levere Lisens 2? → Svar (Ja) -->
+    <section><div class="pollmount" data-poll="relasjon_levere_lisens2"></div></section>
+
+    <section>
+      <h2>Svar</h2>
+      <ul>
+        <li>Ja</li>
+        <li>Ved å ikke levere kan Unitech stjele de 100 i stedet for å tjene netto 50 — en engangsgevinst på <strong>50</strong></li>
+        <li>Men da mister Unitech forholdet til Telenor</li>
+        <li>Dette tapet tilsvarer <span class="eq" style="display:inline">0,9 × 50 + 0,9² × 50 + … = 450</span></li>
+        <li>Siden 50 &lt; 450, foretrekker Unitech å levere Lisens 2</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Når fungerer en relasjonell kontrakt?</h2>
+      <p>Dette fungerer så lenge:</p>
+      <p class="eq">gevinst ved å bryte avtalen &lt; forventet verdi av forholdet</p>
+      <p class="eq"><span style="color:#d33">50</span> &lt; <span style="color:#2a2">0,9</span> × <span style="color:#26c">50</span> + <span style="color:#2a2">0,9</span>² × <span style="color:#26c">50</span> + …</p>
+      <p>En relasjonell kontrakt er derfor mer sannsynlig hvis:</p>
+      <ol>
+        <li>Den kortsiktige gevinsten ved å bryte avtalen (<span style="color:#d33">50</span>) er lav</li>
+        <li>Sannsynligheten for en ny samarbeidsmulighet (<span style="color:#2a2">0,9</span>) er høy</li>
+        <li>Verdien av samarbeid (<span style="color:#26c">50</span>) er høy</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Når fungerer en relasjonell kontrakt?</h2>
+      <p>Dette fungerer så lenge:</p>
+      <p class="eq">gevinst ved å bryte avtalen &lt; forventet verdi av forholdet</p>
+      <p class="eq"><span style="color:#d33">50</span> &lt; <span style="color:#2a2">0,9</span> × <span style="color:#26c">50</span> + <span style="color:#2a2">0,9</span>² × <span style="color:#26c">50</span> + …</p>
+      <p>Derfor er en relasjonell kontrakt mer sannsynlig å fungere hvis:</p>
+      <ol>
+        <li>Unitechs gevinst ved å ikke levere lisensen (<span style="color:#d33">50</span>) er lav</li>
+        <li>Sannsynligheten for en ny lisens (<span style="color:#2a2">0,9</span>) er høy</li>
+        <li>Verdien av Unitech + Telenor-samarbeidet (<span style="color:#26c">50</span>) er høy</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Relasjonelle kontrakter</h2>
+      <ul>
+        <li>I forretningsrelasjoner er den foretrukne løsningen på et brutt løfte en form for gjengjeldelse, ikke en rettssak</li>
+        <li>For å sikre samarbeid i langsiktige relasjoner, bruker partene ofte uformelle midler i stedet for håndhevbare regler</li>
+      </ul>
+      <table style="margin:0 auto">
+        <thead>
+          <tr><th>Problem i kontraktsinngåelse</th><th>Typisk gjengjeldelse</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Manglende betaling av fakturaer</td><td>Suspensjon av leveranse</td></tr>
+          <tr><td>Sen levering</td><td>Forsinket betaling</td></tr>
+          <tr><td>Dårlig ytelse</td><td>Delvis betaling</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Hva om det er nøyaktig tre lisenser?</h2>
+      <img src="assets/india_telenor_repeated_finite.png" alt="Gjentatt spill med tre lisenser" style="max-height:440px;max-width:90%">
+      <p>Etter Lisens 3 er det ingen flere muligheter for samarbeid mellom Unitech og Telenor</p>
+    </section>
+
+    <!-- Mentimeter: hvor mange lisenser vil de samarbeide om? → Svar: 0 -->
+    <section><div class="pollmount" data-poll="relasjon_antall_lisenser"></div></section>
+
+    <section>
+      <h2>Svar: 0</h2>
+      <ul>
+        <li>Siden det ikke er flere muligheter for samarbeid etter Lisens 3, er forholdet mellom Unitech og Telenor ikke lenger verdifullt</li>
+        <li>Derfor har Unitech ingen insentiver til å levere Lisens 3</li>
+        <li>Når dette er kjent, vil Telenor ikke investere i Lisens 3</li>
+        <li>Siden de ikke vil samarbeide om Lisens 3, vil deres forhold ikke ha noen verdi etter Lisens 2</li>
+        <li>Da har Unitech ingen insentiver til å levere Lisens 2</li>
+        <li>Da vil Telenor ikke investere i Lisens 2</li>
+        <li>Da vil deres forhold ikke ha noen verdi etter Lisens 1</li>
+        <li>Da har Unitech ingen insentiver til å levere Lisens 1</li>
+        <li>Da vil Telenor ikke investere i Lisens 1</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Stemmer teorien?</h2>
+      <p>I laboratorieeksperimenter samarbeider folk ofte i spill som gjentas kun et visst antall ganger, selv om teorien over forutsier at de ikke vil. Derfor kan det i praksis være at Telenor og Unitech for eksempel vil samarbeide om de første to lisensene.</p>
+    </section>
+
+    <section>
+      <h2>Sluttspillproblemet</h2>
+      <ul>
+        <li>Selv langvarige relasjoner kan ta slutt</li>
+        <li>Nær slutten forverres ofte forretningsforhold</li>
+        <li>Så lenge forholdet forblir sterkt, har partene lite behov for en kontrakt</li>
+        <li>Men de trenger en formell kontrakt mot slutten av forholdet</li>
+      </ul>
+    </section>
+
+    <section>
+      <figure class="img-omitted" data-file="india_14bn.png" aria-label="Firstpost-oppslag"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Firstpost</figcaption><!--teach:img <img src="assets/india_14bn.png" alt="Firstpost-oppslag" style="max-height:360px;max-width:90%"> --></figure>
+      <blockquote>Telenor felt that they «didn't have a future» with their current tie up and has sought «indemnity and compensation» from their Indian counterparts.</blockquote>
+      <p class="src" style="text-align:right">Firstpost</p>
+    </section>
+
+    <section>
+      <h2>Relasjonelle kontrakter i India</h2>
+      <ul>
+        <li>Relasjoner er alltid viktige i forretningslivet</li>
+        <li>Men spesielt viktige hvis du ikke kan stole på formelle kontrakter</li>
+      </ul>
+      <p>Er forretningsrelasjoner spesielt viktige i India?</p>
+    </section>
+
+    <section>
+      <img src="assets/india_business_meeting.jpg" alt="Forretningsmøte i India" style="max-height:340px;max-width:90%">
+      <blockquote>«India is a collective culture which means <strong>relationships are the number one factor in success</strong>, and building relationships takes time. Many who see India as a short-term transaction opportunity can find success, but not for long as someone with a better price comes along. A better strategy is to aim for longer success through a focus on building relationships.»</blockquote>
+      <p class="src" style="text-align:right">intoindia.blog</p>
+    </section>
+
+    <section>
+      <img src="assets/india_businessindia.jpg" alt="Forretningskultur i India" style="max-height:320px;max-width:90%">
+      <blockquote>«India is a relationship market. Contrary to the norm in many Western countries, where personal relationships are often considered to be casual, <strong>relationships in India are veritable pillars of the business transaction</strong>, and highly based on trust and continual cultivation. Building positive, lasting, productive relationships with your Indian counterparts and colleagues create a strong foundation for success in the Indian market.»</blockquote>
+      <p class="src" style="text-align:right">globalbusinessculture.com</p>
+    </section>
+
+    <section>
+      <h2>Den ultimate langsiktige relasjonen: Familie</h2>
+      <img src="assets/india_family.jpg" alt="Familie" style="max-height:420px;max-width:90%">
+      <ul><li>Opptil 70 % av forretningene i India er familieeid</li></ul>
+    </section>
+
+    <section>
+      <h2>Det ultimate langsiktige forholdet: Familie</h2>
+      <img src="assets/india_family.jpg" alt="Familie" style="max-height:360px;max-width:90%">
+      <blockquote>«Når man utvikler et nytt forretningspartnerskap, ser indere det som å ønske et nytt medlem velkommen i familien»</blockquote>
+      <p class="src" style="text-align:right">mybusiness.com.au</p>
+    </section>
+
+    <section class="center">
+      <blockquote>These social business networks […] tend to create a handicap for foreign businesses that do not have appropriate connections</blockquote>
+      <p class="src" style="text-align:right">Berger et al (2020)</p>
+    </section>
+
+    <!-- ===== Diskusjonsspørsmål ===== -->
+    <section class="center"><h2>Diskusjonsspørsmål</h2></section>
+
+    <!-- Mentimeter: liten eller stor lisens først? → Diskusjon + eksempelsvar -->
+    <section><div class="pollmount" data-poll="relasjon_liten_stor"></div></section>
+
+    <section>
+      <h2>Eksempel på svar: Liten lisens</h2>
+      <ul>
+        <li>Anta at verdien av det fremtidige forholdet med Telenor for Unitech er 200</li>
+        <li>Da vil Unitech ha insentiver til å stjele de investerte pengene i stedet for å levere lisensen hvis
+          <p class="eq">penger investert av Telenor &gt; 200 − kostnad for lisensen</p>
+        </li>
+        <li>I en stor lisens vil Telenor investere mye, og kostnaden for lisensen er høy</li>
+        <li>Begge disse faktorene gjør det mer fristende for Unitech å stjele de investerte pengene</li>
+        <li>Derfor bør Telenor stole mindre på Unitech i en stor lisens</li>
+        <li>Det er bedre å velge en liten lisens</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Økt konkurranse i indisk telekom fører til redusert profitt</h2>
+      <figure class="img-omitted" data-file="india_telecom.png" aria-label="Økt konkurranse i indisk telekom"><figcaption>Bilde utelatt i åpen versjon · Logoer: indiske teleoperatører (Airtel, Jio, BSNL m.fl.)</figcaption><!--teach:img <img src="assets/india_telecom.png" alt="Økt konkurranse i indisk telekom" style="max-height:480px;max-width:90%"> --></figure>
+    </section>
+
+    <!-- Mentimeter: mer eller mindre tillit ved økt konkurranse? → Diskusjon + eksempelsvar -->
+    <section><div class="pollmount" data-poll="relasjon_konkurranse"></div></section>
+
+    <section>
+      <h2>Eksempel på svar: Mindre</h2>
+      <ul>
+        <li>Anta at økt konkurranse reduserer fortjenesten fra hver lisens fra 100 til 50 (og Unitech og Telenor deler fortjenesten)</li>
+        <li>Da vil Unitech tjene 25 per lisens, og verdien av forholdet med Telenor er
+          <p class="eq">25 × 0,9 + 25 × 0,9² + … = 225</p>
+        </li>
+        <li>Dette er mye lavere enn 450, verdien når fortjenesten er 100</li>
+        <li>Siden forholdet nå er mindre verdifullt, er Unitech mer fristet til å stjele de investerte pengene</li>
+        <li>Telenor bør stole mindre på Unitech</li>
+      </ul>
+    </section>
+
+    <!-- Poll er selvforklarende: relasjon_startkostnad har spørsmålet, startkostnad-
+         scenarioet (desc) og begge alternativ; eget «Hvordan sette opp partnerskapet»-
+         oppsett-slide fjernet som overflødig. → eksempelsvar -->
+    <section><div class="pollmount" data-poll="relasjon_startkostnad"></div></section>
+
+    <section>
+      <h2>Eksempel på svar: Begge betaler 50</h2>
+      <ul>
+        <li>Hvis samarbeidet deres er vellykket, spiller det ingen rolle:
+          <ul><li>Å få 5 mer i fortjeneste per lisens gir <span class="eq" style="display:inline">5 + 0,9 × 5 + 0,9² × 5 + … = 50</span></li></ul>
+        </li>
+        <li>Men det er mindre sannsynlig at Unitech kan stoles på hvis Telenor betaler alle startkostnadene:
+          <ul>
+            <li>Ved å få 5 mindre i fortjeneste er verdien av forholdet for Unitech lavere</li>
+            <li>De har dermed mindre insentiver til å levere lisensene</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Måter å drive forretning i India på</h2>
+      <ol>
+        <li>Unngå «forsinket utveksling»</li>
+        <li>Angi en utenlandsk jurisdiksjon i kontrakten</li>
+        <li>Bygg et langsiktig forhold med Unitech</li>
+        <li><strong>Finn partnere med et godt omdømme</strong></li>
+        <li>Kjøp Unitech (vertikal integrasjon)</li>
+      </ol>
+    </section>
+
+    <!-- ===== Løsning 4: Omdømme ===== -->
+    <section class="center"><h2>Løsning 4: Omdømme</h2>
+      <p class="caption muted">Kursboka: <a href="../book.html#omdomme"><em>Kapittel 9: Omdømme og gjentatte interaksjoner</em></a></p>
+    </section>
+
+    <section>
+      <h2>Omdømme</h2>
+      <ul>
+        <li>Telenor kan kontakte andre selskaper som har samarbeidet med Unitech</li>
+        <li>Hvis deres erfaring har vært god, er det et godt tegn</li>
+      </ul>
+      <p><strong>Problemer:</strong></p>
+      <ul>
+        <li>Det er ikke sikkert at selskapene vil være ærlige</li>
+        <li>At andre selskaper har hatt en god opplevelse med Unitech, betyr ikke nødvendigvis at Telenor vil få en god opplevelse</li>
+      </ul>
+    </section>
+
+    <!-- ===== Gir omdømme Unitech insentiver? ===== -->
+    <section class="center"><h2>Gir omdømme Unitech insentiver?</h2></section>
+
+    <section>
+      <h2>Spilltre</h2>
+      <img src="assets/india_telenor_game.png" alt="Spilltre: Telenor og Unitech" style="max-height:520px;max-width:90%">
+    </section>
+
+    <section>
+      <h2>Omdømme</h2>
+      <ul>
+        <li>Anta at Telenor på en troverdig måte kan informere andre selskaper om at Unitech har brutt sitt løfte</li>
+        <li>Da kan andre selskaper være tilbakeholdne med å samarbeide med Unitech</li>
+        <li>Forstår Unitech dette, kan de være villige til å levere lisensen for å ikke miste sitt omdømme</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Anta at Unitechs omdømme er verdt 200</h2>
+      <img src="assets/india_reputation.png" alt="Spilltre med omdømme verdt 200" style="max-height:500px;max-width:90%">
+      <p>Da har Unitech insentiver til å levere lisensen</p>
+    </section>
+
+    <section>
+      <h2>Når fungerer omdømme?</h2>
+      <ul>
+        <li>Telenor må ha insentiver til å straffe Unitech ved å informere markedet om deres oppførsel</li>
+        <li>Alternativt kan fremtidige samarbeidspartnere ha insentiver til å spørre Telenor om deres erfaring</li>
+        <li>Markedet må stole på Telenors informasjon</li>
+      </ul>
+      <p><strong>Potensielt problem:</strong> Unitech kan opprettholde flere «omdømmer». For eksempel, hvis Unitech svikter et utenlandsk firma, kan det hende det ikke påvirker hvordan lokale selskaper ser på Unitech som pålitelig.</p>
+    </section>
+
+    <section class="center">
+      <blockquote>«In Indian business, trust is more often established through personal relationships than through legal contracts or a company's reputation»</blockquote>
+      <p class="src" style="text-align:right">expatarrivals.com</p>
+    </section>
+
+    <section>
+      <h2>Måter å drive forretning i India på</h2>
+      <ol>
+        <li>Unngå «forsinket utveksling»</li>
+        <li>Angi en utenlandsk jurisdiksjon i kontrakten</li>
+        <li>Bygg et langsiktig forhold med Unitech</li>
+        <li>Finn partnere med et godt omdømme</li>
+        <li><strong>Kjøp Unitech (vertikal integrasjon)</strong></li>
+      </ol>
+    </section>
+
+    <!-- ===== Løsning 5: Vertikal integrasjon ===== -->
+    <section class="center"><h2>Løsning 5: Vertikal integrasjon</h2></section>
+
+    <section>
+      <h2>Vertikal integrasjon</h2>
+      <img src="assets/india_unitech.png" alt="Unitech" style="max-height:300px;max-width:90%">
+      <ul>
+        <li>Telenor kan kjøpe Unitech</li>
+        <li>Da kan Telenor (med Unitechs lokale ekspertise) direkte skaffe lisensen</li>
+        <li>Da trenger ikke Telenor en kontrakt</li>
+      </ul>
+      <p><em>NB: I praksis ville dette ikke ha fungert, siden Telenor — som et utenlandsk selskap — ikke kunne ha skaffet lisensen direkte.</em></p>
+    </section>
+
+    <section>
+      <h2>Eksempel: Telenor kjøpte Thailands Dtac på 2000-tallet</h2>
+      <figure class="img-omitted" data-file="india_dtac.png" aria-label="Dtac"><figcaption>Bilde utelatt i åpen versjon · Logo: dtac (Total Access Communication)</figcaption><!--teach:img <img src="assets/india_dtac.png" alt="Dtac" style="max-height:480px;max-width:90%"> --></figure>
+    </section>
+
+    <section class="center">
+      <p>Boehm og Oberfield (2020) fant at</p>
+      <ul style="display:inline-block;text-align:left">
+        <li>I indiske delstater med tregere domstoler er selskaper mer vertikalt integrerte</li>
+        <li>Dette gjaldt spesielt bransjer som er mer avhengige av relasjoner</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Indias mest suksessrike selskap: Tata</h2>
+      <figure class="img-omitted" data-file="india_tata.png" aria-label="Tata"><figcaption>Bilde utelatt i åpen versjon · Logo: Tata Group</figcaption><!--teach:img <img src="assets/india_tata.png" alt="Tata" style="max-height:500px;max-width:90%"> --></figure>
+      <p>Forskjellige Tata-selskaper kan samarbeide med hverandre uten behov for håndhevbare kontrakter</p>
+    </section>
+
+    <section>
+      <h2>Tata er en familieeid virksomhet</h2>
+      <img src="assets/india_tata_family.jpg" alt="Bombay House – Tatas hovedkontor" style="max-height:520px;max-width:90%">
+      <p class="src">Foto: AroundTheGlobe / Wikimedia Commons (CC BY-SA 3.0)</p>
+    </section>
+
+    <!-- ===== Oppsummering ===== -->
+    <section class="center"><h2>Oppsummering</h2></section>
+
+    <section>
+      <h2>Oppsummering</h2>
+      <img src="assets/india_india_market.jpg" alt="India-markedet" style="max-height:500px;max-width:90%">
+      <p>India er en raskt voksende økonomi selv om det er blant landene i verden hvor det er vanskeligst å håndheve kontrakter.</p>
+    </section>
+
+    <section>
+      <h2>Oppsummering</h2>
+      <img src="assets/india_india_market.jpg" alt="India-markedet" style="max-height:360px;max-width:90%">
+      <ul>
+        <li>Det er mulig å drive forretning uten formelle kontrakter</li>
+        <li>Men du kan ikke følge de samme forretningspraksisene som i Norge</li>
+      </ul>
+    </section>
+
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();   // adds the "Vis transkript" toggle when the deck has a transcript
+</script>
+</body>
+</html>

@@ -1,0 +1,536 @@
+{
+  "course": {
+    "code": "",
+    "title": "Rettsøkonomi",
+    "credits": "7,5 studiepoeng",
+    "program": "Bachelor — valgkurs",
+    "semester": "Høst 2026",
+    "instructor": "Henrik Sigstad",
+    "meeting": "Mandager 10:00–11:45, Oslo B2-010",
+    "tagline": "Grunnleggende utfordringer virksomheter møter når de opererer i rettslig komplekse omgivelser."
+  },
+  "logistics": {
+    "exam": {
+      "date": "2026-11-24",
+      "start": "14:00",
+      "end": "17:00",
+      "form": "Written digital School Exam",
+      "tool": "WiseFlow (FLOWlock)",
+      "exam_code": "Rettsøkonomi1",
+      "duration_hours": 3,
+      "confirmed": true,
+      "form_display": "Skriftlig digital skoleeksamen (WISEflow, FLOWlock)",
+      "aids": "En godkjent eksamenskalkulator, enkel kalkulator og én A4-side med egne notater (håndskrevet eller maskinskrevet, begge sider kan brukes)."
+    }
+  },
+  "solutions": {
+    "mode": "by_date"
+  },
+  "ovinger": [
+    {
+      "n": 1,
+      "slug": "tyveri",
+      "discuss": 2,
+      "solution": 3,
+      "release": "2026-08-18",
+      "solution_released": true,
+      "slides": "decks/oving1.html",
+      "solution_slides": "decks/oving1_solution.html"
+    },
+    {
+      "n": 2,
+      "slug": "skatteunndragelse",
+      "discuss": 3,
+      "solution": 4,
+      "solution_released": true,
+      "slides": "decks/oving2.html",
+      "solution_slides": "decks/oving2_solution.html"
+    },
+    {
+      "n": 3,
+      "slug": "beviskrav",
+      "discuss": 4,
+      "solution": 5,
+      "solution_released": true,
+      "slides": "decks/oving3.html",
+      "solution_slides": "decks/oving3_solution.html"
+    },
+    {
+      "n": 4,
+      "slug": "aml",
+      "discuss": 5,
+      "solution": 6,
+      "solution_released": true,
+      "slides": "decks/oving4.html",
+      "solution_slides": "decks/oving4_solution.html"
+    },
+    {
+      "n": 5,
+      "slug": "bareboat",
+      "discuss": 6,
+      "solution": 7,
+      "solution_released": true,
+      "slides": "decks/oving5.html",
+      "solution_slides": "decks/oving5_solution.html"
+    },
+    {
+      "n": 6,
+      "slug": "mna",
+      "discuss": 7,
+      "solution": 8,
+      "solution_released": true,
+      "slides": "decks/oving6.html",
+      "solution_slides": "decks/oving6_solution.html"
+    },
+    {
+      "n": 7,
+      "slug": "diamanter",
+      "discuss": 8,
+      "solution": 9,
+      "solution_released": true,
+      "slides": "decks/oving7.html",
+      "solution_slides": "decks/oving7_solution.html"
+    },
+    {
+      "n": 8,
+      "slug": "panama",
+      "discuss": 10,
+      "solution": 11,
+      "solution_released": true,
+      "slides": "decks/oving8.html",
+      "solution_slides": "decks/oving8_solution.html"
+    },
+    {
+      "n": 9,
+      "slug": "patenttroll",
+      "discuss": 11,
+      "solution": 12,
+      "solution_released": true,
+      "slides": "decks/oving9.html",
+      "solution_slides": "decks/oving9_solution.html"
+    },
+    {
+      "n": 10,
+      "slug": "megler-honorar",
+      "discuss": 14,
+      "solution": 15,
+      "solution_released": true,
+      "slides": "decks/oving10.html",
+      "solution_slides": "decks/oving10_solution.html"
+    }
+  ],
+  "oving_guidelines": {
+    "heading": "Slik svarer du",
+    "points": [
+      "Bruk konkrete eksempler som er relevante for spørsmålet. Hvis eksemplene dine er knyttet til den spesifikke saken som diskuteres, viser du at du ikke bare har memorert kursmaterialet, men at du har forstått det.",
+      "Det er en god idé å bruke konkrete numeriske eksempler for å tydeliggjøre poengene dine.",
+      "Bruk teorien som er diskutert i kurset eksplisitt. Hvis svaret ditt baserer seg på nytte-kostnadsanalyse, oppgi eksplisitt at du bruker nytte-kostnadsanalyse og forklar hvorfor det er relevant.",
+      "Oppgi eksplisitt forutsetningene bak analysen din. Oppgi gjerne også hvordan konklusjonene dine ville endres dersom forutsetningene ikke holder."
+    ]
+  },
+  "book": {
+    "draft_chapters": [],
+    "placeholder": "Dette kapitlet skrives ferdig og publiseres senere i semesteret."
+  },
+  "quicklinks": [
+    {
+      "label": "Kursbok",
+      "href": "book.html",
+      "desc": "Hele pensum – primær leseressurs til eksamen"
+    },
+    {
+      "label": "Lysbilder",
+      "href": "slides.html",
+      "desc": "Alle forelesningslysbilder med transkript og kapittelhenvisning"
+    },
+    {
+      "label": "Eksamensøvinger",
+      "href": "ovinger.html",
+      "desc": "Alle øvinger med datoer for gjennomgang og eksempelsvar"
+    },
+    {
+      "label": "Eksamen",
+      "href": "exams.html",
+      "desc": "Dato, hjelpemidler og øvelseseksamen"
+    },
+    {
+      "label": "AI-verktøy",
+      "href": "#ai",
+      "desc": "KI-studieassistent"
+    }
+  ],
+  "canvas_note": "Alt av kursinnhold — timeplan, lysbilder, eksamensøvinger og eksamensinfo — ligger på denne siden. Rettsøkonomi har ingen innleveringer; Canvas bruker vi til kunngjøringer (og som kursets offisielle kursrom), så følg med der for beskjeder.",
+  "exam": {
+    "past_exams": [
+      {
+        "label": "Øvelseseksamen – Lakselus",
+        "href": "exams/ovelseseksamen.html",
+        "src": "exams/ovelseseksamen/ovelseseksamen.org",
+        "solution_src": "exams/ovelseseksamen/ovelseseksamen_solution.org"
+      },
+      {
+        "label": "Øvelseseksamen – Strøm",
+        "href": "exams/strom.html",
+        "src": "exams/ovelseseksamen/strom.org",
+        "ai_resources": {
+          "note": "Det finnes ingen sensorveiledning til dette settet. Se i stedet:",
+          "links": [
+            {"href": "../decks/ki_losning_strom.html", "label": "KI-generert løsningsforslag (oppgave 3)"},
+            {"href": "../decks/ki_niva.html#strom", "label": "Graderte eksempelsvar A–D med Gemini Notebook-tilbakemelding (oppgave 3)"}
+          ]
+        }
+      },
+      {
+        "label": "Øvelseseksamen – Innbo",
+        "href": "exams/innbo.html",
+        "src": "exams/ovelseseksamen/innbo.org",
+        "ai_resources": {
+          "note": "Det finnes ingen sensorveiledning til dette settet. Se i stedet:",
+          "links": [
+            {"href": "../decks/ki_losning_innbo.html", "label": "KI-generert løsningsforslag (oppgave 3)"},
+            {"href": "../decks/ki_niva.html#innbo", "label": "Graderte eksempelsvar A–D med Gemini Notebook-tilbakemelding (oppgave 3)"}
+          ]
+        }
+      }
+    ],
+    "caveat": "Settene under er øvelseseksamener (Lakselus-oppgaven finnes også i boka). Tidligere ordinære eksamensoppgaver med sensorveiledning finner du i Canvas (Eksamen → Tidligere eksamensoppgaver). Bruk eventuell sensorveiledning først etter at du har løst settet selv."
+  },
+  "ai_tools": [
+    {
+      "label": "KI-studieassistent (Gemini Notebook)",
+      "href": "notebooklm/",
+      "desc": "En KI-assistent trent på kursmaterialet — for studier, generering av øvingsspørsmål og tilbakemelding på svar. Åpne for å laste ned kildefilene."
+    }
+  ],
+  "sessions": [
+    {
+      "n": 1,
+      "date": "2026-08-17",
+      "block": "A",
+      "title": "Introduksjon til rettsøkonomi",
+      "chapters": [
+        "1"
+      ],
+      "publish_now": true,
+      "slides": "decks/intro.html",
+      "reading": "lectures/01-intro/1intro",
+      "problem_set": null,
+      "solution": null
+    },
+    {
+      "n": 2,
+      "date": "2026-08-24",
+      "block": "A",
+      "title": "Strafferett: Narkotikasalg",
+      "chapters": [
+        "2",
+        "3",
+        "11",
+        "12"
+      ],
+      "slides_release": "2026-08-17",
+      "publish_now": true,
+      "slides": "decks/narkotika.html",
+      "slides_extra": [
+        {
+          "href": "decks/nka.html",
+          "label": "Nytte-kostnadsanalyse"
+        },
+        {
+          "href": "decks/app.html",
+          "label": "Kursappen"
+        }
+      ],
+      "reading": "lectures/02-criminal/1straff",
+      "deck_order": [
+        "decks/app.html",
+        "decks/narkotika.html",
+        "decks/oving1.html",
+        "decks/nka.html"
+      ]
+    },
+    {
+      "n": 3,
+      "date": "2026-08-31",
+      "block": "B",
+      "title": "Hvitvasking",
+      "chapters": [
+        "3",
+        "11",
+        "12"
+      ],
+      "slides": "decks/hvitvasking.html",
+      "reading": "lectures/03-aml/1ml",
+      "slides_release": "2026-08-24"
+    },
+    {
+      "n": 4,
+      "date": "2026-09-07",
+      "block": "B",
+      "title": "Antihvitvasking (AML)",
+      "chapters": [
+        "4",
+        "13"
+      ],
+      "slides": "decks/aml.html",
+      "reading": "lectures/03-aml/2aml"
+    },
+    {
+      "n": 5,
+      "date": "2026-09-14",
+      "block": "C",
+      "title": "Kontraktsrett",
+      "chapters": [
+        "5",
+        "14",
+        "15"
+      ],
+      "reading": "lectures/04-contract/1contract",
+      "slides": "decks/kontrakt.html"
+    },
+    {
+      "n": 6,
+      "date": "2026-09-21",
+      "block": "C",
+      "title": "Kontraktsrett (forts.)",
+      "reminder": "Bestem klasserepresentant i dag — trengs for mid-term underveisdialog (uke 39–41). Finnes ingen: be om en frivillig eller sett opp en referansegruppe (min. 3 studenter); gjennomfør tilbakemeldingsøkten og rapporter via Nettskjema (nettskjema.no/a/648557).",
+      "chapters": [
+        "14",
+        "15"
+      ],
+      "reading": "lectures/04-contract/1contract",
+      "slides": "decks/kontrakt.html",
+      "slides_extra": [
+        {
+          "href": "decks/aml.html",
+          "label": "AML (øving 4-løsning)"
+        },
+        {
+          "href": "decks/oving5.html",
+          "label": "Øving 5 (bareboat/innleie)"
+        },
+        {
+          "href": "decks/india.html",
+          "label": "Case: Forretninger i India"
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "date": "2026-09-28",
+      "block": "C",
+      "title": "Case: Forretninger i India",
+      "chapters": [
+        "6",
+        "16"
+      ],
+      "reading": "lectures/04-contract/2india",
+      "slides": "decks/india.html",
+      "slides_extra": [
+        {
+          "href": "decks/oving5_solution.html",
+          "label": "Øving 5-løsning (bareboat/innleie)"
+        },
+        {
+          "href": "decks/oving6.html",
+          "label": "Øving 6 (oppkjøp/M&A) — diskusjon og hint"
+        },
+        {
+          "href": "decks/klasserepresentant.html"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "date": "2026-10-05",
+      "block": "C",
+      "title": "Omdømme og anti-korrupsjon",
+      "chapters": [
+        "6",
+        "16"
+      ],
+      "reading": "lectures/04-contract/4omdomme",
+      "slides": "decks/omdomme.html",
+      "slides_extra": [
+        {
+          "href": "decks/romania.html"
+        },
+        {
+          "href": "decks/evaluering.html",
+          "label": "Midtveisevaluering (QR)"
+        },
+        {
+          "href": "decks/mna_feedback_demo.html",
+          "label": "Gemini Notebook-tilbakemeldingsdemo (M&A)"
+        },
+        {
+          "href": "decks/oving6_solution.html",
+          "label": "Øving 6-løsning (oppkjøp/M&A)"
+        },
+        {
+          "href": "decks/oving7.html",
+          "label": "Øving 7 (diamanter)"
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "date": "2026-10-12",
+      "block": "D",
+      "title": "Omdømme og anti-korrupsjon (forts.)",
+      "chapters": [
+        "7",
+        "17"
+      ],
+      "reading": "lectures/05-litigation/1process",
+      "slides": "decks/romania.html",
+      "slides_extra": [
+        {
+          "href": "decks/oving7_solution.html",
+          "label": "Øving 7-løsning (diamanthandel)"
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "date": "2026-10-19",
+      "block": "D",
+      "title": "Anti-korrupsjon (avsluttet), Øving 8 (Panama) & Sivilprosess",
+      "chapters": [
+        "18"
+      ],
+      "reading": "lectures/05-litigation/2rokke",
+      "problem_set": null,
+      "solution": null,
+      "slides": "decks/prosess.html",
+      "slides_extra": [
+        {
+          "href": "decks/romania.html",
+          "label": "Anti-korrupsjon (avsluttet)"
+        },
+        {
+          "href": "decks/oving8.html",
+          "label": "Øving 8 — Panama (problem + hint)"
+        }
+      ],
+      "deck_order": [
+        "decks/romania.html",
+        "decks/oving8.html",
+        "decks/prosess.html"
+      ]
+    },
+    {
+      "n": 11,
+      "date": "2026-10-26",
+      "block": "D",
+      "title": "Case: Minoritetsvern i aksjeselskaper",
+      "chapters": [
+        "19"
+      ],
+      "reading": "lectures/05-litigation/3lawyer",
+      "problem_set": null,
+      "solution": null,
+      "slides": "decks/rokke.html",
+      "slides_extra": [
+        {
+          "href": "decks/oving8_solution.html",
+          "label": "Øving 8 — Panama (eksempelsvar)"
+        },
+        {
+          "href": "decks/prosess.html",
+          "label": "Sivilprosess (avsluttet)"
+        },
+        {
+          "href": "decks/oving9.html",
+          "label": "Øving 9 — Patenttroll (problem + hint)"
+        }
+      ],
+      "deck_order": [
+        "decks/oving8_solution.html",
+        "decks/prosess.html",
+        "decks/oving9.html",
+        "decks/rokke.html"
+      ]
+    },
+    {
+      "n": 12,
+      "date": "2026-11-02",
+      "block": "D",
+      "title": "Minoritetsvern i aksjeselskaper (avsluttet) + eksamensøving 9 (patenttroll)",
+      "chapters": [],
+      "reading": null,
+      "problem_set": null,
+      "solution": null,
+      "slides": "decks/oving9_solution.html",
+      "slides_extra": [
+        {
+          "href": "decks/rokke.html",
+          "label": "Minoritetsvern / Røkke-saken (avsluttet)"
+        }
+      ],
+      "deck_order": [
+        "decks/oving9_solution.html",
+        "decks/rokke.html"
+      ]
+    },
+    {
+      "n": 13,
+      "date": "2026-11-09",
+      "block": "D",
+      "title": "Markedet for advokattjenester",
+      "chapters": [],
+      "reading": null,
+      "problem_set": null,
+      "solution": null,
+      "slides": "decks/advokat.html"
+    },
+    {
+      "n": 14,
+      "date": "2026-11-11",
+      "block": "D",
+      "title": "Eksamensøving 10 (meglerhonorar) + oppsamling",
+      "chapters": [],
+      "reading": null,
+      "problem_set": null,
+      "solution": null,
+      "slides": "decks/oppsummering.html",
+      "slides_extra": [
+        {"href": "decks/kursevaluering.html", "label": "Kursevaluering"},
+        {"href": "decks/advokat.html", "label": "Markedet for advokattjenester (forts.)"},
+        {"href": "decks/oving10.html", "label": "Eksamensøving 10: Meglerhonorar"}
+      ],
+      "deck_order": ["decks/kursevaluering.html", "decks/advokat.html", "decks/oving10.html", "decks/oppsummering.html"],
+      "reminders": [
+        "Flyttet/ekstra forelesning onsdag 11. november kl. 10:00–11:45 i rom B2-060 (onsdag i stedet for vanlig mandag, og annet rom enn vanlige B2-010). NB: tiden ble flyttet fra 08:00 til 10:00.",
+        "📋 Sett av ~5 min i starten til den offisielle kursevalueringen. Vis kursevaluering-dekket, be studentene finne den PERSONLIGE lenken i e-posten sin (ikke én felles lenke — hver student får sin egen; sjekk også søppelpost), og gå deretter unna / se bort så det føles anonymt. Din egen lærer-lenke teller ikke. (the English course-evalueringen er ennå ikke sendt ut per 2026-11-10.)"
+      ]
+    },
+    {
+      "n": 15,
+      "date": "2026-11-16",
+      "block": "E",
+      "title": "Eksamensøving med KI",
+      "chapters": [],
+      "reading": null,
+      "slides": "decks/ki_eksamen.html",
+      "slides_extra": [
+        {"href": "decks/oppsummering.html", "label": "Oppsummering av kurset (forts., lysbilde 22–32)"},
+        {"href": "decks/oving10_solution.html", "label": "Øving 10-løsning (meglerhonorar)"}
+      ],
+      "deck_order": [
+        "decks/oppsummering.html",
+        "decks/ki_eksamen.html",
+        "decks/oving10_solution.html"
+      ],
+      "problem_set": null,
+      "solution": null
+    }
+  ],
+  "blocks": {
+    "A": "Grunnlag og økonomisk kriminalitet",
+    "B": "Antihvitvasking og compliance",
+    "C": "Kontrakter og håndhevelse",
+    "D": "Tvisteløsning",
+    "E": "Eksamensforberedelse og gjennomgang"
+  }
+}

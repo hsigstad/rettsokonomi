@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksamensøving 9: Patenttroll — løsning · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<!-- Eksamensøving 9, Patenttroll — SOLUTION deck (full gjennomgang, vises løsningsuka).
+     Truly gated: filen holdes utenfor decks/ til øvingens solution_released flippes.
+     Reveal port av assignments/questions/patenttroll_solution.org. Ingen poller,
+     ingen supabase/poll.js — lean script som oving1_solution.html. Ingen figurer. -->
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Cover: full-bleed hero image (shared with the hint deck) + overlaid title card -->
+    <section class="cover" data-background-image="assets/oving9-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard">
+        <div class="course">Rettsøkonomi · Eksamensøving 9 — løsning</div>
+        <h1>Patenttroll</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Case</h2>
+      <p>Den norske teknologibedriften <strong>TechNor AS</strong> utvider til USA og mottar et søksmålsvarsel fra patenttrollet <strong>IP Holdings</strong>, som krever en stor lisensavgift for et patent marginalt relatert til produktene. TechNor tror de vil vinne en rettssak, men frykter kostnadene.</p>
+    </section>
+
+    <!-- ===================== Oppgave 1 ===================== -->
+    <section class="center">
+      <h2>Oppgave 1</h2>
+      <p class="big">Under hvilke forutsetninger har TechNor rett i at trusselen ikke er troverdig?</p>
+    </section>
+
+    <section class="dense">
+      <h2>Uten omdømme-effekter</h2>
+      <p>La <span class="eq" style="display:inline">P</span> = sannsynligheten for at IP Holdings vinner og <span class="eq" style="display:inline">V</span> = verdien av å vinne. IP Holdings går til sak bare om de forventer å tjene på det. Verdien av å gå til sak er</p>
+      <p class="eq">PV − IP Holdings' saksomkostninger</p>
+      <p>Siden saken er i USA bærer IP Holdings sine egne kostnader uansett utfall. Trusselen er <strong>troverdig hvis denne verdien er positiv</strong>.</p>
+      <p>Trusselen er altså mer troverdig når:</p>
+      <ul>
+        <li>sannsynligheten <span class="eq" style="display:inline">P</span> for at IP Holdings vinner er høy,</li>
+        <li>lisensavgiften/erstatningen <span class="eq" style="display:inline">V</span> de får ved å vinne er høy,</li>
+        <li>IP Holdings' egne saksomkostninger er lave.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Med omdømme-effekter</h2>
+      <p>Et patenttroll har nytte av et <strong>omdømme</strong> for å gjennomføre søksmål mot ofre som ignorerer varslene. Da kan IP Holdings ha insentiv til å gå til sak <em>selv om verdien av saken er negativ</em> — for ikke å miste dette omdømmet.</p>
+      <p>Effekten er sterkere om varselet er gjort <strong>offentlig</strong>: vet ingen om varselet, får det ingen omdømmekonsekvens om IP Holdings avstår.</p>
+    </section>
+
+    <section>
+      <h2>Konklusjon Oppgave 1</h2>
+      <p>TechNor har rett i å ignorere varselet hvis</p>
+      <ul>
+        <li>verdien av søksmålet for IP Holdings er <strong>negativ</strong>, <em>og</em></li>
+        <li>varselet <strong>ikke</strong> er gjort offentlig (eller IP Holdings har rykte for ikke å gjøre alvor av truslene sine).</li>
+      </ul>
+    </section>
+
+    <!-- ===================== Oppgave 2 ===================== -->
+    <section class="center">
+      <h2>Oppgave 2</h2>
+      <p class="big">Hvilke faktorer avgjør forliksbeløpet TechNor kan forhandle seg fram til?</p>
+    </section>
+
+    <section>
+      <h2>Nash-forhandlinger</h2>
+      <p>Finn de to ytterpunktene:</p>
+      <p class="eq">IP Holdings' verdi av saken = PV − IP Holdings' saksomkostninger</p>
+      <p class="eq">TechNors kostnad ved saken = PV + TechNors saksomkostninger</p>
+      <p>Det første er det laveste IP Holdings vil akseptere; det andre er det høyeste TechNor vil betale. Nash sin forhandlingsløsning ligger midt mellom:</p>
+      <p class="eq" style="white-space:nowrap; font-size:1.05em">PV + (TechNors saksomkostninger − IP Holdings' saksomkostninger) / 2</p>
+    </section>
+
+    <section>
+      <h2>Fire faktorer</h2>
+      <ol>
+        <li>Sannsynligheten for at IP Holdings vinner <span class="eq" style="display:inline">(P)</span> — <strong>øker</strong> beløpet</li>
+        <li>Hva TechNor må betale hvis IP Holdings vinner <span class="eq" style="display:inline">(V)</span> — <strong>øker</strong> beløpet</li>
+        <li>TechNors saksomkostninger — <strong>øker</strong> beløpet</li>
+        <li>IP Holdings' saksomkostninger — <strong>reduserer</strong> beløpet</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Utvidelse: omdømme</h2>
+      <p>Går IP Holdings til sak, styrkes omdømmet deres for å gjøre alvor av truslene. Kall verdien av denne styrkingen <span class="eq" style="display:inline">K</span> (økt forlik de kan presse ut av framtidige ofre). Verdien av saken blir</p>
+      <p class="eq">PV − IP Holdings' saksomkostninger + K</p>
+      <p>og Nash-løsningen blir</p>
+      <p class="eq" style="white-space:nowrap; font-size:1.05em">PV + (TechNors saksomkostninger − IP Holdings' saksomkostninger + K) / 2</p>
+      <p>Forliket øker. Motsatt kan TechNor ønske et omdømme for <em>ikke</em> å være et lett bytte (et høyt forlik tiltrekker andre troll) — det styrker TechNors posisjon.</p>
+    </section>
+
+    <section>
+      <h2>Når er omdømme-effektene sterke?</h2>
+      <ol>
+        <li>Mange får vite om trusselen og utfallet (forlik eller rettssak).</li>
+        <li>Utfallet påvirker omdømmet mye.</li>
+        <li>Omdømme er viktig for partene — å gjøre alvor av truslene er selve forretningsmodellen til patenttroll; TechNors omdømme betyr mest om de har mange teknologier (og dermed kan bli offer mange ganger).</li>
+      </ol>
+      <p><strong>Asymmetrisk informasjon:</strong> TechNor vet ikke nøyaktig hvor mye IP Holdings verdsetter omdømmet. Tror TechNor effekten er lavere enn den er, kan de by for lavt — og partene ender i retten.</p>
+    </section>
+
+    <!-- ===================== Oppgave 3 ===================== -->
+    <section class="center">
+      <h2>Oppgave 3</h2>
+      <p class="big">Hvorfor er patenttroll mindre utbredt i Norge enn i USA?</p>
+    </section>
+
+    <section>
+      <h2>To regler som svekker patenttrollet</h2>
+      <p>TechNor vil aldri betale mer i forlik enn den forventede kostnaden ved rettssaken:</p>
+      <p class="eq">P(vinner)·(kostnad ved å vinne) + P(taper)·(kostnad ved å tape)</p>
+      <ul>
+        <li><strong>Taper betaler</strong> (Norge): kostnaden ved å vinne blir 0 — TechNor får dekket kostnadene i saker de vinner.</li>
+        <li><strong>Strengere patentkrav</strong> (Norge): vanskeligere for trollet å finne «vage» patenter nok relatert til teknologien ⇒ lav sannsynlighet for at TechNor taper.</li>
+      </ul>
+      <p>Samlet: lav betalingsvilje hos TechNor, og rettssaker blir dyrere for trollet (må også dekke motpartens kostnader). Forliksbeløpene blir lavere i Norge enn i USA.</p>
+    </section>
+
+    <section>
+      <h2>Talleksempel</h2>
+      <p>Saksomkostninger 10 for hver side (totalt 20), TechNor betaler 100 om de taper, P(IP Holdings vinner) = 20 %.</p>
+      <table>
+        <thead>
+          <tr><th>Regel</th><th style="white-space:nowrap">IP Holdings' verdi</th><th style="white-space:nowrap">TechNors kostnad</th><th style="white-space:nowrap">Forlik</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Hver betaler sine egne (USA)</td>
+            <td style="white-space:nowrap">0,2·100 − 10 = 10</td>
+            <td style="white-space:nowrap">0,2·100 + 10 = 30</td>
+            <td style="white-space:nowrap">(30+10)/2 = <strong>20</strong></td>
+          </tr>
+          <tr>
+            <td>Taper betaler (Norge)</td>
+            <td style="white-space:nowrap">0,2·100 − 0,8·20 = 4</td>
+            <td style="white-space:nowrap">0,2·100 + 0,2·20 = 24</td>
+            <td style="white-space:nowrap">(24+4)/2 = <strong>14</strong></td>
+          </tr>
+        </tbody>
+      </table>
+      <p>Taper-betaler styrker TechNors posisjon og svekker IP Holdings' ⇒ lavere forlik.</p>
+    </section>
+
+    <section>
+      <h2>Talleksempel: lavere sannsynlighet</h2>
+      <p>Strengere patentkrav i Norge kan også gi lavere P. Med P = 10 % (og taper betaler):</p>
+      <p class="eq">IP: 0,1·100 − 0,9·20 = −8 &nbsp;&nbsp; TechNor: 0,1·100 + 0,1·20 = 12 &nbsp;&nbsp; ⇒ forlik (−8+12)/2 = <strong>2</strong></p>
+      <p>IP Holdings' verdi er nå negativ — trusselen er ikke lenger troverdig (med mindre man legger til omdømme-effekter). Forliket presses helt ned.</p>
+    </section>
+
+    <section class="center">
+      <h2>Oppsummering</h2>
+      <p>Både <strong>taper-betaler-regelen</strong> og <strong>strengere patentkrav</strong> senker forliksbeløpet patenttroll kan oppnå i Norge — og gjør rettssaker dyrere for dem. Det kan forklare hvorfor patenttroll er mindre utbredt i Norge enn i USA.</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  Transcript.deck();
+</script>
+</body>
+</html>

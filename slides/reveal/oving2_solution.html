@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksamensøving 2: Skatteunndragelse — løsning · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- Eksamensøving 2, Skatteunndragelse — SOLUTION deck. Truly gated: file withheld
+     from decks/ until solution_released. Reveal port of the solution part of the
+     legacy beamer assignments/1crime_slides_Q2.org. -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Rettsøkonomi · Eksamensøving 2 — løsning</div>
+      <h1>Skatteunndragelse</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+    </section>
+
+    <section class="center">
+      <p class="big">Hvorfor burde stort beløp og vanskelig oppdagelse føre til økt straff? Forklar ved hjelp av økonomisk teori.</p>
+    </section>
+
+    <section>
+      <h2>En rasjonell kriminell</h2>
+      <p>En rasjonell person unndrar skatt hvis forventet gevinst er større enn forventet straff:</p>
+      <p class="eq">spart skatt · (1 − P) &gt; T · P</p>
+      <p>der P = sannsynligheten for å bli oppdaget og T = straffens strenghet.</p>
+      <p>For å avskrekke må straffen T derfor være høyere jo <strong>lavere</strong> P er.</p>
+    </section>
+
+    <section>
+      <h2>Vanskelig å oppdage ⇒ lav P ⇒ høyere straff</h2>
+      <table>
+        <thead><tr><th>Unndragelse</th><th>Spart skatt</th><th>Sannsynlighet for å bli oppdaget</th></tr></thead>
+        <tbody>
+          <tr><td>A</td><td>100 kr</td><td>10 %</td></tr>
+          <tr><td>B</td><td>100 kr</td><td>1 %</td></tr>
+        </tbody>
+      </table>
+      <p class="eq">A: 100 · 0,9 &lt; T · 0,1 ⇒ T &gt; 900</p>
+      <p class="eq">B: 100 · 0,99 &lt; T · 0,01 ⇒ T &gt; 9 900</p>
+      <p>Samme unndratte beløp, men B er vanskeligere å oppdage ⇒ krever mye høyere straff for å avskrekke.</p>
+    </section>
+
+    <section>
+      <h2>Samme logikk: billettkontroll</h2>
+      <figure class="img-omitted" data-file="ruter.png" aria-label="Ruter"><figcaption>Bilde utelatt i åpen versjon · Logo: Ruter</figcaption><!--teach:img <img src="assets/ruter.png" alt="Ruter" style="max-height:260px"> --></figure>
+      <p>Hvis Ruter har færre kontroller, må de øke boten for at folk fortsatt skal ha insentiv til å kjøpe billett.</p>
+    </section>
+
+    <section>
+      <h2>Stort beløp ⇒ høyere straff</h2>
+      <table>
+        <thead><tr><th>Unndragelse</th><th>Spart skatt</th><th>Sannsynlighet for å bli oppdaget</th></tr></thead>
+        <tbody>
+          <tr><td>A</td><td>100 kr</td><td>10 %</td></tr>
+          <tr><td>C</td><td>1 000 kr</td><td>10 %</td></tr>
+        </tbody>
+      </table>
+      <p class="eq">A: 100 · 0,9 &lt; T · 0,1 ⇒ T &gt; 900</p>
+      <p class="eq">C: 1 000 · 0,9 &lt; T · 0,1 ⇒ T &gt; 9 000</p>
+      <p>Større unndratt beløp ⇒ større gevinst ⇒ krever høyere straff for å avskrekke.</p>
+    </section>
+
+    <section class="center">
+      <h2>Oppsummering</h2>
+      <p>Begge momentene øker den straffen som trengs for å avskrekke: lav oppdagelsessannsynlighet og stort beløp gjør begge unndragelsen mer lønnsom, så straffen må opp for at forventet straff fortsatt skal overstige forventet gevinst.</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  Transcript.deck();
+</script>
+</body>
+</html>

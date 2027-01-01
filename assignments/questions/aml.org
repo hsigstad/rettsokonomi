@@ -1,0 +1,15 @@
+#+TITLE: AML
+#+SUBTITLE: Antihvitvasking
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+Ifølge en [[https://risk.lexisnexis.com/global/en/insights-resources/research/true-cost-of-financial-crime-compliance-study-global-report][studie]] koster AML 274,1 milliarder dollar årlig på
+verdensbasis. Til sammenligning er det anslått at mengden penger som
+hvitvaskes hvert år ligger mellom 767 milliarder og 2 000 milliarder
+dollar ([[https://www.unodc.org/unodc/en/money-laundering/overview.html][UNODC]]). Ifølge UNODC blir bare 0,2% av kriminelle inntekter
+beslaglagt gjennom AML. Kostnadene til AML er ifølge disse tallene mer
+enn 100 ganger høyere enn beløpet som beslaglegges. Er de store
+utgiftene til AML rettferdiggjort? Hvilke faktorer vil være viktige
+for ditt svar? Diskuter ved bruk av økonomisk teori og gi konkrete
+eksempler.

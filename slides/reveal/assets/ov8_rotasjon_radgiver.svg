@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="90 20 800 465" role="img"
+     aria-label="En roterende skare rådgivere peker mot én kunde: rotasjon bryter det gjentatte forholdet">
+  <defs>
+    <g id="person">
+      <circle cx="0" cy="-15" r="13" fill="currentColor"/>
+      <path d="M-21,25 c0,-19 42,-19 42,0 Z" fill="currentColor"/>
+    </g>
+    <marker id="ahg" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0f9d78"/>
+    </marker>
+    <marker id="ahb" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#12508f"/>
+    </marker>
+    <style>
+      .pool{ color:#b0b5c2; }
+      .cur{ color:#12508f; }
+      .cp{ color:#20364d; }
+      .lbl{ font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; fill:#1a1a1a; }
+      .cap{ font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif; fill:#5c6070; }
+    </style>
+  </defs>
+
+  <!-- rotation arrows (clockwise) around the wheel -->
+  <path d="M155.6,113.7 A178,178 0 0 1 384.4,113.7" fill="none" stroke="#0f9d78" stroke-width="6" marker-end="url(#ahg)"/>
+  <path d="M384.4,386.3 A178,178 0 0 1 155.6,386.3" fill="none" stroke="#0f9d78" stroke-width="6" marker-end="url(#ahg)"/>
+  <text class="cap" x="270" y="104" text-anchor="middle" font-size="22" font-style="italic">roterer</text>
+
+  <!-- the pool of advisors around the wheel -->
+  <use href="#person" class="pool" transform="translate(337.5,133) scale(0.9)"/>
+  <use href="#person" class="pool" transform="translate(202.5,133) scale(0.9)"/>
+  <use href="#person" class="pool" transform="translate(135,250) scale(0.9)"/>
+  <use href="#person" class="pool" transform="translate(202.5,367) scale(0.9)"/>
+  <use href="#person" class="pool" transform="translate(337.5,367) scale(0.9)"/>
+  <!-- current person in the seat (highlighted) -->
+  <use href="#person" class="cur" transform="translate(405,250) scale(1.08)"/>
+
+  <!-- relationship arrow to the counterpart -->
+  <line x1="448" y1="250" x2="694" y2="250" stroke="#12508f" stroke-width="7" marker-end="url(#ahb)"/>
+
+  <!-- counterpart -->
+  <use href="#person" class="cp" transform="translate(778,250) scale(1.55)"/>
+
+  <!-- labels -->
+  <text class="lbl" x="270" y="452" text-anchor="middle" font-size="30" font-weight="700">Rådgivere</text>
+  <text class="lbl" x="778" y="360" text-anchor="middle" font-size="30" font-weight="700">Kunde</text>
+</svg>

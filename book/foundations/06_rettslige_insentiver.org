@@ -1,0 +1,138 @@
+** Rettslige insentiver
+:PROPERTIES:
+:CUSTOM_ID: rettslige-insentiver
+:END:
+
+#+begin_foundationorientationbox
+
+*Introduserer:*
+- Insentivmodellen: hvordan rettsregler påvirker atferd via forventet gevinst og forventet sanksjon
+- Teorien om rasjonelle kriminelle (G, P, T) – den ledende anvendelsen
+- Beslutningsregelen: når lønner et lovbrudd seg
+
+*Brukes i:*
+- [[#avskrekking][Optimal avskrekking]]
+- [[#effektive-kontrakter][Effektive kontrakter]]
+- [[#sivilprosess-insentiver][Sivilprosess og insentiver]]
+
+#+end_foundationorientationbox
+
+Grunnideen i rettsøkonomi er at rettsregler påvirker atferd ved å endre forventede
+utfall: en aktør sammenligner den forventede gevinsten ved en handling med den
+forventede kostnaden reglene legger på den. Vi utvikler modellen i sin klareste form
+– avskrekking av lovbrudd – og bruker den samme logikken på andre felt senere.
+
+Rettsøkonomien behandler lovbrytere som *rasjonelle* aktører: de veier den private
+gevinsten ved et lovbrudd mot den forventede straffen, og handler når det lønner
+seg. Modellen sier ikke at kriminelle er kyniske kalkulatorer i praksis. Den sier
+at atferd i gjennomsnitt responderer på insentiver – og nettopp derfor kan lov og
+håndheving påvirke den.
+
+*** Beslutningsregelen
+
+En aktør vurderer et lovbrudd som gir en *gevinst* \(G\) (verdien av lovbruddet –
+for eksempel fortjenesten ved et salg eller besparelsen ved å bryte en regel). Blir
+handlingen oppdaget, noe som skjer med *sannsynlighet* \(P\), ilegges en straff av
+*strenghet* \(T\) (bot, fengsel eller annet).
+
+Straffen inntreffer bare med sannsynlighet \(P\), så *forventet straff* er \(P\,T\).
+En rasjonell aktør begår lovbruddet når den forventede gevinsten overstiger den
+forventede straffen. Hvor stor den forventede gevinsten er, avhenger av om gevinsten
+overlever oppdagelsen.
+
+*Tilfelle 1: gevinsten beholdes.* For mange lovbrudd har aktøren allerede sikret
+gevinsten før straffen faller – hun har kjørt for fort, parkert ulovlig eller reist
+uten billett – og boten er en ren straff på toppen. Da er forventet gevinst \(G\), og
+lovbruddet lønner seg når
+
+\[ V = G - P\,T > 0. \]
+
+#+ATTR_HTML: :data-title Lønner det seg å kjøre for fort?
+#+begin_examplebox
+Kari har det travelt og vurderer å kjøre for fort til et møte. Å spare noen minutter
+er verdt \(G = 500\) for henne. Blir farten hennes målt av en fotoboks, noe som skjer
+med sannsynlighet \(P = 0{,}04\), får hun en bot i posten på \(T = 5\,000\).
+
+\[ V = 500 - 0{,}04 \cdot 5\,000 = 500 - 200 = 300. \]
+
+Siden \(V = 300 > 0\), lønner det seg for Kari å kjøre for fort. Boten (5 000) er ti
+ganger gevinsten (500) – likevel avskrekker den ikke, fordi sannsynligheten for å bli
+tatt er lav. Det er den forventede straffen \(P\,T = 200\), ikke straffenivået
+alene, som avgjør. Kari beholder tidsgevinsten uansett – boten kommer i posten og koster
+henne ikke tid.
+#+end_examplebox
+
+*Tilfelle 2: gevinsten inndras.* For andre lovbrudd beslaglegges utbyttet når
+handlingen oppdages – tyvegods, smuglervarer og underslåtte beløp inndras. Da beholder
+aktøren gevinsten bare med sannsynlighet \(1-P\), så forventet gevinst er \((1-P)G\),
+og lovbruddet lønner seg når
+
+\[ V = (1-P)\,G - P\,T > 0. \]
+
+#+ATTR_HTML: :data-title Lønner det seg å smugle over grensa?
+#+begin_examplebox
+Ola kjører til Sverige og tar med langt mer sprit og sigaretter enn kvoten tillater,
+for å selge det videre i Norge. Fortjenesten er \(G = 10\,000\). Blir han stoppet i
+tollen, noe som skjer med sannsynlighet \(P = 0{,}20\), beslaglegges varene, og han får
+i tillegg et forelegg på \(T = 20\,000\).
+
+\[ V = (1-0{,}20)\cdot 10\,000 - 0{,}20 \cdot 20\,000 = 8\,000 - 4\,000 = 4\,000. \]
+
+Siden \(V = 4\,000 > 0\), lønner smuglingen seg. Til forskjell fra Kari mister Ola
+hele fortjenesten hvis han blir tatt – varene inndras – så forventet gevinst er bare
+\((1-P)G = 8\,000\), ikke \(G\). Beholdt han gevinsten uansett, ville verdien vært
+\(10\,000 - 4\,000 = 6\,000\); fordi varene inndras, faller den til \(4\,000\). Derfor
+betyr oppdagelsessannsynligheten mer for smugleren enn for fartssynderen.
+#+end_examplebox
+
+I begge tilfeller veier aktøren forventet gevinst mot forventet straff \(P\,T\);
+forskjellen er bare om gevinsten overlever oppdagelsen. Hovedinnsikten er den samme:
+avskrekking avhenger av produktet \(P\,T\) – den forventede straffen – ikke av
+straffenivået \(T\) alene.
+
+#+begin_robustnessbox
+Modellen antar at aktøren er *risikonøytral*: hun bryr seg bare om den forventede verdien og
+verdsetter en straff \(T\) som rammer med sannsynlighet \(P\), til \(P\,T\). Det er en
+forenkling vi bruker gjennom hele kurset – den lar oss sammenligne forventede verdier direkte
+og holder matematikken enkel. Slippes forutsetningen, endres konklusjonen i begge retninger:
+
+- *Risikoavers aktør* misliker selve usikkerheten ved å bli straffet. En uviss straff
+  avskrekker henne da mer enn forventningsverdien \(P\,T\) skulle tilsi, og hun begår
+  mindre kriminalitet.
+- *Risikovillig aktør* tiltrekkes av sjansespillet, så den samme uvisse straffen avskrekker
+  henne mindre, og hun begår mer kriminalitet. Virkelige lovbrytere er ofte risikovillige.
+  En mulig forklaring er en seleksjonseffekt: nettopp fordi straffen er et usikkert
+  sjansespill, er det de risikovillige som i utgangspunktet trekkes inn i kriminalitet.
+
+Retningen har en praktisk følge for valget mellom \(P\) og \(T\) ([[#avskrekking][Optimal
+avskrekking]]): står man overfor risikoaverse lovbrytere, gir en høy, men usikker straff (høy
+\(T\), lav \(P\)) ekstra avskrekking; er lovbryterne risikovillige, virker det motsatt.
+#+end_robustnessbox
+
+*** Samme logikk andre steder
+
+Insentivmodellen er ikke begrenset til strafferett. En misligholdsbeføyelse i en
+kontrakt setter insentivet til å oppfylle eller bryte, og valget om å saksøke veier
+den forventede verdien av en sak mot kostnaden ved den. Kjernen er den samme –
+aktører responderer på forventede utfall – og vi tar den med oss til disse feltene.
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-rasjonelle-kriminelle
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+
+- En rasjonell aktør begår et lovbrudd når det lønner seg: \(V = G - PT > 0\) når
+  gevinsten beholdes selv om man blir tatt (og \(V = (1-P)G - PT\) når den inndras).
+- Avskrekking avhenger av den forventede straffen \(P\,T\), ikke av straffenivået
+  \(T\) alene; et høyt straffenivå avskrekker lite dersom \(P\) er lav.
+
+*** Kilder
+:PROPERTIES:
+:UNNUMBERED: t
+:END:
+
+- Den økonomiske analysen av lovbrudd, der en aktør veier forventet gevinst mot forventet straff, stammer fra Becker (1968).
+
+Fullstendige referanser finnes i [[#referanser][Referanser]].

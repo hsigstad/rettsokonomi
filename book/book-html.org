@@ -1,0 +1,40 @@
+#+TITLE: Rettsøkonomi
+#+LANGUAGE: nb
+#+HTML_HEAD: <link rel="stylesheet" type="text/css" href="style.css" />
+
+#+OPTIONS: H:4 num:nil toc:nil ^:nil tags:nil
+#+OPTIONS: title:nil author:nil date:nil
+
+# Norwegian labels for the shared interaction boxes (runtime-only; the shared
+# lib/book-scripts.org reads window.bookBoxLabels and falls back to English).
+#+HTML_HEAD_EXTRA: <script>window.bookBoxLabels={'intuitionbox':'Intuisjon','examplebox':'Eksempel','takeawaybox':'Hovedpoeng','robustnessbox':'Robusthet','assumptionbox':'Forutsetninger','awarenessbox':'Til orientering','workedexample':'Gjennomgått eksempel','chapterorientationbox':'Oversikt','foundationorientationbox':'Oversikt','planbox':'Plan (utkast)'};</script>
+# Per-part sidebar labels (vertical label on the TOC colour spine): short label
+# where the full Del-name is too long for the block, "" for colour-only.
+#+HTML_HEAD_EXTRA: <script>window.bookPartLabels={"Om kurset og boka":"INTRO","Kontraktsrett":"KONTRAKTER"};</script>
+# planbox = the Pass-A brief, shown collapsed in the book so the plan can be reviewed
+# in place. Course-local styling (dashed = provisional). Remove a chapter's planbox as
+# it gets drafted.
+#+HTML_HEAD_EXTRA: <style>.planbox{border:1px dashed #b9772a;border-radius:8px;padding:.7rem 1rem;margin:1.1rem 0;background:rgba(184,134,11,0.06)}.planbox .box-type-label{color:#a06a1f}.planbox pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:.78rem;line-height:1.45;color:#584b38;background:none;border:0;margin:0;padding:0}</style>
+# Hide the shared toolkit's "Activation Mode" Settings block: ELE keeps activation
+# questions in source (inert) but does not expose the toggle. Course-local override so
+# the vendored lib/book-open.org stays unchanged (and MST is unaffected).
+#+HTML_HEAD_EXTRA: <style>.toc-settings{display:none}</style>
+
+#+INCLUDE: "lib/book-scripts.org"
+
+#+INCLUDE: "lib/book-open.org"
+
+#+BEGIN_EXPORT html
+  </aside>
+
+  <main class="book-main">
+    <div class="book-frontmatter">
+      <h1 class="book-title">Rettsøkonomi</h1>
+      <p class="book-subtitle">Kursbok</p>
+      <p class="book-author">Henrik Sigstad</p>
+    </div>
+#+END_EXPORT
+
+#+INCLUDE: "book.org"
+
+#+INCLUDE: "lib/book-close.org"

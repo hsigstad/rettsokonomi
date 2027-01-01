@@ -1,0 +1,26 @@
+#+TITLE: Diamanter
+#+SUBTITLE: Omdømme og relasjonskontrakter
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+Ubehandlede diamanter selges på diamantbørser; det finnes 28 registrerte i verden.
+Kjøperne polerer dem og selger dem videre, og siden dette tar 30–60 dager, tillater
+avtalene typisk at kjøperen betaler først etter 60 dager – en ordning som finnes fordi
+det ofte er vanskelig for kjøpere å få banklån til å betale for de ubehandlede
+diamantene. Bernstein (1992) studerte New York Diamond Dealers Club og fant
+at forhandlerne ikke bruker formelle kontrakter: et håndtrykk og ordene «mazel and
+broche» skaper en bindende avtale, og alle tvister skal for klubbens eget
+voldgiftssystem – tar et medlem en tvist til domstolene, blir vedkommende bøtelagt
+eller utvist. Bernstein bemerket fire kjennetegn:
+
+1. Voldgift holdes normalt hemmelig, men hvis en voldgiftsavgjørelse ikke etterleves
+   innen 10 dager, blir avgjørelsen og et bilde av det ikke-etterlevende medlemmet
+   hengt opp på et synlig sted i klubben.
+2. Diamanthandelen har tradisjonelt vært dominert av én etnisk gruppe (ortodokse
+   jøder).
+3. Forhandlere bruker ofte mellommenn – meglere – til å lette handelene.
+4. En forhandlers nettverk anses som en av de viktigste faktorene for suksess.
+
+Forklar hvordan disse fire kjennetegnene kan bidra til å lette handel i fravær av
+formelle kontrakter. Bruk økonomisk teori.

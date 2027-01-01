@@ -1,0 +1,436 @@
+** Effektive kontrakter
+:PROPERTIES:
+:CUSTOM_ID: effektive-kontrakter
+:END:
+
+#+begin_chapterorientationbox
+
+*Grunnlag som brukes:*
+- [[#spillteori][Spillteori]]
+- [[#asymmetrisk-info][Asymmetrisk informasjon]]
+- [[#nash-forhandlinger][Nash-forhandlinger]]
+- [[#nka][Velferd, effektivitet og nytte-kostnadsanalyse]]
+
+*Læringsmål:*
+vurdere kontraktsdesign: hvordan fordele risiko og velge gode klausuler slik at avtalen
+maksimerer den samlede verdien (minstekostnadsprinsippet).
+
+#+end_chapterorientationbox
+
+*Typer spørsmål du bør kunne svare på*
+
+#+begin_questionblock
+
+- Hvilke klausuler bør en kontrakt inneholde – og hvorfor er partene som regel enige om dem?
+- Hvem bør bære ansvaret når noe kan gå galt, og hvordan skal risiko fordeles i avtalen?
+
+#+end_questionblock
+
+I [[#hvorfor-kontrakter][Hvorfor kontrakter]] så vi at en bindende kontrakt gjør et bytte
+mulig som ellers ikke ville skjedd. Når vi først kan skrive bindende avtaler, blir neste
+spørsmål: hvilke klausuler bør avtalen inneholde? Økonomisk teori gir et overraskende
+enkelt svar. Begge parter ønsker seg en [[#nka][Kaldor-Hicks-effektiv]] kontrakt – altså
+den som gjør «kaka» størst mulig – og de er bare uenige om prisen, det vil si hvordan
+kaka deles. En kontraktsforhandling er derfor mest av alt en samarbeidsoppgave: først
+blir partene enige om klausulene som maksimerer den samlede verdien, deretter forhandler de
+om prisen (jf. [[#nash-forhandlinger][Nash-forhandlinger]]).
+
+Hva gjør en klausul effektiv? At den gjør kaka større – at den endrer det partene faktisk
+gjør, slik at den samlede verdien øker. Det kan skje på flere måter: klausulen kan flytte en
+oppgave eller en kostnad dit den er billigst; den kan legge en risiko – eller en belønning,
+som en bonus eller et resultatbasert honorar – på den som styrer utfallet, slik at han får
+insentiv til å gjøre det som er best for begge; eller den kan få i stand et bytte som
+[[#asymmetrisk-info][asymmetrisk informasjon]] ellers ville blokkert, for eksempel gjennom en
+garanti eller en sertifisering. Dette er ikke skarpt atskilte båser – én og samme klausul kan
+gjøre flere av delene – men varianter av det samme: en effektiv klausul endrer atferd slik at
+kaka vokser.
+
+*** Effektive klausuler: enige om alt unntatt pris
+:PROPERTIES:
+:CUSTOM_ID: effektive-klausuler
+:END:
+
+Ta en helt enkel klausul: hvem av partene skal utføre en oppgave knyttet til byttet – for
+eksempel frakte varen fram? Svaret er ikke gitt; det avhenger av hvem det er *billigst* for.
+
+Legg oppgaven til den som kan gjøre den billigst, så blir «kaka» større: den samlede kostnaden
+går ned, og prisen kan justeres slik at begge kommer bedre ut enn under den dyre løsningen.
+
+Det interessante er at partene er *enige* om en slik klausul. Man skulle kanskje tro at parter
+i en forhandling er uenige om alt, men her vil begge ha den løsningen som gjør kaka størst. Det
+de forhandler om, er bare prisen. Slik er det med effektive klausuler generelt: tenk på
+forhandlingen som et samarbeid om å gjøre kaka størst mulig, og hold uenigheten til der den
+hører hjemme, nemlig prisen.
+
+**** Klausuler som løser asymmetrisk informasjon
+
+Ikke alle klausuler handler om å flytte en oppgave dit den er billigst. Den andre store
+gruppen løser et *informasjonsproblem*: når den ene parten vet mer om kvaliteten enn den andre,
+kan handelen strande på mistillit. Klausuler som en *garanti*, en *opplysningsplikt* eller en
+tredjeparts *sertifisering* kan overbevise den skeptiske parten og få byttet i stand – de koster
+noe, men er verdt det når de gjør et bytte mulig som ellers ville strandet. Selve mekanikken –
+hvorfor informasjonen er skjev, og hvordan signalisering og screening virker – er utviklet i
+[[#asymmetrisk-info][Asymmetrisk informasjon]], og vi bygger på den her framfor å utlede den på
+nytt.
+
+#+ATTR_HTML: :data-title Bruktbil: sertifisering redder handelen
+#+begin_examplebox
+En bruktbilselger vet at bilen er god, men kjøperen har ingen måte å vite det på og er derfor
+skeptisk. En tredjeparts sertifisering – for eksempel en NAF-tilstandsrapport til 3000 kroner –
+overbeviser kjøperen og får handelen i stand. De 3000 kronene er en ren transaksjonskostnad,
+men verdt den når de gjør et bytte mulig som ellers ville strandet på mistillit.
+#+end_examplebox
+
+*** Risikoallokering: minstekostnadsprinsippet
+:PROPERTIES:
+:CUSTOM_ID: risikoallokering
+:END:
+
+Mange klausuler handler ikke om en oppgave, men om en risiko: hvem skal bære kostnaden
+hvis noe går galt? Svaret følger av samme logikk som før. Legger du en kostnad på
+motparten, vil han kreve en høyere pris for å ta den på seg; det avgjørende er ikke hvem
+som formelt betaler, men om klausulen gjør den samlede kaka større. Og det gjør den når
+ansvaret havner hos den som kan avverge eller bære risikoen til lavest kostnad. Dette er
+*minstekostnadsprinsippet*.
+
+Grunnen er insentiver: den som bærer kostnaden ved at noe går galt, får grunn til å forebygge
+det. Legger vi ansvaret på den parten som billigst kan avverge eller bære risikoen, får nettopp
+han insentiv til å redusere den – og den samlede kaka blir størst.
+
+#+begin_assumptionbox
+Vi fordeler risiko ut fra kostnader og insentiver, ikke ut fra partenes holdning til
+risiko. Modellen forutsetter risikonøytrale parter: de sammenligner forventede verdier
+direkte. En risikoklausul kan i praksis også handle om at den ene parten tåler et tap
+bedre enn den andre, men det holder vi utenfor her.
+#+end_assumptionbox
+
+På eksamen
+holder det ikke å navngi minstekostnadsprinsippet – du må forklare hvorfor det gir
+størst kake i det konkrete tilfellet, gjerne med tall. Oppgaven om innleie av et tankskip
+blant [[#exam-questions-effektive-kontrakter][eksamensoppgavene]] nedenfor er nettopp en
+slik gjennomregning.
+
+*** Gjennomgåtte eksempler
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: worked-examples-effektive-kontrakter
+:HTML_CONTAINER_CLASS: structural-section worked-examples-section
+:END:
+
+#+ATTR_HTML: :data-title Billigste transportør
+#+begin_workedexample
+Marte kjøper en seilbåt av Peder. Å frakte båten fra Kristiansand til Oslo koster Marte
+100 om hun henter, og Peder 200 om han leverer. Vi sammenligner to kontrakter.
+
+| Klausul                       | Peder får      | Marte betaler        |
+|-------------------------------+----------------+----------------------|
+| A: Peder leverer, pris 1000   | 1000 − 200 = 800 | 1000               |
+| B: Marte henter, pris 850     | 850            | 850 + 100 = 950      |
+
+Går vi fra A til B, får Peder 50 mer (850 mot 800) og Marte betaler 50 mindre (950 mot
+1000). Begge kommer bedre ut. Kilden til gevinsten er at man sparer 100 i transport
+(200 − 100) ved å la den billigste frakte båten, og de 100 kan deles 50/50 gjennom prisen.
+
+Merk at begge parter er enige om at Marte skal hente – det gir størst kake. Det eneste de
+forhandler om, er prisen (her 850). Var det motsatt, at Peder var billigst, ville den
+effektive klausulen vært at Peder leverer.
+#+end_workedexample
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-effektive-kontrakter
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+- Begge parter ønsker en Kaldor-Hicks-effektiv kontrakt – størst mulig kake – og er bare
+  uenige om prisen. Tenk på kontraktsforhandling som et samarbeid om å maksimere kaka,
+  etterfulgt av en forhandling om hvordan den deles.
+- En effektiv klausul gjør kaka større ved å endre det partene gjør – ved å legge en oppgave,
+  en risiko eller en belønning dit den gir størst samlet verdi (minstekostnad og riktige
+  insentiver), eller ved å få i stand et bytte asymmetrisk informasjon ellers ville blokkert
+  (garanti, sertifisering). Det partene forhandler om, er prisen.
+- Risiko og ansvar bør legges på den som billigst kan avverge eller bære dem
+  (minstekostnadsprinsippet), fordi det er den som da får insentiv til å redusere risikoen.
+  Forklar hvorfor i hvert enkelt tilfelle; det holder ikke å navngi prinsippet.
+
+*** Eksamensoppgaver
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-effektive-kontrakter
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+# Øving-overlappende sak (Henrik 2026-08-16): tankskip = Eksamensøving 4 undervises live,
+# men er også en øving, så den ligger som eksamensoppgave med DATOGATET løsning (slippes
+# rett etter dekning), ikke som fasit i brødteksten. Seilbåt-transportklausulen er ikke en
+# øving og står derfor som gjennomgått eksempel over. FjordLaks er en tidligere prøveeksamen
+# (2024), ikke en levende øving. Meglerhonorar (Eksamensøving 3) hører tettest til markedet
+# for advokater og legges i Advokatmarkedet-kapitlet, ikke her.
+
+#+ATTR_HTML: :data-question-id effektive-kontrakter-eq1
+#+begin_examquestion
+#+EXAM_TITLE: Innleie av tankskip: vedlikehold og ulykker (Eksamensøving 6)
+#+PROPERTY: chapter 15
+#+PROPERTY: source Eksamensøving 6
+#+PROPERTY: points 30
+#+PROPERTY: release 2026-10-06
+#+PROPERTY: oving bareboat
+#+INCLUDE: "../../assignments/questions/.gen/bareboat.question.org"
+#+begin_goodanswer
+#+INCLUDE: "../../assignments/questions/.gen/bareboat.goodanswer.org"
+#+end_goodanswer
+#+begin_examplesolution
+#+INCLUDE: "../../assignments/questions/.gen/bareboat.examplesolution.org"
+#+end_examplesolution
+#+end_examquestion
+
+#+ATTR_HTML: :data-question-id effektive-kontrakter-eq2
+#+begin_examquestion
+#+EXAM_TITLE: En klausul om ansvar for bøter (Prøveeksamen 2024)
+#+PROPERTY: chapter 15
+#+PROPERTY: source prøveeksamen 2024, oppgave 1
+#+PROPERTY: release 2026-09-01
+#+PROPERTY: points 30
+
+Norske myndigheter begrenser hvor mange lakselus det kan være per fisk i oppdrettsanlegg;
+overskrides grensen, kan oppdretteren få store bøter. Oppdrettsselskapet FjordLaks AS
+vurderer å kjøpe et nytt avlusningssystem fra leverandøren LuseTech AS, men er usikre på om
+de kan stole på LuseTechs påstander om hvor godt systemet virker. FjordLaks vurderer å ta
+inn en klausul i kontrakten som gir LuseTech ansvar for å betale eventuelle bøter dersom
+systemet ikke leverer som lovet. Hvilke faktorer avgjør om det er fornuftig å inkludere en
+slik klausul? Diskuter ved hjelp av økonomisk teori.
+
+#+begin_goodanswer
+Et godt svar bruker nytte-kostnadsanalyse og tar med både FjordLaks' og LuseTechs nytte og
+kostnad: klausulen bør inkluderes om den øker den samlede verdien, for da kan prisen
+justeres slik at begge kommer bedre ut. Kjernen er å diskutere hvordan ansvaret for bøtene
+påvirker insentivene til effektiv avlusing – altså minstekostnadsprinsippet: ansvaret bør
+ligge hos den parten som faktisk kontrollerer risikoen for bøter. Er det FjordLaks som
+opererer systemet, kan klausulen være en dårlig idé, fordi den svekker FjordLaks' insentiv
+til å drive systemet godt; er det LuseTech som både leverer og opererer systemet, er
+klausulen mer fornuftig. Et sterkt svar setter på tall, og trekker inn asymmetrisk
+informasjon: at LuseTech er villig til å gå med på klausulen, signaliserer i seg selv at de
+tror på systemet (ellers ville de ikke tatt risikoen for bøtene).
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker nytte-kostnadsanalyse og minstekostnadsprinsippet, supplert med asymmetrisk
+informasjon.
+
+*Utgangspunkt.* Klausulen bør inkluderes hvis den øker den samlede kaka; da kan prisen
+justeres så begge parter tjener på den. Spørsmålet er derfor hvordan ansvaret for bøtene
+påvirker den samlede forventede kostnaden – og det avhenger av hvem som kontrollerer
+risikoen for bøter.
+
+*Når FjordLaks opererer systemet.* Anta at LuseTech kan investere 10 i å forbedre systemet,
+at FjordLaks kan bruke 10 på å operere det godt, og at en bot på 200 inntreffer med
+sannsynlighet 20 % om FjordLaks ikke opererer godt, 10 % om FjordLaks opererer godt men
+LuseTech ikke forbedrer, og 0 % om begge gjør sitt. Uten klausul har FjordLaks insentiv til
+å operere godt (forventet bot faller fra 40 til 20, en gevinst på 20 mot en kostnad på 10),
+og samlet forventet kostnad blir 20 + 10 = 30. Med klausulen bærer ikke FjordLaks bøtene
+lenger og dropper å operere godt; da hjelper det ikke at LuseTech forbedrer systemet, og den
+forventede kostnaden blir 0,2 × 200 = 40. Klausulen øker altså kostnadene her og bør ikke
+tas inn.
+
+*Når LuseTech opererer systemet.* Nå er vi ikke lenger avhengige av FjordLaks' innsats.
+Uten klausul har LuseTech ingen grunn til å anstrenge seg (de betaler ikke bøtene), og
+forventet kostnad er 0,2 × 200 = 40. Med klausulen lønner det seg for LuseTech både å
+operere godt og forbedre systemet: det koster 10 + 10 = 20, mot 40 om de ikke gjør noe.
+Samlet kostnad faller til 20, og klausulen bør inkluderes. LuseTech må kompenseres for å ta
+på seg bøterisikoen gjennom en høyere pris, men FjordLaks tjener likevel, siden de slipper
+bøtene og de blir lavere.
+
+*Asymmetrisk informasjon.* At LuseTech er villig til å ta på seg ansvaret for bøtene, er i
+seg selv et signal: en leverandør som visste at systemet var dårlig, ville ikke gått med
+på en slik klausul. Klausulen demper dermed også FjordLaks' usikkerhet om produktet.
+
+*Konklusjon.* Klausulen er fornuftig når den parten som får ansvaret for bøtene, også er
+den som kontrollerer risikoen for dem – her når LuseTech også opererer systemet. Da senker
+klausulen de samlede kostnadene og kan gi en avtale begge parter tjener på (en
+Pareto-forbedring).
+#+end_examplesolution
+#+end_examquestion
+
+#+ATTR_HTML: :data-question-id effektive-kontrakter-eq3
+#+begin_examquestion
+#+EXAM_TITLE: Hvem bør bære tapet ved kredittkortsvindel?
+#+PROPERTY: chapter 15
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 30
+#+PROPERTY: release 2026-09-01
+
+Antallet tilfeller av kredittkortsvindel har økt kraftig. Svindlere får tak i kortopplysninger –
+gjennom datainnbrudd, skimming eller falske nettbutikker – og bruker dem til uautoriserte kjøp
+før kortholderen oppdager det. Det er uklart hvem som bør bære tapet. Bankene mener kundene selv
+må ta ansvaret for misbruk av eget kort, og at økt bankansvar gjør tjenestene dyrere.
+Forbrukerorganisasjonene mener bankene bør ta hovedansvaret, siden de er bedre stilt til å
+oppdage og stanse svindel.
+
+Hvilke faktorer avgjør hvem som bør bære kostnadene ved kredittkortsvindel? Diskuter ved hjelp av
+økonomisk teori.
+
+#+begin_goodanswer
+Et godt svar bruker nytte-kostnadsanalyse og minstekostnadsprinsippet: ansvaret bør ligge hos
+den parten som kan forhindre svindelen til lavest kostnad, siden det er den som bærer tapet, som
+får insentiv til å forebygge. Svaret bør veie begge sider – kundens kostnad ved og effekt av å
+være forsiktig, mot bankens kostnad ved og effekt av kontrolltiltak – gjerne med tall, og drøfte
+delt ansvar, en uaktsomhetsregel, kunders risikoaversjon, sårbare kundegrupper, og at bankens
+kostnad kan veltes over i priser.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker minstekostnadsprinsippet: den effektive ansvarsplasseringen legger tapet på den som
+kan avverge det billigst, for bare den som bærer tapet, har grunn til å forebygge.
+
+*Talleksempel.* Uten tiltak er svindelsannsynligheten \(2\,\%\) per kunde, med et forventet tap
+på \(60\,000\) ved svindel.
+- *Banktiltak* (anomalideteksjon, sperrer): koster \(300\) per kunde og senker sannsynligheten
+  til \(0{,}5\,\%\). Forventet tap etter tiltak: \(0{,}005\times 60\,000 = 300\). Sum: \(600\).
+- *Kundetiltak* (årvåkenhet): koster \(1\,800\) per kunde og senker sannsynligheten til
+  \(1{,}2\,\%\). Forventet tap: \(0{,}012\times 60\,000 = 720\). Sum: \(2\,520\).
+
+Banken forebygger klart billigst (\(600 < 2\,520\)), så hovedansvaret bør ligge der – bare da
+får banken insentiv til å ta de billige tiltakene. Legges ansvaret på kunden, uteblir
+banktiltakene, og samfunnet betaler mer.
+
+*Faktorer som avgjør plasseringen.* Lav kostnad og stor effekt av kundens forsiktighet taler
+for kundeansvar; lav kostnad og stor effekt av bankens tiltak taler for bankansvar.
+
+*Nyanser.* Deles tapet, får begge insentiv til å forebygge, men hver parts insentiv blir
+svakere enn optimalt; en uaktsomhetsregel (kunden bærer tapet bare ved uaktsomhet) kan kombinere
+hensynene. Kunder er dessuten ofte mer risikoaverse enn banker, og for sårbare kunder (f.eks.
+demens) virker kundetiltak dårlig – begge deler taler for mer bankansvar. At banken kan velte
+kostnaden over i priser, endrer hvem som betaler, men ikke hva som er effektivt: totalkostnaden
+er lavest når den billigste forebyggeren gjør jobben.
+#+end_examplesolution
+#+end_examquestion
+
+#+ATTR_HTML: :data-question-id effektive-kontrakter-eq4
+#+begin_examquestion
+#+EXAM_TITLE: Bør eierne godta en klausul mot å overføre eiendeler?
+#+PROPERTY: chapter 15
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 30
+#+PROPERTY: release 2026-09-01
+
+Eierne i det kriserammede Vestfrakt AS vurderer å ta opp et nytt lån for å redde
+selskapet. De nye kreditorene krever at låneavtalen inneholder en klausul som begrenser
+Vestfrakts mulighet til å overføre eiendeler uten kreditorenes samtykke. Eierne er bekymret for at
+klausulen reduserer handlefriheten deres.
+
+Hvilke faktorer avgjør om eierne bør godta en slik klausul? Diskuter ved hjelp av økonomisk
+teori.
+
+#+begin_goodanswer
+Et godt svar bruker to perspektiver. *Effektivitet:* en nytte-kostnadsanalyse av klausulen –
+den bør tas inn hvis den øker den samlede verdien, for da kan lånebetingelsene justeres så begge
+parter kommer bedre ut (en Pareto-forbedring). Nytten av at kreditorene får bedre sikkerhet
+motsvares av at eierne mister muligheten til å skjule verdier (postene kanselleres), så det
+avgjørende er om den bedrede kapitaltilgangen (N2) overstiger kostnaden ved å måtte få godkjent
+legitime overføringer (K2). *Asymmetrisk informasjon:* å godta klausulen signaliserer at
+eierne ikke planlegger å tømme selskapet, og kan gi dem bedre lånebetingelser.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi ser på klausulen fra to vinkler.
+
+*Effektivitet.* Klausulen bør tas inn hvis den gjør den samlede kaka større; da kan renten
+justeres så både eiere og kreditorer tjener på den.
+
+| Nytte av klausul                          | Kostnad av klausul                          |
+|-------------------------------------------+---------------------------------------------|
+| N1. Større sjanse for at lånet betales    | K1. Eierne mister muligheten til å skjule   |
+| N2. Mer/billigere kapital til bedriften   | K2. Kostnad ved å få godkjent overføringer  |
+
+Hver krone som ikke kan skjules, er en krone mer til kreditorene: \(N1 = K1\), og de
+kanselleres. Igjen står \(N2\) mot \(K2\). *N2:* uten klausulen frykter kreditorene at verdier
+skjules og krever høy rente – kanskje så høy at eierne ikke får et brukbart lån; klausulen gir
+dermed billigere og mer kapital, verdt desto mer jo mer avkastning kapitalen skaper. *K2:* det
+kan finnes legitime grunner til å overføre eiendeler, og et samtykkekrav gjør slike
+transaksjoner dyrere – både direkte og ved at noen nyttige overføringer ikke skjer. Eierne bør
+godta klausulen når \(N2 > K2\).
+
+*Asymmetrisk informasjon.* Kreditorene vet ikke om eierne er typen som ville skjult verdier. Å
+gå med på klausulen signaliserer at de ikke har slike planer, og gir bedre lånebetingelser.
+
+Eierne bør altså godta klausulen når den øker kapitaltilgangen mye, den ekstra kapitalen gir høy
+avkastning, og kostnaden ved å få godkjent legitime overføringer er lav.
+#+end_examplesolution
+#+end_examquestion
+
+
+#+ATTR_HTML: :data-question-id effektive-kontrakter-eq5
+#+begin_examquestion
+#+EXAM_TITLE: Ansvarsklausul for fiskekvalitet
+#+PROPERTY: chapter 15
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 25
+#+PROPERTY: release 2026-11-25
+
+Fjordfisk AS er en norsk fiskeprodusent og fast leverandør til dagligvarekjeden
+Storkjøp. Fjordfisk leverer fersk fisk til Storkjøp, som selger fisken under kjedens eget
+merke. Kvaliteten kunden til slutt får, avhenger både av hvordan Fjordfisk produserer
+og håndterer fisken, og av hvordan Storkjøp oppbevarer og håndterer den i butikk. Når
+kunder får dårlig fisk, krever noen å få pengene tilbake. Kjeden har også erfart at
+gjentatte klager på dårlig fisk får enkelte kunder til å gjøre hele handelen sin i en
+annen butikk. Du representerer Fjordfisk, og vurderer å tilby en klausul der Fjordfisk
+holdes ansvarlig ved kvalitetsproblemer. Hvilken klausul bør du foreslå — hva bør
+utløse erstatning, og hvor stor bør erstatningen være? Diskuter ved hjelp av økonomisk
+teori.
+
+#+begin_goodanswer
+Et godt svar bruker [[#nka][nytte-kostnadsanalyse]]: Fjordfisk bør foreslå den klausulen som gjør den samlede verdien størst. Prisen kan da justeres slik at begge kommer bedre ut. Siden kvaliteten avhenger av begge parter, bør ansvaret ligge hos den som billigst kan hindre problemet – den som forårsaket det, der årsaken lar seg etterprøve – og erstatningen svare til den reelle kostnaden den ene påfører den andre. Et sterkt svar kan også trekke inn signalisering ([[#asymmetrisk-info][asymmetrisk informasjon]]) og at relasjon og omdømme allerede gir Fjordfisk et kvalitetsinsentiv.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker [[#nka][nytte-kostnadsanalyse]] supplert med [[#asymmetrisk-info][asymmetrisk informasjon]].
+
+*Utgangspunkt: tenk på hele kaka.* Fjordfisk og Storkjøp ønsker begge den kontrakten som gjør den samlede verdien størst, så prisen kan da justeres slik at begge sider kommer bedre ut (en Pareto-forbedring). Fjordfisk bør derfor foreslå den ansvarsklausulen som maksimerer samlet overskudd, ikke den som minimerer eget ansvar.
+
+*Hvilken kostnad er relevant.* Oppgaven nevner to slags tap når kunden får dårlig fisk: refusjon til den enkelte kunde, og tapt salg fordi misfornøyde kunder handler et annet sted. Refusjonen per sak er liten. Begge kostnadene skal regnes med. Det økonomisk viktige er det andre tapet: en kunde som mister tilliten, kan ta /hele/ handelen til en annen butikk.
+
+*Kvaliteten avhenger av begge parter.* Både Fjordfisks produksjon og Storkjøps håndtering i butikk påvirker hva kunden til slutt får. En effektiv klausul må derfor gi begge insentiv til å gjøre sin del. Legger vi /alt/ ansvar på Fjordfisk, forsvinner Storkjøps grunn til å håndtere fisken godt – og omvendt.
+
+*Talleksempel.* Anta at et kvalitetsproblem koster paret 100. Av dette merker Fjordfisk 20 selv – gjennom lavere bestillinger – mens 80 faller på Storkjøp. Sannsynligheten for et slikt problem er 50 % om ingen investerer i kvalitet, 30 % om bare én part gjør det, og 10 % om begge gjør det. Hver investering (god produksjon hos Fjordfisk, god håndtering hos Storkjøp) koster 10.
+
+| Hvem investerer | Sanns. | Tap Fjordfisk | Tap Storkjøp | + investering | Sum |
+|-----------------+--------+---------------+--------------+---------------+-----|
+| Ingen           | 50 %   | 10            | 40           | 0             | 50  |
+| Bare én         | 30 %   | 6             | 24           | 10            | 40  |
+| Begge           | 10 %   | 2             | 8            | 20            | 30  |
+
+Tapskolonnene viser fordelingen /uten/ klausul (Fjordfisk merker 20 %, Storkjøp 80 %); «Sum» er samfunnets samlede kostnad (tap + investering) og endrer seg ikke med klausulen – en klausul flytter bare tap mellom partene. Lavest samlet kostnad (30) oppnås når /begge/ investerer. Men hvilken klausul får oss dit?
+
+- /Ingen klausul:/ Storkjøp bærer størstedelen av tapet, men Fjordfisk merker allerede sine 20 gjennom lavere bestillinger. Fjordfisk har dermed /et/ insentiv – men det er for svakt: investerer selskapet (og Storkjøp ikke gjør det), faller dets egen forventede kostnad fra 10 til 6, en gevinst på 4 mot en kostnad på 10, så Fjordfisk lar være. Storkjøp, som bærer 80, investerer (egen forventet kostnad fra 40 til 24, gevinst 16 > 10). Utfall: 40.
+- /Fullt ansvar på Fjordfisk:/ klausulen legger resten av tapet på Fjordfisk også, så selskapet bærer alt. Nå bærer Storkjøp ingenting og dropper god håndtering, mens Fjordfisk investerer (forventet kostnad fra 50 til 30, gevinst 20 > 10). Utfall: 40.
+- /Den som har forårsaket kvalitetsproblemet, har ansvaret:/ for eksempel en klausul som gjør Fjordfisk ansvarlig for kvalitetsproblemer forårsaket av produksjonen, og Storkjøp ansvarlig for problemer forårsaket av dårlig håndtering i butikk. Da bærer hver part fullt ut de feilene den selv kan hindre: å investere senker forventet tap med 20 (50 → 30, eller 30 → 10 i tabellen), og den gevinsten tilfaller den som investerer – 20 mot en kostnad på 10. Derfor investerer begge, uansett hva den andre gjør, og vi havner på «begge»-raden: sum 30 – forutsatt at årsaken lar seg etterprøve.
+
+*Når bør Fjordfisk være ansvarlig?* Etter [[#risikoallokering][minstekostnadsprinsippet]] bør ansvaret ligge hos den som billigst kan hindre problemet – her den som forårsaket det: Fjordfisk for produksjonsfeil, Storkjøp for håndteringsfeil. Det forutsetter at årsaken lar seg etterprøve; kan den ikke det, må hele ansvaret legges på den parten som billigst forebygger.
+
+*Hvor mye bør Fjordfisk betale?* Erstatningen bør svare til den reelle kostnaden ved et kvalitetsproblem – først og fremst de tapte kundene, ikke bare refusjonen. Men Fjordfisk bærer allerede en del av tapet selv (selger Storkjøp mindre fisk, bestiller kjeden mindre), så klausulen trenger bare dekke /resten/; legges full skade /oppå/ det selskapet allerede taper, forebygger det for mye.
+
+*Relasjon og omdømme.* Fjordfisk har dessuten et kvalitetsinsentiv helt uten klausul – verdien av det løpende leverandørforholdet og av et godt omdømme ([[#gjentatte-spill][relasjonelle kontrakter]] og [[#omdomme][omdømme]]); er de kreftene sterke, bør klausulen dekke tilsvarende mindre, for ikke å gi Fjordfisk insentiver til å overinvestere i kvalitet.
+
+*[[#asymmetrisk-info][Asymmetrisk informasjon]].* At Fjordfisk er villig til å stå ansvarlig, signaliserer tiltro til egen kvalitet, og kan ved å forsikre Storkjøp om kvaliteten bidra til bedre vilkår for Fjordfisk i kontrakten.
+
+*Konklusjon.* Fjordfisk bør tilby en klausul som (i) gjør selskapet ansvarlig for kvalitetsproblemer på produksjonssiden, avgrenset ved etterprøvbar årsak eller en produksjonsstandard, slik at Storkjøps håndteringsinsentiv bevares, og (ii) setter erstatningen lik den reelle resterende kostnaden hos Storkjøp (dominert av tapte kunder), fratrukket det Fjordfisk allerede bærer gjennom lavere bestillinger. En slik klausul maksimerer den samlede verdien, signaliserer kvalitet, og lar prisen justeres så begge parter tjener.
+#+end_examplesolution
+#+end_examquestion
+
+#+ATTR_HTML: :data-question-id effektive-kontrakter-eq6
+#+begin_examquestion
+#+EXAM_TITLE: Oppkjøp (M&A)
+#+PROPERTY: chapter 15
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 30
+# release past-dated: øvingen er alt gjennomgått; sett til faktisk dato om den spores
+#+PROPERTY: release 2026-12-15
+#+PROPERTY: oving mna
+#+INCLUDE: "../../assignments/questions/.gen/mna.question.org"
+#+begin_goodanswer
+#+INCLUDE: "../../assignments/questions/.gen/mna.goodanswer.org"
+#+end_goodanswer
+#+begin_examplesolution
+#+INCLUDE: "../../assignments/questions/.gen/mna.examplesolution.org"
+#+end_examplesolution
+#+end_examquestion

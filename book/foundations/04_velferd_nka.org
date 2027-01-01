@@ -1,0 +1,116 @@
+** Velferd, effektivitet og nytte-kostnadsanalyse
+:PROPERTIES:
+:CUSTOM_ID: nka
+:END:
+
+#+begin_foundationorientationbox
+
+*Introduserer:*
+- Pareto-forbedring
+- Kaldor-Hicks-kriteriet
+- Nytte-kostnadsanalyse (NKA)
+
+*Brukes i:*
+- [[#straffbart][Når bør noe være straffbart?]]
+
+#+end_foundationorientationbox
+
+Rettsøkonomi vurderer rettsregler, kontraktsklausuler og håndhevingstiltak ut fra
+ett spørsmål: gjør de samfunnet bedre stilt? For å svare trenger vi et mål på hva
+"bedre" betyr. Dette kapitlet innfører de tre velferdsbegrepene som resten av boka
+bygger på.
+
+*** Pareto-forbedring
+
+En *Pareto-forbedring* (/Pareto-improvement/) er en endring som gjør minst én part
+bedre stilt uten å gjøre noen dårligere stilt. Pareto-kriteriet er lite
+kontroversielt, men også lite anvendelig: nesten alle reelle regelendringer skaper
+både vinnere og tapere, og oppfyller derfor ikke kriteriet.
+
+*** Kaldor-Hicks-kriteriet
+
+Det operative effektivitetskriteriet i kurset er *Kaldor-Hicks-kriteriet*. En
+endring er en forbedring dersom den samlede nytten øker – det vil si at vinnerne
+vinner mer enn taperne taper, slik at vinnerne i prinsippet kunne kompensert
+taperne og fortsatt kommet bedre ut. Kompensasjonen behøver ikke faktisk finne
+sted; det er nok at den kunne funnet sted.
+
+Kaldor-Hicks ser altså på størrelsen på den samlede kaka, ikke på hvordan den er
+fordelt. Det er kriteriets styrke (det gir en klar test) og dets svakhet (det
+ignorerer fordeling).
+
+#+ATTR_HTML: :data-title Hvor skal biblioteket ligge?
+#+begin_examplebox
+En kommune skal plassere et bibliotek. To innbyggere, Peder og Marte, berøres, og
+den eneste reelle kostnaden er samlet gangtid. Vi vurderer plasseringene mot
+hverandre.
+
+Ved plassering \(B_1\) går Peder 20 min og Marte 10 min – til sammen 30 min. Flytter
+vi biblioteket til \(B_3\) (Peder 10, Marte 10), går Peder 10 min mindre mens Marte er
+uendret. Ingen taper, én vinner: en Pareto-forbedring.
+
+Ved \(B_3\) er samlet gangtid 20 min, og den kan ikke reduseres mer uten at én må gå
+lenger. Da finnes ingen flere Pareto-forbedringer, og plasseringen er
+*Pareto-effektiv*. Flere plasseringer klarer dette: \(B_2\) (5, 15), \(B_3\) (10, 10)
+og \(B_4\) (15, 5) gir alle 20 min til sammen.
+
+Kaldor-Hicks – og en nytte-kostnadsanalyse – velger plasseringen som gjør den
+samlede kaka størst, her: minst samlet gangtid (20 min). Men effektiviteten alene
+sier ikke hvilken av \(B_2\), \(B_3\) og \(B_4\) vi skal velge: \(B_2\) favoriserer
+Peder, \(B_4\) favoriserer Marte. Det er et *fordelingsspørsmål*, ikke et
+effektivitetsspørsmål.
+
+*Konklusjon.* NKA forteller oss å gjøre den samlede kostnaden minst mulig, men ikke
+hvordan byrden skal fordeles. Verktøyet er nyttig, men må brukes med varsomhet der
+fordeling veier tungt – helse, skole, skatt og trygd: mer «nytte» som samtidig øker
+ulikheten er ikke uten videre et bedre samfunnsvalg.
+#+end_examplebox
+
+*** Nytte-kostnadsanalyse
+
+*Nytte-kostnadsanalyse (NKA)* er det sentrale verktøyet i kurset og den praktiske
+måten å anvende Kaldor-Hicks på. En NKA gjennomføres i faste steg:
+
+1. *Identifiser tiltaket og alternativet (baseline).* En regel eller klausul
+   vurderes alltid mot hva som ellers ville skjedd.
+2. *Identifiser de reelle nyttene og kostnadene* for alle berørte parter i
+   samfunnet – ikke bare for partene i saken.
+3. *Se bort fra rene overføringer.* En *ren overføring* (/ren overføring/) er et
+   beløp som flyttes fra én part til en annen uten at det skapes eller ødelegges
+   verdier. Den ene partens tap er den andres gevinst, og de kanselleres i
+   regnskapet. Bøter, erstatninger og prisen på en vare er typiske overføringer:
+   de påvirker insentiver, men teller ikke som netto samfunnsøkonomisk nytte
+   eller kostnad.
+4. *Konkluder:* tiltaket er en forbedring dersom samlet reell nytte overstiger
+   samlet reell kostnad.
+
+Et gjennomgående grep i kurset er å gjøre analysen konkret med enkle talleksempler.
+Det tvinger fram tydelighet om hva som faktisk er nytte og hva som er kostnad, og
+gjør resonnementet lett å følge.
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-nka
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+
+- En Pareto-forbedring gjør noen bedre stilt uten å gjøre noen dårligere stilt;
+  Kaldor-Hicks krever bare at samlet nytte øker (vinnerne kunne kompensert taperne).
+- En NKA vurderer et tiltak mot en baseline, summerer alle reelle nytter og
+  kostnader i samfunnet, og ser bort fra rene overføringer.
+- Rene overføringer (bøter, erstatninger, priser) påvirker insentiver, men teller
+  ikke som samfunnsøkonomisk nytte eller kostnad.
+- Kaldor-Hicks måler kakas størrelse, ikke fordelingen; fordelingshensyn er et
+  eget argument som kommer i tillegg til effektivitetsanalysen.
+
+*** Kilder
+:PROPERTIES:
+:UNNUMBERED: t
+:END:
+
+- Pareto-kriteriet stammer fra Pareto (1906).
+- Kompensasjonskriteriet – at vinnerne kunne ha kompensert taperne – kommer fra Kaldor (1939) og Hicks (1939).
+- Nytte-kostnadsanalyse som metode har røtter tilbake til Dupuit (1844).
+
+Fullstendige referanser finnes i [[#referanser][Referanser]].

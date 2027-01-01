@@ -1,0 +1,29 @@
+#+TITLE: Vindmøller
+#+SUBTITLE: Eksempelsvar
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+Firmaet ditt skal sette opp en vindmøllepark og vurderer to ordninger fra en vindmølleprodusent: (1) en formell kontrakt til 110 per vindmølle, eller (2) en uformell avtale uten kontrakt der du betaler 50 før bygging og 50 etter, og slipper det siste avdraget (og kan bytte produsent) om du ikke er fornøyd.
+Hvilken ordning foretrekker du om du ønsker én, to eller 100 vindmøller? Forklar ved hjelp av økonomisk teori.
+
+# SINGLE SOURCE: chapter 14 (Hvorfor kontrakter) pulls the two blocks below into
+# its exam-question boks via build/inject_oving.py (#+PROPERTY: oving vindmolle).
+# Hold sub-punkter som *bold lead-ins* (ikke ** overskrifter), og unngå nøstede
+# blokker inne i blokkene. (Sjekkes av build/lint_solutions.py.)
+
+#+begin_goodanswer
+Et godt svar ser at Ordning 2 er billigere på papiret (50 + 50 = 100 mot 110), men utsetter deg for et hold-up-problem, og bruker baklengs induksjon til å analysere det. Med kun én vindmølle og ingen omdømmekostnader lønner det seg for deg å ikke betale de siste 50 etter at vindmøllen er bygget; produsenten skjønner dette, bygger derfor ikke, og du betaler ikke de første 50 heller – Ordning 2 bryter sammen, så du velger Ordning 1. For to og 100 vindmøller viser samme resonnement, anvendt bakfra fra den siste vindmøllen, at hele kjeden rakner (sluttspillproblem), så konklusjonen står seg: Ordning 1, med mindre omdømmekostnadene er høye nok til å gjøre de uformelle løftene troverdige. Et sterkt svar er tydelig på antakelsene (byggekostnad, nytte, om søksmål er mulig), forklarer hvordan omdømme kan bære Ordning 2, og nevner det atferdsmessige forbeholdet: i praksis samarbeider folk i starten og opptrer opportunistisk mot slutten.
+#+end_goodanswer
+
+#+begin_examplesolution
+*Observasjon.* Under Ordning 1 koster hver vindmølle 110; under Ordning 2 koster den 100 (50 + 50). Velger du likevel Ordning 1, må det være fordi tryggheten en formell, tvangsfullbyrdbar kontrakt gir, er verdt de ekstra 10.
+
+*Antakelser* (vær alltid tydelig på antakelsene dine): Under en formell kontrakt bygger produsenten som avtalt, av frykt for søksmål. Under Ordning 2 kan du ikke saksøke. I utgangspunktet finnes ingen omdømmekostnader i Ordning 2 – verken for produsenten som ikke bygger, eller for deg som ikke betaler. Produsentens byggekostnad per vindmølle er 80, og din nytte av en ferdig vindmølle er 150.
+
+*Spørsmål 1: én vindmølle.* /Uten omdømmekostnader/: etter at produsenten har bygget, foretrekker du å ikke betale de siste 50. Da får produsenten ikke dekket byggekostnaden på 80, så det lønner seg ikke å bygge – produsenten beholder de første 50 og bygger ikke. Skjønner du dette på forhånd, betaler du ikke de første 50 heller. Ordning 2 bryter sammen, og ingen vindmølle blir bygget. ⇒ Velg Ordning 1. /Med omdømmekostnader/: taper du mer enn 50 i omdømme ved å ikke betale siste avdrag, foretrekker du å betale; taper produsenten i tillegg minst 30 ved å ikke bygge, bygger den. Da fungerer Ordning 2, og den er 10 billigere. ⇒ Velg Ordning 2 hvis omdømmekostnadene er høye nok.
+
+*Spørsmål 2: to vindmøller.* Uten omdømmekostnader har du ikke noe insentiv til å betale siste avdrag på den andre vindmøllen, så produsenten bygger den ikke. Men da den andre uansett ikke bygges, har du heller ikke noe insentiv til å betale de siste 50 for den første – og da bygger produsenten heller ikke den. Kjeden rakner bakfra. ⇒ Velg Ordning 1 (med omdømmekostnader kan Ordning 2 igjen være å foretrekke, av samme grunn som over).
+
+*Spørsmål 3: 100 vindmøller.* Samme argument, brukt 100 ganger bakfra, viser at ingen vindmøller blir bygget uten tilstrekkelige omdømmeinsentiver. ⇒ Velg Ordning 1. /Forbehold/: i eksperimenter er folk ikke fullt så rasjonelle. De pleier å samarbeide i begynnelsen og opptre opportunistisk mot slutten – et mer realistisk utfall er at Ordning 2 fungerer for de første ~97 vindmøllene, men at produsenten svikter rundt den 98., idet den forstår at du ikke vil ha insentiv til å betale mot slutten.
+#+end_examplesolution

@@ -1,0 +1,74 @@
+#+TITLE: Patenttroll
+#+SUBTITLE: Eksempelsvar
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+# SINGLE SOURCE: the book (ch. 17) pulls the two blocks below via
+# build/inject_oving.py; the student site renders them as boxes. The question is
+# single-sourced from patenttroll.org. Keep sub-points as *bold lead-ins*. Edit HERE.
+
+Er trusselen troverdig, hva avgjør forliksbeløpet, og hvorfor er patenttroll mindre
+utbredt i Norge enn i USA? (Se oppgaveteksten.)
+
+#+begin_goodanswer
+Et godt svar behandler tre ting. For *(a)* er trusselen troverdig bare hvis søksmålet
+lønner seg for IP Holdings – forventet verdi \(P\,V\) større enn deres saksomkostninger –
+men *omdømme* kan gjøre den troverdig likevel: et patenttroll kan saksøke med tap for å
+verne ryktet sitt, særlig hvis varselet er gjort offentlig. For *(b)* brukes
+Nash-forhandlinger: forliket ligger mellom IP Holdings' forventede verdi av søksmålet og
+TechNors forventede kostnad, og – ved deling på midten – avhenger av (1) sannsynligheten
+for at IP Holdings vinner, (2) hva TechNor må betale ved tap, (3) TechNors
+saksomkostninger og (4) IP Holdings' saksomkostninger; faktor 1–3 øker beløpet, faktor 4
+reduserer det. For *(c)* bør svaret vise at «taper betaler» gjør rettssaken billigere i
+forventning for den parten som trolig vinner (TechNor) og dyrere for patenttrollet, slik
+at forliket presses ned; strengere patentkrav senker vinnersannsynligheten og trekker i
+samme retning. Et sterkt svar bruker et talleksempel og trekker inn asymmetrisk
+informasjon.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker teorien om troverdige trusler i *(a)* og Nash-forhandlinger i *(b)* og *(c)*.
+
+*(a) Er trusselen troverdig?* Se først bort fra omdømme. Da går IP Holdings til sak bare
+hvis det lønner seg. Verdien av å gå til sak er
+\[ P\,V - k_{\text{IP}}, \]
+der \(P\) er sannsynligheten for at IP Holdings vinner, \(V\) verdien av å vinne, og
+\(k_{\text{IP}}\) deres egne saksomkostninger (som de i USA bærer uansett utfall).
+Trusselen er troverdig bare hvis dette er positivt – altså når \(P\) er høy,
+lisensavgiften/erstatningen ved seier er stor, og IP Holdings' saksomkostninger er lave.
+Er verdien negativ, er trusselen i utgangspunktet tom, og TechNor kan ignorere varselet.
+
+Omdømme kan snu dette. Et patenttroll lever av et *rykte* for å gjøre alvor av truslene
+sine; ignorerer TechNor varselet, kan IP Holdings velge å saksøke selv med negativ
+forventet verdi, for ikke å svekke ryktet. Slike omdømme-effekter er sterkere jo mer
+*offentlig* varselet er: er det kjent, koster det ryktet å bakke ut; er det ukjent, taper
+IP Holdings lite på å la være. Trusselen er derfor troverdig nettopp når IP Holdings har
+annonsert varselet offentlig eller har et rykte for å følge opp – og ellers ikke.
+
+*(b) Hva avgjør forliksbeløpet?* Forliket ligger mellom det laveste IP Holdings vil godta
+– den forventede verdien av søksmålet for dem – og det høyeste TechNor vil betale – den
+forventede kostnaden ved søksmålet for dem – og med deling på midten lander det midt
+imellom. IP Holdings' forventede verdi stiger med sannsynligheten for at de vinner og med
+beløpet TechNor må betale ved tap, og synker med deres egne saksomkostninger. TechNors
+forventede kostnad stiger med de samme to første og med TechNors egne omkostninger.
+Forliksbeløpet øker derfor med (1) IP Holdings' vinnersannsynlighet, (2) TechNors betaling
+ved tap og (3) TechNors saksomkostninger, og faller med (4) IP Holdings' saksomkostninger.
+
+*(c) Hvorfor mindre patenttroll i Norge?* Anta at saksomkostningene er \(10\) for hver
+part, at TechNor må betale \(100\) om de taper, og at IP Holdings vinner med \(20\,\%\)
+sannsynlighet.
+
+- *USA (hver betaler sitt).* IP Holdings' verdi: \(0{,}20 \times 100 - 10 = 10\).
+  TechNors kostnad: \(0{,}20 \times 100 + 10 = 30\). Forlik: \((10 + 30)/2 = 20\).
+- *Norge (taper betaler).* IP Holdings' verdi: \(0{,}20 \times 100 - 0{,}80 \times 20 = 4\).
+  TechNors kostnad: \(0{,}20 \times 100 + 0{,}20 \times 20 = 24\). Forlik: \((4 + 24)/2 = 14\).
+
+At taper betaler, gjør rettssaken billigere i forventning for TechNor (som trolig vinner)
+og dyrere for IP Holdings, og forliksbeløpet faller fra \(20\) til \(14\). Senker vi i
+tillegg IP Holdings' vinnersannsynlighet til \(10\,\%\) (strengere patentkrav), blir deres
+verdi \(0{,}10 \times 100 - 0{,}90 \times 20 = -8\) og TechNors kostnad
+\(0{,}10 \times 100 + 0{,}10 \times 20 = 12\), slik at forliket faller til
+\((-8 + 12)/2 = 2\) – og trusselen er knapt troverdig lenger. Lavere forlik gjør
+patenttroll mindre lønnsomt, og det kan forklare hvorfor de er mindre utbredt i Norge.
+#+end_examplesolution

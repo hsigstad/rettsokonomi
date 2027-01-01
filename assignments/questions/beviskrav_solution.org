@@ -1,0 +1,56 @@
+#+TITLE: Beviskrav
+#+SUBTITLE: Eksempelsvar
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+# SINGLE SOURCE: the book (ch. 12) pulls the two blocks below via
+# build/inject_oving.py; the student site renders them as boxes. The question is
+# single-sourced from beviskrav.org. Keep sub-points as *bold lead-ins*. Edit HERE.
+
+Hvorfor er beviskravet høyere i straffesaker enn i sivile saker? Forklar ved hjelp av
+økonomisk teori.
+
+#+begin_goodanswer
+Et godt svar veier *nytten* av en domfellelse (den avskrekkende effekten, som er større jo
+sikrere skylden er) mot *kostnaden* ved reaksjonen, og påpeker at kostnaden er svært ulik i de
+to sakstypene: en straff – særlig fengsel – er en reell samfunnsøkonomisk kostnad, mens en
+erstatning i en sivil sak i hovedsak er en overføring fra saksøkt til saksøker, netto nær null
+for samfunnet. Når reaksjonen er kostbar, bør man kreve høy sikkerhet for skyld før man dømmer;
+når den nesten ikke koster, holder det med sannsynlighetsovervekt.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker nytte-kostnadsanalyse på selve domfellelsen. Nytten ved å dømme er den *avskrekkende*
+effekten, og den er større jo høyere sannsynligheten er for at den tiltalte faktisk er skyldig
+– bare domfellelse av skyldige bidrar til avskrekking. Kostnaden er kostnaden ved reaksjonen.
+Kaldor-Hicks-kriteriet sier at man bør dømme når nytten overstiger kostnaden; hvor høyt
+beviskravet bør ligge, avhenger derfor av *hvor kostbar* reaksjonen er.
+
+*Straffesaker.* Reaksjonen er straff – typisk fengsel.
+
+| Nytte ved straff    | Kostnad ved straff                              |
+|---------------------+-------------------------------------------------|
+| Avskrekkende effekt | Drift av fengsel, tapt arbeidsinntekt, frihetsberøvelse |
+
+Fengsel er en reell samfunnsøkonomisk kostnad. Fordi en feilaktig domfellelse da blir svært
+dyr, tilsier Kaldor-Hicks at man bare bør dømme når nytten – avskrekkingen – er svært høy,
+altså når skylden er bevist «utover enhver rimelig tvil».
+
+*Sivile saker.* Reaksjonen er som regel at saksøkte betaler erstatning til saksøker.
+
+| Nytte ved erstatning                              | Kostnad ved erstatning |
+|---------------------------------------------------+------------------------|
+| Avskrekkende effekt; saksøker får dekket sitt tap | Saksøkte må betale     |
+
+Her er «straffen» i seg selv ikke kostbar for samfunnet: saksøktes tap motsvares av en like
+stor gevinst for saksøker, så det går netto i null. Når reaksjonen nærmest er gratis, bør man
+ilegge ansvar så lenge den avskrekkende effekten er positiv – det vil si så lenge skyld er mer
+sannsynlig enn uskyld, altså ved sannsynlighetsovervekt. (Mer presist: så lenge sannsynligheten
+for å observere bevisene gitt at saksøkte er skyldig, er høyere enn sannsynligheten for å
+observere de samme bevisene dersom saksøkte er uskyldig.)
+
+*Konklusjon.* Forskjellen i beviskrav følger av forskjellen i kostnad ved en gal avgjørelse: en
+gal fengselsstraff er dyr for samfunnet, mens en gal erstatningsdom i hovedsak er en overføring.
+Derfor kreves høy sikkerhet i straffesaker og bare overvekt i sivile saker.
+#+end_examplesolution

@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksamensøving 6: M&A — løsning · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- Eksamensøving 6, M&A — SOLUTION deck (full worked walkthrough, shown the solution
+     week). Truly gated: withheld from decks/ until solution_released flips. Reveal port
+     of assignments/questions/mna_solution.org + the solution portion of
+     assignments/5MnA_slides.org. No polls; lean script block. -->
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Cover: full-bleed hero image (shared with the M&A hint deck) + overlaid title card -->
+    <section class="cover" data-background-image="assets/mna-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard tc-tl">
+        <div class="course">Rettsøkonomi · Eksamensøving 6 — løsning</div>
+        <h1>M&amp;A</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Oppgaven</h2>
+      <p>Eierne av <strong>Norsk Teknologi AS</strong> selger til <strong>GlobalTech Inc.</strong> GlobalTech vil ha en klausul om garantier og erstatningsansvar. Hvilke av risikoene bør selgerne ta erstatningsansvar for?</p>
+      <ol>
+        <li>Rettstvister om patentkrav</li>
+        <li>Nedgang i etterspørselen</li>
+        <li>Vanskelig kulturforening</li>
+        <li>Fremtidige skattekrav</li>
+        <li>Nye EU-regler</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>To teorier</h2>
+      <p>Et godt svar trekker på:</p>
+      <ol>
+        <li><strong>Transaksjonskostnader og asymmetrisk informasjon</strong></li>
+        <li><strong>Nytte-kostnadsanalyse</strong>: inkluder klausuler som maksimerer total nytte</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Asymmetrisk informasjon</h2>
+      <img src="assets/ov7_used_car_dealer.jpg" alt="Bruktbilselger" style="width:58%;max-width:800px">
+      <p>Selger vet mer om selskapets historie enn kjøper — for eksempel om skatteplanleggingen har vært ulovlig, og hvor lik teknologien er patenterte løsninger.</p>
+    </section>
+
+    <section>
+      <h2>Uten garantier: kjøper stoler ikke på selger</h2>
+      <ul>
+        <li>Uten garantier har selger insentiv til å si at sannsynligheten for skattekrav og patenttvister er lav.</li>
+        <li>Kjøper kan ikke stole på dette og vil <strong>diskontere</strong> verdien av selskapet kraftig.</li>
+        <li>Med garantier holdes selger ansvarlig for informasjonen som gis — kjøper kan stole på den og betaler en høyere pris.</li>
+      </ul>
+      <p class="eq">⇒ selger bør ta erstatningsansvar for skattekrav (4) og patenttvister (1).</p>
+    </section>
+
+    <section>
+      <h2>Talleksempel: skattesmell</h2>
+      <ul>
+        <li>Kjøper tror det er <strong>50&nbsp;%</strong> sannsynlig med en skattesmell på 10 millioner.</li>
+        <li>Selger vet at sannsynligheten egentlig er <strong>1&nbsp;%</strong>.</li>
+      </ul>
+      <p>Å ta på seg erstatningsansvaret koster selger i forventning</p>
+      <p class="eq">0,01 &middot; 10 mill. = 100&nbsp;000</p>
+      <p>Kjøper, som tror det er 50&nbsp;%, vil betale mer for selskapet:</p>
+      <p class="eq">0,5 &middot; 10 mill. = 5 millioner</p>
+      <p>⇒ det lønner seg klart å ta på seg erstatningsansvaret.</p>
+    </section>
+
+    <section>
+      <h2>Slik ser det ut i en ekte avtale: skatt</h2>
+      <figure class="img-omitted" data-file="ov7_nasdaq_tax.png" aria-label="Warranty 7.20 Taxes — utdrag fra aksjekjøpsavtale"><figcaption>Bilde utelatt i åpen versjon · Faksimile: selskapsavtale (SEC-innlevering)</figcaption><!--teach:img <img src="assets/ov7_nasdaq_tax.png" alt="Warranty 7.20 Taxes — utdrag fra aksjekjøpsavtale" style="width:78%;max-width:1050px">
+      <p class="src">Aksjekjøpsavtale, Nord Pool / Nasdaq (contracts.justia.com)</p> --></figure>
+    </section>
+
+    <section>
+      <h2>… og tvister</h2>
+      <figure class="img-omitted" data-file="ov7_nasdaq_litigation.png" aria-label="Warranty 7.19 Litigation — utdrag fra aksjekjøpsavtale"><figcaption>Bilde utelatt i åpen versjon · Faksimile: selskapsavtale (SEC-innlevering)</figcaption><!--teach:img <img src="assets/ov7_nasdaq_litigation.png" alt="Warranty 7.19 Litigation — utdrag fra aksjekjøpsavtale" style="width:82%;max-width:1100px">
+      <p class="src">Aksjekjøpsavtale, Nord Pool / Nasdaq (contracts.justia.com)</p> --></figure>
+    </section>
+
+    <section>
+      <h2>Nytte-kostnadsanalyse: minstekostnadsprinsippet</h2>
+      <p>Det er optimalt at <strong>kjøper</strong> har ansvaret for risikoer de selv kan kontrollere:</p>
+      <ul>
+        <li><strong>Risiko 2</strong>: nedgang i etterspørselen</li>
+        <li><strong>Risiko 3</strong>: vanskelig kulturforening</li>
+        <li><strong>Risiko 5</strong>: nye EU-regler</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Eksempel: Risiko 2 (etterspørsel)</h2>
+      <table>
+        <tr><th>Kostnad ved at kjøper har ansvaret</th><th>Nytte ved at kjøper har ansvaret</th></tr>
+        <tr><td>Kjøper bruker mer ressurser på å tilpasse teknologien til markedets etterspørsel</td><td>Nedgangen i etterspørsel blir mindre</td></tr>
+      </table>
+      <p>Har kjøper ansvaret, bærer de både kostnaden og nytten — de velger tilpasningen som maksimerer total nytte. Har selger ansvaret, tilpasser ikke kjøper (selger erstatter uansett), og totalkostnaden øker.</p>
+    </section>
+
+    <section>
+      <h2>Risiko 2: talleksempel</h2>
+      <ul>
+        <li>Nedgang i etterspørsel reduserer profitt med <strong>100</strong> uten tilpasning, <strong>50</strong> med tilpasning.</li>
+        <li>Tilpasning koster <strong>10</strong>.</li>
+      </ul>
+      <p class="eq">Total nytte av tilpasning = 100 &minus; 50 &minus; 10 = 40 &nbsp; (Kaldor-Hicks-effektivt)</p>
+      <ul>
+        <li>Har <strong>kjøper</strong> ansvaret: de tilpasser (sparer 50 for en kostnad på 10).</li>
+        <li>Har <strong>selger</strong> ansvaret: kjøper tilpasser ikke — de betaler 10 uten å få noe igjen.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Risiko 2: prisjustering gir Pareto-forbedring</h2>
+      <p>Anta at prisen ville vært <strong>1000</strong> om selger har ansvaret. Overfør ansvaret til kjøper og senk prisen til <strong>920</strong>:</p>
+      <ul>
+        <li>Kjøper betaler <span class="eq">920 + 50 + 10 = 980</span> i stedet for 1000 (50 = redusert etterspørsel, 10 = tilpasning).</li>
+        <li>Selger får <span class="eq">920</span> i stedet for <span class="eq">1000 &minus; 100 = 900</span> (&minus;100 = erstatningen de ellers måtte betalt).</li>
+      </ul>
+      <p>⇒ begge kommer bedre ut.</p>
+    </section>
+
+    <section>
+      <h2>Tilsvarende for Risiko 3 og 5</h2>
+      <ul>
+        <li><strong>Risiko 3</strong>: kjøper kontrollerer hvordan integrasjonen utføres og kan billigst redusere risikoen for kulturkrøll.</li>
+        <li><strong>Risiko 5</strong>: kjøper kan modifisere teknologien for å tilpasse seg EU-reglene.</li>
+      </ul>
+      <p>Selger har lite kontroll her. Har selger ansvaret, får kjøper for svake insentiver til å tilpasse og integrere effektivt — og begge kommer dårligere ut.</p>
+    </section>
+
+    <section>
+      <h2>Nyanse: er informasjonen «asymmetrisk nok»?</h2>
+      <p>Man kan diskutere om det også finnes asymmetrisk informasjon ved risiko 3 og 5 (selger kjenner egen kultur og teknologi best).</p>
+      <p>Da må man veie hvor asymmetrisk informasjonen er mot ulempen ved at selgeransvar svekker kjøpers insentiver til å tilpasse og integrere effektivt.</p>
+    </section>
+
+    <section class="center">
+      <h2>Oppsummering</h2>
+      <p>Selger bør garantere for risikoer der selger <strong>vet mest</strong> (skatt, patenttvister). Kjøper bør bære risikoer kjøper selv <strong>kontrollerer</strong> (etterspørsel, kultur, EU-regler). Prisen justeres slik at avtalen blir bedre for begge — en Pareto-forbedring.</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  Transcript.deck();
+</script>
+</body>
+</html>

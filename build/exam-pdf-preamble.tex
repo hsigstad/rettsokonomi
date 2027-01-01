@@ -1,0 +1,33 @@
+% Preamble for the sensorveiledning PDF (pandoc -H ... --pdf-engine=xelatex).
+% Defines the two callout boxes that exam-pdf.lua wraps the solution blocks in.
+\usepackage{xcolor}
+\usepackage{amsmath}
+\usepackage{mdframed}
+\usepackage{needspace}
+
+\definecolor{gaBg}{gray}{0.95}   % goodanswer background
+\definecolor{esBg}{gray}{0.985}  % examplesolution background
+\definecolor{boxLine}{gray}{0.55}
+
+\newmdenv[
+  linewidth=0.6pt,
+  linecolor=boxLine,
+  backgroundcolor=gaBg,
+  skipabove=11pt, skipbelow=11pt,
+  innertopmargin=7pt, innerbottommargin=8pt,
+  innerleftmargin=11pt, innerrightmargin=11pt,
+  frametitle={\textbf{Hva et godt svar bør inneholde}},
+  frametitleaboveskip=5pt, frametitlebelowskip=4pt,
+  frametitlerule=false,
+]{goodanswerbox}
+
+% The model answer is long and contains tables, so a full frame breaks badly
+% across pages (mdframed + longtable). Render it as a titled section instead:
+% a bold "Eksempelsvar" label and a rule, with the content flowing normally.
+\newenvironment{examplesolutionbox}{%
+  \par\addvspace{13pt}%
+  \noindent{\normalsize\textbf{Eksempelsvar}}\par
+  \vspace{2pt}\hrule height 0.5pt\vspace{9pt}%
+}{%
+  \par\addvspace{9pt}%
+}

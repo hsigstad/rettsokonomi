@@ -1,0 +1,350 @@
+** Sivilprosess og insentiver
+:PROPERTIES:
+:CUSTOM_ID: sivilprosess-insentiver
+:END:
+
+# KILDER: slides 05-litigation/2rokke.org ("Case: Minoritetsvern i aksjeselskaper").
+#   Røkke-gjennomgangen ble levert ~2025-10-28/11-04, men de øktene ble IKKE tatt
+#   opp (Henrik stoppet opptaket pga lavt oppmøte) → ingen transkripsjon finnes eller
+#   kan hentes fra Panopto. Alle tall er derfor fra slidene; forlik-mekanikken
+#   (Nash-endepunkter, taperen betaler) er dessuten bekreftet i lec10 (2025-10-21)
+#   ~[01:11–01:30] = kap. 17. Ikke prøv å hente SRT på nytt.
+# TALL (fra 2rokke.org, mill NOK): § 5-21; NKA transfer vs realkostnad; La Porta
+#   et al 2002; troverdig trussel 1·0,7−0,5·0,3=0,55; ikke troverdig (0,2/0,3/3);
+#   forlik Nash (1,05+0,55)/2=0,8; insentivsjekk 1−0,9·0,8=0,28.
+# REDAKSJONELLE VALG (2026-10-12, bekreftet med Henrik): (a) BRØDTEKSTEN ER HELT
+#   GENERISK (jf. kap. 11–16): den utvikler rammeverket for privat håndheving
+#   abstrakt («den skadelidende» / «en potensiell skadevolder»). Minoritetsaksjonær-
+#   casen er BARE ett anvendelseseksempel og ligger UTELUKKENDE i example-boksene —
+#   ingen nevning av aksjonærer, § 5-21 e.l. i brødteksten. (b) RØKKE/AKER navngis
+#   IKKE noe sted; regnestykket bygges på en generisk «majoritetseier». (c) De to
+#   tidligere virkelige casene (Solstad/Kistefos–Sveaas; «Røkke-rabatten») er DROPPET.
+
+#+begin_chapterorientationbox
+
+*Grunnlag som brukes:*
+- [[#rettslige-insentiver][Rettslige insentiver]]
+- [[#spillteori][Spillteori]]
+- [[#nash-forhandlinger][Nash-forhandlinger]]
+- [[#nka][Velferd, effektivitet og nytte-kostnadsanalyse]]
+- [[#omdomme][Omdømme og gjentatte interaksjoner]]
+
+*Læringsmål:*
+forklare hvordan muligheten for søksmål og erstatning påvirker aktørenes insentiver til å følge loven og oppfylle plikter.
+
+#+end_chapterorientationbox
+
+*Typer spørsmål du bør kunne svare på*
+
+#+begin_questionblock
+
+- Når disiplinerer utsikten til et søksmål en motpart som kan tjene på å bryte en plikt?
+
+#+end_questionblock
+
+#+ATTR_HTML: :data-activation-id sp-1 :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: En skadelidende har en troverdig trussel om å saksøke en potensiell skadevolder dersom hun blir påført et tap. Er det nok til å avskrekke skadevolderen?
+
+#+OPTION: a
+Ja – en troverdig trussel gir alltid tilstrekkelig insentiv til å avstå
+
+#+OPTION: b :correct t
+Ikke nødvendigvis – lovbruddet oppdages ikke alltid, og et forlik gir ofte mindre enn full erstatning, så det kan fortsatt lønne seg i forventning
+
+#+OPTION: c
+Nei – en trussel om søksmål påvirker aldri en skadevolders atferd
+
+#+OPTION: d
+Ja, men bare hvis saksomkostningene er svært høye
+
+#+CORRECT_EXPLANATION:
+Riktig. En troverdig trussel er nødvendig, men ikke nok. To lekkasjer gjenstår:
+lovbruddet blir ikke alltid oppdaget, og selv når det oppdages, ender saken gjerne i et
+forlik som er lavere enn det fulle tapet. Da kan skadevolderen fortsatt tjene på
+lovbruddet i forventning – som regnestykket i kapitlet viser.
+
+#+INCORRECT_EXPLANATION:
+Ikke helt. At trusselen er troverdig (lønnsom å gjennomføre) er bare første steg.
+Lovbruddet oppdages ikke alltid, og et forlik gir ofte mindre enn full erstatning – så
+det kan lønne seg i forventning selv med en troverdig trussel. Se regnestykket i kapitlet.
+#+end_activationquestion
+
+Ikke all lov håndheves av politi og påtalemyndighet. Mange plikter håndheves privat: den
+som blir påført et tap, går selv til domstolen og krever sin rett. Spørsmålet i dette
+kapitlet er om denne muligheten – utsikten til et søksmål – er nok til å disiplinere en
+motpart som kan tjene på å bryte en plikt. Svaret avhenger av de samme størrelsene vi
+brukte på forlik i [[#forlik-soksmaal][Forlik og søksmål]]: forventet verdi av en sak og
+Nash-forhandlinger.
+
+*** Søksmål som privat håndheving
+
+I strafferetten er det staten som håndhever (se [[#rettslige-insentiver][Rettslige
+insentiver]]): oppdagelse og straff avskrekker lovbrudd. Men mye av retten hviler på
+*privat håndheving*. Loven gir den skadelidende en rett til å saksøke og kreve erstatning,
+og det er utsikten til et slikt søksmål – ikke en offentlig kontrollør – som skal holde en
+potensiell skadevolder i sjakk. En aktør som vurderer å bryte en plikt, veier gevinsten
+ved bruddet mot den forventede kostnaden ved å bli saksøkt. Resten av kapitlet spør når
+den avveiningen faktisk holder skadevolderen tilbake.
+
+*** Når er en trussel om søksmål troverdig?
+
+En trussel om søksmål virker bare hvis den er *troverdig* – det vil si hvis den
+skadelidende faktisk er tjent med å gå til sak når det kommer til stykket (se
+@@html:<a href="#troverdig-trussel">den troverdige trusselen i Spillteori</a>@@). Vi ser derfor på forventet verdi av
+et søksmål for henne: sannsynligheten for å vinne ganger det hun får igjen, minus de
+forventede saksomkostningene. Er den positiv, er trusselen troverdig.
+
+Det samme regnestykket viser hva som kan snu fortegnet. Trusselen brister hvis tapet er
+lite (lite å vinne), hvis vinnersannsynligheten er lav, eller hvis saken er dyr å føre.
+Legg samtidig merke til at kostnadsreglene virker to veier. At *taperen betaler* gjør en
+sak billig i forventning for den som trolig vinner, og det styrker trusselen; men høye
+saksomkostninger i seg selv kan gjøre selv en god sak ulønnsom å føre. En trussel er bare
+troverdig når saken er billig nok til å være verdt å ta. Bare dersom den skadelidende er
+helt sikker på å vinne, spiller saksomkostningene ingen rolle – da er det uansett
+motparten som ender opp med å betale dem.
+
+En trussel kan dessuten være troverdig selv om den forventede verdien er negativ, dersom
+den skadelidende bryr seg om sitt omdømme for å stå opp for seg selv (se [[#omdomme][Omdømme
+og gjentatte interaksjoner]]). Møter hun lignende motparter igjen, kan det å la et
+overtramp passere gjøre henne til et lett bytte for andre. Da kan hun være villig til å
+saksøke også en tapssak, for å bevare et rykte som tøff.
+
+*** Fra trussel til forlik – og til faktisk avskrekking
+
+Selv når trusselen er troverdig, ender saken sjelden i retten. Som i
+[[#forlik-soksmaal][Forlik og søksmål]] er det billigere for begge å forlike, og vi antar
+Nash-forhandlinger – partene møtes på midten mellom trusselpunktene: den skadelidendes
+forventede verdi av en sak og skadevolderens forventede kostnad ved en. Forliket følger de
+samme faktorene som i [[#forlik-soksmaal][Forlik og søksmål]]: det øker med den
+skadelidendes vinnersannsynlighet, med tvistesummen og med
+de forventede saksomkostningene (så lenge hun har mer enn \(50\,\%\) sjanse til å vinne,
+for da er det skadevolderen som mest sannsynlig må betale dem), og med hennes tålmodighet
+og omdømmeverdi; det minker om skadevolderen selv verdsetter et tøft rykte eller det å
+utsette betaling.
+
+Nå kommer det avgjørende poenget. At trusselen er troverdig, og at et forlik finnes, betyr
+ikke uten videre at skadevolderen lar være å påføre tapet. Håndhevingen lekker på to
+kanter: lovbruddet oppdages ikke alltid, og selv når det oppdages, gjøres det opp i et
+forlik under det fulle tapet. Så lenge begge lekkasjene finnes, kan lovbruddet lønne seg i
+forventning selv med en troverdig trussel. Det avgjørende er at den forventede
+erstatningen må være minst like stor som gevinsten ved lovbruddet. Når gevinsten er like
+stor som tapet lovbruddet påfører – som når noen beriker seg akkurat så mye som motparten
+taper – krever det to strenge betingelser: (1) lovbruddet blir alltid oppdaget, og (2) den
+skadelidende får full erstatning. Er gevinsten mindre enn tapet, trengs derimot ikke full
+oppdagelse: en oppdagelsessannsynlighet under \(100\,\%\) kan være nok til å avskrekke, så
+lenge erstatningen er full.
+
+Betyr det at den skadelidende er sjanseløs? Nei – men vernet må komme fra mer enn
+trusselen alene. Omdømme og relasjoner virker i samme retning (se [[#omdomme][Omdømme og
+gjentatte interaksjoner]]): en skadevolder som er avhengig av framtidige motparters tillit,
+taper på et rykte for å utnytte dem.
+
+Eksamensoppgavene under bruker dette rammeverket på konkrete tilfeller.
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-sivilprosess-insentiver
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+- Mye av retten håndheves privat: den skadelidende saksøker selv. Utsikten til søksmål
+  skal disiplinere en potensiell skadevolder.
+- En trussel om søksmål virker bare hvis den er troverdig: forventet verdi av saken må
+  være positiv. Kostnadsregler, vinnersannsynlighet og tvistesum avgjør dette; omdømme
+  kan gjøre en trussel troverdig selv når den isolert sett taper penger.
+- En troverdig trussel er ikke nok til å avskrekke. Så lenge lovbruddet ikke alltid
+  oppdages, og et forlik gir mindre enn full erstatning, kan det fortsatt lønne seg.
+- Privat håndheving avskrekker bare så langt den forventede erstatningen dekker gevinsten
+  ved lovbruddet. Når gevinsten er like stor som tapet, krever det både full oppdagelse og
+  full erstatning; er gevinsten mindre, kan mindre enn full oppdagelse holde.
+- Sterkere vern kommer fra omdømme og relasjoner, og fra tiltak som øker sjansen for å
+  oppdage brudd, for å vinne en sak, og det skadevolderen må betale.
+
+*** Eksamensoppgaver
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-sivilprosess-insentiver
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+ATTR_HTML: :data-question-id sivilprosess-insentiver-eq1
+#+begin_examquestion
+#+EXAM_TITLE: Kan retten til å saksøke beskytte en minoritetsaksjonær?
+#+PROPERTY: chapter 18
+#+PROPERTY: source Øvingsbank
+# PROVISIONAL release date — confirm/pull forward once covered in class
+#+PROPERTY: release 2026-12-01
+
+Du er rådgiver for en investor som er tilbudt en lukrativ mulighet som
+minoritetsaksjonær i et selskap kontrollert av en kjent majoritetseier. Klienten er
+fristet, men bekymret for å bli utnyttet. En kollega påpeker at aksjeloven § 5-21
+forbyr forskjellsbehandling av aksjonærer, og hevder at klienten dermed alltid kan
+saksøke majoritetseieren – og at dette i seg selv er nok til å beskytte henne.
+
+Under hvilke betingelser har kollegaen rett? Diskuter ved hjelp av økonomisk teori.
+
+#+begin_goodanswer
+Et godt svar skiller mellom to spørsmål: (i) er trusselen om søksmål troverdig, og
+(ii) er en troverdig trussel nok til å gi insentiv til likebehandling. For (i) bør
+svaret regne ut forventet verdi av et søksmål for klienten (vinnersannsynlighet,
+tvistesum, saksomkostninger og hvem som betaler dem) og vise når den er positiv. For
+(ii) bør svaret vise, med et talleksempel, at en troverdig trussel likevel ikke
+avskrekker hvis utnyttelse ikke alltid oppdages og et forlik gir mindre enn full
+erstatning – slik at kollegaen bare har rett når tapping alltid oppdages og klienten
+får full erstatning. Et sterkt svar trekker inn omdømme og relasjonelle kontrakter og
+foreslår kontraktsklausuler, og gjør forutsetningene eksplisitte. Vanlige feil: å
+blande Nash-likevekt med Nash-forhandlinger, å telle overføringen som et samfunnstap, og
+å hoppe rett til «søksmål disiplinerer» uten å sjekke troverdighet og insentiv.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker forventet verdi av søksmål, Nash-forhandlinger og teorien om troverdige
+trusler. (Alle beløp i millioner kroner.)
+
+*Steg 1 – er trusselen troverdig?* Anta at klienten eier \(10\,\%\), at majoritetseieren
+tapper selskapet for \(10\) (klienten taper \(1\)), at hun vinner en sak med \(70\,\%\)
+sannsynlighet, og at saksomkostningene er \(0{,}5\), betalt av taperen. Forventet verdi
+av en sak:
+\[ 1 \times 0{,}7 - 0{,}5 \times 0{,}3 = 0{,}55 > 0. \]
+Trusselen er troverdig. Den ville ikke vært det ved en liten tapping, lav vinnersjanse
+eller svært dyre saker.
+
+*Steg 2 – hva blir forliket?* Majoritetseierens forventede kostnad ved sak er
+\(1 \times 0{,}7 + 0{,}5 \times 0{,}7 = 1{,}05\). Med Nash-forhandlinger møtes partene på
+midten: \((1{,}05 + 0{,}55)/2 = 0{,}8\), altså \(800\,000\) kroner.
+
+*Steg 3 – er dette nok til å avskrekke?* Regn på majoritetseierens insentiv. Tapper han
+for \(10\), er nettogevinsten \(1\) (resten var hans egen eierandel). Oppdages det med
+\(90\,\%\) sannsynlighet og ender i et forlik på \(0{,}8\), er forventet nettogevinst:
+\[ 1 - 0{,}9 \times 0{,}8 = 0{,}28 > 0. \]
+Han tjener fortsatt på å tappe. Kollegaen har derfor bare rett hvis (1) tapping alltid
+oppdages og (2) forliket gir full erstatning (minst lik kravet). Ellers lekker vernet.
+
+*Konklusjon.* Retten til å saksøke hjelper, men er sjelden nok alene. Klienten bør
+supplere med tiltak som øker oppdagelse (innsynsrett, styreplass), vinnersjanse
+(verdsettelsesregler) og straff (konvensjonalbøter), gjøre søksmål billigere og dermed
+mer troverdig (voldgift), og eventuelt kreve vetorett eller en rabatt på aksjene. I
+tillegg gir majoritetseierens eget behov for et godt omdømme i kapitalmarkedet – og
+verdien av en langsiktig relasjon – et vern trusselen alene ikke gir.
+#+end_examplesolution
+#+end_examquestion
+
+#+ATTR_HTML: :data-question-id sivilprosess-insentiver-eq2
+#+begin_examquestion
+#+EXAM_TITLE: Hva kan beskytte en minoritetsaksjonær når trusselen om søksmål ikke er nok?
+#+PROPERTY: chapter 18
+#+PROPERTY: source Øvingsbank
+# PROVISIONAL release date — confirm/pull forward once covered in class
+#+PROPERTY: release 2026-12-01
+
+Du er fortsatt rådgiver for investoren fra forrige oppgave. Dere har kommet fram til at
+trusselen om søksmål etter aksjeloven § 5-21 i seg selv ikke er nok til å avskrekke
+majoritetseieren fra å utnytte henne: utnyttelse blir ikke alltid oppdaget, og et forlik
+gir gjerne mindre enn det fulle tapet. Klienten spør hva hun ellers kan støtte seg på, og
+hva som avgjør om det virker.
+
+Hvilke andre forhold enn trusselen om søksmål kan beskytte klienten, og under hvilke
+betingelser virker de? Diskuter ved hjelp av økonomisk teori.
+
+#+begin_goodanswer
+Et godt svar ser utover selve søksmålet og peker på to typer mekanismer, med betingelsene
+for hver. (i) *Majoritetseierens egne insentiver.* Trenger han å hente kapital fra
+minoritetsaksjonærer i framtiden, taper han på et rykte for å utnytte dem – så omdømme
+disiplinerer når utnyttelsen blir kjent, omdømmet er verdt mye for ham, og han er avhengig
+av slik kapital. En verdifull, vedvarende relasjon til klienten trekker i samme retning
+når sannsynligheten for framtidig samhandling er høy og fristelsen ved å utnytte er liten.
+(ii) *Tiltak klienten selv kan ta på forhånd*, typisk gjennom aksjonæravtalen: klausuler
+som øker sjansen for å oppdage utnyttelse (innsynsrett, styreplass, tredjepartsvurdering
+av konserninterne transaksjoner), som øker vinnersjansen (verdsettelsesregler), som gjør
+søksmål billigere og dermed trusselen mer troverdig (voldgift), og som hever det
+majoritetseieren må betale (konvensjonalbøter); i tillegg vetorett og et prisavslag på
+aksjene som priser inn restrisikoen. Et sterkt svar knytter tiltakene tilbake til de to
+lekkasjene fra forrige oppgave – de virker nettopp ved å tette oppdagelses- og
+erstatningslekkasjen, eller ved å legge insentiver utenfor søksmålet. Vanlige feil: å
+gjenta «hun kan saksøke», og å liste mekanismer uten å si når de virker.
+#+end_goodanswer
+
+#+begin_examplesolution
+Utgangspunktet er at trusselen om søksmål lekker på to kanter – utnyttelse oppdages ikke
+alltid, og forlik gir mindre enn fullt tap. Klienten kan støtte seg på forhold som enten
+styrker majoritetseierens egne insentiver, eller som tetter disse lekkasjene.
+
+*Majoritetseierens omdømme.* Er majoritetseieren avhengig av å hente kapital fra
+minoritetsaksjonærer i framtiden, blir et rykte for å utnytte dem dyrt: investorer krever
+da en lavere pris på aksjene hans. Dette gir ham et insentiv til likebehandling som
+trusselen om søksmål alene ikke gir. Mekanismen virker når utnyttelsen blir offentlig
+kjent (for eksempel via klienten), når omdømmet betyr mye for ham, og når han faktisk
+trenger slik kapital igjen.
+
+*Relasjonen.* Verdsetter majoritetseieren et fortsatt godt forhold til klienten – for
+eksempel i framtidige prosjekter – kan den forventede verdien av relasjonen disiplinere
+ham (en relasjonell kontrakt, jf. [[#omdomme][Omdømme og gjentatte interaksjoner]]). Det
+krever at framtidig samhandling er sannsynlig, at fristelsen ved å utnytte nå er liten, og
+at relasjonen er verdifull.
+
+*Klientens egne grep i aksjonæravtalen.* Klienten kan forhandle inn klausuler som angriper
+lekkasjene direkte: utvidet innsynsrett, styreplass og tredjepartsvurdering av
+konserninterne transaksjoner øker sjansen for å *oppdage* utnyttelse; verdsettelsesregler
+øker sjansen for å *vinne* en sak; voldgift gjør søksmål *billigere* og dermed trusselen
+mer troverdig; og konvensjonalbøter *hever* det majoritetseieren må betale hvis han tas.
+Hun kan dessuten kreve vetorett i visse beslutninger, og et prisavslag på aksjene som
+priser inn den restrisikoen hun ikke får fjernet.
+
+*Konklusjon.* Vernet blir sterkest når flere mekanismer virker sammen: majoritetseierens
+behov for framtidig kapital og for relasjonen gir ham insentiv til likebehandling, mens
+avtaleklausulene tetter oppdagelses- og erstatningslekkasjen slik at trusselen om søksmål
+faktisk biter. Hver mekanisme har sine betingelser, og et godt svar gjør dem eksplisitte.
+#+end_examplesolution
+#+end_examquestion
+
+#+ATTR_HTML: :data-question-id sivilprosess-insentiver-eq3
+#+begin_examquestion
+#+EXAM_TITLE: Er trusselen om søksmål nok til å stanse skjuling av eiendeler?
+#+PROPERTY: chapter 18
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 30
+#+PROPERTY: release 2026-09-01
+
+Vestfrakt AS står i fare for å bli insolvent, og eierne vurderer å overføre verdifulle eiendeler
+til et annet selskap de kontrollerer for å holde dem unna konkursboet. De er bekymret for at
+kreditorene kan saksøke dem hvis de forsøker å skjule eiendelene.
+
+Når er denne trusselen reell? Når vil det likevel lønne seg å gjennomføre skjulingen? Diskuter
+ved hjelp av økonomisk teori.
+
+#+begin_goodanswer
+Et godt svar bruker teorien om sivilprosess. Trusselen er reell bare hvis kreditorene har
+insentiv til faktisk å saksøke – det vil si hvis den forventede verdien av søksmålet er positiv,
+noe som avhenger av vinnersannsynligheten, saksomkostningene og hvor mye som er skjult. Men selv
+en troverdig trussel kan være utilstrekkelig: skjulingen oppdages ikke alltid, og blir den
+oppdaget, ender partene gjerne i et forlik der eierne betaler mindre enn det de har skjult. Et
+sterkt svar trekker inn omdømme og relasjonelle kontrakter – frykten for å skade forholdet til
+kreditorene og ryktet blant långivere kan gi eierne insentiv til å avstå.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker den økonomiske teorien om søksmål og forlik. En trussel om søksmål biter bare hvis den
+er troverdig – hvis kreditorenes forventede verdi av å saksøke er positiv.
+
+*Er trusselen reell?* Anta vinnersannsynlighet \(0{,}6\), saksomkostning \(30\) per part, og
+skjulte verdier \(120\); taperen betaler saksomkostningene. Kreditorenes forventede verdi er
+\(120\times 0{,}6 - 30\times 0{,}4 = 60 > 0\). Trusselen er reell. Den er mer sannsynlig reell
+jo større de skjulte verdiene er, jo høyere vinnersannsynligheten er, og jo lavere
+saksomkostningene er.
+
+*Lønner skjulingen seg likevel?* Anta at skjulingen bare oppdages med sannsynlighet \(0{,}4\).
+En troverdig trussel fører til forlik. Kreditorenes verdi av søksmål er \(60\); eiernes kostnad
+ved å tape er \(120\times 0{,}6 + 30\times 0{,}6 = 90\). Nash-forliket er \((60+90)/2 = 75\).
+Forventet kostnad ved skjuling er da \(0{,}4\times 75 = 30\), så eierne tjener i forventning
+\(120 - 30 = 90 > 0\). Skjulingen lønner seg fortsatt, av to grunner: den oppdages ikke alltid,
+og oppdages den, betaler de mindre enn \(120\) i forlik.
+
+*Omdømme og relasjon.* Kreditorene vil helst ikke ha rykte for å godta lave forlik – det ville
+invitert andre til å skjule verdier – så de kan kreve mer enn \(60\) for å avstå fra sak. Og
+eierne kan avstå av seg selv hvis forholdet til kreditorene er verdifullt (de trenger lån
+senere) og forsøket vil bli kjent. Skjulingen lønner seg derfor særlig når eierne kan tjene mye,
+oppdagelsessannsynligheten er lav, eiernes forhandlingsposisjon er sterk, og de ikke bryr seg om
+relasjonen eller omdømmet sitt.
+#+end_examplesolution
+#+end_examquestion

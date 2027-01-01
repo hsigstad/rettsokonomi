@@ -1,0 +1,2077 @@
+1
+00:00:00,000 --> 00:00:05,000
+[Automatisk tekstet av Autotekst med NB Whisper. Kan inneholde feil.]
+
+2
+00:00:22,576 --> 00:00:35,144
+Velkommen til forelesningen. Dette er den siste boken vi skal gå 
+gjennom. Etter den var det matematikk, medisin og sammensøking.
+
+3
+00:00:37,026 --> 00:00:43,810
+Denne casen handler om markedet for advokater. Spesielt advokater 
+brukt i sivil prosess.
+
+4
+00:00:49,711 --> 00:00:58,616
+Det er en del av sivilprosess-boltken, men egentlig er det en 
+anvendelse av det vi lærte om kontrakter. Så dette handler om hva som er
+
+5
+00:00:58,696 --> 00:01:05,240
+effektive kontrakter for advokater. Det er kapittel 19.
+
+6
+00:01:10,683 --> 00:01:15,786
+Så anta at du er ansatt i et selskap. Dette selskapet har problemer med en 
+leverandør.
+
+7
+00:01:19,293 --> 00:01:32,503
+Og det er blitt beslutta at dere skal saksøke dette selskapet for det 
+tapet som er blitt påført selskapet for fem millioner. Du leder
+
+8
+00:01:32,563 --> 00:01:42,090
+prosessen med å finne en advokat og forandre frem en kontrakt med den 
+advokaten. Målet er selvfølgelig å sørge for at selskapet får dekka
+
+9
+00:01:42,110 --> 00:01:51,094
+sine behov og redusere advokatkostnaden. Sørge for at advokatene har 
+gode insentiver til å jobbe. Anta nå at du har funnet en advokat.
+
+10
+00:01:51,114 --> 00:01:53,796
+Timeprisen er 5000. La oss starte. Vanligvis er det kanskje ikke 
+akkurat sånn det fungerer. ...
+
+11
+00:02:16,911 --> 00:02:27,078
+hvilke faktorer som avgjør hvor mange timer det vil være naturlig at 
+advokaten bruker på din sak. Dette avhenger av saken, så hvilke
+
+12
+00:02:27,138 --> 00:02:28,439
+faktorer ved saken ...
+
+13
+00:02:46,807 --> 00:02:57,749
+Vil føre til at det er lurt at advokaten bruker mange timer? Når er det 
+lurt at advokaten ikke bruker så mye? Når man tenker på også at hver time
+
+14
+00:02:57,849 --> 00:03:08,231
+koster penger. Snakk sammen med den dere sitter ved siden av, og prøv å 
+tenke ut faktorer. Og gjerne bruk økonomisk teori hvis dere klarer det.
+
+15
+00:03:14,549 --> 00:03:14,629
+Skål!
+
+16
+00:03:35,052 --> 00:03:35,592
+Det er deilig.
+
+17
+00:04:08,127 --> 00:04:09,868
+Ja, det er en desemberaktighet. ...
+
+18
+00:04:46,269 --> 00:04:58,856
+kommentere på det som er kommet opp allerede. Hvor stor tvistesummen 
+er. Dette virker naturlig. Vi kommer til å snakke om det.
+
+19
+00:04:59,657 --> 00:05:06,221
+Sannsynligheten for å vinne, dette må spesifiseres litt ... 
+Sannsynligheten din for å vinne er 100 % uansett hvor mye advokaten ...
+
+20
+00:05:15,880 --> 00:05:31,969
+Sannsynligheten for å vinne høy, betyr det at advokaten burde jobbe 
+mye? Eller lite? Hvordan påvirker denne sannsynligheten
+
+21
+00:05:32,009 --> 00:05:39,834
+hvor mye ... Dette er en faktor, men gjerne forklar hvordan denne 
+faktoren påvirker. Hvis du har høy sannsynlighet for å vinne, da burde
+
+22
+00:05:39,874 --> 00:05:44,997
+advokaten jobbe mye? Eller er det når du har liten sannsynlighet for å 
+vinne, advokaten burde jobbe mye?
+
+23
+00:05:57,562 --> 00:06:01,536
+Her er vi inne på noe.
+
+24
+00:06:19,482 --> 00:06:27,147
+Dette er ett svar på det jeg har spurt om. Hvis sannsynligheten for å 
+vinne er lav, så kanskje man vil at advokaten skal jobbe lenger for å øke
+
+25
+00:06:27,167 --> 00:06:29,209
+sannsynligheten.
+
+26
+00:06:30,970 --> 00:06:38,395
+Det kan være at saken din er veldig dårlig, så uansett hvor lenge 
+advokaten jobber, så vil du uansett ikke ha sjanse til å vinne. Sånn at
+
+27
+00:06:38,415 --> 00:06:47,481
+det ikke er åpenbart at det har noe å si hvor mye advokaten kan øke 
+sannsynligheten for å vinne, ikke bare om sannsynligheten er lav eller
+
+28
+00:06:47,781 --> 00:06:59,083
+høy. Hvis sannsynligheten er veldig høy uansett, da trenger advokaten 
+å jobbe. Hvis du har så klare bevis som at du vet du kommer til å vinne med
+
+29
+00:06:59,143 --> 00:07:06,385
+100 % sannsynlighet ... Uten noe særlig advokathjelp, så trenger jo 
+ikke advokaten å jobbe mye. Hvis sannsynligheten er lav, kanskje,
+
+30
+00:07:06,806 --> 00:07:15,989
+eller middels, kan det være at du vil at advokaten skal jobbe lenge, men 
+det må være fordi du tror at advokaten kan øke den sannsynligheten. Og
+
+31
+00:07:16,009 --> 00:07:16,149
+det er ...
+
+32
+00:07:22,915 --> 00:07:30,020
+Hvis forventa erstatning øker med mer enn 5000 kroner, bør advokaten 
+jobbe med det. Flere tanker? Så her har jeg skrevet opp antagelser på ...
+
+33
+00:07:30,060 --> 00:07:30,340
+La oss anta at ...
+
+34
+00:07:47,182 --> 00:07:55,264
+Det er en relasjon mellom antall advokattimer og sannsynlighet for å 
+vinne. Hvis advokaten jobber null timer, vinner du med null prosent
+
+35
+00:07:55,284 --> 00:07:58,864
+sannsynlighet. Jobber advokaten ti timer, er det 23 %.
+
+36
+00:08:01,845 --> 00:08:08,907
+Jobber advokaten 50 timer, er det 50 %, osv. Og husk at hvis du vinner, så 
+får vinnerselskapet 5 millioner i erstatning. Og advokaten koster
+
+37
+00:08:08,907 --> 00:08:10,007
+5000.
+
+38
+00:08:15,245 --> 00:08:19,748
+Nå har jeg gitt dere nok tall til å kunne løse dette matematisk, hva som er 
+...
+
+39
+00:08:24,610 --> 00:08:35,517
+Hva som er det optimale antall timer. Hvis man tenker på å maksimere 
+erstatningen minus advokatkostnaden.
+
+40
+00:09:35,975 --> 00:09:38,445
+Jeg venter på noen flere svar. Jeg bare lar dere ... gir dere litt tid.
+
+41
+00:10:37,670 --> 00:10:43,772
+Det er flertallet for 100 timer, som er riktig
+
+42
+00:10:43,812 --> 00:10:55,896
+svar. Og hvordan tenker vi på dette? Den koster 5000 kroner hver time. 
+Der er det 10 timer ekstra for hvert hopp. Så det betyr 50 000 kroner
+
+43
+00:10:55,916 --> 00:11:07,257
+ekstra for hver gang du øker med 10 timer. Gevinsten er at du øker 
+sannsynligheten for å vinne. 5 millioner. Hvis man øker
+
+44
+00:11:07,338 --> 00:11:19,722
+sannsynligheten for å vinne med ett prosentpoeng, så er det akkurat 50 
+000. Så det lønner seg å la advokaten arbeide mer så lenge å jobbe ti timer
+
+45
+00:11:19,742 --> 00:11:31,047
+ekstra øker sannsynligheten for å vinne med minst ett prosentpoeng. Og 
+det stopper her, fordi fra 90 til 100 så er det akkurat ett prosentpoeng.
+
+46
+00:11:31,087 --> 00:11:31,167
+57,3 til 58,3.
+
+47
+00:11:34,505 --> 00:11:44,073
+Jobber advokaten videre, øker sannsynligheten for å vinne med 0,9 
+prosentpoeng. Så fortjenesten er lavere enn kostnaden. Så at man
+
+48
+00:11:44,133 --> 00:11:58,144
+ønsker at advokaten jobber helt til gevinsten ved å jobbe ti timer mer, 
+er lavere enn kostnaden. Hvis man ønsker å maksimere ...
+
+49
+00:12:12,136 --> 00:12:22,559
+Så vi kan se på det på denne måten. Her har jeg lagt til en kolonne med 
+økning i sannsynlighet. De første ti timene øker sannsynligheten for å
+
+50
+00:12:22,579 --> 00:12:31,222
+vinne med 23 prosentpoeng. Så de er veldig verdifulle. Det er absolutt 
+verdt 50 000.
+
+51
+00:12:32,042 --> 00:12:44,865
+Økning til 20 timer øker sannsynligheten for å vinne med 11 
+prosentpoeng osv. Og når man kommer til 100 timer, så vil det ... Å øke til
+
+52
+00:12:44,905 --> 00:12:53,293
+110, bare øke sannsynligheten med 0,9 prosentpoeng. Fordelet 
+gevinsten, forventa erstatning ... Forventa økt erstatning er 45 000.
+
+53
+00:12:53,353 --> 00:12:55,555
+Som er lavere enn kostnaden. På 50 000.
+
+54
+00:13:00,359 --> 00:13:15,151
+Så når det er 100 timer, er det optimale å arbeide i denne ... Saken. Vil 
+ikke egentlig personen være indifferent mellom 90 og 100? Siden det
+
+55
+00:13:15,191 --> 00:13:20,297
+koster like mye med de timene ekstra. Det er jo fra 57,3 % til 58,3 %. Ett 
+prosentpoengs økning. Blir ikke det da ...?
+
+56
+00:13:25,340 --> 00:13:26,741
+Så det som har noe å si ...
+
+57
+00:13:54,888 --> 00:14:06,832
+Ut fra dette eksempelet ser man de tre faktorene som har noe å si. Det ene 
+er selvfølgelig kostnaden. Hvis kostnaden for advokatarbeidet hadde
+
+58
+00:14:06,852 --> 00:14:11,234
+vært høyere, ville man at advokaten skulle ha jobba færre timer.
+
+59
+00:14:13,954 --> 00:14:22,878
+Hvis tvistesummen hadde vært lavere, ville man at advokaten skulle ha 
+jobba færre timer. Med denne økningen i sannsynlighet ganger man opp
+
+60
+00:14:22,938 --> 00:14:39,279
+med fem millioner. For å se på fordelen. Hvis det hadde vært 500 000 
+istedenfor, så ville man stoppa ... Nei, allerede til 20 000.
+
+61
+00:14:41,881 --> 00:14:52,887
+Tvistesummen, som dere tenkte, har noe å si for hvor lenge man vil at 
+advokaten skal arbeide. Siden det her er 5 millioner, så er det å øke 1
+
+62
+00:14:52,987 --> 00:15:01,831
+prosentpoengs sannsynlighet. For å vinne er verdt mye, sånn at det er 
+verdt å bruke 50 000 på det. Hvis visesummen er mye lavere, så er det ikke
+
+63
+00:15:01,871 --> 00:15:14,316
+verdt at advokaten jobber ti timer for å øke sannsynligheten for å vinne 
+med bare 1 prosentpoeng. Og den tredje faktoren er hvordan advokatens
+
+64
+00:15:14,396 --> 00:15:25,278
+arbeid påvirker sannsynligheten. Når når man det punktet? At flere 
+advokattimer ikke øker sannsynligheten for å vinne.
+
+65
+00:15:49,148 --> 00:15:59,451
+Og du har regnet det fram til at her er det 100 timer som er optimalt? Anta 
+at du skriver en kontrakt med advokaten hvor advokaten skal jobbe i 100
+
+66
+00:15:59,491 --> 00:16:07,254
+timer med denne saken. Til 5000. Hva
+
+67
+00:16:07,314 --> 00:16:17,577
+kan gå galt med denne avtalen? Dette er på en måte ... Jeg vet ikke om dette 
+er mot en standard kontrakt. Vanligvis så kanskje advokaten sier hvor
+
+68
+00:16:17,597 --> 00:16:30,360
+mange timer. Men bare anta at dette skriver man inn i kontrakten. 
+Spørsmålet er hva som går galt med denne kontrakten og egentlig andre
+
+69
+00:16:30,380 --> 00:16:39,023
+typer advokatkontrakter med 10 minutter.
+
+70
+00:16:39,063 --> 00:16:40,084
+Gjerne snakke sammen.
+
+71
+00:16:56,480 --> 00:16:56,722
+Sånn er det.
+
+72
+00:17:26,517 --> 00:17:41,782
+Vi har allerede fått inn et godt svar her. Det kan være at advokaten 
+jobber lite effektivt i de 100 timene. Advokaten får kun betalt for 100
+
+73
+00:17:41,822 --> 00:17:53,307
+timers arbeid. Det er vanskelig å skrive inn i en kontrakt hvordan 
+advokaten skal jobbe, og hvor hardt advokaten skal jobbe i de timene.
+
+74
+00:17:54,563 --> 00:18:07,451
+Kan være at advokaten fører opp en del timer hvor hun ikke har jobbet 
+effektivt. Kanskje hun har trålla litt på skademedier samtidig, eller
+
+75
+00:18:08,371 --> 00:18:13,915
+hvem vet. Det er vanskelig å kontrollere hva advokaten faktisk bruker 
+disse timene på.
+
+76
+00:18:20,956 --> 00:18:31,980
+Dette punktet her kan være at advokaten trenger flere timer. Det er 
+vanskelig å vite hvor 100 timer er riktig. Jeg har jo antatt at man vet at
+
+77
+00:18:32,040 --> 00:18:37,721
+100 timer er det man ... ... tenker
+
+78
+00:18:37,761 --> 00:18:40,162
+at advokaten trenger, men det er ikke sikkert at man vet det.
+
+79
+00:18:43,243 --> 00:18:46,344
+Om advokaten klarer å bli ferdig på akkurat 100 timer.
+
+80
+00:19:02,738 --> 00:19:12,781
+De andre tingene er relaterte kommentarer. Så det er åpenbart at den 
+type kontrakt ikke nødvendigvis vil fungere veldig godt. Først og
+
+81
+00:19:12,821 --> 00:19:24,024
+fremst fordi man ikke klarer å observere hva advokaten
+
+82
+00:19:24,044 --> 00:19:31,267
+bruker tiden på. I praksis så vil man ikke vite hvor mange timer man 
+trenger, og så sier man ... OK, jeg har jobb, sånn som vi er. Først eller
+
+83
+00:19:32,303 --> 00:19:43,848
+... Advokaten vil si at her må vi nok jobbe i flere timer med denne saken 
+for å øke sannsynligheten for å vinne. Så typisk så vil liksom
+
+84
+00:19:43,868 --> 00:19:54,312
+halvparten av timer bare løpe og løpe. Som også kan være et problem, at 
+advokaten sier til deg at her måtte vi gjøre dette og dette for å øke
+
+85
+00:19:54,352 --> 00:20:01,586
+sannsynligheten for å vinne. Er dette bare noe advokaten sier for å 
+kunne føre flere ting? Så dette er min liste over ting som kan gå galt?
+
+86
+00:20:01,666 --> 00:20:03,627
+Advokaten jobber kanskje i praksis, så kan advokater faktisk føre over 
+ting.
+
+87
+00:20:30,472 --> 00:20:43,438
+Det vet man alt skjer. Eller de kan jobbe ineffektivt. Det kan også være 
+at advokaten sier at her trenger vi flere timer. Eller gir dere feil råd.
+
+88
+00:20:43,699 --> 00:20:56,291
+F.eks. Hvis du inngår et forlik, så betyr det at advokaten får færre 
+timer enn hvis saken går til retten. Hvis advokaten er interessert i å
+
+89
+00:20:56,351 --> 00:21:03,435
+kunne føre flere timer, kanskje ikke har så mye arbeid, eller kan 
+advokaten si at her burde du ikke inngå et forlik, selv om et forlik ville
+
+90
+00:21:03,455 --> 00:21:10,919
+vært fordelaktig for deg. Kanskje advokaten sier at her burde du anke, 
+sånn at advokaten får flere timer. Ser om en anke ikke vil føre frem. Så.
+
+91
+00:21:18,380 --> 00:21:27,864
+Alle mulige råd som øker antall timer, kan advokaten kanskje komme med. 
+Dette er selvfølgelig avhengig av om advokaten har veldig god tid eller
+
+92
+00:21:27,964 --> 00:21:38,928
+ikke. Hvis advokaten har noen andre saker hvor jenten i den alderssaken 
+kanskje betaler en høyere timepris, kanskje vil det motsatte skje.
+
+93
+00:21:39,845 --> 00:21:50,030
+Fordi advokaten tenker at jeg vil heller jobbe i denne andre saken, hvor 
+jeg får høyere timer uttalt, sånn at jeg gir råd om å inngå forlik eller
+
+94
+00:21:50,050 --> 00:22:00,916
+ikke anke selv om det er feil. Sånn at det at advokaten har timebetaling, 
+kan føre til at advokaten gir deg feil råd. Sånn at du ikke nødvendigvis
+
+95
+00:22:00,936 --> 00:22:01,997
+kan stole på de rådene du får.
+
+96
+00:22:10,287 --> 00:22:13,388
+Jeg
+
+97
+00:22:13,648 --> 00:22:23,872
+lurer på om jeg kanskje har nevnt dette allerede. Men i arbeidsretten i 
+Mexico så eksperimenterte de med å informere arbeiderne om
+
+98
+00:22:23,932 --> 00:22:32,535
+sannsynligheten for å vinne i rettssaken. De fant at det førte til flere 
+forlik. Hvis de informerte advokatene om dette, så hadde det ingen
+
+99
+00:22:32,555 --> 00:22:43,176
+effekt. Advokatene visste allerede at sannsynligheten for å vinne er 
+lav. Men de hadde ikke fortalt dette til arbeiderne.
+
+100
+00:22:43,596 --> 00:22:54,282
+Sannsynligvis fordi da kunne de føre flere timer. Så dette kan være et 
+problem i praksis.
+
+101
+00:22:54,302 --> 00:23:04,996
+Så spørsmålet til dere er hvordan man kan løse dette problemet. Kan man 
+se for seg en eller annen type kontrakt eller annen type løsning Og
+
+102
+00:23:05,737 --> 00:23:15,945
+hindre at disse problemene skjer. Overfakturering, ineffektiv 
+jobbing, at du får feil råd. Snakk sammen. Det kan være veldig mange
+
+103
+00:23:15,985 --> 00:23:26,653
+forskjellige løsninger på dette. Prøv å tenke tilbake på hva vi har 
+diskutert tidligere i semesteret. Noe av det kan være relevant. Så prøv
+
+104
+00:23:26,673 --> 00:23:30,295
+å tenke på alle mulige løsninger på dette problemet. Snakk sammen.
+
+105
+00:23:48,955 --> 00:23:49,126
+Så ... ja.
+
+106
+00:24:21,575 --> 00:24:32,260
+Her er det allerede kommet opp ... gode svar. Så enten har noen lest 
+slidene eller lånt dem veldig godt. For dette er akkurat de tingene vi
+
+107
+00:24:32,300 --> 00:24:34,441
+skal snakke om.
+
+108
+00:24:37,642 --> 00:24:40,383
+Omdømme. Relasjon.
+
+109
+00:24:41,704 --> 00:24:46,786
+Det kan være viktig i denne næringen siden man ikke kan observere så godt 
+hva advokater faktisk gjør.
+
+110
+00:24:49,638 --> 00:24:59,585
+Man må kanskje høre med andre. Er dette en advokat som pleier å 
+overfakturere? At det virker som om jeg ikke arbeider i interessen til
+
+111
+00:24:59,645 --> 00:25:12,095
+klienten, men heller forsøker å fakturere så mange timer som mulig. 
+Omdømme eller noe man kan bruke, gitt at dette er noe som andre kan
+
+112
+00:25:12,115 --> 00:25:13,976
+observere og fortelle videre til deg. Relasjon.
+
+113
+00:25:19,844 --> 00:25:28,931
+Bygg en relasjon til en advokat. Bruk den samme advokaten igjen og 
+igjen. Så lenge den advokaten erkjenner at her er det muligheter til
+
+114
+00:25:28,951 --> 00:25:38,018
+flere oppdrag, så vil den advokaten ha flere incentiver til å ikke lure 
+deg eller overfaktorere.
+
+115
+00:25:44,603 --> 00:25:55,247
+Suksesshonorar er det vi skal snakke mest om. Man kan skrive inn i 
+kontrakten at hvis man vinner, så får advokaten mer betalt. Det kan gi
+
+116
+00:25:55,267 --> 00:26:03,071
+advokaten incentiver til å faktisk jobbe effektivt, f.eks. For å 
+fremdeles ha sannsynligheten for å
+
+117
+00:26:11,395 --> 00:26:21,078
+vinne. Intern advokat er også noe ... Det er også en type løsning. Man har 
+en advokat som jobber i bedriften. Istedenfor å leie en ekstern
+
+118
+00:26:21,199 --> 00:26:29,866
+advokat, så har man en advokat som jobber i bedriften, som da 
+sannsynligvis tenker på det beste for bedriften. Det er litt det samme
+
+119
+00:26:29,886 --> 00:26:41,450
+som en relasjon, siden når man har intern advokat, så har den advokaten 
+en veldig tett relasjon til bedriften. Sånn at forhåpentligvis så vil
+
+120
+00:26:41,490 --> 00:26:50,977
+den advokaten ha bedre incentiver. Når man betaler uansett timene til 
+den advokaten. Så den vil ikke nødvendigvis gi deg feil råd for å øke
+
+121
+00:26:51,017 --> 00:26:51,337
+timene.
+
+122
+00:27:02,478 --> 00:27:13,283
+Så dette er lista mi. Vi skal snakke aller mest om suksesshonorar. Men la 
+menn også diskutere disse tre andre.
+
+123
+00:27:15,163 --> 00:27:22,967
+Omdømme. I praksis finnes det mekanismer for advokatomdømme, f.eks. 
+diverse ratingsbaserte ...
+
+124
+00:27:34,658 --> 00:27:40,181
+Og også direkte vurderinger av advokater. Internadvokater er mer og 
+mer vanlig. Dette tror jeg viser økningen i advokater inne hos interne
+
+125
+00:27:40,201 --> 00:27:40,381
+advokater.
+
+126
+00:28:05,438 --> 00:28:13,805
+Veldig
+
+127
+00:28:13,825 --> 00:28:23,312
+bra. Dette er bare noen sitater fra en håndbok om salg av 
+advokattjenester. Fra boken 'Å være advokat', som forklarer hvordan
+
+128
+00:28:23,352 --> 00:28:32,800
+man jobber som advokat i praksis. Og der er relasjoner bekreftet som 
+veldig viktige for suksess som advokat.
+
+129
+00:28:35,459 --> 00:28:47,742
+Det er stor forskjell på å ha en relasjon til target sammenlignet med å 
+selge til noen du ikke kjenner. Kanskje nettopp fordi man krever en viss
+
+130
+00:28:47,762 --> 00:28:59,685
+tillit for å stole på at advokaten gjør en god jobb. Så hvis man har en 
+relasjon, så vet man at denne advokaten har man større sannsynlighet
+
+131
+00:28:59,705 --> 00:29:08,925
+for å stole på. For det første fordi man har holdt seg ved advokaten før, 
+men også fordi advokaten ... Vil ha incentiver til å ikke lure deg, for å
+
+132
+00:29:08,985 --> 00:29:16,271
+opprettholde en god relasjon. Så det er det vi snakket om i ... Dette har 
+vi snakket mye om i saken om India osv. Dette er et annet sitat. Gode
+
+133
+00:29:16,291 --> 00:29:18,032
+relasjoner ... spiller en rolle. Siden dette er basert på tillit.
+
+134
+00:29:35,956 --> 00:29:44,280
+I bunn og grunn må man stole på advokaten sin. Hvis man trenger en 
+advokat, så betyr det at man ikke skjønner hva advokaten er. Hvis ikke
+
+135
+00:29:44,300 --> 00:29:53,904
+kunne han vært sin egen advokat. Ja.
+
+136
+00:29:53,924 --> 00:30:02,288
+Det står også at omdømme og relasjoner er separate ting. Selv om 
+advokatfirmaet kan ha et dårlig omdømme, kan det likevel gå bra hvis man
+
+137
+00:30:02,328 --> 00:30:03,389
+pleier sine relasjoner.
+
+138
+00:30:10,786 --> 00:30:13,387
+Men det vi skal snakke mest om, er suksesshonorar.
+
+139
+00:30:17,109 --> 00:30:22,412
+Og hvordan det påvirker incentivene til advokaten, og hvordan er det. 
+Hva er ... de
+
+140
+00:30:27,275 --> 00:30:40,602
+potensielle problemene med en sånn kontrakt? Og fordelene. Dette er 
+veldig vanlig i bl.a. USA og mange andre land, at advokaten får en ...
+
+141
+00:30:41,178 --> 00:30:44,639
+Andel
+
+142
+00:30:44,759 --> 00:30:56,904
+av erstatningen. I Norge er ikke det lov. I Norge er det ... Såkalt 
+contingency fees er ikke lov i Norge. Det er ikke lov at advokaten får en
+
+143
+00:30:57,024 --> 00:31:04,807
+andel av erstatningen. Men det som er lov i Norge, er at advokaten
+
+144
+00:31:04,827 --> 00:31:20,028
+får en slags bonus hvis man vinner. Bare den bonusen kan ikke være ... En 
+andel av sakens resultat. Sånn at man har lov i Norge å ha suksesshonorar
+
+145
+00:31:20,068 --> 00:31:24,770
+så lenge det ikke er en prosent eller andel av erstatningen.
+
+146
+00:31:26,270 --> 00:31:33,152
+Vi skal snakke om hvorfor ... Eller kan det være en god grunn til at dette 
+er ulovlig i Norge? Det skal vi snakke om senere.
+
+147
+00:31:38,823 --> 00:31:50,995
+Så i praksis kan man gi advokaten sin incentivel i Norge ved å si at f.eks. 
+hvis man vinner, så er timebetalingen dobbelt så høy. Det er en måte man
+
+148
+00:31:51,015 --> 00:31:56,220
+gjør det i Norge.
+
+149
+00:31:56,240 --> 00:32:08,255
+Eller om man får en slags bonus, eller ... Så i praksis kan man ... ... kan 
+man gjøre noe tilsvarende. En sånn klassisk amerikansk contingency
+
+150
+00:32:08,295 --> 00:32:11,776
+fee i Norge.
+
+151
+00:32:12,596 --> 00:32:24,820
+La oss nå for enkelthets skyld anta at dette er lov, at man får et prosent 
+av utfallet. Det gjør det litt enklere å tenke på, og det er også, på en
+
+152
+00:32:24,860 --> 00:32:37,089
+måte, en stor forskningslitteratur knyttet til disse typer 
+kontraktene. Det gjør det lettere å tenke på, men i praksis vil det være
+
+153
+00:32:37,309 --> 00:32:48,455
+en tilsvarende kontrakt i Norge, hvor man får høyere time, hvis
+
+154
+00:32:48,495 --> 00:32:58,702
+man vil. I kontrakten så får advokaten 10 % av erstatningen. Eller 
+eventuelt 10 % av et forlik. Så hvis man inngår forlik, så får advokaten
+
+155
+00:32:58,822 --> 00:33:10,849
+10 % av den forlikssummen. Hvis saken går til domstolene, får advokaten 
+10 % av erstatningen. Å
+
+156
+00:33:10,909 --> 00:33:19,913
+omta at ... For advokaten så koster det en time. 5000. Dette er på en måte 
+... Det advokaten kan tjene i andre ...
+
+157
+00:33:23,330 --> 00:33:29,513
+Så det er kostnaden for advokaten selv å jobbe på saken din.
+
+158
+00:33:32,874 --> 00:33:39,297
+Og dette er den samme tabellen og sannsynligheten for å vinne.
+
+159
+00:33:41,398 --> 00:33:54,230
+Hvor mange timer gir denne kontrakten advokaten insentiver til å 
+jobbe? Husk at 100 timer er optimalt. For da vil økningen
+
+160
+00:33:54,270 --> 00:33:59,491
+sannsynligheten for å vinne være 1 % poeng.
+
+161
+00:34:00,131 --> 00:34:10,195
+Vil denne suksesshonorarkontrakten gi advokaten incentiver til å 
+jobbe mindre enn dette? Akkurat det optimale antall timer? Eller
+
+162
+00:34:10,735 --> 00:34:17,917
+kanskje vil den gi advokaten for sterke incentiver til å jobbe for mye? 
+Legge ned for mange timer i saken? Diskutere gjerne sammen.
+
+163
+00:34:22,696 --> 00:34:24,718
+Må vi ikke kjenne ... Skal vi ikke måtte kjenne til erstatningssummen?
+
+164
+00:35:03,888 --> 00:35:08,952
+Det er flertall for færre enn 1000 timer. Er det noe som vil forklare 
+hvorfor? Det er også mitt svar.
+
+165
+00:35:35,748 --> 00:35:42,313
+Hvis
+
+166
+00:35:42,353 --> 00:35:57,865
+vi setter opp en samme type tabell som før ... Denne kolonnen her er helt 
+like, bortsett fra den siste. Flere timer øker sannsynligheten for å
+
+167
+00:35:57,905 --> 00:36:14,153
+vinne. Kostnaden for advokaten er 50 000 for hver tiende time. For hver. 
+Hvor mye øker du med ti timer? Hva er fordelen for advokaten for ... Hva er
+
+168
+00:36:14,713 --> 00:36:26,922
+den fortjenesten som advokaten sitter igjen med? Jo, 10 % av 
+erstatninga. 10 % av 5 millioner er 500 000. Det er en grei betaling, men
+
+169
+00:36:27,582 --> 00:36:44,032
+han får kun 10 % av den. Så hvor man øker sannsynligheten for å vinne ... 
+Med 12 prosentpoeng her, fra 10 til 20 timer, så gir det 10 % ... 12 %
+
+170
+00:36:45,934 --> 00:37:00,901
+av ... ikke 5 millioner, men 500 000. Som er ca. 50 000. Når vi ser 
+allerede, etter å ha jobba 20 timer ... så vil det ikke lønne seg for
+
+171
+00:37:00,921 --> 00:37:11,304
+advokaten å jobbe lenger. Fordi advokaten får bare 10 % av de 5 
+millionene. Mens det optimale er å jobbe 100 timer.
+
+172
+00:37:11,364 --> 00:37:18,266
+Siden advokaten kun får 10 % av beløpet, så vil advokaten stoppe og jobbe 
+lenge før det er optimalt for deg.
+
+173
+00:37:26,279 --> 00:37:35,805
+Hvis du har timesbetaling, kan det gi advokaten insentiver til å jobbe 
+mer. Suksesshonorar.
+
+174
+00:37:35,825 --> 00:37:45,891
+Det gir advokaten insentiver til å jobbe for livet.
+
+175
+00:37:46,391 --> 00:37:56,815
+Men det løser problemet med at staten ikke vil jobbe effektivt. 
+Advokaten vil jo ikke kaste bort tiden sin på dette. Advokaten får kun
+
+176
+00:37:56,835 --> 00:38:06,482
+betalt avhengig av om du vinner. Så det er ikke noe poeng for advokaten å 
+kaste bort tid og jobbe ineffektivt med saken din, så advokaten får
+
+177
+00:38:06,522 --> 00:38:09,064
+insentiver til å jobbe effektivt med
+
+178
+00:38:21,334 --> 00:38:33,118
+for lite. Om det var et spørsmål? Når advokaten er på denne typen 
+kontrakt. Så anta at etter at advokaten har jobba i ti timer med saken, så
+
+179
+00:38:33,179 --> 00:38:51,987
+kommer det et forlikstilbud på 1,7 millioner fra Rammerud. Husk at fem 
+millioner er kravet. Så dette er godt under kravet, men ... Nå slipper
+
+180
+00:38:52,007 --> 00:38:56,088
+rettssaken, så det kan jo være at det er et relevant tilbud allikevel.
+
+181
+00:38:59,009 --> 00:39:08,193
+Burde du godta dette tilbudet? Er dette et forlik som det er til fordel 
+for deg og selskapet ditt å si ja til?
+
+182
+00:39:31,897 --> 00:39:31,977
+Hysj.
+
+183
+00:40:01,883 --> 00:40:09,865
+Det
+
+184
+00:40:09,946 --> 00:40:19,529
+er flertall for ja her. Det er et ganske lavt beløp, da, dit at du ... 
+Akkurat
+
+185
+00:40:19,569 --> 00:40:24,890
+på fem millioner. Så
+
+186
+00:40:24,930 --> 00:40:35,464
+for å tenke på om dette er et godt tilbud eller ikke, må man tenke på hva som 
+vil skje hvis man sier nei. Hva vil være sannsynligheten for å vinne ved
+
+187
+00:40:35,484 --> 00:40:35,964
+rettssaken?
+
+188
+00:40:40,026 --> 00:40:50,131
+I dette tilfellet vet vi at selv om det blir en rettssak, vil advokaten 
+jobbe bare 20 timer.
+
+189
+00:40:50,191 --> 00:40:51,632
+Men sannsynligheten for å vinne vil være 35 %. ...
+
+190
+00:41:02,614 --> 00:41:06,697
+om jeg
+
+191
+00:41:06,717 --> 00:41:12,722
+ikke har gjort feil med håndene mine. Jeg tror 35 % sannsynlighet for å 
+vinne 5 millioner er høyere enn 1,7. 1,75. ... mil.
+
+192
+00:41:16,585 --> 00:41:20,448
+Det
+
+193
+00:41:20,909 --> 00:41:30,551
+er 1,75. Ok, her har jeg skrevet feil. Her har jeg skrevet 42 %. Så jeg tror 
+egentlig svaret er ja, fordi ... Her har jeg skrevet inn 42 %, som er 30
+
+194
+00:41:30,591 --> 00:41:35,312
+timer, men hadde jeg skrevet inn 35 % her, så tror jeg det ville vært 
+lavere enn 1,7. Men vent litt. Ok, vent litt, vent litt. Det er mulig at
+
+195
+00:41:35,372 --> 00:41:37,113
+det er noe flere her. Her står det 80 %.
+
+196
+00:41:58,152 --> 00:42:09,220
+Jo, jeg tror fortsatt riktig svar er nei. Skulle det stått 95 %? Der 
+skulle det stått 90 %. Husk at du, advokaten, får 10 %, så du sitter igjen
+
+197
+00:42:09,260 --> 00:42:17,125
+med 90 %. Men det gjør du ved et forlik eller ikke, så det har ikke så mye å 
+si. Så hvis man sammenligner 1,7 millioner med 5 millioner ganger 35 %,
+
+198
+00:42:17,205 --> 00:42:21,308
+hvis man da får 1,75, da betyr det at man ikke bor i forliket. Jeg må bare 
+notere og oppdagere litt.
+
+199
+00:42:33,674 --> 00:42:42,598
+Så i dette tilfellet så vil det lønne seg å ikke forlike. Med mindre disse 
+tallene
+
+200
+00:42:46,681 --> 00:42:56,746
+er feil. Men hvilket råd er det advokaten vil gi deg? Hva er til fordel for 
+advokaten? Er det til fordel for advokaten å inngå dette forliket,
+
+201
+00:42:56,786 --> 00:42:57,166
+eller ikke?
+
+202
+00:43:03,526 --> 00:43:04,056
+Etter en rettssak.
+
+203
+00:43:39,740 --> 00:43:49,682
+Det er flertall for ikke forliket, men ... Jeg må sjekke at disse tallene 
+er riktige, men ... Jeg tror fortsatt min konklusjon er riktig, at
+
+204
+00:43:49,742 --> 00:43:54,243
+advokaten vil si at dette burde du gå med på. Fordi ... for advokaten så 
+får de uansett bare 10 % av forliket, eller ...
+
+205
+00:44:07,263 --> 00:44:18,326
+Det man får i rettssaken. Og det man får i rettssaken, vi vet er høyere enn 
+et forlik. Men advokaten får kun 10 % av det. Og advokaten må bære alle
+
+206
+00:44:18,366 --> 00:44:29,148
+kostnadene ved de ekstra ti timene som en rettssak vil føre til. Så 
+advokaten betaler 50 000 for en rettssak. Fordi advokaten betaler for
+
+207
+00:44:29,168 --> 00:44:41,728
+sine egne timer i denne kontrakten. Og kun får 10 % av erstatningen. Så 
+for advokaten er det ikke verdt det å jobbe ti timer ekstra for å få 10 % av
+
+208
+00:44:41,768 --> 00:44:54,551
+denne økningen i verdi, som en rettssak vil gi. Så at advokaten her vil si 
+at dette er et bra forlikstilbud ... Kanskje vil si at de har
+
+209
+00:44:54,571 --> 00:45:07,406
+sannsynlighet for å vinne, kanskje de er lave her hvor du godtar dette 
+forliket ... Prøve å snakke dem til og godta et dårlig forlik. Heller
+
+210
+00:45:07,466 --> 00:45:16,053
+ikke når advokaten har et suksesshonorar, kan du nødvendigvis stole på 
+de rådene du får. La oss snakke mer om dette etter pausen.
+
+211
+01:01:20,350 --> 01:01:31,219
+Jeg har funnet ut av hva som er feil med denne sliden. Det skal stå 35 % og 90 
+% her. Tallet 1,6 millioner er riktig. Jeg kommer til å oppdatere sliten
+
+212
+01:01:31,239 --> 01:01:35,642
+sånn at de viktige tallene er der. Konklusjonen er den samme. Det vil 
+ikke lønne seg folk.
+
+213
+01:01:45,427 --> 01:01:56,834
+Men advokaten vil gi deg råd om å forlike allikevel.
+
+214
+01:01:56,854 --> 01:02:09,221
+Grunnen til at advokaten vil være for ivrig til å inngå et forlik her, er 
+at advokaten kun får 10 % av fortjenesten ved å ta saken videre til Rett
+
+215
+01:02:09,241 --> 01:02:10,182
+til blomstene.
+
+216
+01:02:15,295 --> 01:02:25,639
+Her får ikke advokaten timebetalt, men får kun betalt 10 % av 
+erstatningen.
+
+217
+01:02:25,659 --> 01:02:33,542
+Vi ser at timepris og suksesshonorar har begge sine styrker og 
+svakheter.
+
+218
+01:02:34,862 --> 01:02:45,703
+Ved timepris må advokaten fakturere for mange timer, jobbe 
+ineffektivt. Anbefaler deg å ikke forlike, selv om det ville vært i din
+
+219
+01:02:45,783 --> 01:02:54,365
+interesse. Suksesshonorar kan føre til at advokaten jobber for få 
+timer.
+
+220
+01:02:56,085 --> 01:03:05,547
+For ivrig etter å forlike. Men fordelen er at i de få timene advokaten 
+jobber, så jobber Hanna Lund i hvert fall effektivt.
+
+221
+01:03:06,707 --> 01:03:12,566
+Så at ingen av disse ... Kontraktsmodellene fungerer perfekt.
+
+222
+01:03:18,347 --> 01:03:25,669
+Kan dere se for dere en kontrakt som gir advokaten de riktige 
+incentivene?
+
+223
+01:03:26,349 --> 01:03:33,671
+Her skulle det ikke vært et ja-nei-spørsmål. Her er dere interessert i å 
+vite ideene deres. Hvis dere sier ja, så vil jeg gjerne vite om dere har en
+
+224
+01:03:33,691 --> 01:03:33,891
+idé. Sånn at ...
+
+225
+01:03:38,168 --> 01:03:43,433
+Rekk opp hånda hvis dere har en god idé til hvordan man kan løse dette med 
+en annen type kontrakt.
+
+226
+01:04:15,344 --> 01:04:15,804
+Men jeg vet jeg prøver ...
+
+227
+01:04:45,331 --> 01:05:01,183
+Dette er ledende spørsmål. Det finnes en kontrakt som gir advokaten 
+perfekte insentiver. Er det noen som har en idé? Det er kanskje
+
+228
+01:05:01,303 --> 01:05:06,166
+en kombinasjon av de to. Ja, man kunne sett for seg en kombinasjon,
+
+229
+01:05:08,768 --> 01:05:19,949
+ja. Så den kombinasjonen som vi har i Norge, er at man får en time 
+betaling. Og man får høyere timebetalt hvis man vinner enn hvis man
+
+230
+01:05:19,989 --> 01:05:27,371
+taper. Det er en vanlig kontrakt i Norge. La meg tenke på om det løser 
+problemene.
+
+231
+01:05:33,973 --> 01:05:42,315
+Sannsynligvis så vil ... advokaten vil fortsatt ha insentiver til å 
+fakturere for mange timer og jobbe ineffektivt, så det løser ikke det
+
+232
+01:05:42,335 --> 01:05:53,755
+problemet. Jeg tror heller ikke det løser dette problemet. At de 
+insentivene man får ved å øke timeprisen hvis man vinner, vil være
+
+233
+01:05:53,775 --> 01:06:03,879
+ganske lave sammenlignet med de insentivene man trenger for å gi 
+insentiver til å faktisk ...
+
+234
+01:06:03,959 --> 01:06:15,099
+Det suksesselementet gir insentiver til å jobbe mange timer, men man 
+får ikke det insentivet til å jobbe effektivt, sånn at det ikke er ... Det
+
+235
+01:06:15,199 --> 01:06:24,944
+kan være at det er en bedre kontrakt enn disse to, men det vil ikke løse
+
+236
+01:06:25,405 --> 01:06:37,170
+alle problemene. Det er akkurat det vi skal snakke om. Ideen om at man kan 
+selge hele søksmålet til advokaten.
+
+237
+01:06:37,691 --> 01:06:48,888
+Hva betyr det? Altså, det er ikke lov, men det er på en måte en interessant 
+... I det må det være et tankeeksperiment. Hva hvis man kunne gått til en
+
+238
+01:06:48,948 --> 01:07:04,036
+advokat og si:" Er du villig til å kjøpe denne saken av meg? Du får 100 % av 
+erstatningen hvis du vinner." Mot at du betaler meg en sup. Som da er ...
+
+239
+01:07:04,416 --> 01:07:15,657
+Den suppen vil la seg ivære. Erstatningssummen ganget med 
+sannsynligheten for å vinne minus forventa saksutkostninger. Så du
+
+240
+01:07:16,817 --> 01:07:26,179
+overlater hele saken til advokaten. Problemet med suksesshonora var 
+at advokaten bare fikk 10 %. Hvis
+
+241
+01:07:26,459 --> 01:07:33,561
+du selger hele saken til advokaten, så får advokaten 100 % av utfallet og 
+vil da ha incentiver til å jobbe i undertid.
+
+242
+01:07:37,118 --> 01:07:50,267
+Vi skal se. Er det mer kommentarer før jeg forklarer den? Det er bare en 
+tanke jeg vet ... Det kan hende det er helt feil. Men hvis man hadde hatt
+
+243
+01:07:50,287 --> 01:07:58,872
+timepris, og så i tillegg på en måte ... Jeg vet ikke om jeg vil kalle det 
+suksesshonorar, men liksom honorar for ... Eller advokaten får en
+
+244
+01:07:58,992 --> 01:08:09,036
+andel av nettogevinsten til konsumenten. Som også gir et incentiv til å 
+redusere timeprisen. Eller til å jobbe færre timer, fordi da får en
+
+245
+01:08:09,076 --> 01:08:15,680
+andel der òg. Men jeg vet ikke om det er mulig. Det var bare en tanke.
+
+246
+01:08:16,900 --> 01:08:25,926
+Hvis kostnadene til konsumentene er veldig store, da, så vil jo den 
+bonusen der igjen bli veldig liten. Så jeg vet ikke om det kanskje redder
+
+247
+01:08:26,026 --> 01:08:27,887
+alt, men det kanskje ville hjulpet, i hvert fall. Ja. Sånn at det ...
+
+248
+01:08:33,430 --> 01:08:42,013
+Ja, la meg prøve å tenke på dette sånn at ... Hvis
+
+249
+01:08:42,033 --> 01:08:53,154
+man hadde fått en andel av nettogevinsten, men fortsatt timebetaling, 
+så ville det betydd i praksis bare lavere timetater. Tror jeg. Så det vil
+
+250
+01:08:53,194 --> 01:08:58,899
+være en kombinasjon av timepris og suksesshonorar, hvor timeprisen 
+vil avrømme, men du har et suksesselement i tillegg. Tror jeg. Men jeg må
+
+251
+01:08:58,919 --> 01:09:03,463
+tenke mer på det for å kunne ... Gi et godt svar. Men vi kommer til å ... Jeg 
+skal diskutere en modell som har noe av det elementet, litt senere.
+
+252
+01:09:24,713 --> 01:09:28,835
+Så ...
+
+253
+01:09:28,935 --> 01:09:38,480
+i denne saken, anta at du selger saken for 2,3 millioner. Advokaten får 
+100 % av erstatningen hvis du vinner.
+
+254
+01:09:54,734 --> 01:10:00,016
+Salget av søksmålet er en kontrakt som maksimerer ... ... maksimerer 
+forventet verdi av ... ... denne kontrakten. Så direktørskapet får
+
+255
+01:10:00,036 --> 01:10:06,178
+plikt på 2,3 millioner. Vi er ferdige med saken. Advokaten får ... 
+incentiver til å jobbe effektivt i 100 timer.
+
+256
+01:10:24,721 --> 01:10:39,286
+Advokaten får 5 millioner hvis andelen U-en vinner. Det gir advokaten 
+incentiver til å jobbe 100 timer, som er det optimale antall timer.
+
+257
+01:10:39,947 --> 01:10:51,391
+Sannsynligheten for å vinne blir da 58 %, som er 100 timer, ganget 
+erstatningsbeløpet. Det er forventa gevinst. Kostnaden blir dette.
+
+258
+01:10:52,331 --> 01:11:01,967
+Og selvfølgelig, advokaten må jo betale. For å kjøpe rettssaken. 2,3 
+millioner. Og sitter igjen med 100 000. Ditt selskap tjener 2,3
+
+259
+01:11:02,007 --> 01:11:04,428
+millioner.
+
+260
+01:11:05,228 --> 01:11:07,449
+Dette
+
+261
+01:11:08,769 --> 01:11:21,293
+er bedre enn 10 % suksesshonorar. Hvor ditt selskap får 1,6 millioner, 
+advokaten får 75 000. Sånn her kan man lage en kontrakt. Man kan sette den
+
+262
+01:11:21,333 --> 01:11:34,797
+prisen på søksmålet. I dette tilfellet 2,3 millioner, så begge sider 
+får det bedre, får et bedre utfall enn hvis ikke. Og grunnen til at det er
+
+263
+01:11:34,817 --> 01:11:45,563
+mulig, er at når man gir advokaten incentiver til å jobbe effektivt i 100 
+timer, så maksimerer man kaka. Man maksimerer verdien av den
+
+264
+01:11:45,603 --> 01:11:46,043
+rettssaken.
+
+265
+01:11:49,602 --> 01:11:58,504
+Da kan man justere prisen så begge sider får det bedre. Det er akkurat den 
+samme ideen som vi hadde da vi diskuterte effektive kontrakter. Hvis
+
+266
+01:11:58,544 --> 01:12:07,005
+man kan lage en kontrakt som gir partene incentiver til å jobbe 
+effektivt, maksimere kaka, så kan man alltid finne en pris sånn at begge
+
+267
+01:12:07,025 --> 01:12:08,846
+parter får det bedre.
+
+268
+01:12:15,404 --> 01:12:25,568
+Denne modellen gir advokaten de riktige incentivene. Og her trenger 
+man ikke å få noe råd om forlik eller ikke fra advokaten. Advokaten kan
+
+269
+01:12:25,588 --> 01:12:34,851
+gjøre disse valgene helt selv, om man får forlik eller ikke, fordi 
+advokaten får den fulle fortjenesten. Så her kan man stole på rådene fra
+
+270
+01:12:34,931 --> 01:12:39,573
+advokaten. Men man trenger heller ikke noe råd fra advokaten, fordi 
+advokaten måtte ta alle rådene i sin egen interesse.
+
+271
+01:12:44,092 --> 01:12:50,554
+Og
+
+272
+01:12:50,574 --> 01:12:54,575
+når
+
+273
+01:12:54,595 --> 01:13:01,757
+man har solgt saken, så er man på'n til å ferdig med den. Så bare for å 
+knytte de parallellene til det vi har sett på bl.a. eksamensøvingene
+
+274
+01:13:02,857 --> 01:13:05,618
+... I denne eksamensøvingen med denne Bear Boat-kontrakten ...
+
+275
+01:13:12,037 --> 01:13:21,023
+Den optimale kontrakten maksimerer summen av leietakers og rederiets 
+nytte. Vi diskuterte klørsulene, som minimerer
+
+276
+01:13:21,043 --> 01:13:33,032
+vedlikeholdskostnader. Og de som minimerer kostnader ved ulykker og 
+forbrytelser. Og vi argumenterer at de klørsulene som minimerer disse
+
+277
+01:13:33,052 --> 01:13:33,652
+kostnadene ...
+
+278
+01:13:36,151 --> 01:13:43,398
+Det øker den totale kaka, og man kan justere prisen, leieprisen, sånn at 
+begge parter får det bedre. Det er akkurat
+
+279
+01:13:44,079 --> 01:13:51,065
+det samme
+
+280
+01:13:51,085 --> 01:13:59,750
+her. Det man maksimerer her i denne advokatkontrakten, er forventa 
+erstatningskum minus advokatens tidsbruk. Så hvis man finner en
+
+281
+01:13:59,770 --> 01:14:11,755
+kontrakt som maksimerer dette, så kan man alltid finne ... justere 
+prisen på den kontrakten sånn at begge parter får det
+
+282
+01:14:11,775 --> 01:14:21,959
+bedre. Så dette er for det første ulovlig, men anta at det hadde vært 
+lovlig, hadde det ikke potensielt problem med en sånn type kontrakt.
+
+283
+01:14:23,553 --> 01:14:32,459
+Eller er dette egentlig løsningen på alt? Vil dette løse alt, hvis det 
+hadde vært lov? Eller er det noen potensielle grunner til at vi ikke
+
+284
+01:14:32,499 --> 01:14:32,899
+ville gjort det?
+
+285
+01:15:35,373 --> 01:15:43,015
+Så her er det man har lest til i dag, tror jeg. Det er veldig bra. I hvert 
+fall alle disse tingene er noe jeg skal snakke om. Som er veldig bra. At
+
+286
+01:15:43,035 --> 01:15:49,696
+dere har allerede tenkt på dette på forhånd, eller ... Det er ikke ... Jeg 
+tror uten å ha lest på forhånd så ville man ikke klart å komme på disse i sin
+
+287
+01:15:49,756 --> 01:15:50,177
+egen del.
+
+288
+01:16:08,279 --> 01:16:23,111
+Den enkleste tingen er at du, etter at du har solgt saken, vil ha lite 
+insentiv til å bidra selv til å få saken, for å vinne saken. I enkelte
+
+289
+01:16:23,151 --> 01:16:27,074
+saker så er det kanskje viktig at
+
+290
+01:16:27,775 --> 01:16:38,399
+den berørte parten tar del i rettssaken, vitner osv. Sånn at hvis du får 
+null prosent ... Av erstatningen så har du på en måte ikke så mye
+
+291
+01:16:38,419 --> 01:16:51,282
+interesser til å møte opp og vitne, eller produsere bevis og så videre. 
+Så hvis, for å vinne saken, man trenger både advokatens innsats og din
+
+292
+01:16:51,302 --> 01:17:01,684
+egen innsats, så er det kanskje en dårlig idé. Alt dette har jeg antatt at 
+det er kun advokaten som fører til at saken blir vunnet. I praksis så er
+
+293
+01:17:01,724 --> 01:17:14,899
+det kanskje en kombinasjon av advokatens innsats og din egen innsats. 
+Sånn at med å selge hele rettssaken, så fjerner du dine egne insentiver.
+
+294
+01:17:14,919 --> 01:17:22,464
+Det andre problemet er hvordan ville dette markedet for salg og kjøp av 
+rettssaker fungert?
+
+295
+01:17:25,226 --> 01:17:38,984
+Ofte så vet ... Her er det asymmetrisk informasjon på begge sider. Du vet 
+mer om fakta i din egen sak. Advokaten vet mer om hva loven sier osv. Så
+
+296
+01:17:39,704 --> 01:17:48,526
+advokaten ... Kanskje vi har en fordel med å vite hva som er 
+sannsynligheten for å vinne, men advokaten vet ikke alt som fakta. Du
+
+297
+01:17:48,546 --> 01:17:58,528
+sitter på en del fakta. Og hvis vi prøver å selge denne saken til en 
+advokat, så kanskje vi prøver å male et rosenrødt bilde av disse
+
+298
+01:17:58,548 --> 01:18:14,594
+faktaene. Advokaten kanskje ikke ... Stole på alt det du sier om ... 
+fakta. Sånn at det i praksis ville ikke vært så lett å få solgt sakene inn
+
+299
+01:18:14,794 --> 01:18:20,158
+av boka. På grunn av disse statsproblemene.
+
+300
+01:18:20,178 --> 01:18:23,581
+Du vet ikke helt hva sannsynligheten for å vinne er, hva gjeldende rett 
+sier.
+
+301
+01:18:26,485 --> 01:18:35,771
+Det kan man kanskje se for seg at man kan løse ved å få flere advokater til å 
+by på saken din. Så selv om ikke du vet hva loven sier, så kan man få to
+
+302
+01:18:35,891 --> 01:18:45,777
+advokater til å prøve å by på saken. Og hvis begge de vet hva 
+sannsynligheten for å vinne er, hva gjelderett sier, så kanskje kan man
+
+303
+01:18:45,817 --> 01:18:49,479
+både få presset opp prisene og få solgt det til en riktig pris.
+
+304
+01:18:52,608 --> 01:19:08,098
+Men det at du vet mer om saken din enn advokaten, er vanskeligere å løse
+
+305
+01:19:08,198 --> 01:19:18,164
+enn det ser. Jeg har allerede nevnt dette. Så når du prøver å selge din 
+sak, så kan du løse samme problemer som denne typen her. Det er litt
+
+306
+01:19:18,204 --> 01:19:29,027
+vanskeligere å løse ... Å få en eller annen tredjepart til å sertifisere 
+hvor faktaene er riktige eller ikke. Kanskje man kunne sett for seg noe
+
+307
+01:19:29,107 --> 01:19:40,854
+sånt? At man får noen tredjeparter som kan verifisere faktaene i disse 
+rettssakene. Sånn at folk kan klare å selge det.
+
+308
+01:19:48,799 --> 01:19:59,985
+En annen løsning kan være at ... Du bør å signalisere at saken er god ved å 
+være villig til å også ... Eller ønske å ha en del av fortjenesten. Så at
+
+309
+01:20:00,025 --> 01:20:10,691
+hvis man prøver å selge hele saken ... Kanskje man tenker at ... Det betyr 
+at saken er ... At du prøver å bli kvitt saken. At sannsynligheten for å
+
+310
+01:20:10,711 --> 01:20:20,855
+vinne ikke er veldig høy, men hvis du er villig til å ta en del ... La oss si 
+at 50 % av erstatningssummen ... Kan det kanskje signalisere at saken er
+
+311
+01:20:20,876 --> 01:20:31,245
+god? Dette er på en måte et type argument som gilles, men som jeg 
+forventer at dere ikke diskuterer på eksamen. Det er bare til info.
+
+312
+01:20:41,182 --> 01:20:49,466
+I praksis vil det kanskje være litt vanskelig å få til et sånt marked for å 
+selge rettssaker, og kanskje ville ikke vært den optimale kontrakten,
+
+313
+01:20:49,506 --> 01:20:51,707
+gitt at
+
+314
+01:20:53,748 --> 01:21:01,772
+den som saksøker, også burde ha incentiver til å bidra. Så 
+sannsynligvis vil en bedre type kontrakt være at man har la oss si 50 %
+
+315
+01:21:02,053 --> 01:21:13,994
+hver, eller noe sånt. Så at man, avhengig av hvem ... Av hvilken part hvor 
+det er mest viktig at man har incentiver. Så man kan prøve å tenke seg fram
+
+316
+01:21:14,034 --> 01:21:30,460
+til en type kontrakt hvor man bevarer begge parters incentiver. Det 
+skal vi ikke gjøre her. Men la oss nå diskutere litt hvorfor er det ...
+
+317
+01:21:32,381 --> 01:21:41,140
+Sånne suksesshonorarer er begrensa i praksis. Det er gode
+
+318
+01:21:41,620 --> 01:21:49,843
+argumenter for at denne type kontrakter, hvor advokaten får en 
+prosentandel, kanskje ikke 100 %, men en stor andel av
+
+319
+01:21:49,943 --> 01:21:58,946
+erstatningssummen, kan føre til positive konsekvenser. Det gir 
+advokaten insentiver til å vinne saken. Hvis man ikke har noe
+
+320
+01:21:58,986 --> 01:22:10,392
+suksesselement, så gir advokaten ingen insentiver til å vinne saken 
+din. Så det er bedre med noen insentiver enn ingenting. Det andre
+
+321
+01:22:10,492 --> 01:22:17,896
+argumentet er at det kan gi folk som ellers ikke vil ha tilgang til 
+advokat, mulighet til å saksøke. For i disse kontraktene så er det ... I
+
+322
+01:22:17,916 --> 01:22:31,304
+de landene hvor det er vanlig, så betaler man null hvis man taper. Så man 
+betaler kun advokaten etter at man har vunnet. Og da får advokaten sin
+
+323
+01:22:31,564 --> 01:22:40,586
+prosentandel. Sånn at dette systemet ville gjøre det mye lettere å 
+bruke domstolene for de som ikke har penger til advokat. Så
+
+324
+01:22:45,409 --> 01:22:52,192
+her er på en måte én case. Dette er en norsk sak hvor arbeiderne i dette 
+transportselskapet ikke ble betalt. Det de hadde rett på.
+
+325
+01:23:02,965 --> 01:23:07,093
+Og de da ble på en måte ...
+
+326
+01:23:07,173 --> 01:23:19,223
+De fikk på en måte ... 'OK, hvis dere lover å ikke saksøke,' 'så skal vi 
+betale dere oktoberlemma.' En sånn type avtale. Fordi de arbeiderne i
+
+327
+01:23:19,243 --> 01:23:29,510
+dette selskapet hadde kanskje lite råd til advokater. Så deres trussel 
+om å ta dette til domstolene var kanskje lite troverdig. Og eierne av
+
+328
+01:23:29,530 --> 01:23:35,415
+dette selskapet kunne utnytte det til å få til et veldig lavt forlik.
+
+329
+01:23:37,076 --> 01:23:47,380
+Hvis i stedet for, hvis de arbeiderne hadde hatt muligheten til å selge 
+saken sin eller inngå en ... En avtale med en advokat hvor advokaten fikk
+
+330
+01:23:47,460 --> 01:23:57,362
+en viss prosentandel, så kunne de ha tatt denne saken til domstolene mye 
+lettere. De hadde ikke trengt å betale noe til advokatene. Og siden de
+
+331
+01:23:57,382 --> 01:24:06,544
+ikke hadde fått lønn, så hadde de i hvert fall ikke penger til å hyre inn en 
+advokat. Men en advokat kunne ha sett at her har de en god sak. Her er det
+
+332
+01:24:06,564 --> 01:24:24,624
+sannsynlig at de kan vinne. Vi tar på oss den saken mot 20 %. I suksessen 
+med det der.
+
+333
+01:24:24,664 --> 01:24:32,726
+Uten at han har betalt. Så det er gode argumenter for å ha et sånt system, 
+både fordi det gir advokatinsentiver, og det gir mer tilgang til
+
+334
+01:24:32,746 --> 01:24:44,668
+domstolene. Så spørsmålene til dere er hvorfor dere tenker at ... Det er 
+kontroversielt, og det er bl.a. ikke lov i Norge. I Norge kan man måtte få
+
+335
+01:24:45,188 --> 01:24:51,753
+suksesshonorar, men ikke som en andel av erstatningen.
+
+336
+01:24:52,413 --> 01:25:02,140
+Så hvorfor ... Hva er potensielt problemet med denne type kontrakter, 
+og hvorfor vil man ...? Hvorfor diskuterer vi om det skal være lov eller
+
+337
+01:25:02,180 --> 01:25:02,580
+ikke? Snakke seg om.
+
+338
+01:25:42,097 --> 01:25:42,329
+Sånn er det.
+
+339
+01:26:22,765 --> 01:26:26,148
+Jeg har
+
+340
+01:26:27,349 --> 01:26:39,121
+kommet opp med noen punkter her. Før jeg diskuterer ... La meg ikke 
+diskutere disse, men la meg diskutere de argumentene som finnes i
+
+341
+01:26:39,141 --> 01:26:42,264
+debattene i Norge, og på en måte belyse dem ut fra økonomisk teori.
+
+342
+01:26:49,748 --> 01:26:56,213
+Så hvis man prøver å forstå hvorfor det er ulovlig i Norge, så må man gå til
+
+343
+01:26:57,454 --> 01:27:08,324
+typisk NOU-dokumenter, som er norske offentlige utredninger, hvor 
+det er utredninger som er blitt gjort i forkant av lovendringer. Der
+
+344
+01:27:09,304 --> 01:27:17,211
+står det noe om hvordan systemet med betingelsestall er, har sine klare 
+prinsipielle betenkeligheter ved den egeninteressen advokaten får i
+
+345
+01:27:17,231 --> 01:27:17,391
+ufallet.
+
+346
+01:27:22,688 --> 01:27:27,549
+Dette er litt uklart for meg som økonom hvorfor det er problematisk. 
+Fordi ...
+
+347
+01:27:30,649 --> 01:27:41,131
+som klient så vil man jo gjerne at advokaten får en egeninteresse i 
+utfallet og ønsker å vinne saken for deg. Så det er ikke åpenbart for meg
+
+348
+01:27:41,151 --> 01:27:47,372
+hvorfor det er et problem. De andre argumentene som jeg har funnet ut, er 
+at ...
+
+349
+01:27:50,870 --> 01:28:04,761
+At advokaten tar en prosentandel, gjerne 30 %, kan virke støtende på 
+publikum. At folk kanskje ikke liker dette. Dette er ikke et økonomisk
+
+350
+01:28:04,841 --> 01:28:13,108
+argument, så vidt jeg ser det. Hvis
+
+351
+01:28:13,128 --> 01:28:22,828
+man ikke liker det, kan man jo bare ikke inngå i en sånn kontrakt. Det at 
+det hadde vært lov, ville jo ikke betydd at man måtte ha gjort det. Man
+
+352
+01:28:22,888 --> 01:28:29,330
+kunne jo valgt å inngå en timekontrakt allikevel, hvis man ikke liker at 
+advokaten får 30 %.
+
+353
+01:28:36,532 --> 01:28:46,293
+Siste punktet. En advokat bør ikke ha egeninteresse i utfallet av en 
+sak. Det er også litt uklart for meg hvorfor man ikke ønsker at advokaten
+
+354
+01:28:46,313 --> 01:28:49,054
+skal ha en interesse i utfallet. Det
+
+355
+01:28:52,035 --> 01:28:59,078
+kan føre til at advokatens uavhengighet blir svekket. Det er også 
+uklart for meg hvorfor man vil ha en helt uavhengig advokat ... Man vil jo
+
+356
+01:28:59,098 --> 01:29:02,420
+gjerne ha en advokat som kjemper for sin sak, og ikke er helt uavhengig.
+
+357
+01:29:09,220 --> 01:29:18,245
+Man får ikke den distansen til saken som er nødvendig for å gi klienten de 
+objektivt sett beste rådene.
+
+358
+01:29:18,305 --> 01:29:18,745
+Dette ...
+
+359
+01:29:21,486 --> 01:29:35,013
+kan man kanskje argumentere for at ... Det vi diskuterte, var at hvis 
+advokaten får 10 % av erstatningsbeløpet, så vil du få feil råd. Du vil få
+
+360
+01:29:35,033 --> 01:29:46,708
+råd om å forlike for tidlig, osv. Men det er ikke nødvendigvis sånn at du 
+får de beste rådene under en time prisbetaling heller. Så det er ikke
+
+361
+01:29:46,728 --> 01:29:51,051
+helt åpenbart.
+
+362
+01:29:51,212 --> 01:30:02,181
+Hvorfor man trenger en ... Eller hvorfor en distanse til saken fører til 
+gode råd.
+
+363
+01:30:02,201 --> 01:30:10,044
+Siste punkt er interessant. Faren for at det vil bli ført prosesser som 
+aldri burde vært trukket for domstolene, er til stede. Det er lov å peke
+
+364
+01:30:10,084 --> 01:30:21,846
+på hvilket tilsvarende man har fått i USA som følge av systemet. Og
+
+365
+01:30:22,026 --> 01:30:33,929
+jeg skal nevne dette her, som dere har kommet med. Som ikke er en del av 
+disse arkivene. Så for å tenke på hvorfor ... For å trekke dette til de ...
+
+366
+01:30:36,346 --> 01:30:46,088
+Den teorien som vi bruker etter kurset. Så for å tenke på hvorfor skal man 
+gjøre visse typer kontrakter ulovlig, så må det være gode grunner til
+
+367
+01:30:46,108 --> 01:30:59,211
+dette. Fordi typisk så er kontrakter, avtaler, ført til verdiskaping 
+så lenge disse avtalene er inngått frivillig, begge sider forstår
+
+368
+01:30:59,591 --> 01:31:12,937
+kontrakten, forstår hva de signerer, og ingen tredjepart lider. Så 
+lenge disse betingelsene holder, så er det ikke noen grunn til å gjøre
+
+369
+01:31:13,097 --> 01:31:18,201
+inngrep i kontraktsfriheten.
+
+370
+01:31:18,242 --> 01:31:28,731
+Dette forbudet er jo da et inngrep i kontraktsfriheten. I dette 
+tilfellet så på en måte ... Én og to ... Det er vanskelig å finne gode
+
+371
+01:31:28,771 --> 01:31:38,796
+argumenter for ... At disse typer kontrakter ikke blir inngått 
+frivillig. For to så kan man kanskje tenke at visse typer veldig
+
+372
+01:31:38,856 --> 01:31:49,843
+komplekse kontrakter kanskje vil rammes av dette. Men det at advokaten 
+får 30 % av erstatningen, det er ikke veldig kompleks kontrakt. Så dette
+
+373
+01:31:49,943 --> 01:32:00,227
+er ikke et godt argument for at det ikke burde vært lov. De fleste vil 
+kunne skjønne denne ... skjønne. Ja, jeg betaler ikke timepris, men
+
+374
+01:32:00,307 --> 01:32:10,893
+advokaten får betaling, 30 %, hvis jeg vinner. Så for å begrunne et 
+forbud så må man tenke på om det er noen tredjeparter som gir. Det dere har
+
+375
+01:32:10,913 --> 01:32:11,393
+nevnt her, det er ...
+
+376
+01:32:28,497 --> 01:32:42,039
+Tredjepart, eller man kan tenke på dette som tredjeparter ... Hvis 
+disse kontraktene gir advokatene incentiver til å fabrikkere bevis
+
+377
+01:32:42,079 --> 01:32:55,302
+eller begå uetisk oppførsel eller jukse i sakene, så vil det påvirke 
+hele tilliten til nettsystemet som der. Som igjen da vil påvirke all
+
+378
+01:32:55,322 --> 01:33:04,701
+mulig verdiskaping og tredjeparter. Så hvis man tenker at disse 
+kontraktene fører til uetisk oppførsel blant advokater, så kan det
+
+379
+01:33:04,721 --> 01:33:14,864
+potensielt være enorme kostnader for tredjeparter. Så de som signerer 
+disse kontraktene med at advokaten får 30 % av utfallet, vil ikke ta
+
+380
+01:33:14,904 --> 01:33:18,085
+høyde for at det gir advokaten kanskje litt sentiber til å opptre på en 
+uetisk måte.
+
+381
+01:33:22,143 --> 01:33:28,605
+Om de omtrer på en uetisk måte, så kan det være en fordel for din sak, men 
+det kan skade tilliten til hele rettssystemet. Så det er kanskje mitt
+
+382
+01:33:28,645 --> 01:33:32,866
+... Den hovedtredjeparten som jeg er, i min forståelse. Det er på en måte 
+noe som ikke er nevnt her.
+
+383
+01:33:50,273 --> 01:34:02,120
+Kanskje er det implisitt her, men det står ikke at man ønsker uavhengige 
+advokater for å gi dem incentiv til å opptre uetisk. Men ingenting av det
+
+384
+01:34:02,501 --> 01:34:09,905
+er eksplisitt nevnt her. Men det er min tolkning at det er sannsynligvis 
+det beste argumentet ...
+
+385
+01:34:11,586 --> 01:34:12,367
+for et sånt forbud.
+
+386
+01:34:18,016 --> 01:34:26,401
+Man kan alltids finne saker hvor advokater har opptredd uetisk. Det er 
+vanskelig å vite om det er fordi de var på en incentivkontrakt. Men det
+
+387
+01:34:26,421 --> 01:34:36,166
+kan finnes eksempler i USA hvor advokater har fabrikkert bevis eller 
+prøvd å jukse i disse rettssakene for å få de 30 % i erstatning.
+
+388
+01:34:42,367 --> 01:34:52,909
+Selv under timebetaling kan man se for seg at advokater kan gjøre dette. 
+Men kanskje disse suksesshonorarene gir dem for mye incentiv til å
+
+389
+01:34:52,949 --> 01:34:53,129
+gjøre
+
+390
+01:34:56,350 --> 01:35:09,505
+det. Det andre ... Den mest uetiske oppførselen er kanskje å bestikke 
+dommere. Hvis vi husker tilbake til Romania-saken, så var ... Disse
+
+391
+01:35:09,525 --> 01:35:20,773
+avtalene med agentene, basert på såkalte no cure, no pay-avtaler, hvor 
+de fikk betalt hvis og bare hvis kom til perfekt kontrakt. I vårt
+
+392
+01:35:20,813 --> 01:35:31,300
+tilfelle, hvis man har en no cure, no pay-avtale med en advokat, så kan de 
+gi advokaten insentiver til å bestikke dommeren. Og man trenger ikke å
+
+393
+01:35:31,360 --> 01:35:40,220
+... I praksis er det vanskelig å bestikke dommere, men hvis man bruker en 
+advokat som har en connection, en relasjon, til dommeren ... Og har de på
+
+394
+01:35:40,240 --> 01:35:51,370
+en sånn type no cure, no pay-kontrakt, så gir man incentiver til 
+advokaten til å bruke den relasjonen på en uetisk måte for å vinne din
+
+395
+01:35:51,430 --> 01:35:58,776
+sak. Selvfølgelig bra for deg, men det kan svekke tilliten til 
+rettssystemet hvis det blir sånn at det å bruke advokater som har
+
+396
+01:35:58,816 --> 01:36:01,598
+relasjoner til lommere, gjør at det blir høyere sannsynlighet for at du 
+vinner.
+
+397
+01:36:07,653 --> 01:36:13,478
+Når man tenker på uavhengigheten av advokaten, så det vil si uavhengig 
+av at advokatene er ... At de ikke måtte bruke sin relasjon til personer i
+
+398
+01:36:13,518 --> 01:36:21,504
+rettsvesenet til å påvirke
+
+399
+01:36:21,584 --> 01:36:27,489
+rettssiden. Man
+
+400
+01:36:27,529 --> 01:36:34,835
+kan også se for seg andre typer tredjeparter, som f.eks. 
+skattebetalerne eller motpartene i saken. Her kan kanskje argumentet
+
+401
+01:36:34,935 --> 01:36:45,579
+være at ... Disse typer kontraktene kan føre til grunnløse søksmål som 
+bare koster veldig mye for skattebetalerne. Man betaler sine egne
+
+402
+01:36:45,599 --> 01:36:56,545
+saksomkostninger, men man betaler ikke for hele rettsapparatet. 
+Rettssystemet er subsidiert av skattebetalere.
+
+403
+01:36:57,906 --> 01:37:08,789
+Eller kanskje man kan se for seg motparten i saken, som da ikke er en del av 
+denne kontrakten, kan bli rammet av f.eks. grunnløse søksmål. Det med
+
+404
+01:37:08,849 --> 01:37:18,153
+motparten i saken ... Da vil det også være et argument mot å ikke ha et 
+makstak på antall timer, da, for hvis sannsynligheten for å vinne øker
+
+405
+01:37:18,193 --> 01:37:26,396
+med antall timer som advokaten bruker, så vil jo det være til ugunst for 
+motparten. Og da vil jo en tredjepart lide. Under den betingelsen. I det
+
+406
+01:37:26,436 --> 01:37:29,237
+tilfellet med timebetaling også. Veldig bra, Sanate.
+
+407
+01:37:33,361 --> 01:37:42,606
+Hvis sannsynligheten for å vinne er 50 % for hver skive ... Hvis de bruker 
+ti timer i advokatprosnader ... Men hvis du har insentiver til å øke
+
+408
+01:37:42,706 --> 01:37:48,008
+advokatprosnadene for å øke sannsynligheten for å vinne ... Til la oss 
+si 60 %, men hvis andre siden øker også til 100 timer ... Så blir det
+
+409
+01:37:48,029 --> 01:37:52,631
+sannsynligvis fortsatt 50 %. Så har man på en måte bare brent ressurser. 
+Så det kan være ...
+
+410
+01:38:02,470 --> 01:38:05,832
+En grunn generelt til å måtte begrense kostnadsbruken i rettssaker.
+
+411
+01:38:30,888 --> 01:38:38,850
+Og har sånne suksesshonorarkontrakter med advokaten.
+
+412
+01:38:38,910 --> 01:38:45,171
+Så kanskje en av grunnene til at rettssystemet i Norge er såpass lite 
+korrupt, er at vi ikke har disse kontraktene. Enighet. La oss nå
+
+413
+01:38:45,191 --> 01:38:45,471
+diskutere om ...
+
+414
+01:39:00,571 --> 01:39:11,058
+Disse suksesshonorarkontraktene kan øke antall søksmål, eller øke 
+antall grunnløse søksmål, som er et av de argumentene i disse
+
+415
+01:39:11,098 --> 01:39:23,606
+NOU-rapportene. At suksesshonorar kan føre til en økning av antall 
+rettssaker, og spesielt grunnløse rettssaker. Snakk litt sammen, og
+
+416
+01:39:23,646 --> 01:39:27,549
+tenk på økonomisk teori om det er et gyldig argument eller ikke.
+
+417
+01:40:00,342 --> 01:40:04,505
+Var det bare på rettssak, eller var det også på forlik? Det er også på 
+forlik.
+
+418
+01:40:41,500 --> 01:40:43,361
+Eventuelt hvis noen mener nei, så kan de også si det.
+
+419
+01:41:06,391 --> 01:41:19,175
+Du sa jo det i stad, da. At de som ikke har midler, hvis de bare betaler 
+conditions-fee, eller no cure, no pay, liksom, så vil jo de kunne ta seg
+
+420
+01:41:19,195 --> 01:41:31,617
+av dørt i retten, da. Isolert sett så vil jo i hvert fall det kunne tilsi at 
+det vil øke. Det vil gjøre det enklere for de som ikke har penger til å
+
+421
+01:41:31,637 --> 01:41:45,167
+betale advokat, til å ta saken sin til retten. Og det vil også refusere 
+risikoen din. Fordi advokaten tar risikoen. Du trenger ikke å betale
+
+422
+01:41:45,187 --> 01:41:52,653
+noen ting hvis du taper. Hvis du ikke har denne type kontrakt, så må du 
+betale ... Så ender du opp med å kanskje tape, og en kjempestor
+
+423
+01:41:52,793 --> 01:42:00,273
+advokatregning. Sånn at ... Både likviditetsproblemer, at folk 
+kanskje ikke har penger, eller at folk er risikoavverse. Det kan føre
+
+424
+01:42:00,293 --> 01:42:08,636
+til at de ikke tar saken sin til domstolene nå, men de gjør det hvis de har 
+mulighet til å få en sånn kontinuerlig fyrkontroll.
+
+425
+01:42:19,579 --> 01:42:31,805
+Hva med poenget at det kan føre til mange grunnløse søksmål? Vil man 
+tenke at disse nye sakene vil være stort sett grunnløse søksmål? Eller
+
+426
+01:42:31,845 --> 01:42:42,710
+kan man se for seg at de vil være søksmål hvor man har retten
+
+427
+01:42:42,750 --> 01:42:47,973
+på sin side?
+
+428
+01:42:48,013 --> 01:43:01,473
+Hvis det er grunnløst søksmål, så vil jo sannsynligheten være lav. Da 
+vil jo alternativkostnaden være høyere. Eller at det å ha en timepris
+
+429
+01:43:01,493 --> 01:43:10,795
+med noen andre kunder vil være gunstigere. Så det vil jo på en måte 
+filtrere bort de i hvert fall aller mest grunnløse søksmålene med
+
+430
+01:43:10,815 --> 01:43:22,533
+lavest sannsynlighet for at man vinner i retten, da. Det er bra. Så det er 
+ikke noe hvis du som advokat får betalt 30 % av erstatningen ... så vil du
+
+431
+01:43:22,573 --> 01:43:31,615
+sannsynligvis vurdere sannsynligheten for å vinne før du tar på deg et 
+oppdrag. Hvis du får timesbetalt, så vurderer du kanskje hvor mange
+
+432
+01:43:31,635 --> 01:43:41,078
+timer klienten vil betale. Men du vurderer ikke nødvendigvis 
+sannsynligheten for å vinne når de tar på seg et oppdrag. Så det er ikke
+
+433
+01:43:41,098 --> 01:43:51,439
+åpenbart at denne type suksesshonorarer fører til grunnløse søksmål. 
+Kanskje heller motsatt. At det er større sjanse for at de sakene som når
+
+434
+01:43:51,499 --> 01:43:53,581
+rettssystemet, faktisk
+
+435
+01:43:56,964 --> 01:43:58,005
+har retten på sin side.
+
+436
+01:44:09,436 --> 01:44:18,060
+Man kan også se for seg argumenter for at det kan føles som en reduksjon i 
+søksmål. Nettopp fordi advokater ikke lenger vil ta på seg grunnløse
+
+437
+01:44:18,080 --> 01:44:27,586
+saker. Kanskje man blir kvitt nettopp de grunnløse sakene fordi ingen 
+advokater vil være villig til å ta på seg dem under en sånn type kontrakt.
+
+438
+01:44:28,607 --> 01:44:38,313
+Det andre argumentet er at vi har vist at denne type kontrakter gir 
+advokater incentiver til å råde deg til å forlike, så kanskje får man mer
+
+439
+01:44:38,333 --> 01:44:46,164
+i forlik. Det er ikke åpenbart. Om man får en økning eller ikke. Og hvis 
+man får en økning, så er det i hvert fall ikke åpenbart at det vil være en
+
+440
+01:44:46,204 --> 01:44:55,046
+økning i grunnløse saker. Eller motsatt. Så i hvert fall i mitt hode så er 
+den viktigste grunnen til å ...
+

@@ -1,0 +1,120 @@
+** Oppsummering
+:PROPERTIES:
+:CUSTOM_ID: oppsummering
+:END:
+
+# KILDER: slide 06-review/1review.org + lec12 (2025-11-14) ~[00:04–00:33]. SYNTESE —
+#   ingen ny teori; alt refereres, ingenting re-undervises. Verktøykasse-blokkene og de
+#   fem spørsmålstypene gjengis fra 1review.org (som igjen speiler foundations_toolkit.md
+#   §1–3). Praktiske eksamensdetaljer er lagt i [[#om-kurset][Om kurset og eksamen]] for å
+#   unngå faktadrift (eget Eksamen-avsnitt fjernet 2026-10-26 per Henriks merknad).
+# RESOLVET (brief åpne-spm): (a) ren syntese, ingen ny mega-case — navngitte eksempler
+#   brukes som indeks; (b) Coase TAS med (i verktøykassa); (c) spørsmålstype→teori følger
+#   review-slidens FEM typer (rikere enn toolkit §3-tabellen).
+# INGEN eksamensoppgave i dette kapitlet (review-kapittel); ingen Gjennomgåtte eksempler
+#   (bare referanser). Ingen orienteringsboks (bakmateriale/syntese).
+
+Målet med dette kurset har vært å gjøre deg i stand til å gjøre en rettsøkonomisk analyse
+av nesten et hvilket som helst juridisk spørsmål: å bruke økonomisk teori til å forstå
+hvordan rettsregler påvirker atferd og markeder, og hvilke regler som er gode. Eksamen
+tester nettopp denne evnen – i en setting du ikke har sett før. Dette kapitlet
+introduserer ingen ny teori, men samler verktøykassa og viser hvordan de fem typene
+eksamensspørsmål kobles til den.
+
+*** Verktøykassa i korte trekk
+
+Hele kurset hviler på et lite sett rammeverk. Her er de samlet, med lenke til kapitlet
+der hvert er utviklet.
+
+#+ATTR_HTML: :class matrix
+| Verktøy | I korte trekk | Utviklet i |
+|---+---+---|
+| Velferd og NKA | Pareto-forbedring, Kaldor-Hicks-kriteriet og nytte-kostnadsanalyse – grunnlaget for å vurdere om en regel er god | [[#nka][Velferd, effektivitet og nytte-kostnadsanalyse]] |
+| Markedsteori | Hvordan pris og mengde bestemmes, og hvordan en regel som endrer «prisen» på en handling slår ut | [[#marked][Tilbud, etterspørsel og elastisitet]] |
+| Rettslige insentiver | En rasjonell aktør handler når forventet gevinst overstiger forventet straff | [[#rettslige-insentiver][Rettslige insentiver]] |
+| Spillteori | Spilltre og baklengs induksjon (er en trussel troverdig?), normalform og Nash-likevekt | [[#spillteori][Spillteori]] |
+| Nash-forhandlinger | Partene «møtes på midten» og deler overskuddet; trusselpunktene bestemmer delingen | [[#nash-forhandlinger][Nash-forhandlinger]] |
+| Kontrakter | Hvorfor de trengs (hold-up, troverdighet), hvordan de utformes (maksimer summen, juster prisen), og hvordan privat informasjon former dem | [[#hvorfor-kontrakter][Hvorfor kontrakter]] · [[#effektive-kontrakter][Effektive kontrakter]] · [[#asymmetrisk-info][Asymmetrisk informasjon]] |
+| Coase-teoremet | Med veldefinerte rettigheter og lave transaksjonskostnader forhandler partene seg fram til et effektivt utfall uansett hvordan retten er fordelt | [[#hvorfor-kontrakter][Hvorfor kontrakter]] |
+| Håndheving uten domstoler | Omdømme og relasjoner gir insentiver til å holde avtaler når brudd blir kjent og omdømmet er viktig | [[#omdomme][Omdømme og gjentatte interaksjoner]] · [[#forretninger-uten-kontrakter][Forretninger uten kontrakter]] |
+| Advokatmarkedet | Klient–advokat som agentproblem; honorarformer vrir innsats og råd | [[#advokatmarkedet][Advokatmarkedet]] |
+
+*** De fem spørsmålstypene
+
+Eksamensspørsmål faller i fem typer. Å kjenne igjen typen forteller deg hvilken teori du
+skal hente fram.
+
+#+ATTR_HTML: :class matrix
+| Spørsmålstype | Eksempler | Teori |
+|---+---+---|
+| 1. Hvorfor finnes regelen? / Hvilken regel bør vi ha? | Hvorfor er hvitvasking straffbart? Bør narkotikasalg avkriminaliseres? Bør hvitvasking straffes med bot eller fengsel? | NKA (+ ulikhet der relevant) |
+| 2. Hvordan utforme gode kontrakter? | Bør utleier bære vedlikeholdskostnadene? Hvordan bør advokater betales? Hvordan utforme en bruktbilkontrakt? | NKA (begge parters nytte) + asymmetrisk informasjon |
+| 3. Når kan du stole på X? | Advokaten, en forretningspartner i India, en diamanthandler, en bruktbilselger, en majoritetsaksjonær | Sivilprosess, omdømme, relasjoner, kontrakter, asymmetrisk informasjon |
+| 4. Hvordan påvirker rettsregler markeder? | Hvordan påvirker AML markedet for banktjenester og for hvitvasking? Hvordan virker narkotikapolitikk på narkotikamarkedet? | Markedsteori |
+| 5. Hva bør du gjøre? | Bør du saksøke? Godta forlikstilbudet? Hvordan oppdage hvitvasking, unngå korrupsjon, drive forretninger uten kontrakter? | Analyser hvordan andre rasjonelle aktører vil handle, og velg ditt optimale svar |
+
+Type 5 skiller seg ut: her er teorien et middel til å forutse hvordan andre vil opptre,
+slik at du kan finne ditt beste trekk. Hvilket rammeverk du trenger, avhenger da av
+spørsmålet.
+
+*** Vanlige feil
+
+Hva som kjennetegner et godt svar, står i [[#om-kurset][Om kurset og eksamen]]. Her
+legger vi bare til noen feil som går igjen, og som er lette å unngå:
+
+- Å telle rene overføringer som en samfunnsøkonomisk kostnad i en NKA – de kanselleres.
+- Å regne bare den ene partens nytter og kostnader i en NKA. Skal du finne en effektiv
+  kontraktsklausul, teller begge parter i kontrakten; skal du vurdere hva som er effektivt
+  for samfunnet, teller alle berørte parter.
+- Å kalle en privat aktørs avveining en NKA – å vurdere om én part bør saksøke, investere
+  eller ta en forholdsregel er ikke en NKA; NKA spør om en regel er god for samfunnet som
+  helhet.
+- Å telle abstrakte begreper som nytter eller kostnader – for eksempel «svekket tillit» i
+  stedet for «mindre kapital til bedrifter».
+- Å se bare den direkte virkningen av en regel og glemme at aktørene tilpasser seg – spor
+  atferdsresponsen (deltakelse, innsats, forsiktighet, omgåelse), ikke bare
+  førsteordenseffekten.
+- Å glemme ulikhet der den er relevant – den er et eget punkt ved siden av NKA.
+- Å gjengi teori løsrevet fra casen; koble alltid teorien til det konkrete spørsmålet.
+- Å liste faktorer eller mekanismer uten å forklare hvordan de virker – vis hvordan og
+  hvorfor hver faktor påvirker svaret, gjennom teorien.
+- Å la forutsetningene være implisitte – gjør dem synlige, og si gjerne kort hvordan
+  konklusjonen endrer seg om de ikke holder.
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-oppsummering
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+- Kurset gir deg ett sammenhengende sett verktøy for å analysere nesten et hvilket som
+  helst juridisk spørsmål.
+- Kjenn igjen spørsmålstypen: den peker deg mot riktig teori (NKA, markedsteori,
+  asymmetrisk informasjon, spillteori, Nash-forhandlinger, omdømme/relasjoner).
+- Et godt svar er konkret, bruker teori eksplisitt og gjerne med talleksempler, og gjør
+  forutsetningene synlige.
+
+*** Referanser
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: referanser
+:END:
+
+Kildene bak verktøyene i grunnlagskapitlene, med fullstendige referanser.
+
+- Akerlof, G. A. (1970). The Market for "Lemons": Quality Uncertainty and the Market Mechanism. /Quarterly Journal of Economics/, 84(3), 488–500.
+- Becker, G. S. (1968). Crime and Punishment: An Economic Approach. /Journal of Political Economy/, 76(2), 169–217.
+- Dupuit, J. (1844). De la mesure de l'utilité des travaux publics. /Annales des ponts et chaussées/, 2. serie, bind 8.
+- Friedman, J. W. (1971). A Non-cooperative Equilibrium for Supergames. /Review of Economic Studies/, 38(1), 1–12.
+- Hicks, J. R. (1939). The Foundations of Welfare Economics. /Economic Journal/, 49(196), 696–712.
+- Kaldor, N. (1939). Welfare Propositions of Economics and Interpersonal Comparisons of Utility. /Economic Journal/, 49(195), 549–552.
+- Klein, B., & Leffler, K. B. (1981). The Role of Market Forces in Assuring Contractual Performance. /Journal of Political Economy/, 89(4), 615–641.
+- Macaulay, S. (1963). Non-Contractual Relations in Business: A Preliminary Study. /American Sociological Review/, 28(1), 55–67.
+- Marshall, A. (1890). /Principles of Economics/. London: Macmillan.
+- Nash, J. F. (1950). The Bargaining Problem. /Econometrica/, 18(2), 155–162.
+- Nash, J. F. (1951). Non-Cooperative Games. /Annals of Mathematics/, 54(2), 286–295.
+- Pareto, V. (1906). /Manuale di economia politica/. Milano: Società Editrice Libraria.
+- Rubinstein, A. (1982). Perfect Equilibrium in a Bargaining Model. /Econometrica/, 50(1), 97–109.
+- Spence, A. M. (1973). Job Market Signaling. /Quarterly Journal of Economics/, 87(3), 355–374.
+- Telser, L. G. (1980). A Theory of Self-Enforcing Agreements. /Journal of Business/, 53(1), 27–44.
+- von Neumann, J., & Morgenstern, O. (1944). /Theory of Games and Economic Behavior/. Princeton: Princeton University Press.

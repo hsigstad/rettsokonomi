@@ -1,0 +1,24 @@
+#+TITLE: Meglerhonorar
+#+SUBTITLE: Advokatmarkedet
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+Du er eiendomsmegler i et større meglerfirma.
+Meglerfirmaet har blitt kontaktet av utbyggeren Nordbygg AS, som skal selge 50 nye leiligheter i et boligprosjekt på Lillestrøm med en forventet samlet salgsverdi på ca. 250 millioner kroner.
+
+Nordbygg AS ønsker å inngå en kontrakt med meglerfirmaet for å håndtere markedsføring, visninger, budrunder og kontraktsoppgjør. Din oppgave er å foreslå en honoraravtale.
+
+Honoraret kan beregnes etter følgende modeller:
+
+1. Fastpris (et avtalt beløp uavhengig av salgspris).
+
+2. Timepris (betaling etter medgått tid).
+
+3. Flat provisjon (en prosent av salgssummen).
+
+4. Progressiv provisjon (en høyere prosentsats dersom samlet salgspris overstiger et avtalt nivå).
+
+*(a)* Hvilken modell vil det lønne seg å foreslå? Diskuter ved hjelp av økonomisk teori, og bruk gjerne et talleksempel.
+
+*(b)* Progressiv provisjon ble i 2007 forbudt når selgeren er en privatperson. Er dette forbudet en god idé? Diskuter ved hjelp av økonomisk teori.

@@ -1,0 +1,132 @@
+** KI til eksamensforberedelse
+:PROPERTIES:
+:CUSTOM_ID: ki-eksamen
+:END:
+
+Du oppfordres til å sette opp din egen Gemini Notebook for kurset. Gemini Notebook er Googles
+KI-verktøy som svarer på spørsmål ut fra dokumenter du selv laster opp. I motsetning
+til generelle KI-assistenter forankrer den svarene i kildematerialet ditt og gir
+kildehenvisninger du kan klikke på for å etterprøve det den sier.
+
+Du står fritt til å bruke andre KI-verktøy også, men en Gemini Notebook satt opp med
+kursmaterialet er det anbefalte utgangspunktet. Når den først er satt opp, kan den
+generere eksamensstil-oppgaver, gi tilbakemelding på svarene dine og lage
+eksempelløsninger i den formen kurset forventer.
+
+Dette kapitlet forklarer hvordan du setter opp din egen Gemini Notebook, og hvordan du
+bruker den effektivt til å utvikle økonomisk resonnering og forberede deg til eksamen.
+
+*** Sett opp Gemini Notebook
+:PROPERTIES:
+:CUSTOM_ID: ai-tools
+:END:
+
+Du oppretter din egen Gemini Notebook og laster opp kursmaterialet.
+
+**** Opprett Gemini Notebook
+
+1. Gå til [[https://notebook.google.com/]]
+2. Logg inn med universitets-e-posten din (eller din egen Google-konto)
+3. Klikk «Create new notebook»
+4. Last ned kildefilene fra [[./notebooklm/][siden med Gemini Notebook-kildefiler]] på kursnettstedet
+5. Legg alle filene til i Gemini Notebook
+
+Kildefilene omfatter:
+- Denne boka i markdown-format
+- Ferdig besvarte øvingsoppgaver med eksempelløsninger
+- Øvelseseksamener med eksempelløsninger
+- Verktøykassa (/foundations toolkit/) som definerer kursets analytiske rammeverk
+- Guide-filer som forteller KI-en hvordan den skal lage oppgaver, tilbakemeldinger og løsninger
+- Slides og bearbeidede transkripsjoner fra forelesningene, lagt til etter hver forelesning utover semesteret
+
+Fordi forelesningsmaterialet legges til underveis, bør du laste ned kildefilene på
+nytt med jevne mellomrom og oppdatere Gemini Notebook slik at den gjenspeiler de siste
+forelesningene.
+
+**** Konfigurer Gemini Notebook
+
+For at Gemini Notebook skal svare konsistent på eksamensrelaterte forespørsler, bør du
+sette dens samtaleformål (/conversational goal/):
+
+1. Klikk på innstillingsikonet øverst til høyre
+2. Velg «Configure notebook»
+3. Under «Define your conversational goal, style, or role», velg «Custom»
+4. Lim inn følgende instruksjon:
+
+#+begin_quote
+Du støtter studenter i å utvikle økonomisk resonnering og forberede seg til eksamen i
+rettsøkonomi. Når du blir bedt om å lage en eksamensoppgave eller en hel eksamen, følg
+strukturen og kravene i exam_format.md og ikke inkluder løsningsforslag. Gi
+løsningsforslag bare når studenten uttrykkelig ber om det. Når du vurderer
+studentsvar, gi tilbakemelding i tråd med feedback_guide.md.
+#+end_quote
+
+*** Hva Gemini Notebook kan gjøre
+:PROPERTIES:
+:CUSTOM_ID: notebook-capabilities
+:END:
+
+Gemini Notebook støtter eksamensforberedelsen på tre hovedmåter:
+
+1. *Generere øvingsoppgaver* – Be om et enkelt spørsmål på et bestemt tema eller en
+   hel eksamen. Oppgavene følger eksamensformatet: et realistisk case fulgt av
+   spørsmål som krever økonomisk analyse.
+
+2. *Gi tilbakemelding på svarene dine* – Lim inn svaret ditt og be om tilbakemelding.
+   Gemini Notebook vurderer resonnementet ditt langs fem kriterier – om du svarer på
+   spørsmålet, valg av teori, økonomisk resonnering, kobling til casen og
+   forutsetninger/robusthet – hvert vurdert som Sterk, Middels eller Svak. Dette er
+   de samme kriteriene som brukes til å vurdere eksamen.
+
+3. *Lage eksempelløsninger* – Be om et modellsvar /etter/ at du selv har forsøkt
+   oppgaven. Husk at det som regel finnes flere gode måter å løse en oppgave på.
+
+Du kan også bruke Gemini Notebook til å oppklare begreper («Forklar forskjellen på
+positive og normative spørsmål») eller lage studiemateriell (lydoppsummeringer,
+flashcards, quizer). Disse funksjonene støtter forståelsen, men erstatter ikke å øve
+på selve resonneringen.
+
+*** Effektiv bruk av Gemini Notebook
+:PROPERTIES:
+:CUSTOM_ID: effective-use
+:END:
+
+Gemini Notebook er mest verdifull når du bruker den aktivt. Kjerneprinsippet er enkelt:
+
+#+begin_quote
+Forsøk alltid å svare på et spørsmål selv før du spør Gemini Notebook.
+#+end_quote
+
+Selv et delvis eller feilaktig svar avslører hva du forstår og hva du ikke forstår.
+Går du rett på svaret, mister du læringen. Står du fast, be om et /hint/ framfor en
+full løsning.
+
+Den viktigste aktive læringsstrategien i kurset er å *lage og besvare
+eksamensstil-oppgaver*. Det tvinger deg til å finne den relevante modellen, gjøre
+forutsetninger eksplisitte, knytte teorien til casen og begrunne en konklusjon under
+usikkerhet – nettopp det eksamen tester. Varier gjerne forutsetninger og tall for å
+se hvordan konklusjonen endrer seg, og bruk tilbakemeldingene til å finne svakheter i
+resonnementet ditt.
+
+Unngå å lene deg på oppsummeringer i stedet for å resonnere deg gjennom problemer, å
+kopiere formuleringer du ikke forstår, og å be om løsninger før du har prøvd selv.
+Hvis du ikke kunne gjengitt argumentet på egen hånd, har du ikke lært det.
+
+*** Begrensninger
+:PROPERTIES:
+:CUSTOM_ID: ai-limits
+:END:
+
+Gemini Notebook er forankret i kildene du laster opp, noe som gjør den mer pålitelig enn
+generelle KI-verktøy. Men den kan likevel ta feil – særlig på skjønnsmessige
+vurderinger eller når den kombinerer idéer på nye måter.
+
+Sjekk alltid kildehenvisningene. Når Gemini Notebook kommer med en påstand, viser den
+hvilken kilde den bygger på. Klikk på henvisningen og bekreft at opplysningen er
+riktig og ikke tatt ut av sammenheng. Foreslår Gemini Notebook teori utenfor pensum, be
+den peke til de relevante slidene – og ved tvil, stol på forelesningsnotatene og
+din egen analyse.
+
+Gemini Notebook kan ikke erstatte å lese stoffet eller å tenke gjennom problemene selv.
+Den er en studiepartner, ikke en fasit. Lener du deg passivt på den, utvikler du ikke
+den resonneringsevnen eksamen tester.

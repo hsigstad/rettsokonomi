@@ -1,0 +1,16 @@
+#+TITLE: Skjult eierskap
+#+SUBTITLE: Tillit og skatteunndragelse
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+Panama Papers-lekkasjen i 2016 viste at norske kunder hadde skjult formue i skatteparadiser for å unndra skatt; DNB var blant aktørene som var involvert.
+
+For å skjule formuen måtte kunden overlate rådigheten over midlene til en *tilrettelegger* (et advokatfirma, en bank eller en formuesforvalter) som forvaltet dem på kundens vegne og kjente kundens virkelige identitet.
+
+Verken kunden eller tilretteleggeren kan bruke domstolene mot den andre, for et søksmål ville tvinge saksøkeren til å innrømme sin egen rolle i skatteunndragelsen. Ordningen hviler derfor på gjensidig taushet og tillit. De må stole på hverandre om to ting: at ingen av dem angir den andre til myndighetene, og at tilretteleggeren ikke stikker av med midlene.
+
+* Spørsmål
+
+Hvordan kan skattemyndigheter, politiet, lovgivere eller compliance-avdelinger utnytte dette behovet for tillit til å svekke eller bryte ned slike systemer?
+Diskuter ved hjelp av økonomisk teori.

@@ -1,0 +1,29 @@
+#+TITLE: Skatteunndragelse
+#+SUBTITLE: Strafferett
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+En riggmegler ble [[https://lovdata.no/pro/#document/LBSTR/avgjorelse/lb-2017-35848][dømt]] til fengsel i fire år og seks måneder for grovt
+skattesvik. Om straffeutmållingen skrev lagmannsretten følgende:
+
+#+BEGIN_QUOTE
+Forholdet anses som grovt fordi inntekt og formue som ikke er oppgitt til norske myndigheter gjelder meget betydelige beløp og fordi handlingen er utført på en måte som i særlig grad har vanskeliggjort oppdagelse [...] unndragelsene er gjort mulig i stor grad ved bruk av utenlandskregistrerte selskaper hvor skatteetatens kontrollmuligheter har vært små og gjennom et sett transaksjoner som var egnet til å tildekke realiteten.
+#+END_QUOTE
+
+At straffen skal være høyere hvis beløpet som er unndratt er stort og
+unndragelsen har vært vanskelig å oppdage kommer også fram av
+straffeloven:
+
+#+BEGIN_QUOTE
+*§ 379. Grovt skattesvik*
+
+Grovt skattesvik straffes med bot eller fengsel inntil 6 år. Ved avgjørelsen av om skattesviket er grovt skal det særlig legges vekt på om det
+
+- a. :: har ledet til eller kunne ha ledet til unndragelse av et betydelig beløp,
+- b. :: er utført på en måte som i særlig grad har gjort det vanskelig å oppdage,
+- ... ::
+#+END_QUOTE
+
+Hvorfor burde disse to momentene føre til økt straff? Forklar ved
+hjelp av økonomisk teori.

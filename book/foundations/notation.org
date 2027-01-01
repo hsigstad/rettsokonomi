@@ -1,0 +1,35 @@
+#+TITLE: Notasjon
+# Referansedokument (ikke inkludert i den rendrede boka), etter mønster fra
+# the English course/book/foundations/notation.org. Kanonisk notasjon for Rettsøkonomi — alle
+# kapitler skal bruke disse symbolene konsekvent.
+
+* Kjernemodellen: rasjonelle kriminelle / rettslige insentiver
+
+| Symbol | Betydning | Merknad |
+|--------+-----------------------------------------------+-----------------------------------------|
+| \(G\)  | gevinst ved handlingen (gain)                 | verdien av lovbruddet eller avtalen     |
+| \(P\)  | sannsynlighet for å bli oppdaget og straffet  | \(0 \le P \le 1\)                        |
+| \(T\)  | straffenivå / strenghet (severity)            | bot, fengsel, tap av stilling, omdømmetap |
+| \(W\)  | formue / betalingsevne (wealth)               | begrenser hvor stor en bot kan inndrives |
+
+Beslutningsregel: en rasjonell aktør begår handlingen når forventet gevinst
+overstiger forventet straff \(P\,T\). Forventet gevinst avhenger av om gevinsten
+overlever oppdagelsen:
+- beholdes den uansett (fartsovertredelse, ulovlig parkering, reise uten billett), er
+  forventet gevinst \(G\), og regelen er \(G > P\,T\);
+- inndras den når man blir tatt (tyveri, smugling, underslag, bedrageri,
+  innsidehandel), er forventet gevinst \((1-P)\,G\), og regelen er \((1-P)G > P\,T\).
+Grunnlagskapitlet bruker den første formen; strafferettskapitlene den andre.
+
+* Andre gjennomgående symboler
+- *Forhandling (Nash):* partenes utsideverdier (trusselpunkt) bestemmer delingen av
+  overskuddet fra en avtale.
+- *Elastisitet:* følsomheten i tilbudt eller etterspurt mengde for en prisendring.
+- *Relasjonelle kontrakter:* verdien av relasjonen er summen av framtidig fortjeneste,
+  der hver framtidig handel vektes med sannsynligheten for at relasjonen fortsatt består.
+
+* Notasjonsvalg
+Kurset bruker \(G, P, T\) som kanonisk notasjon. En mulig overgang til the English
+course sin \(B, p, S\)-notasjon for krysskurs-konsistens vurderes (se
+=docs/book_update_2027.md=); et slikt bytte gjøres i så fall ett sted — her — og
+forplantes til kapitlene.

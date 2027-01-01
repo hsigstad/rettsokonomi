@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontraktsrett · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+<style>
+/* Payoff-matrix extensions (base .matrix is in the vendored theme.css) */
+.reveal table.matrix td.corner{ border:none; background:transparent; }
+.reveal table.matrix td.eq{ box-shadow:inset 0 0 0 3px var(--good); }
+.reveal table.matrix .a{ color:#d1495b; }
+</style>
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- Ported 2026-08-23 from lectures/04-contract/1contract.tex (org COMMENT frames excluded). Content unchanged, Norwegian.
+     Math hand-rendered as .eq (no math plugin). Legal quotes as blockquotes.
+     .pdf spilltrær converted to PNG (pdftoppm -r 200) in assets/; ../1intro/kontrakt.png
+     resolved from lectures/01-intro. Six ask-the-room moments → live polls
+     (kontrakt_gode_avtaler, kontrakt_levering, kontrakt_ville_kjopt, kontrakt_overbevise,
+     kontrakt_forhandling, kontrakt_rema); each keeps its Svar/Diskusjon slide as the flip.
+     Kursbok-kryssreferanser (kap. 14–15) lagt til per seksjon. Two \pause
+     punchlines kept as reveal fragments. See deck-authoring.md. -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Rettsøkonomi · Kontraktsrett</div>
+      <h1>Kontraktsrett</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+    </section>
+
+    <!-- ===== Lesing ===== -->
+    <section>
+      <h2>Lesing</h2>
+      <ul>
+        <li><a href="../book.html#hvorfor-kontrakter">Kapittel 14: Hvorfor kontrakter</a></li>
+        <li><a href="../book.html#effektive-kontrakter">Kapittel 15: Effektive kontrakter</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Case fra boka</h2>
+      <img src="assets/seilbat.jpg" alt="Seilbåt" style="max-height:520px;max-width:90%">
+      <p>Marte vil kjøpe en seilbåt av produsent Peder</p>
+      <p>Anta Peder krever at Marte betaler deler av beløpet før han produserer båten</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="kontrakt_hvorfor"></div></section>
+
+    <section>
+      <h2>Spillet uten kontrakt</h2>
+      <div style="display:flex;gap:28px;align-items:center;justify-content:center">
+        <div style="flex:1;text-align:left">
+          <ul>
+            <li>Anta båten koster 100 å produsere</li>
+            <li>Kjøper Marte er villig til å betale 150</li>
+            <li>De blir enige om en pris på 130
+              <ul><li>Hvorav 100 må betales på forskudd</li></ul>
+            </li>
+          </ul>
+          <p class="fragment"><strong>Det lønner seg for Selger (Peder) å stikke av med forskuddet!</strong></p>
+        </div>
+        <div style="flex:1">
+          <img src="assets/kontrakt_tre.svg" alt="Spilltre uten kontrakt" style="max-height:420px;max-width:100%">
+          <p class="src">Spilltre («utvidet form») og baklengs induksjon: se <a href="../book.html#spillteori">Kapittel 7: Spillteori</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Spillet uten kontrakt (normalform)</h2>
+      <table class="matrix">
+        <tr><td class="corner" colspan="2" rowspan="2"></td><th colspan="2">Selger</th></tr>
+        <tr><th>Anskaffer</th><th>Anskaffer ikke</th></tr>
+        <tr><th class="a" rowspan="2">Kjøper</th><th>Forskutterer</th><td><span class="a">20</span>,&nbsp;30</td><td><span class="a">−100</span>,&nbsp;100</td></tr>
+        <tr><th>Forskutterer ikke</th><td><span class="a">0</span>,&nbsp;0</td><td class="eq"><span class="a">0</span>,&nbsp;0</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Spillet med kontrakt</h2>
+      <div style="display:flex;gap:28px;align-items:center;justify-content:center">
+        <div style="flex:1;text-align:left">
+          <ul>
+            <li>Anta båten koster 100 å produsere</li>
+            <li>Kjøper Marte er villig til å betale 150</li>
+            <li>Pris: 130 hvorav 100 må betales på forskudd</li>
+            <li><strong>De skriver en kontrakt.</strong> Peder må betale 120 i erstatning om han ikke holder avtalen</li>
+          </ul>
+          <p class="fragment"><strong>Det lønner seg for Selger (Peder) å bygge båten!</strong></p>
+        </div>
+        <div style="flex:1">
+          <img src="assets/kontrakt_tre_med.svg" alt="Spilltre med kontrakt" style="max-height:420px;max-width:100%">
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Spillet med kontrakt (normalform)</h2>
+      <table class="matrix">
+        <tr><td class="corner" colspan="2" rowspan="2"></td><th colspan="2">Selger</th></tr>
+        <tr><th>Anskaffer</th><th>Anskaffer ikke</th></tr>
+        <tr><th class="a" rowspan="2">Kjøper</th><th>Forskutterer</th><td class="eq"><span class="a">20</span>,&nbsp;30</td><td><span class="a">20</span>,&nbsp;−20</td></tr>
+        <tr><th>Forskutterer ikke</th><td><span class="a">0</span>,&nbsp;0</td><td><span class="a">0</span>,&nbsp;0</td></tr>
+      </table>
+    </section>
+
+    <!-- ===== Diskusjon: Er avtaler alltid bra? ===== -->
+    <section><div class="pollmount" data-poll="kontrakt_gode_avtaler"></div></section>
+
+    <section>
+      <h2>Velferdsanalyse av en avtale</h2>
+      <p>Om Marte og Peder er rasjonelle vil de bare inngå avtaler hvor de begge får det bedre med avtalen enn uten</p>
+      <p>Med mindre en tredjepart lider på grunn av avtalen vil <strong>frivillig</strong> inngåtte avtaler begått mellom <strong>opplyste</strong> og <strong>rasjonelle</strong> parter være en Pareto-forbedring (begge får det bedre)</p>
+      <p>Nytte-kostnadsanalyse:</p>
+      <table>
+        <thead><tr><th>Nytte</th><th>Kostnad</th></tr></thead>
+        <tbody>
+          <tr><td>Peder får det bedre<br>Marte får det bedre</td><td>Ingen får det verre</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Når er det bra at folk inngår avtaler?</h2>
+      <p>En avtale er alltid bra så lenge:</p>
+      <ol>
+        <li>avtalen er inngått frivillig</li>
+        <li>begge sider er rasjonelle og forstår hva avtalen innebærer</li>
+        <li>ingen tredjepart lider</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Coase-teoremet</h2>
+      <div style="display:flex;gap:28px;align-items:center;justify-content:center">
+        <div style="flex:0 0 26%">
+          <img src="assets/coase.jpg" alt="Ronald Coase" style="max-height:280px;max-width:100%">
+          <p class="src">Ronald Coase (1910–2013) · Foto: <a href="https://commons.wikimedia.org/wiki/File:Coase_profile_2003.jpg" style="color:inherit;text-decoration:none">University of Chicago Law School</a></p>
+        </div>
+        <div style="flex:1;text-align:left">
+          <blockquote>Hvis rettigheter er veldefinerte og omsettelige, og transaksjonskostnadene er lik null, vil partene, uavhengig av rettslig fordeling av rådigheter, gjennom samarbeid frembringe et Pareto-effektivt resultat.</blockquote>
+          <p class="muted">Med andre ord: hvis det er billig å forhandle og håndheve kontrakter, vil vi få gode resultater.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="center">
+      <h2>Det normative Coase-teoremet</h2>
+      <p class="big">Hvis man ønsker effektivitet, bør loven utformes slik at den reduserer, eller helst fjerner, hindringer for private avtaler.</p>
+    </section>
+
+    <!-- DRAFT for 2027 (se docs/book_update_2027.md): norsk avtalerett sett gjennom
+         det normative Coase-teoremet. Ikke aktiv i 2026 — fjern kommentaren for å ta den i bruk.
+         Klar for 2027: class="dense" gjør at den får plass (var 883px > 720). -->
+    <!--
+    <section class="dense">
+      <h2>Norsk avtalerett gjennom Coase-brillene</h2>
+      <p>Mye av avtaleretten senker nettopp hindringene for private avtaler:</p>
+      <ul>
+        <li><strong>Avtalefrihet</strong> – partene utformer innholdet selv (de kjenner sine egne verdier best)</li>
+        <li><strong>Ingen alminnelige formkrav</strong> – også muntlige avtaler håndheves, så det er billig å inngå avtaler</li>
+        <li><strong>Standard bakgrunnsvilkår «på hylla»</strong> (deklaratorisk rett) – fyller hullene gratis, men partene kan avtale seg bort
+          <ul>
+            <li>Ferdige lover: kjøpsloven, avhendingslova, husleieloven</li>
+            <li>Standard misligholdsbeføyelser (prisavslag, heving, erstatning) – slipper å avtale hva som skjer ved brudd</li>
+          </ul>
+        </li>
+        <li><strong>Regler mot informasjonsasymmetri</strong> – lojalitets- og opplysningsplikt, ugyldighet ved svik → trygt å handle uten å undersøke alt selv</li>
+        <li><strong>Fullmakt og legitimasjon</strong> – andre kan inngå avtaler på dine vegne, og medkontrahenten kan stole på fullmakten → avtaler kan inngås i stor skala</li>
+        <li><strong>Avtaler er bindende og billige å håndheve</strong> – forliksråd, namsmann, voldgift</li>
+      </ul>
+      <p class="fragment"><strong>Loven reduserer transaksjonskostnadene ved å inngå og håndheve private avtaler.</strong></p>
+    </section>
+    -->
+
+    <!-- ===== Avtalevilkår ===== -->
+    <section class="center"><h2>Avtalevilkår</h2>
+      <p class="caption muted">Kursboka: <a href="../book.html#effektive-kontrakter"><em>Kapittel 15: Effektive kontrakter</em></a></p>
+    </section>
+
+    <section><div class="pollmount" data-poll="kontrakt_levering"></div></section>
+
+    <section>
+      <h2>Svar</h2>
+      <p>Det mest effektive er at den som har lavest transportkostnader får ansvaret for å frakte båten</p>
+      <p><strong>Eksempel:</strong></p>
+      <ul>
+        <li>Anta transporten koster Marte 100 og Peder 200</li>
+        <li><strong>Kontrakt 1:</strong> Peder leverer og Marte betaler 1000 for båten
+          <ul><li>Peder får 800, Marte betaler 1000</li></ul>
+        </li>
+        <li><strong>Kontrakt 2:</strong> Marte henter og betaler 850 for båten
+          <ul><li>Peder får 850, Marte betaler 950</li></ul>
+        </li>
+        <li>Begge foretrekker kontrakt 2!</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Implikasjon for forhandlinger om kontrakter</h2>
+      <p>Begge parter ønsker en Kaldor-Hicks-effektiv kontrakt!</p>
+      <p>En klausul burde inkluderes i kontrakten om den gir mer nytte enn kostnad</p>
+      <p class="eq">⇒</p>
+      <p>Partene kan <strong>samarbeide</strong> om å skrive en effektiv kontrakt. De vil kun være uenige om prisen</p>
+    </section>
+
+    <!-- ===== Transaksjonskostnader ===== -->
+    <section class="center"><h2>Transaksjonskostnader</h2>
+      <p class="caption muted">Kursboka: <a href="../book.html#coase-transaksjonskostnader"><em>Coase-teoremet og transaksjonskostnader</em></a></p>
+    </section>
+
+    <section>
+      <h2>Bruktbilselgeren</h2>
+      <img src="assets/used_car_dealer.jpg" alt="Bruktbilselger" style="max-height:520px;max-width:90%">
+    </section>
+
+    <section><div class="pollmount" data-poll="kontrakt_ville_kjopt"></div></section>
+
+    <section><div class="pollmount" data-poll="kontrakt_overbevise"></div></section>
+
+    <section>
+      <h2>Løsninger på asymmetrisk informasjon</h2>
+      <ul>
+        <li>Sertifisering</li>
+        <li>Garantier</li>
+        <li>Opplysningsplikt</li>
+        <li>…</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Opplysningsplikt</h2>
+      <blockquote>Selv om tingen er solgt «som den er» eller med liknende alminnelig forbehold, foreligger mangel når<br><br>
+        a. tingen ikke svarer til opplysninger som selgeren har gitt om tingen ….<br><br>
+        b. selgeren ved kjøpet har forsømt å gi opplysning om vesentlige forhold …</blockquote>
+      <p class="src">Kjøpsloven § 19</p>
+    </section>
+
+    <section>
+      <h2>Sertifisering</h2>
+      <figure class="img-omitted" data-file="naf.png" aria-label="NAF"><figcaption>Bilde utelatt i åpen versjon · Logo: NAF (Norges Automobil-Forbund)</figcaption><!--teach:img <img src="assets/naf.png" alt="NAF" style="max-height:500px;max-width:90%"> --></figure>
+      <p><strong>Pris:</strong> 3 000 kr = transaksjonskostnad!</p>
+    </section>
+
+    <!-- ===== Forhandlinger ===== -->
+    <section class="center"><h2>Forhandlinger</h2>
+      <p class="caption muted">Kursboka: <a href="../book.html#nash-forhandlinger"><em>Kapittel 10: Nash-forhandlinger</em></a></p>
+    </section>
+
+    <section><div class="pollmount" data-poll="kontrakt_forhandling"></div></section>
+
+    <section class="center">
+      <h2>Svar</h2>
+      <p>John Nash sin forhandlingsløsning: <strong>225 000</strong></p>
+      <p>= «møtes på midten»</p>
+      <figure style="margin:14px 0 0">
+        <img src="assets/nash.jpg" alt="John Nash" style="max-height:330px;max-width:320px;border-radius:6px">
+        <figcaption class="src" style="margin-top:6px">Foto: Economicforum / Wikimedia Commons (CC BY-SA 3.0)</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Forhandlinger og asymmetrisk informasjon</h2>
+      <ul>
+        <li><strong>Du:</strong> «Jeg er ikke villig til å gi mer enn 150 000 for den»</li>
+        <li><strong>Bilselger:</strong> «Jeg selger den ikke for under 300 000»</li>
+      </ul>
+      <p>Forhandlinger om pris kan trekke ut og i verste fall føre til at effektive avtaler ikke blir inngått.</p>
+    </section>
+
+    <section>
+      <h2>Forhandlinger i butikken</h2>
+      <img src="assets/butikken.jpg" alt="I butikken" style="max-height:340px;max-width:90%">
+      <ul>
+        <li>Anta en pose potetgull for 40 kr koster 30 kr for butikken</li>
+        <li>Nash-forhandling tilsier at en som verdsetter posen til 36 kr burde få den for 33 kr</li>
+      </ul>
+    </section>
+
+    <section><div class="pollmount" data-poll="kontrakt_rema"></div></section>
+
+    <section class="center">
+      <h2>Svar</h2>
+      <p class="big">Siden individuelle forhandlinger ville vært veldig kostbart!</p>
+    </section>
+
+    <section>
+      <h2>Coase-teoremet</h2>
+      <div style="display:flex;gap:28px;align-items:center;justify-content:center">
+        <div style="flex:0 0 26%">
+          <img src="assets/coase.jpg" alt="Ronald Coase" style="max-height:280px;max-width:100%">
+          <p class="src">Ronald Coase (1910–2013) · Foto: <a href="https://commons.wikimedia.org/wiki/File:Coase_profile_2003.jpg" style="color:inherit;text-decoration:none">University of Chicago Law School</a></p>
+        </div>
+        <div style="flex:1;text-align:left">
+          <p>Hvis rettigheter er veldefinerte og <strong>transaksjonskostnader lik null</strong>, vil partene […] frembringe et Pareto-effektivt resultat.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Oppsummering ===== -->
+    <section>
+      <h2>Oppsummering: Kontraktsrett</h2>
+      <ol>
+        <li>Håndhevelse av private avtaler fører til økonomisk effektivitet</li>
+        <li>Partene vil (om de er opplyste og rasjonelle) kunne være enige om alle klausuler i kontrakten bortsett fra prisen</li>
+        <li>Transaksjonskostnader (ofte pga informasjonsproblemer) kan føre til at gode avtaler ikke finner sted</li>
+        <li>Kontraktsretten burde sørge for håndhevelse av avtaler og reduksjon av transaksjonskostnader</li>
+      </ol>
+    </section>
+
+    <section class="center">
+      <h2>Neste forelesning</h2>
+      <p class="big">Hva om kontrakter ikke kan håndheves?</p>
+      <p class="src">Kursboka: <a href="../book.html#forretninger-uten-kontrakter">Kapittel 16: Forretninger uten kontrakter</a></p>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();   // adds the "Vis transkript" toggle when the deck has a transcript
+</script>
+</body>
+</html>

@@ -1,0 +1,2389 @@
+1
+00:00:33,630 --> 00:00:41,510
+[Transcrição gerada automaticamente. Podem ter sido aplicadas edições para maior clareza.]
+I dag skal vi gjøre oss ferdig med antikorrupsjon. Så skal vi snakke om eksamens øvingen, om skjult eierskap og så skal vi begynne på nytt.
+
+2
+00:00:41,710 --> 00:00:45,470
+Tema om sivilprosess. Vi har.
+
+3
+00:00:46,510 --> 00:00:51,710
+Vi ble nesten ferdig om anti-korrupsjon forrige gang, bare for å minne dere på hva vi snakket om.
+
+4
+00:00:52,470 --> 00:01:00,630
+Vi startet med spørsmålet Hvordan kan en bedrift i dette tilfellet Kongsberg.
+
+5
+00:01:01,470 --> 00:01:08,790
+Unngå å bli involvert i korrupsjon. For å forstå dette så må vi forstå hvordan korrupsjon fungerer og hvordan.
+
+6
+00:01:12,350 --> 00:01:21,870
+Tillit kan skapes i illegale transaksjoner, hvor vi da blant annet snakket om bruk av agenter.
+
+7
+00:01:26,230 --> 00:01:34,750
+I hvem? Som har formelle kontrakter, og om de får betalt hvis og bare hvis Kongsberg får kontrakten.
+
+8
+00:01:36,190 --> 00:01:44,830
+Og disse agentene kan da ha relasjoner til beslutningstakere, som da kan skape den tilliten som trengs for å begå korrupsjon.
+
+9
+00:01:46,350 --> 00:01:57,980
+Det åpenbare antikorrupsjons. Verktøyet er selvfølgelig å gjøre det ulovlig med det og ikke bruke slike kontrakter.
+
+10
+00:02:03,100 --> 00:02:08,340
+Det gjorde Kongsberg. Eller litt begrenset dette. Men men, da begynte korrupsjonen å ta andre andre veier.
+
+11
+00:02:09,660 --> 00:02:29,860
+Var da bruk av disse underleverandørene. Så for å bekjempe korrupsjon, så må man også ikke bare tenke på at man ikke skal bruke agenter,
+
+12
+00:02:30,220 --> 00:02:33,620
+men også tenke på hvordan hvilke underleverandører bruker man?
+
+13
+00:02:34,340 --> 00:02:43,260
+Og kan det være at underleverandørene på en måte er en slags kanal for bestikkelser, uten at kanskje man vet det selv eller helt klar over det?
+
+14
+00:02:47,740 --> 00:02:55,220
+Så vi kom da med en liste som er med varselsignaler som er da basert på den økonomiske teorien,
+
+15
+00:02:55,690 --> 00:03:00,690
+men som også tilsvarer det som man typisk finner i antikorrupsjons compliance manualer.
+
+16
+00:03:03,210 --> 00:03:05,090
+Vi har brukt økonomisk teori til å forstå hvordan,
+
+17
+00:03:06,450 --> 00:03:18,770
+for å på en måte forklare hvorfor er dette det viktige i bekjempelse av korrupsjon, og hvorfor man passer på passer på dette?
+
+18
+00:03:19,010 --> 00:03:23,610
+Og hvorfor er på en måte ting som politisk tilknytning og så videre er viktig.
+
+19
+00:03:23,970 --> 00:03:31,330
+Fordi nettopp fordi korrupsjon trenger relasjoner for å skape tillit, sånn at.
+
+20
+00:03:34,250 --> 00:03:39,050
+For å begå korrupsjon, så trenger man noe som har en eller annen relasjon til beslutningstakerne.
+
+21
+00:03:47,490 --> 00:03:55,170
+Her er et eksempel fra India. Casen på et selskap som dette burde vært et faresignal for Telenor.
+
+22
+00:03:56,970 --> 00:04:00,730
+Selskapet Unitech, som var en eiendomsutvikler, hadde en mobillisens.
+
+23
+00:04:03,130 --> 00:04:04,690
+De hadde ingen erfaring innen telekom,
+
+24
+00:04:07,170 --> 00:04:13,570
+og grunnen til at de hadde denne lisensen var at eieren av dette selskapet hadde tette relasjoner med beslutningstakerne.
+
+25
+00:04:15,930 --> 00:04:21,850
+Med en minister som da tilfeldigvis hadde byttet fra sannsynligvis noe med eiendom til telecom.
+
+26
+00:04:24,850 --> 00:04:28,850
+Så at de brukte den relasjonen til å skaffe lisensen på en korrupt måte.
+
+27
+00:04:34,690 --> 00:04:44,330
+For å fullføre. Om anti-korrupsjon, må vi også tenke på insentiver til selgerne, som var et av de poengene som dere var inne på i starten.
+
+28
+00:04:46,810 --> 00:04:51,690
+I dette tilfellet så fikk salgssjefen masse bonuser for å sikre kontraktene.
+
+29
+00:04:53,950 --> 00:05:00,350
+Sannsynligvis uten at Kongsberg sjekket om dette ble gjort på hvordan dette ble gjort.
+
+30
+00:05:02,110 --> 00:05:10,470
+Sånn at en annen åpenbar anti-korrupsjon compliance er å tenke på Hvilke incentiver er det man gir sine medarbeidere?
+
+31
+00:05:15,990 --> 00:05:20,310
+Hm. Ja, han kom fra BI.
+
+32
+00:05:22,710 --> 00:05:28,190
+Trodde at dette var på en måte sånn man skulle gjøre. Han fikk ingen signaler om at dette var feil fra selskapet.
+
+33
+00:05:31,510 --> 00:05:36,150
+Jeg håper at dere ikke nå kan om ti år sitte i fengsel og si dette,
+
+34
+00:05:36,550 --> 00:05:39,750
+at dere kom fra BI og ikke har blitt fortalt at dette er ikke sånn det skal gjøres.
+
+35
+00:05:41,590 --> 00:05:50,630
+Hmmm. Når toppledelsen ble ble klar over de sannsynlige bestikkelsene, så satte de i gang noe compliance.
+
+36
+00:05:55,350 --> 00:06:01,190
+Men det som i praksis skjedde, ifølge denne salgssjefen, er at han ble bedt om å komme inn på kontoret til sjefen.
+
+37
+00:06:02,230 --> 00:06:05,230
+Sjefen sa Jeg må kjefte litt på deg, men jeg mener det ikke. Hmmm.
+
+38
+00:06:06,590 --> 00:06:11,790
+Han måtte komme seg på et compliance kurs, men egentlig bare fortsette som vanlig.
+
+39
+00:06:13,470 --> 00:06:25,470
+Dette er også et viktig aspekt i anti-korrupsjon, compliance signaler fra toppen og hvordan hvilke insentiver man gir representantene for bedriftene.
+
+40
+00:06:26,910 --> 00:06:35,310
+Uten at vi skal snakke veldig dypt om det. Dette er også et sett som er viktig i ulike complianceprogram,
+
+41
+00:06:37,870 --> 00:06:44,630
+og selvfølgelig er det viktig at man har et opplæringsprogram som ikke bare er på papiret, men som faktisk fungerer i praksis.
+
+42
+00:06:51,330 --> 00:06:58,010
+Litt av historien er at til slutt fikk Økokrim et varsel, så vi vet ikke hvem som startet etterforskning.
+
+43
+00:06:59,890 --> 00:07:06,930
+Utrolig nok så slapp Kongsberg unna i denne saken ved å skylde på salgssjefen og at salgssjefen var en utro tjener for Kongsberg,
+
+44
+00:07:07,410 --> 00:07:14,970
+selv om de hadde gitt salgssjefen bonuser og feiret salgssjefen for alle de kontraktene som han hadde skaffet.
+
+45
+00:07:15,530 --> 00:07:21,090
+Kongsberg. Så salgssjefen havnet i fengsel og slapp unna.
+
+46
+00:07:21,450 --> 00:07:26,250
+Og det er derfor denne salgssjefen bestemte seg for å gå ut i DN for å fortelle sin historie.
+
+47
+00:07:32,690 --> 00:07:38,170
+Okay, så konklusjonen her er at dette er et eksempel på bruk av det økonomiske analyse til å forstå hvordan man kan bekjempe kriminalitet,
+
+48
+00:07:38,930 --> 00:07:43,490
+i dette tilfellet antikorrupsjon. Man kan bruke.
+
+49
+00:07:46,720 --> 00:07:52,000
+Tilsvarende teori om relasjonelle kontrakter og så videre til å tenke på hvordan man bekjemper annen type kriminalitet.
+
+50
+00:07:52,640 --> 00:07:59,480
+Fordi alle typer kriminalitet. Beror på tillit mellom de som begår kriminalitet.
+
+51
+00:08:00,480 --> 00:08:06,760
+Vi kan ikke ta en sak i domstolene hvis hvis en av partene ikke holder det som er lovet,
+
+52
+00:08:07,840 --> 00:08:12,360
+men at man kan det for å bekjempe økonomisk kriminalitet og annen kriminalitet,
+
+53
+00:08:12,840 --> 00:08:23,160
+kan man prøve å bruke denne svakheten i hvordan kriminalitet er organisert til å prøve å bekjempe den, og det er noe vi skal tenke på i.
+
+54
+00:08:28,920 --> 00:08:38,280
+Eksamensøving åtte som vi skal snakke om nå. Så dette handler om annen økonomisk kriminalitet.
+
+55
+00:08:39,040 --> 00:08:46,110
+Skatteunndragelse. Vi motiverer dette med Panama?
+
+56
+00:08:46,990 --> 00:08:50,070
+Eller er det noen spørsmål om antikorrupsjon forresten? Før vi går videre?
+
+57
+00:08:51,670 --> 00:08:55,910
+Nei, vi motiverer dette med Panama Papers, som er en av de største.
+
+58
+00:08:57,230 --> 00:09:01,270
+Kanskje tidenes største lekkasje av dokumenter fra skatteparadiser.
+
+59
+00:09:09,190 --> 00:09:15,350
+Denne lekkasjen kommer fra advokatfirmaet Mossack Fonseca i Panama.
+
+60
+00:09:19,590 --> 00:09:27,350
+De var spesialisert på å konstruere anonyme selskaper i skatteparadiser for forskjellige klienter.
+
+61
+00:09:31,750 --> 00:09:36,910
+Blant annet norske via for eksempel DNB.
+
+62
+00:09:44,230 --> 00:09:46,590
+Vi skal ikke gå veldig dypt inn i hvordan dette fungerte, men.
+
+63
+00:09:52,670 --> 00:09:56,790
+Det er blant annet opprette selskaper i sex sjeldnere, for eksempel, som er et skatteparadis.
+
+64
+00:10:01,390 --> 00:10:11,150
+Dette er anonyme fordi. Har du lyst til å si det?
+
+65
+00:10:12,150 --> 00:10:23,990
+Nei. Jeg forklarer dette riktig.
+
+66
+00:10:31,510 --> 00:10:36,750
+Poenget er at tre ansatte i Mossack Fonseca er formelt eiere i dette selskapet.
+
+67
+00:10:39,510 --> 00:10:43,110
+Den virkelige eieren. Den opptrer ikke i papirene i Seychellene.
+
+68
+00:10:44,990 --> 00:10:48,350
+Det er på en måte Mossack Fonseca sine ansatte som står der som eiere,
+
+69
+00:10:48,830 --> 00:10:54,270
+og de har et eget system for å huske på hvem som er de egentlig eierne, og de har en slags fullmakt.
+
+70
+00:10:58,110 --> 00:11:08,350
+De gir den norske eieren en fullmakt til å disponere pengene. Sånn at formenn så er de eiere, men de gir en fullmakt til den øverste eieren,
+
+71
+00:11:08,670 --> 00:11:12,750
+sånn at de i praksis så kan eieren kan den norske eieren disponere disse midlene.
+
+72
+00:11:16,990 --> 00:11:23,150
+Og de har også de. Stråmennene i Moss er plassert her og signert allerede 111.
+
+73
+00:11:25,790 --> 00:11:33,310
+En resignasjon dokument som er udatert sånn at når som helst så kan kan de på en måte si fra seg dette vervet,
+
+74
+00:11:34,430 --> 00:11:38,750
+eller det norske eieren eller eller dem som styrer dette på vegne av den norske eieren kan.
+
+75
+00:11:41,180 --> 00:11:45,900
+bare datere den del dokumentet sånn at de forsvinner fra styret.
+
+76
+00:11:48,540 --> 00:11:49,740
+Dette er i hvert fall sånn jeg forstår det.
+
+77
+00:11:54,460 --> 00:12:01,060
+Det som er på en måte svakheten i dette systemet, og som er noe man kan få for å bekjempe skatteunndragelser,
+
+78
+00:12:01,820 --> 00:12:08,540
+kan prøve å utnytte, er at i praksis betyr dette at den norske eieren.
+
+79
+00:12:08,980 --> 00:12:12,980
+På en måte må de stråmennene. Har man på en måte denne.
+
+80
+00:12:15,580 --> 00:12:21,020
+Hvis man gjør dette selv og avtaler dette med stråmenn selv, så kan man kanskje ha en viss kontroll,
+
+81
+00:12:21,300 --> 00:12:24,220
+men ofte er dette via tilretteleggere som er på en måte mellomledd.
+
+82
+00:12:25,420 --> 00:12:34,300
+Den norske versjonen som kanskje tror han har han eller hun har penger i Seychellene, kanskje egentlig blir lurt, eller de stikker av med pengene.
+
+83
+00:12:37,340 --> 00:12:43,680
+Sånn at de i praksis så må kunden overlate råderetten over formuen til den til tilretteleggeren.
+
+84
+00:12:46,760 --> 00:12:51,560
+Dette systemet krever en viss tillit, på samme måte som korrupsjon krever tillit mellom partene.
+
+85
+00:12:55,360 --> 00:12:58,680
+Du trenger tillit for to ting. Det ene er.
+
+86
+00:12:59,240 --> 00:13:02,160
+Siden dette er ulovlig, så må du stole på at den andre ikke forteller om dette til myndighetene.
+
+87
+00:13:07,280 --> 00:13:13,080
+Man må stole på at motparten ikke forteller hvem som er de egentlig eierne.
+
+88
+00:13:14,640 --> 00:13:20,200
+Det gjorde de, så det var ikke til å stole på, fordi på grunn av denne lekkasjen, det var en eller annen i motstand og masse ka som.
+
+89
+00:13:23,320 --> 00:13:31,880
+Som på en måte sendte alle disse dokumentene til aviser og avslørte hvem som har laget eierne.
+
+90
+00:13:33,600 --> 00:13:38,230
+Det andre de må stole på er at de som på en måte setter opp dette ikke stikker av med pengene.
+
+91
+00:13:43,950 --> 00:13:52,510
+Her er et eksempel. En fyr som heter Harris solgte hemmelighold og Asset Protection til forskjellige kunder.
+
+92
+00:13:54,070 --> 00:14:01,110
+Det viste seg at dette var et pyramidespill hvor han måtte bruke de pengene selv over en lang periode.
+
+93
+00:14:03,190 --> 00:14:11,150
+Når kundene skjønte dette, at de har blitt lurt, så hadde de fått ikke noe mulighet til å klage fordi de hadde begått en kriminell handling.
+
+94
+00:14:11,830 --> 00:14:22,310
+De kunne ikke saksøke Harris. Eller hvis vi skulle saksøkt Harris, så måtte de ha innrømmet at de gjemte unna penger for å ikke betale skatt.
+
+95
+00:14:23,230 --> 00:14:28,150
+Sannsynligvis ville ikke engang en en domstol ha håndhevet denne avtalen.
+
+96
+00:14:31,830 --> 00:14:35,180
+Sånn at man er avhengig av å stole på at de som gjemmer unna pengene for deg.
+
+97
+00:14:35,340 --> 00:14:39,900
+Ikke bruker de opp ser. I Norge så har vi.
+
+98
+00:14:43,780 --> 00:14:49,300
+En av tidenes rikeste nordmenn, Anders Jahre, som hadde gjemt unna penger etter at han døde.
+
+99
+00:14:49,620 --> 00:15:06,100
+Så stakk stråmannen av med pengene. Sånn at man trenger tillit for at for å kunne klare å unndra skatt på den måten.
+
+100
+00:15:09,740 --> 00:15:20,380
+Så spørsmålet her, som er denne øvingsoppgaven, og som jeg vil at dere skal snakke sammen om nå og forsøke å løse til neste gang, er.
+
+101
+00:15:21,060 --> 00:15:27,340
+Hvordan kan man utnytte dette behovet for tillit for å bryte ned eller svekke slike systemer?
+
+102
+00:15:29,500 --> 00:15:37,740
+Og tenk på dette ved hjelp av økonomisk teori. Tenk på hvilke økonomiske teorier vi har for å tenke på hvordan tillit skapes.
+
+103
+00:15:38,740 --> 00:15:44,820
+Og tenk deg, hvordan kan man da bruke. Kan man da forsøke å bryte ned denne tilliten?
+
+104
+00:15:46,700 --> 00:15:52,820
+Og tenk på to. Tenk på begge typer tillit, både tilliten når man må stole på at den andre ikke forteller om dette,
+
+105
+00:15:53,260 --> 00:15:57,180
+og man må stole på at tilretteleggeren ikke stikker av med pengene.
+
+106
+00:16:05,780 --> 00:16:09,660
+Så vi bruker en god del tid på å snakke sammen og setter det sammen med noen.
+
+107
+00:16:09,900 --> 00:16:19,220
+Hvis dere ikke har noen å snakke med. Hvis ikke blir det litt kjedelig å snakke med dere selv. Vi bruker en del tid på dette med eksamen før vi.
+
+108
+00:16:30,850 --> 00:16:38,930
+For meg så syntes jeg det var ingenting å si på dette og.
+
+109
+00:16:44,770 --> 00:16:50,730
+Det er noe som ble sagt til meg. Du har jo sagt du er sikker på det.
+
+110
+00:16:50,930 --> 00:16:55,610
+Hvorfor kan jeg ikke bare la meg dele opp?
+
+111
+00:16:56,650 --> 00:17:02,410
+Gi meg så. Jeg putter på ingen hjelp, så tar de å filtrere ut.
+
+112
+00:17:02,890 --> 00:17:12,330
+Jeg har merket litt på hvordan jeg kan gi meg insentiver til å ikke sitte hjemme, så jeg skjønner.
+
+113
+00:17:12,570 --> 00:17:22,930
+Men hvis ikke så sier det er ikke mye tillit. Nei, jeg vet ikke, men jeg tror det er vanskelig å klare det.
+
+114
+00:17:24,890 --> 00:17:29,320
+Det er bedre plass og det er mye bedre. Vi kan ikke være der, er det Samtidig.
+
+115
+00:17:33,280 --> 00:17:37,160
+Synes jeg hun kjenner jeg kjenner de kjenner.
+
+116
+00:17:45,120 --> 00:17:50,840
+Jeg at det blir litt. Mye.
+
+117
+00:17:52,760 --> 00:17:56,320
+Hva tenker du om det? Jeg tror ikke det er noe som gjør det. Det.
+
+118
+00:17:58,920 --> 00:18:05,120
+Er så mye masse. Uten at det.
+
+119
+00:18:09,400 --> 00:18:15,920
+Koster deg. Ingenting.
+
+120
+00:18:16,400 --> 00:18:22,120
+Det kan jo være. Straffen for å bli tatt her.
+
+121
+00:18:23,440 --> 00:18:29,190
+Det var så gøy at jeg fikk beskjed. Tusen hjertelig.
+
+122
+00:18:32,270 --> 00:18:38,070
+Takk! Nei, det er jo da. Spørsmålet er jo delt opp i to.
+
+123
+00:18:39,110 --> 00:18:44,270
+Enten til slutt. Det skjer ikke. Det bryter ned slik systemet for så.
+
+124
+00:18:47,190 --> 00:18:53,070
+Lett gjør. Med akademisk kriminalitet.
+
+125
+00:18:57,350 --> 00:19:10,310
+På? En måte.
+
+126
+00:19:12,430 --> 00:19:17,830
+Det er. Ikke så fryktelig.
+
+127
+00:19:21,790 --> 00:19:26,820
+Vanskelig. Ikke tro på. Ikke.
+
+128
+00:19:34,420 --> 00:19:40,980
+Skummelt. Men noe som ville dele hva du tenker på istedenfor å skrive inn.
+
+129
+00:19:41,140 --> 00:19:44,780
+Vi har ikke fått noe inn enda, men du har sikkert tenkt noe.
+
+130
+00:20:02,140 --> 00:20:09,940
+Vi har fått ja. Hmmm. Dette er en god idé.
+
+131
+00:20:11,500 --> 00:20:20,460
+Fangens dilemma. Hmmm. Jeg tror vi har fanget et dilemma i i boka i spillteori delen.
+
+132
+00:20:21,180 --> 00:20:35,620
+Det er et veldig viktig felt på dette. Tenk på hvordan man kan gi insentiver til å siden å fortelle hva du vet og angi den andre.
+
+133
+00:20:37,300 --> 00:20:43,460
+Den ene delen av tillitsproblemet er på en måte det at man, hvis man gir,
+
+134
+00:20:44,060 --> 00:20:52,500
+gir en part insentiv til å fortelle hva de vet, så kan ikke den andre parten stole på den.
+
+135
+00:20:53,420 --> 00:20:59,140
+Så det er. Noe som dere må tenke på hvis bare og.
+
+136
+00:21:00,180 --> 00:21:07,980
+Og tenk på forskjellige måter å gjøre dette i praksis og gjøre dette på i praksis og forskjellige ting man kan.
+
+137
+00:21:10,940 --> 00:21:18,660
+Hvordan man kan. Øke insentivene til å få til at den ene siden faktisk forteller det de vet.
+
+138
+00:21:26,600 --> 00:21:30,080
+Gjøre mellommannsavtaler ulovlig. Det er en god idé.
+
+139
+00:21:35,200 --> 00:21:44,160
+Men akkurat hvordan man egentlig. I dette tilfellet, så vil sannsynligvis disse avtalene være uansett ulovlige.
+
+140
+00:21:46,040 --> 00:21:54,560
+Hvis man har en avtale om å skjule unna penger. Så vil høyst sannsynlig disse avtalene være ulovlige avtaler.
+
+141
+00:21:56,000 --> 00:21:59,200
+Hvis Hvis formålet er skatteunndragelse. Hmmm.
+
+142
+00:22:00,160 --> 00:22:07,520
+Men men, det er viktig. Hvis det hadde vært lov, måtte. Hvis jeg hadde vært en en helt lovlig avtale om.
+
+143
+00:22:07,640 --> 00:22:20,200
+Man kunne på en måte saksøkt. Banken for å ikke ha skjult pengene eller stukket av med pengene når de har lovt at de skulle egentlig bare skjule de.
+
+144
+00:22:24,880 --> 00:22:26,480
+Så kunne det vært en måte å skape tillit på.
+
+145
+00:22:27,160 --> 00:22:32,320
+Det er litt vanskelig for meg å se for deg hvordan man kunne fått til en avtale som både ville vært lovlig,
+
+146
+00:22:32,640 --> 00:22:39,920
+og hvor du faktisk hadde vært villig til å saksøke fordi. For å saksøke så må du både gå ut med dette med dette offentlig.
+
+147
+00:22:41,240 --> 00:22:53,280
+Du må på en måte fortelle at her. Jeg ga disse pengene til DNB, og de lovte å sette ned en anonym konto på Seychellene, og de snakket med pengene.
+
+148
+00:22:54,280 --> 00:23:01,120
+Man må fortelle hele historien for å klare å nå fram med en rettssak, og da må man innrømme det man har gjort.
+
+149
+00:23:03,600 --> 00:23:08,520
+Men det kan hende at man kan se for seg kontrakter som kan håndheves,
+
+150
+00:23:09,360 --> 00:23:15,080
+som kan hjelpe til å løse dette tillitsproblemet på samme måte som i Kongsberg krisen.
+
+151
+00:23:16,240 --> 00:23:21,390
+Men jeg vet ikke om Jeg vet ikke om det, men kanskje dere har har ideer om hvordan dette.
+
+152
+00:23:22,230 --> 00:23:28,430
+Hvordan man kan se for seg at de kriminelle kan bruke kontrakter i praksis?
+
+153
+00:23:30,670 --> 00:23:46,110
+Er det mer tanker? Skal vi ikke komme med mine mitt svar før neste uke?
+
+154
+00:23:46,310 --> 00:23:50,750
+For jeg skal gi dere muligheten til å til å prøve å løse dette selv. Jeg skal bare gi.
+
+155
+00:23:54,150 --> 00:23:58,310
+To hint om dette.
+
+156
+00:23:59,070 --> 00:24:04,110
+Dette er hint om hvilke teorier dere burde bruke. Det ene er bare det med insentiver.
+
+157
+00:24:04,910 --> 00:24:11,950
+Når har man insentiver til å for eksempel angi. De andre to er omdømme og relasjonelle kontrakter.
+
+158
+00:24:12,990 --> 00:24:16,190
+Dette er to mekanismer som man har til å skape tillit.
+
+159
+00:24:18,180 --> 00:24:23,220
+Når man prøver å bryte ned disse omdømmesystemene eller relasjonene sånn at man.
+
+160
+00:24:26,940 --> 00:24:32,980
+Gjør det vanskelig å skape tillit, så tenk på måter hvor man kan på en måte for eksempel bryte ned et omdømme system,
+
+161
+00:24:33,820 --> 00:24:42,260
+eller sørge for at at for eksempel relasjoner blir mindre langvarige eller sånne ting.
+
+162
+00:24:45,540 --> 00:25:13,500
+Noen spørsmål. Hvis det ikke er noen spørsmål om dette, så går vi over på et nytt tema som er sivilprosess.
+
+163
+00:25:14,220 --> 00:25:26,060
+Dette er det siste temaet vi skal dekke. Dette er kapittel 17 som vi skal snakke om i dag.
+
+164
+00:25:26,220 --> 00:25:34,460
+Vi snakker om kapittel 18, sannsynligvis neste uke, eller avhengig av hvor raskt vi kommer videre i dag.
+
+165
+00:25:36,500 --> 00:25:39,460
+Dette er en veldig enkel case som er fra pensumboka,
+
+166
+00:25:40,100 --> 00:25:48,140
+men som jeg har kopiert inn i min egen bok sånn at jeg får de som leser i den fysiske pensumboka, så kjenner det igjen denne casen.
+
+167
+00:25:50,300 --> 00:25:55,220
+Dette er Peder som hadde lånt Marte sin bil og skadet den.
+
+168
+00:25:56,700 --> 00:26:03,180
+1500I reparasjonskostnader, men han nekter å betale. Spørsmålet er da borte.
+
+169
+00:26:03,700 --> 00:26:06,860
+Marthe saksøker. Dette er det første spørsmålet.
+
+170
+00:26:13,080 --> 00:26:14,880
+Så her kan man ikke velge å ikke saksøke.
+
+171
+00:26:15,440 --> 00:26:25,800
+Da måtte man bare betale 150 null selv, eller så kan en prøve å saksøke og dommeren bestemme om hun vinner eller ikke.
+
+172
+00:26:28,800 --> 00:26:33,080
+Vi skal snakke masse om forlik, men her.
+
+173
+00:26:33,320 --> 00:26:41,080
+La oss bare anta at forlik ikke er mulig bare for å holde det enkelt. Anta at Marthe.
+
+174
+00:26:43,720 --> 00:26:50,520
+Eller antar at sannsynligheten er 70 procent for at hun vinner. Det avhenger av bevis og om hun kan bevise at det var Peder som kjørte bilen osv.
+
+175
+00:26:52,480 --> 00:26:55,520
+Men antar at hun vet at det er 70 procent, eller hun tenker at det er 70 procent.
+
+176
+00:26:56,240 --> 00:27:05,040
+Hvis hun vinner så får hun 150 000 i erstatning. Problemet er at det koster jo penger å gå til søksmål.
+
+177
+00:27:06,400 --> 00:27:09,920
+Anta at saksomkostningene er 16 000 for hver side.
+
+178
+00:27:11,990 --> 00:27:18,470
+Inkludert advokater, og den som taper rettssaken betaler de totale saksomkostningene.
+
+179
+00:27:19,310 --> 00:27:22,430
+Så hvis Marthe taper, så må hun ende opp med å betale 32 000.
+
+180
+00:27:24,790 --> 00:27:30,070
+Det er 30 procent sannsynlighet at hun taper. Hmmm.
+
+181
+00:27:34,550 --> 00:27:37,910
+Dere trenger ikke å diskutere dette, men prøver å regne på dette.
+
+182
+00:27:38,510 --> 00:27:41,750
+Burde hun saksøke gitt disse tallene eller ikke?
+
+183
+00:28:10,590 --> 00:28:18,630
+Ja. Det burde være en selvfølge.
+
+184
+00:28:19,030 --> 00:28:29,310
+Det kan jo avhenge av risikoaversjon. Hvis vi antar uten risiko nøytral at hun tenker på dette som forventet verdi,
+
+185
+00:28:30,350 --> 00:28:34,550
+så vil 70 procent sannsynlighet, så vil hun få 150 null hvis hun saksøker.
+
+186
+00:28:35,590 --> 00:28:45,190
+Med 30 procent sannsynlighet må man betale 35 000. Det er høyere enn null som hun vil få hvis hun ikke saksøker.
+
+187
+00:28:48,190 --> 00:28:54,110
+70 procent ganger 150 null. -30 procent sannsynlighet for å betale 32 000 er 95 400.
+
+188
+00:28:56,190 --> 00:29:01,110
+Så i forventet verdi så kan du forvente i gjennomsnitt så vil hun kunne få 95 000.
+
+189
+00:29:03,390 --> 00:29:10,780
+Dette er selvfølgelig i snitt. Det kan være at en er uheldig å ender opp med å ikke få erstatning og må betale hele advokatregningen.
+
+190
+00:29:12,380 --> 00:29:15,020
+Men hvis hun er risikonøytral så burde hun gjøre det.
+
+191
+00:29:15,500 --> 00:29:23,140
+Hvis hun er veldig risikoavers, så burde hun ikke gjøre det, fordi kanskje, da tenker hun at jeg vil ikke risikere å måtte betale 32 000.
+
+192
+00:29:27,300 --> 00:29:35,980
+Hvis jeg stort sett anta at partene er risikonøytrale. I dette kurset så diskuterer vi.
+
+193
+00:29:36,140 --> 00:29:44,820
+Men hva skjer hvis de er risikoaverse etterpå? Typisk kan det være at.
+
+194
+00:29:48,260 --> 00:29:53,700
+Enkeltpersoner kan være vil være litt risikoaverse, og hvor risikoen er så avhengig av.
+
+195
+00:29:54,260 --> 00:30:02,900
+Kan en del avhenge av forskjellige ting, for eksempel hvor mye de lærer deg å måtte betale 32 000 for en enkeltperson.
+
+196
+00:30:06,890 --> 00:30:12,010
+Okay, la oss nå tenke på Peder. La oss anta at Martin har saksøkt ham.
+
+197
+00:30:12,410 --> 00:30:16,410
+Hva var det bedre å gjøre? Hvordan bare å gi seg og betale 150 000?
+
+198
+00:30:18,050 --> 00:30:25,090
+Eller hvordan si nei. Jeg lar saken bli avgjort av domstolene.
+
+199
+00:30:57,210 --> 00:31:01,250
+Dette er ikke så åpenbart, fordi hvis han lar saken bli avgjort av retten,
+
+200
+00:31:01,490 --> 00:31:09,050
+så må han betale i 2000 med 17 procent sannsynlighet at han han må betale advokatregningen med ganske høy sannsynlighet.
+
+201
+00:31:10,730 --> 00:31:13,730
+Hvis det hadde vært 100 procent sannsynlig at han kom til å tape i retten,
+
+202
+00:31:14,210 --> 00:31:19,130
+så ville det ha lønt seg å bare betale 150 null og slippe å betale de advokatregningene.
+
+203
+00:31:21,650 --> 00:31:27,210
+Fordelen for Peder er at det er 01:30 procent sannsynlighet for at han slipper unna og må betale null.
+
+204
+00:31:28,250 --> 00:31:32,970
+Og i dette tilfellet så er det. Faktisk lønner det seg for han å la dommeren avgjøre det.
+
+205
+00:31:33,130 --> 00:31:38,290
+For fordi han kan være heldig og slippe å betale noe som helst da.
+
+206
+00:31:38,450 --> 00:31:43,450
+For forbedrer så er det 70 procent sannsynlighet. Man må betale 150 null pluss 32 000.
+
+207
+00:31:45,370 --> 00:31:50,370
+Det er i forventet verdi 127 400 som er mindre enn 150 null,
+
+208
+00:31:51,850 --> 00:32:00,610
+så det lønner seg for Peder å ikke betale 150 000 direkte, men å la dommeren avgjøre saken.
+
+209
+00:32:03,870 --> 00:32:11,110
+Okei, så nå. Men nå har vi. Hittil har vi antatt at det ikke kan inngå et forlik.
+
+210
+00:32:11,390 --> 00:32:14,830
+Det eneste Peder kan gjøre er å betale 150 0 kr alt sammen.
+
+211
+00:32:15,710 --> 00:32:24,190
+Men man kan jo tenke seg at de kan inngå en avtale hvor Marthe dropper kravet hvis Peder de betaler 120 null.
+
+212
+00:32:26,470 --> 00:32:34,230
+Det er et forlik. Peder Butarki betaler ikke like mye som Marthe mener at hun skylder, men de kan avtale.
+
+213
+00:32:35,390 --> 00:32:40,550
+Ifølge norsk rett så kan de avtale at Peder betaler litt mindre enn det Marthe krever.
+
+214
+00:32:43,270 --> 00:32:53,030
+Og de dermed unngår en rettssak. La oss nå tenke på forlik i denne saken.
+
+215
+00:32:57,350 --> 00:33:00,940
+For å tenke på forlik så er det nyttig å tenke på.
+
+216
+00:33:01,620 --> 00:33:06,620
+Hva er det høyeste beløpet som Peder er villig til å betale i et forlik?
+
+217
+00:33:07,660 --> 00:33:11,020
+Det er et forlik kan ikke være høyere enn det Peder er villig til å betale.
+
+218
+00:33:13,580 --> 00:33:17,500
+Etterpå skal vi tenke på hva er det laveste beløpet som Marte er villig til å akseptere?
+
+219
+00:33:21,740 --> 00:33:25,540
+Vi kan godt snakke sammen om dette for å prøve å tenke dere frem til.
+
+220
+00:33:25,700 --> 00:33:29,900
+Hva er det høyeste beløpet som Peder er villig til å betale i dette tilfellet?
+
+221
+00:34:25,820 --> 00:34:28,900
+Du må sannsynligvis dra med kalkulator for å finne det eksakte tallet.
+
+222
+00:34:32,700 --> 00:35:00,250
+Det kan også være sånn cirka. Okay er bra.
+
+223
+00:35:00,850 --> 00:35:15,010
+Dette tror jeg ser riktig ut. Nei. Du må trykke på Hvis ja, okay.
+
+224
+00:35:15,250 --> 00:35:20,530
+Veldig bra. 127 400 er det høyeste han er villig til å betale.
+
+225
+00:35:21,850 --> 00:35:31,130
+Hvorfor? Fordi hvis det blir en rettssak, så koster det han i forventet verdi 127 400.
+
+226
+00:35:32,770 --> 00:35:40,410
+Hvis Marte krever et forlik som er høyere enn det, så vil han tenke nei, da vil jeg faktisk heller ta rettssaken og betale de saksomkostningene.
+
+227
+00:35:42,050 --> 00:35:46,650
+Med 70 procent sannsynlighet. Ville lønne seg på Peder.
+
+228
+00:35:47,010 --> 00:35:50,930
+Så han er ikke villig til å akseptere et forlik som er høyere enn 127 400.
+
+229
+00:35:57,800 --> 00:36:04,080
+Hva med Marthe og Marthe må vi tenke Hva er det laveste beløpet som hun er villig til å motta?
+
+230
+00:36:05,720 --> 00:36:09,600
+Hvis hun får et tilbud som er lavere enn det, vil hun tenke. Nei, da vil jeg heller ha rettssaken.
+
+231
+00:36:11,200 --> 00:36:21,000
+Så prøv å regne dere frem til det. Dette er nyttig fordi dere kommer til å trenge det på eksamen og å regne ut regne ut dette.
+
+232
+00:36:23,920 --> 00:36:26,960
+Hvis dere velger å bruke et tall eksempel som jeg anbefaler å gjøre.
+
+233
+00:36:44,560 --> 00:37:07,310
+Da hvis. Det var to retter jeg hadde av de tre som svarte veldig bra.
+
+234
+00:37:08,350 --> 00:37:11,510
+Riktig svar er 95 400. Hvorfor?
+
+235
+00:37:11,990 --> 00:37:16,230
+Fordi det er verdien av rettssaken for Marte.
+
+236
+00:37:17,270 --> 00:37:20,830
+Hvis det blir rettssak, så er det det hun forventer å få.
+
+237
+00:37:22,350 --> 00:37:27,750
+Så hvis hun er risikonøytral, som vi bare antar her, så vil verdien av en rettssak være 95 400.
+
+238
+00:37:29,150 --> 00:37:33,270
+Hvis hun blir tilbudt noe som er lavere enn det, så tenker hun Da vil jeg heller ha rettssaken.
+
+239
+00:37:38,710 --> 00:37:47,470
+Okay, så vi vet at det høyeste som Peder er villig til å betale er i et forlik er 127 400.
+
+240
+00:37:48,830 --> 00:37:54,820
+Det laveste Marthe er villig til å akseptere er 95 400 Br er midt imellom.
+
+241
+00:37:56,380 --> 00:38:03,100
+Hva tenker dere vi kommer til å ende opp på? De må ende opp for at det skal være et forlik som begge vil akseptere.
+
+242
+00:38:03,540 --> 00:38:06,220
+Så må det være noe mellom A og C.
+
+243
+00:38:06,860 --> 00:38:14,260
+Spørsmålet er Er det sannsynlig at de på en måte ender opp med noe som er nærmere det høyeste som Peder er villig til å betale?
+
+244
+00:38:15,340 --> 00:38:22,660
+Eller klarer Peder å presse ned forliket til det laveste mot den laveste?
+
+245
+00:38:23,140 --> 00:38:31,620
+Marthe er villig til å ta imot, eller ender de opp på midten? Snakk litt sammen hva dere tenker på å svare på.
+
+246
+00:38:37,220 --> 00:38:45,140
+Du er nødt til å prøve igjen. Så helt ned vil du ikke godta.
+
+247
+00:38:47,020 --> 00:38:50,140
+Du har det veldig fint når du.
+
+248
+00:39:10,170 --> 00:39:18,570
+Det er flertall på B at de sannsynligvis kommer til å bli enige om noe som er litt lite midt imellom.
+
+249
+00:39:23,170 --> 00:39:26,850
+Det er det som jeg vil at dere skal bare anta i dette kurset.
+
+250
+00:39:31,330 --> 00:39:36,370
+Det er det som vi har kalt Nash forhandlinger som vi.
+
+251
+00:39:36,570 --> 00:39:40,770
+Hvis dere husker tilbake, så snakket vi om Nash-Bo forhandlinger.
+
+252
+00:39:41,530 --> 00:39:47,560
+Når i forhandling av en bruktbil. Vi kan bruke samme konsept i Forliksforhandlinger.
+
+253
+00:39:49,400 --> 00:39:52,960
+Vi bare antar at man møtes på midten. Hvorfor?
+
+254
+00:39:55,280 --> 00:40:04,920
+Fordi det føles naturlig at man møtes på midten. Om man gjør det i praksis, vil være avhengig av hvordan disse forhandlingene foregår.
+
+255
+00:40:05,280 --> 00:40:13,720
+For eksempel hvis forhandlingene er at Marthe kan foreslå et forlik og Peder må akseptere eller ikke akseptere.
+
+256
+00:40:14,960 --> 00:40:19,800
+Og hvis dere ikke aksepterer, så går det til rettssak.
+
+257
+00:40:20,880 --> 00:40:26,880
+Da vil sannsynligvis Marthe kunne ta det. Hvis hun gjetter at dette er det høyeste eller villig til å betale, så vil hun foreslå dette.
+
+258
+00:40:31,960 --> 00:40:35,360
+Hvis det er sånn at det er Peder som kan komme med et forlikstilbud,
+
+259
+00:40:36,240 --> 00:40:42,760
+og Marthe kan avslå eller ikke, så vil Peder sannsynligvis foreslå noe som er nærmere enn dette.
+
+260
+00:40:45,440 --> 00:40:47,880
+I praksis. Hvordan er det forliksforhandlinger fungerer?
+
+261
+00:40:48,440 --> 00:40:53,800
+Man går litt sikkert litt frem og tilbake, og kanskje Marthe kommer med et tilbud og de sier nei.
+
+262
+00:40:54,080 --> 00:40:58,880
+Det var med dette, og så kanskje møttes de på en eller annen måte på midten.
+
+263
+00:40:59,240 --> 00:41:05,520
+Det er ikke sånn at en av sidene kan komme med et ultimatum og si at hvis du ikke aksepterer dette, så blir det rettssak.
+
+264
+00:41:07,480 --> 00:41:14,640
+Sånn at det virker naturlig at man møtes på midten. Og vi skal anta det.
+
+265
+00:41:19,600 --> 00:41:22,000
+På eksamen når dere har forhandlinger, hvis det er,
+
+266
+00:41:22,160 --> 00:41:30,560
+hvis det er snakk om forhandlinger eller oppgaven være å regne ut disse trusselpunktene og finne midtpunktet og si Vi bruker Nash for sånt.
+
+267
+00:41:35,880 --> 00:41:42,320
+Dette er fordi det er en enkel teori, og. Det er mer sannsynlig enn på en måte.
+
+268
+00:41:43,160 --> 00:41:51,280
+Det er ikke noe. Det er ikke noe grunn til å tenke at man havner nærmere her eller nærmere her i dette tilfellet.
+
+269
+00:41:51,640 --> 00:41:54,400
+Det er ganske symmetrisk setting, selvfølgelig. Det er ikke helt symmetrisk,
+
+270
+00:41:54,880 --> 00:42:05,120
+fordi disse punktene her kan flytte seg rundt sånn at man kan ha en svak forhandlingsposisjon fordi dette punktet er flyttet seg.
+
+271
+00:42:05,360 --> 00:42:10,520
+Hvis Marthe er villig til å godta lavere sannsynlighet for å vinne for eksempel,
+
+272
+00:42:11,560 --> 00:42:17,160
+så vil hennes Vil hun være villig til å betale eller akseptere et lavere forlik.
+
+273
+00:42:17,680 --> 00:42:22,280
+Hennes forhandlingsposisjon vil bli svakere, og da vil midtpunktet også flyttes nedover,
+
+274
+00:42:24,120 --> 00:42:29,880
+sånn at det at man møtes på midten betyr ikke at forhandlingsmakt eller forhandlingsposisjon ikke har noe å si.
+
+275
+00:42:30,240 --> 00:42:34,720
+Forhandlingsposisjonene er de punktene her. Dette er en måte trusselpunktene.
+
+276
+00:42:35,400 --> 00:42:38,920
+Dette er en måte det de får hvis de sier nei til en avtale.
+
+277
+00:42:42,980 --> 00:42:52,380
+Noen spørsmål. Okay, så her står vi.
+
+278
+00:42:52,500 --> 00:43:02,740
+I dette tilfellet så var det mulig det var mange mulige forlik. Alle verdier mellom 95 401 127 400 er mulige forlik som begge sider vil akseptere.
+
+279
+00:43:04,580 --> 00:43:10,540
+Man kan vise at dette gjelder uansett hvor høy Martins sannsynlighet for å vinne er.
+
+280
+00:43:10,660 --> 00:43:20,140
+Om den er ti procent 20 procent 100 procent, så vil det alltid være en rekke forskjellige forlik som er akseptable for begge parter.
+
+281
+00:43:20,780 --> 00:43:30,820
+Selvfølgelig. Hvor dette er vil forandre seg, så hvis sannsynligheten for at Marthe vinner er ti procent, så vil det være her nede.
+
+282
+00:43:31,740 --> 00:43:39,580
+Hvis sannsynligheten er 100 procent ville være her oppe. Men uansett så vil det være mange mulige forlik som begge sider vil akseptere.
+
+283
+00:43:43,730 --> 00:43:49,170
+Dette er også uavhengig av tvistesummen. Hvis det var 1,5 millioner istedefor 150 000, eller om det var 10 kr,
+
+284
+00:43:50,570 --> 00:43:55,810
+så vil det uansett finnes veldig mange mulige forlik som begge parter vil akseptere.
+
+285
+00:43:58,090 --> 00:44:03,210
+Det har heller ikke noe å si hvor høye saksomkostninger er for om det finnes mulige forlik.
+
+286
+00:44:06,370 --> 00:44:12,290
+Hvis rettssaken er mer kostbar, så vil det finnes flere mulige forlik.
+
+287
+00:44:13,810 --> 00:44:15,290
+Da vil denne bli bredere.
+
+288
+00:44:16,330 --> 00:44:25,490
+Men selv om kostnadene til en rettssak er nesten gratis, så vil det være et lite intervall med mulige forlik som begge vil akseptere.
+
+289
+00:44:31,930 --> 00:44:36,570
+Grunnen til at det alltid finnes forlik som begge sider aksepterer, er at rettssaker er dyrere,
+
+290
+00:44:37,930 --> 00:44:48,450
+og hvis man unngår dem, så tjener man på en måte som partene vil tjene på å ikke gå til rettssak.
+
+291
+00:44:50,130 --> 00:44:55,850
+Så forlik er en kaloriksforbedring. Det gjør at at man sparer de advokatkostnadene,
+
+292
+00:44:57,490 --> 00:45:05,930
+og man kan justere forliksbeløpet sånn at begge sider får en del av den fortjenesten som er de sparte advokatkostnadene.
+
+293
+00:45:10,810 --> 00:45:17,850
+Etter pausen så skal vi diskutere. Hvorfor går ikke da alle?
+
+294
+00:45:19,850 --> 00:45:25,050
+Inngår ikke alle forlik? Hvis det alltid er mulig å få et forlik som er bedre enn en rettssak?
+
+295
+00:45:25,570 --> 00:45:33,490
+Hvorfor finnes det rettssaker i det hele tatt? Hvorfor vil ikke alle inngå forlik lisens etter pause?
+
+296
+01:00:07,680 --> 01:00:15,560
+Så før pausen så argumenterte jeg for at det alltid er mulig, heter for forlik som begge parter vil kunne akseptere.
+
+297
+01:00:17,160 --> 01:00:19,280
+Det er uavhengig av sannsynlighet for å vinne tvistesummen.
+
+298
+01:00:20,000 --> 01:00:27,480
+Saksomkostninger alltid ville være forlik som begge sider vil kunne akseptere, og grunnen er at rettssaker er dyre.
+
+299
+01:00:28,520 --> 01:00:36,520
+Hvis man inngår et forlik, så sparer man advokatkostnadene sånn at det er mulig å splitte din den sparte kostnaden
+
+300
+01:00:37,080 --> 01:00:42,360
+på en måte som gjør at begge parter vil tenke at forlik er bedre enn rettssaker.
+
+301
+01:00:44,840 --> 01:00:48,960
+Så det er et stort mysterium hvorfor ikke alle inngår forlik.
+
+302
+01:00:49,960 --> 01:00:53,160
+Hvis som det nå er bevist, at det lønner seg alltid å inngå forlik.
+
+303
+01:00:54,120 --> 01:01:03,400
+I praksis så inngår ikke alle forlik. Kanskje i de aller fleste tilfeller så inngår man forlik.
+
+304
+01:01:03,760 --> 01:01:07,800
+Men det finnes også veldig mange tilfeller hvor faktisk partene tar saken helt til
+
+305
+01:01:07,960 --> 01:01:13,910
+rettssystemet betaler enorme summer til advokater kaster penger ut av vinduet på advokater.
+
+306
+01:01:17,670 --> 01:01:24,310
+Hvor sannsynligvis begge parter får et verre utfall enn de kunne ha fått hvis de hadde inngått et forlik.
+
+307
+01:01:26,350 --> 01:01:31,870
+Dette spørsmålet er dette et mysterium? Er på en måte det samme mysterium som hvorfor kriger finnes.
+
+308
+01:01:34,710 --> 01:01:35,710
+Kriger er enormt kostbare.
+
+309
+01:01:40,030 --> 01:01:48,670
+Siden de er kostbare, så vil det alltid finnes en fredsavtale som de to landene som kriger ville vært tjent med sammenlignet med krig.
+
+310
+01:01:50,030 --> 01:02:00,910
+De kunne spart de enorme kostnadene knyttet til krig, og å splitte den sparte kostnaden mellom seg ved å inngå et forlik hvor hvordan man justerer
+
+311
+01:02:01,270 --> 01:02:05,670
+det forliket sånn at begge parter får et bedre utfall enn de ville ha fått under krigen.
+
+312
+01:02:07,270 --> 01:02:11,570
+Så hvis dere svarer på dette spørsmålet her, så vil dere også svare på spørsmålet Hvorfor finnes kriger?
+
+313
+01:02:11,850 --> 01:02:17,890
+Og kanskje da Hvordan kan man unngå de som er kanskje et enda viktigere spørsmål.
+
+314
+01:02:18,370 --> 01:02:26,650
+Hvordan kan man unngå det? Så snakk sammen om dette, og jeg vil ha en god del teorier her på hvorfor.
+
+315
+01:02:29,530 --> 01:02:39,450
+I praksis inngår ikke alle forlik. I hvert fall den tradisjon som du har satt opp.
+
+316
+01:02:42,130 --> 01:02:46,970
+Du må da være uenig i, for der er det.
+
+317
+01:02:50,130 --> 01:02:59,810
+Mange forskjellige utfall. Ja da. Er det lite sannsynlig så får vi se.
+
+318
+01:03:00,170 --> 01:03:04,050
+Her kan. Du komme i konflikt?
+
+319
+01:03:07,760 --> 01:03:11,600
+Så kan det være. Jeg er helt enig i at det.
+
+320
+01:03:14,240 --> 01:03:17,520
+Er veldig få som også unngår de også kameraene.
+
+321
+01:03:18,640 --> 01:03:28,640
+Sånn er det der. Uenig? Hvis. Du synes du kommer til å ta.
+
+322
+01:03:28,840 --> 01:03:31,960
+Ja. Den er litt.
+
+323
+01:03:34,240 --> 01:03:38,440
+Bra, men veldig, veldig usikker. Så.
+
+324
+01:03:40,800 --> 01:03:45,720
+Jeg skjønner ikke hvorfor. Han er ikke.
+
+325
+01:03:52,000 --> 01:03:58,240
+Okay. Jeg har det. Jeg finner ikke hva det er så du ikke får gå på noen ting.
+
+326
+01:03:59,800 --> 01:04:03,920
+Og hvis det er viktig å. Dra meg ut på en.
+
+327
+01:04:04,040 --> 01:04:08,200
+tanke på hvor mye her.
+
+328
+01:04:12,480 --> 01:04:17,080
+Som egentlig er dette. Gjør jeg?
+
+329
+01:04:28,520 --> 01:04:35,000
+Det? Ikke bra.
+
+330
+01:04:39,200 --> 01:04:42,240
+Da vil jeg kommentere litt på disse. Det kan være et spørsmål. Hvem?
+
+331
+01:04:42,440 --> 01:04:46,520
+Prinsipiell betydning? Hmmm. Dette kan være en grunn.
+
+332
+01:04:47,520 --> 01:04:53,000
+Det kan være at man ønsker at de domstolene skal avklare et spørsmål, men er usikker.
+
+333
+01:04:53,320 --> 01:04:58,960
+Er dette lov eller ikke lov? Man trenger at en dommer faktisk sier at sånn er det.
+
+334
+01:04:59,040 --> 01:05:04,510
+Man tolker retten sånn at man får klarhet for fremtiden. Dette kan kanskje forklare noen rettssaker,
+
+335
+01:05:04,950 --> 01:05:12,110
+men de er kanskje de aller fleste rettssaker vil ikke ha disse store prinsipielle spørsmålene, i hvert fall min observasjon.
+
+336
+01:05:13,390 --> 01:05:18,190
+Det er noen store, viktige spørsmål, kanskje på en måte man tar det til domstolene for å få retten avklart.
+
+337
+01:05:21,590 --> 01:05:25,470
+Jeg tror det gjelder for et mindretall. Det er.
+
+338
+01:05:25,750 --> 01:05:30,590
+Det er en viktig forklaring. Noen er bare kranglefanter.
+
+339
+01:05:31,270 --> 01:05:36,230
+Det er en god teori. Vi skal prøve å knytte den teorien til økonomisk teori.
+
+340
+01:05:37,470 --> 01:05:40,790
+Hvorfor er noen kranglefanter? Og på en måte er det.
+
+341
+01:05:41,910 --> 01:05:44,110
+Har det en verdi å være kranglefant? Er det noen?
+
+342
+01:05:45,550 --> 01:05:52,190
+Ja, jeg skal ikke si akkurat hvordan vi skal knytte det til økonomisk teori, men det kommer vi til å gjøre.
+
+343
+01:05:54,270 --> 01:06:01,180
+Hmmm. Det var noe her om ulike sannsynligheter.
+
+344
+01:06:02,380 --> 01:06:06,020
+Jeg kommer også inn her. Enten kommer den tilbake.
+
+345
+01:06:10,420 --> 01:06:16,660
+Er det fortsatt sånn at dere bare kan svare en én gang, så kan du svare flere.
+
+346
+01:06:17,260 --> 01:06:21,580
+Du kan svare flere ganger. Okay, jeg lurer på hvorfor den forsvant, og så kommer jeg tilbake.
+
+347
+01:06:22,860 --> 01:06:27,380
+Hmmm. Er det mange som har skrevet noe inn som har forsvunnet eller som.
+
+348
+01:06:30,620 --> 01:06:33,780
+Hvis dere føler at det er noe feil med systemet, at dere sender inn ting?
+
+349
+01:06:34,340 --> 01:06:41,580
+Blir ting forandra eller borte, eller så må dere si meg tilbake. Ja, hvis du skriver inn mer enn én ting, så forsvinner den forrige du skrev.
+
+350
+01:06:41,940 --> 01:06:47,060
+Okay, vi gjør det. Okay, nå skal jeg prøve å fikse.
+
+351
+01:06:47,300 --> 01:06:49,220
+Trodde de hadde fikset det. Det går opp.
+
+352
+01:06:53,580 --> 01:06:59,770
+Men jeg tror det er veldig mange som skriver bare dritt på pc'en, og glemmer at man må scanne QR kode på akkurat den her powerpointen ja.
+
+353
+01:07:02,370 --> 01:07:08,650
+Så det dere må scanne den, ikke den dere har på pc fordi det er hvis dere.
+
+354
+01:07:09,490 --> 01:07:13,210
+Hvis dere gjør på pc en så får dere bare opp på deres egen pc. Da kommer de i kopi.
+
+355
+01:07:17,650 --> 01:07:21,330
+Okay? Veldig bra. Ulike vurderinger av vindu.
+
+356
+01:07:21,530 --> 01:07:24,770
+Usannsynlig du skal diskutere dette. Kanskje man tror.
+
+357
+01:07:27,210 --> 01:07:35,090
+Det er det Begge sider tror de kommer til å vinne. Men dette er det samme punktet egentlig.
+
+358
+01:07:38,290 --> 01:07:44,130
+Omdømme. Veldig bra. Nå har vi fått en god del teori.
+
+359
+01:07:44,490 --> 01:07:52,210
+Det er noen ting som jeg kommer til å snakke om som ikke er her enda, men men. Dette er jeg veldig, veldig gode svar og det dekker en del.
+
+360
+01:07:55,250 --> 01:08:04,130
+Mesteparten av det jeg kommer til å snakke så veldig bra. Mer kommentarer eller ideer?
+
+361
+01:08:08,090 --> 01:08:17,490
+Så dette er det samme spørsmålet omkring Hmm, ja, min liste her ja.
+
+362
+01:08:18,650 --> 01:08:23,690
+Første punkt her er ikke så viktig, men i noen tilfeller så er ikke forlik tillatt i de fleste tilfeller.
+
+363
+01:08:24,130 --> 01:08:32,850
+I Norge så er forlik lovlig, men det er noen ganger alt forlik ikke ikke er lov, og vi skal diskutere neste uke.
+
+364
+01:08:33,170 --> 01:08:42,090
+Hvorfor? På en måte. Hva er problemet med forlik? Nå får vi kan man vurdere noen ganger å ikke tillate forlik selv om man sparer penger?
+
+365
+01:08:47,890 --> 01:08:55,670
+Det andre som dere. Dette er på en måte blant annet det med forskjellig Forskjellig optimisme.
+
+366
+01:08:56,430 --> 01:08:59,670
+At den ene at man får.
+
+367
+01:08:59,950 --> 01:09:01,230
+Man ser saken på forskjellig måte.
+
+368
+01:09:01,790 --> 01:09:14,870
+Asymmetrisk informasjon kan føre til at selv om det ville vært et forlik som er som begge ville vært tjent med, så ender man ikke opp med det.
+
+369
+01:09:17,390 --> 01:09:21,590
+Du skal snakke mye om dette. Det tredje punktet her har jeg allerede nevnt.
+
+370
+01:09:23,070 --> 01:09:26,470
+Jeg tror det gjelder noen saker, men men.
+
+371
+01:09:27,030 --> 01:09:30,830
+Men ikke de aller fleste sakene. Så skal vi snakke om omdømme.
+
+372
+01:09:37,350 --> 01:09:42,950
+La oss knytte dette til kullsteoremet for å knytte det til det vi har snakket om i kontraktsretten.
+
+373
+01:09:44,470 --> 01:09:52,430
+Cos sier at hvis rettigheter er veldefinerte og omsettelige og transaksjonskostnadene er lik null, så vil partene komme fram til et godt resultat.
+
+374
+01:09:54,790 --> 01:10:00,830
+I vårt tilfelle vil det bety at hvis man anvender dette på søksmål, så.
+
+375
+01:10:04,830 --> 01:10:08,470
+Vil vi si noe sånt som dette Hvis transaksjonskostnadene er lave og.
+
+376
+01:10:12,110 --> 01:10:17,510
+Eiendomsrettigheter er klart definerte og omsettelig i dette tilfellet betyr det, kan man faktisk inngå et forlik?
+
+377
+01:10:18,590 --> 01:10:26,470
+Kan man selge muligheten sin til å saksøke eller ikke å inngå en avtale om at man ikke kan saksøke?
+
+378
+01:10:31,030 --> 01:10:35,590
+Da vil forlik sikre at det ikke blir noen søksmål fordi søksmål er ineffektive.
+
+379
+01:10:38,670 --> 01:10:45,630
+Søksmål. Det er ikke Pareto effektivt å bruke masse penger på advokater som man kunne brukt på noe annet.
+
+380
+01:10:50,510 --> 01:10:53,810
+Siden søksmålet skjer, så må det være noen av disse antagelsene som ikke holder.
+
+381
+01:10:54,130 --> 01:10:59,890
+Enten så er det transaksjonskostnader, man klarer ikke å forhandle seg frem på en eller annen måte, klare å forhandle seg frem til et forlik.
+
+382
+01:11:01,210 --> 01:11:08,850
+Eller det kan være at eiendomsrettighetene ikke er definert eller omsettelige, det vil si man får eller omsettelig.
+
+383
+01:11:09,810 --> 01:11:16,050
+I dette tilfellet betyr det at man ikke kan selge rettigheten sin til å saksøke mot en mot et beløp.
+
+384
+01:11:17,090 --> 01:11:21,610
+Så for at forlik skal fungere, så må det være sånn at hvis man hvis man signerer dette forliket,
+
+385
+01:11:22,010 --> 01:11:30,250
+så har man ikke da muligheten etterpå å saksøke, så man må kunne selge den rettigheten til å saksøke via dette forliket.
+
+386
+01:11:37,010 --> 01:11:41,530
+Ja. Så det er første punkt en.
+
+387
+01:11:44,770 --> 01:11:56,260
+Veldig åpenbart punkt. Det med høye transaksjonskostnader i vårt tilfelle vil være kostnader knyttet til forhandlinger i forliksforhandlinger.
+
+388
+01:11:59,820 --> 01:12:04,140
+Og når vi snakker om transaksjonskostnader, så er det veldig ofte asymmetrisk informasjon som er problemet.
+
+389
+01:12:07,420 --> 01:12:10,700
+Man sitter på forskjellige typer informasjon ved at man ikke klarer å forhandle seg frem til en avtale,
+
+390
+01:12:11,580 --> 01:12:16,380
+som likevel som ville ha vært til fordel for begge.
+
+391
+01:12:21,260 --> 01:12:29,820
+Så la oss snakke en god del om dette. Den veldig enkle teorien som som har kommet opp, er det med ulik optimisme.
+
+392
+01:12:32,900 --> 01:12:36,620
+Alt er her at Marthe er veldig optimistisk. Hun tror hun vinner med 90 procent sannsynlighet.
+
+393
+01:12:38,100 --> 01:12:42,020
+Peder er også optimistisk, og han tror at han kommer til å vinne med 90 procent sannsynlighet.
+
+394
+01:12:42,940 --> 01:12:47,860
+Sannsynlighet for at Marte vinner tror han er bare ti procent. Alt annet er som før.
+
+395
+01:12:48,690 --> 01:12:52,930
+Erstatningskravet er 150 000. Advokatkostnadene er 32 000.
+
+396
+01:12:57,050 --> 01:13:02,090
+I dette tilfellet vil det ikke være noen forlik som begge parter vil akseptere,
+
+397
+01:13:03,970 --> 01:13:11,930
+fordi siden Peder tror sannsynligheten for at Marthe vinner er bare ti procent, så vil kostnaden ved en rettssak være 18 000.
+
+398
+01:13:19,770 --> 01:13:24,330
+Det er ti procent av 150 000 pluss 30 000. Det er 18 200.
+
+399
+01:13:25,650 --> 01:13:28,970
+Det er det han tenker at kostnaden at rettssaken vil koste ham.
+
+400
+01:13:29,130 --> 01:13:33,250
+Han tenker at det er bare ti procent sannsynlighet for at de må betale 150 000,
+
+401
+01:13:34,050 --> 01:13:38,010
+og de saksomkostningene, hvis ikke 90 procent sannsynlighet for at de betaler ingenting.
+
+402
+01:13:38,570 --> 01:13:43,610
+Så at det koster ikke så mye for meg å gå og la de domstolene ta denne saken.
+
+403
+01:13:44,890 --> 01:13:51,200
+Så jeg er ikke villig til å betale høyere sum i forlik enn 18 000, mens Marthe,
+
+404
+01:13:51,520 --> 01:13:59,240
+som tenker at hun vinner med 90 procent sannsynlighet, vil tenke at rettssaken vil gi henne 150 null.
+
+405
+01:13:59,480 --> 01:14:05,800
+Med 90 procent sannsynlighet, og det er kun ti procent sannsynlighet for at hun må betale saksomkostningene,
+
+406
+01:14:06,760 --> 01:14:11,240
+sånn at for henne er rettssaken forventet å gi 131 800.
+
+407
+01:14:13,800 --> 01:14:16,920
+Så hun er ikke villig til å akseptere et forlik som er lavere enn det.
+
+408
+01:14:19,960 --> 01:14:26,560
+Og her ser vi at det er ingen mulige forlik som begge vil akseptere. De forlikene som Marthe vil akseptere, vil ikke Peder akseptere.
+
+409
+01:14:27,160 --> 01:14:32,640
+Og motsatt så det den teorien om ulik optimisme.
+
+410
+01:14:34,440 --> 01:14:38,040
+For å måtte gjøre den teorien komplett, må vi klare å forklare hvorfor.
+
+411
+01:14:39,600 --> 01:14:45,940
+Kan det være at disse to partene sitter med er så har så forskjellig tro på på saken.
+
+412
+01:14:47,220 --> 01:14:54,300
+Hvorfor ser de så forskjellig på saken? Som for å gjøre dette til en realistisk teori, så må man, om det,
+
+413
+01:14:54,380 --> 01:15:00,820
+kunne forklare hvorfor er det de sitter til og med så forskjellige estimater om sannsynligheten for å vinne?
+
+414
+01:15:01,620 --> 01:15:05,900
+Er det noen som har en idé om hva som kunne gjøres, hva man nådde?
+
+415
+01:15:09,420 --> 01:15:13,140
+Og noe annet er rett. Hvordan man skal kunne forklare.
+
+416
+01:15:16,460 --> 01:15:41,180
+Denne ulike optimismen. Ikke noe bare er født optimister.
+
+417
+01:15:44,210 --> 01:15:48,050
+Det vil ikke være en rasjonell økonomisk teori at noen bare alltid er veldig optimistiske.
+
+418
+01:15:49,530 --> 01:15:54,570
+Man vil måtte. Økonomer tror at over tid så lærer man seg å ikke være så optimistisk.
+
+419
+01:15:59,090 --> 01:16:05,610
+For å gjøre dette til en komplett økonomisk teori, så må man knytte denne optimismen til noe informasjon som de sitter med.
+
+420
+01:16:09,130 --> 01:16:15,290
+Så for eksempel, det kan være at Marthe kjenner til noen bevis som dere ikke er klar over,
+
+421
+01:16:15,570 --> 01:16:25,170
+som viser at bedre er skyldig enn at hun er veldig trygg på å vinne fordi hun vet om disse bevisene som da ikke bedre vet bedre.
+
+422
+01:16:25,530 --> 01:16:29,410
+Tror det er ti procent sannsynlighet for at Marthe vinner da han tror hun har bevis,
+
+423
+01:16:29,650 --> 01:16:32,650
+men hun har faktisk veldig gode bevis, og Peder er ikke klar over dette.
+
+424
+01:16:33,690 --> 01:16:40,330
+Det kan være en grunn til at de har forskjellig optimisme eller forskjellig syn på hva saken kommer til å gjøre.
+
+425
+01:16:40,730 --> 01:16:41,680
+Hvorfor saken kommer til å ende.
+
+426
+01:16:43,040 --> 01:16:51,160
+Det andre kan være tilsvarende med at hun sitter med juridiske argumenter eller kunnskap om hvordan loven skal bli tolket som bedre, ikke forstår.
+
+427
+01:16:57,680 --> 01:17:03,520
+Begge disse tingene kan føre til at de har forskjellig syn på sannsynligheten for å vinne, og de sitter på forskjellige typer informasjon.
+
+428
+01:17:05,800 --> 01:17:09,640
+Det ville være en økonomisk forklaring på ulik optimisme.
+
+429
+01:17:13,240 --> 01:17:25,400
+Så synes dere at dette er en. Plausibel teori på hvorfor rettsaker oppstår og hvorfor folk ikke går inngår forlik og
+
+430
+01:17:25,720 --> 01:17:29,760
+det er ute etter er argumenter for hvorfor dette ikke er en overbevisende forklaring.
+
+431
+01:17:31,640 --> 01:17:42,640
+Vi skal prøve å argumentere for at dette ikke er en plausibel teori, Snakk sammen og prøv om dere finner svakheten i dette argumentet.
+
+432
+01:17:43,520 --> 01:19:28,670
+Hvorfor er dette en usannsynlig teori på hvorfor rettssaker oppstår? Ingen kan se svakheten her.
+
+433
+01:19:29,270 --> 01:19:34,030
+Er det noen som vil? Trekke opp hånda?
+
+434
+01:19:34,510 --> 01:19:43,230
+Hvis dere ikke vil skrive litt. inn. Når dere hører mitt svar, så kommer det å være åpenbart hva som er svakheten i dette resonnementet.
+
+435
+01:19:44,150 --> 01:20:00,190
+Hvorfor? Dette er en teori som virker usannsynlig. Sier dere?
+
+436
+01:20:01,510 --> 01:20:18,550
+20 sekunder. Kan det være at den parten med det beviset vil fremme beviset for å inngå et forlik mer perfekt.
+
+437
+01:20:21,030 --> 01:20:27,470
+Sånn at hvis Marthe sitter på dette beviset som hun har veldig sterke bevis mot, Peder?
+
+438
+01:20:30,670 --> 01:20:33,790
+Hvorfor vil hun ikke da bare fortelle Peder og vise Peder disse bevisene.
+
+439
+01:20:36,780 --> 01:20:43,940
+Hvis den viser bedre enn de bevisene, så vil PT-Peder da forstå at sannsynligheten for at han kommer til å vinne er kun ti procent og ikke 90 procent.
+
+440
+01:20:46,660 --> 01:20:51,060
+Han vil da være villig til å inngå et forlik. Vi sparer kostnader ved rettssaken.
+
+441
+01:20:52,740 --> 01:20:55,220
+Så hvis en av. Hvis man.
+
+442
+01:20:57,300 --> 01:21:04,660
+Hvis en av partene sitter på noen bevis eller noen argumenter som den andre ikke vet om, og de bevisene eller argumentene er i favør din side,
+
+443
+01:21:04,940 --> 01:21:09,140
+så har du alle insentiver til å fortelle den andre siden om det for å påvirke forliksforhandlingene.
+
+444
+01:21:18,980 --> 01:21:25,100
+Så for å vise dette bare med tall, så anta at Marthe, hvis hun deler det beviset med Peder,
+
+445
+01:21:25,380 --> 01:21:29,620
+så vil Peder skjønne at sannsynligheten for at Marthe vinner er ti procent faktisk.
+
+446
+01:21:30,740 --> 01:21:43,400
+Han har en dårlig sak. Hvis begge er enige om at 90 procent er sannsynlig etter at Marte vinner.
+
+447
+01:21:43,760 --> 01:21:51,280
+Begge forstår det at her har faktisk Marte en sterk sak. Så vil forhandlingene se slik ut dersom forhandlingene.
+
+448
+01:21:52,640 --> 01:21:58,240
+Marthe vil kreve minst 138 31 800 som vi så på forrige side.
+
+449
+01:21:59,360 --> 01:22:06,120
+Peder vil. Vil være villig til å betale helt opp til 163 800.
+
+450
+01:22:10,960 --> 01:22:13,960
+Han startet her nede og tenkte at han er ikke villig til å betale mer enn 18 000.
+
+451
+01:22:14,840 --> 01:22:22,560
+Med en gang han ser bevisene, så skjønner han at sannsynligheten for at han taper er 90 procent, så han er villig til å betale mye mer i forlik.
+
+452
+01:22:25,600 --> 01:22:34,000
+Og han er villig til å betale 90 procent ganger 180 null, som er 160 000 som er villig til å betale mer enn det han skylder i dette tilfellet.
+
+453
+01:22:35,320 --> 01:22:48,520
+For å unngå denne rettssaken, så du ved å fortelle om dette beviset, så kan Marthe få fram 111 forlik på 147 null og 100,
+
+454
+01:22:48,840 --> 01:22:55,200
+som er da midtpunktet her, som er bedre enn det du vil få hvis hun ikke deler informasjon.
+
+455
+01:22:55,800 --> 01:22:58,320
+Hvis hun ikke deler informasjonen, så vil saken gå sin gang i retten.
+
+456
+01:22:58,880 --> 01:23:04,000
+Sannsynligheten hennes vil fortsatt være 90 procent, men det vil gi henne kun 131 800.
+
+457
+01:23:07,480 --> 01:23:12,440
+Ved å dele informasjonen så klarer hun å få fram et forlik hvor hun får høyere enn dette.
+
+458
+01:23:17,240 --> 01:23:25,200
+Dette gjelder også hvis hun har tilgang på juridiske argumenter eller tidligere dommer som hun kan vise til.
+
+459
+01:23:25,840 --> 01:23:31,640
+Peder, som på en måte kan få Peder til å bli overbevist om at til å skjønne at faktisk sjansene for å vinne er lave.
+
+460
+01:23:37,560 --> 01:23:43,480
+Så til teorien om at folk går til rettssak og ikke inngå forlik fordi de tror.
+
+461
+01:23:44,920 --> 01:23:50,200
+Fordi de sitter på forskjellig informasjon som gjør at de må ha forskjellig optimisme om at de skal vinne.
+
+462
+01:23:50,480 --> 01:23:52,040
+Eller begge sider tror de kommer til å vinne.
+
+463
+01:23:52,920 --> 01:24:00,760
+Det virker usannsynlig ut fra et økonomisk perspektiv, fordi man har insentiver til å dele den informasjonen med hverandre,
+
+464
+01:24:01,120 --> 01:24:08,080
+sånn at man ender opp med et ganske likt estimat på sannsynligheten eller for styrken på saken.
+
+465
+01:24:12,080 --> 01:24:18,160
+Er det noen som er enige eller uenige med dette, eller er helt eller gjerne uenige?
+
+466
+01:24:18,720 --> 01:24:25,880
+Hvis du noen som fortsatt mener at denne teorien teorien om ulik optimisme, kan holde.
+
+467
+01:24:34,260 --> 01:24:38,900
+Hvis en av de for eksempel har mer penger og mener at de har bedre advokater og sånt,
+
+468
+01:24:39,180 --> 01:24:46,660
+da har mer tilgang til bedre advokater som gjør at dem sannsynlighet er høyere uansett egentlig.
+
+469
+01:24:47,940 --> 01:24:51,340
+Okay, veldig veldig bra poeng. Så hva hvis den ene har bedre advokater?
+
+470
+01:24:53,620 --> 01:24:57,860
+Du har fortsatt insentiver til å fortelle og vise den andre siden at jeg her ser på mine advokater på en måte.
+
+471
+01:24:58,660 --> 01:25:02,460
+Det er hvor mye vi viser.
+
+472
+01:25:02,980 --> 01:25:08,260
+Her er kontrakten vi har med dette advokatbyrået. Så man har fortsatt insentiv til å dele den type informasjon.
+
+473
+01:25:11,460 --> 01:25:18,540
+Så med mindre den det. Vet jeg ikke.
+
+474
+01:25:18,740 --> 01:25:19,740
+Jeg ser ikke hvordan det kan.
+
+475
+01:25:20,220 --> 01:25:27,620
+Jeg mener mer at de som har de gode advokatene, og som kanskje de ikke vil inngå forlik, men heller ta det til retten fordi de mener at da kan de få.
+
+476
+01:25:28,340 --> 01:25:30,940
+Ja, altså så veldig bra.
+
+477
+01:25:31,180 --> 01:25:38,060
+Så altså, om man har gode advokater eller ikke kan påvirke sannsynlighet for å vinne, ja så er den ene siden mye bedre advokater enn den andre.
+
+478
+01:25:38,660 --> 01:25:43,980
+Han var ikke mye bedre advokat enn andre enn Peder, så vil du sannsynlighet for at Marthe vinner ikke være 95 procent eller noe.
+
+479
+01:25:44,620 --> 01:25:49,220
+Det kan flytte dette forhandlingsrommet i favør Marthe.
+
+480
+01:25:52,340 --> 01:25:58,420
+Men for at det skal kunne forklare hvorfor de ikke inngår forlik, så må det være sånn at det dere ikke er klar over at Marthe har så gode advokater.
+
+481
+01:26:02,540 --> 01:26:07,540
+Hvis han ikke er klar over det, så kan jo Marthe bare fortelle han. Her har jeg faktisk veldig gode advokater.
+
+482
+01:26:13,740 --> 01:26:22,140
+Er det noen flere kommentarer eller? Eller er det enig i at vi har drept denne teorien nå?
+
+483
+01:26:39,880 --> 01:26:44,480
+Okay, så en mulig konklusjon er at det virker usannsynlig at søksmål skyldes asymmetrisk informasjon.
+
+484
+01:26:53,520 --> 01:26:57,600
+Spørsmålet? Kanskje det er på en måte et for sterkt sterk konklusjon.
+
+485
+01:26:58,080 --> 01:27:06,080
+Kan du dere tenke på måter hvor asymmetrisk informasjon likevel kan forårsake søksmål som ikke er denne teorien,
+
+486
+01:27:06,520 --> 01:27:11,560
+men at man sitter med forskjellige typer informasjon fordi den teorien virker svak?
+
+487
+01:27:11,800 --> 01:27:18,400
+Fordi man kan alltid dele den informasjonen man sitter med, og om man har insentiver til å dele,
+
+488
+01:27:20,200 --> 01:27:26,120
+så snakk litt sammen og se om dere kan tenke ut en måte som asymmetrisk informasjon likevel kan forklare.
+
+489
+01:27:27,280 --> 01:27:37,920
+Og det kommer til å være. Jeg kommer til å vise dere en slik teori etterpå, og det er den ledende teorien blant økonomer på hvorfor man kan.
+
+490
+01:27:38,360 --> 01:27:41,640
+Og det er en teori som dere ikke har nevnt så langt.
+
+491
+01:29:08,420 --> 01:29:15,580
+Så vi mangler nå den viktigste økonomiske teorien på hvorfor konflikter og rettssaker oppstår.
+
+492
+01:29:18,490 --> 01:29:22,730
+Og det er en teori som bruker assymetriske som involverer asymmetrisk informasjon.
+
+493
+01:29:23,170 --> 01:29:28,570
+Men det er ikke den enkle teorien om ulike syn på sannsynligheten for å vinne.
+
+494
+01:29:43,930 --> 01:29:49,290
+Dere får 10 sekunder før dere. Før jeg forteller svaret.
+
+495
+01:29:57,130 --> 01:30:00,970
+Kjenner eller dere kjenner allerede til denne teorien jeg skal komme fram til.
+
+496
+01:30:01,770 --> 01:30:07,410
+Så hvis dere har fulgt med kunder og husket det vi snakket om, ble det.
+
+497
+01:30:09,530 --> 01:30:15,130
+Hvis ikke så kommer det nå. Okay,
+
+498
+01:30:16,090 --> 01:30:27,970
+så hovedteorien er dette at man kan se for seg privat informasjon som ikke er egnet til å dele informasjon om bevis eller argumenter er veldig enkelt.
+
+499
+01:30:28,250 --> 01:30:37,690
+Å dele informasjon om dine egne preferanser, for eksempel, er vanskelig å dele.
+
+500
+01:30:39,930 --> 01:30:46,250
+Et annet eksempel her, la oss si Peder vet at det ikke finnes vitner.
+
+501
+01:30:48,250 --> 01:30:50,690
+Marthe vet ikke d om det finnes vitner eller ikke.
+
+502
+01:30:51,970 --> 01:30:58,130
+Peder kan på en måte prøve å fortelle Marthe at det finnes ikke vitner, men hun vil ikke nødvendigvis tro på ham.
+
+503
+01:30:59,010 --> 01:31:02,210
+Dette er en del type informasjon, er vanskelig å dele med hverandre,
+
+504
+01:31:04,210 --> 01:31:10,930
+og kan gjøre at man at man ender opp med et søksmål, selv om det ville vært et forlik som ville vært mulig.
+
+505
+01:31:11,610 --> 01:31:15,770
+Vi skal, jeg skal snakke. Jeg skal forklare dette med tannlege eksempel.
+
+506
+01:31:19,770 --> 01:31:26,290
+Ja, man kan også se for seg andre forklaringer. Dette er hovedforklaringen, men man kan også se for seg at ja,
+
+507
+01:31:26,450 --> 01:31:30,290
+kanskje det er det noen typer bevis som man ikke har lyst til å dele fra rettssaken av strategiske hensyn?
+
+508
+01:31:31,250 --> 01:31:36,970
+Jeg tenker at dette er kanskje en bok nummer to her er sannsynligvis ikke så viktig i praksis,
+
+509
+01:31:38,410 --> 01:31:42,850
+fordi rettssystemet må man gi den andre parten tid til å respondere på bevis,
+
+510
+01:31:43,770 --> 01:31:49,650
+Så det er sannsynligvis ikke så veldig gode grunner til å holde tilbake informasjon av strategiske årsaker.
+
+511
+01:31:53,810 --> 01:31:56,850
+Det tredje punktet er rollen til advokatene.
+
+512
+01:31:58,570 --> 01:32:04,050
+Det kan være at advokatene sitter på informasjon som de ikke deler med sine klienter.
+
+513
+01:32:06,410 --> 01:32:11,730
+Det kan være at advokatene som får betalt for rettssaker måtte komme til gir.
+
+514
+01:32:14,470 --> 01:32:18,990
+Råd til klienten om å ikke akseptere et forlik for at advokaten får den.
+
+515
+01:32:21,750 --> 01:32:24,870
+Det er dit vi skal, altså snakke, ikke så mye om dette.
+
+516
+01:32:25,070 --> 01:32:29,430
+Vi skal snakke en god del mer om advokater i siste forelesning.
+
+517
+01:32:34,710 --> 01:32:38,430
+Okay, så la oss snakke noe om asymmetrisk informasjon om preferanser.
+
+518
+01:32:41,750 --> 01:32:51,670
+Eller først la oss diskutere hvordan preferanser påvirker forliksforhandlinger før vi diskuterer asymmetrisk informasjon.
+
+519
+01:32:55,190 --> 01:32:58,870
+Dannet jeg nå at begge tenker sannsynlighet fra marte vinner av 17 procent.
+
+520
+01:33:02,550 --> 01:33:08,750
+Men så så. Søksmålet koster 127 004 100I forventning på Peder,
+
+521
+01:33:09,470 --> 01:33:21,460
+Men den subjektive kostnaden ved søksmålet kan være noe annet avhengig av Peders preferanser, for eksempel preferanser for.
+
+522
+01:33:24,820 --> 01:33:32,300
+Å utsette betaling. Rettssaker tar tid hvis man inngår et forlik, så man må betale noe hvis han.
+
+523
+01:33:36,100 --> 01:33:41,180
+Hvis det blir en rettssak, så kan han på en måte utsette den betalingen og rettssaken kan ta tid.
+
+524
+01:33:42,420 --> 01:33:50,340
+Så hvis Peder liker å på en måte å utsette betalinger, så kan det være fordelaktig for han med et søksmål.
+
+525
+01:33:55,300 --> 01:33:59,860
+En annen faktor som kan være fordel som kan gjøre at denne kostnaden er lavere,
+
+526
+01:34:00,260 --> 01:34:08,300
+er at er hvis Peder ønsker seg et rykte som tøff i forhandlinger, at hvis han da ikke går med på et forlik.
+
+527
+01:34:10,980 --> 01:34:16,380
+Men la saken gå for retten, så kan det på en måte gjøre at andre som prøver å saksøke Peder tenker seg om.
+
+528
+01:34:18,620 --> 01:34:22,020
+Før de gjør det, fordi de vet at han kanskje kommer til å ta saken hele veien.
+
+529
+01:34:24,660 --> 01:34:29,180
+Risikopreferanser kan også være viktig. Hvis han er like i risiko.
+
+530
+01:34:30,180 --> 01:34:35,900
+Et søksmål er en er en gamble man kan vinne eller tape.
+
+531
+01:34:36,420 --> 01:34:43,020
+Kanskje hvis han liker å ta risikoer og at han kan ende opp med å ikke betale noen ting.
+
+532
+01:34:43,620 --> 01:34:50,500
+Og. Folk spiller i lotto selv om de er i forventning av verdipapirhandel.
+
+533
+01:34:52,860 --> 01:34:58,900
+Noen personer liker risikoer. Det kan jo bli sånn å tenke at rettsaker er spennende.
+
+534
+01:35:02,140 --> 01:35:09,520
+Det kan også være preferanser som gjør at han tenker at dette koster han faktisk mer enn 127 000, for eksempel.
+
+535
+01:35:11,200 --> 01:35:14,480
+Om dette blir en rettssak, det kommer ut offentlig hva han har gjort.
+
+536
+01:35:16,680 --> 01:35:21,160
+Det kan føre til omdømme kostnader. Alle får vite hva han gjorde med bilen til Martin.
+
+537
+01:35:22,920 --> 01:35:25,640
+Det kan være masse psykologisk stress knyttet til søksmålet.
+
+538
+01:35:27,080 --> 01:35:33,120
+Kanskje han ikke liker risiko, kanskje høyere sannsynlighet for at han er risikoavers enn at han liker risiko.
+
+539
+01:35:33,840 --> 01:35:36,880
+Og så videre. Så det er veldig mange sånne.
+
+540
+01:35:41,000 --> 01:35:54,200
+Faktorer som er knyttet til Peder sine subjektive preferanser, som er det som gjør at denne summen, forventet kostnad 127 400, kan være forskjellig.
+
+541
+01:35:59,400 --> 01:36:02,160
+På samme måte kan. Kan dette være holde for Marthe?
+
+542
+01:36:05,400 --> 01:36:15,080
+I forventet verdi, så gir søksmålet 95 400 og Marthin, Men den subjektive verdien av søksmålet kan være lavere hvis en ikke liker risiko.
+
+543
+01:36:16,000 --> 01:36:21,120
+Kanskje hvis hun ikke liker risiko, kan hun er villig til å til å akseptere et lavere forlik enn dette.
+
+544
+01:36:22,600 --> 01:36:32,280
+Hvis hun er utålmodig. Hun trenger penger nå, kan hun være villig til å akseptere et lavere forlik fordi et forlik gir henne penger nå.
+
+545
+01:36:32,880 --> 01:36:34,200
+Søksmål gjør at du må vente lenger.
+
+546
+01:36:37,000 --> 01:36:45,360
+Hvis hun tenker at det høres veldig stressende ut å være i en offentlig rettssak, så kanskje hun også er villig til å akseptere en lavere sum.
+
+547
+01:36:46,760 --> 01:36:55,960
+På. Den annen side, kan det, kan du også verdien av et søksmål være høyere enn 95 null.
+
+548
+01:36:56,120 --> 01:37:03,440
+For eksempel, hvis hun ønsker seg et rykte om å måtte gjøre alvor alvor av sine trusler om å saksøke, for eksempel.
+
+549
+01:37:06,150 --> 01:37:14,710
+Dette er relatert til det punktet hun liker å se. Ofte så tenker man at hevn at det gir en slags glede.
+
+550
+01:37:17,750 --> 01:37:22,270
+Det er kommer vi til å kunne knytte til dette om hva om man har et rykte om å være tøff?
+
+551
+01:37:22,790 --> 01:37:28,270
+Så hvis man den hevnen gjør at man på en måte opprettholder det ryktet?
+
+552
+01:37:31,350 --> 01:37:41,030
+Sånn at vi kommer ikke til å tenke på hevn som noe som gir verdi i seg selv, men de kan gi en verdi via et omdømme som å være og om å være rettferdig.
+
+553
+01:37:49,150 --> 01:37:56,710
+Et annet eksempel som vi har fra den kriminelle verden, hvor ungdommer må være villig til å ty til vold mot sine fiender,
+
+554
+01:37:57,030 --> 01:38:07,140
+er et verdifullt omdømme I den siviliserte verden er omdømme om å være villig til å
+
+555
+01:38:07,460 --> 01:38:13,500
+saksøke og gjøre alvor av trusler om å saksøke kan også være et verdifullt omdømme,
+
+556
+01:38:13,900 --> 01:38:20,180
+fordi det gjør at folk ikke ikke prøver å lure deg og stikke unna fra avtaler og så videre,
+
+557
+01:38:20,660 --> 01:38:24,060
+fordi de skjønner at du er en person som er en kranglefant.
+
+558
+01:38:25,300 --> 01:38:29,100
+Du er villig til å gå til sak, så dette er på en måte.
+
+559
+01:38:33,460 --> 01:38:38,820
+Det å være en kranglefant kan være nyttig fordi folk kommer til å.
+
+560
+01:38:41,460 --> 01:38:47,460
+Kanskje behandle deg bedre fordi de er redd for at du skal ta saken til til retten.
+
+561
+01:38:52,980 --> 01:39:01,490
+Okay, så nå er jeg argumentert for at det er veldig mange ting som har med preferanser å gjøre som påvirker disse forhandlingspunktene.
+
+562
+01:39:05,850 --> 01:39:13,970
+Og det kommer til å argumentere for nå, er at disse preferansene informasjon om disse preferansene er vanskelig å dele med hverandre.
+
+563
+01:39:17,250 --> 01:39:27,490
+Og at det kan føre til rettssaker. Så anta at Marthe kan være enten tålmodig eller utålmodig.
+
+564
+01:39:28,530 --> 01:39:39,850
+Hvis den er utålmodig, da trenger du desperat penger nå. Søksmål som gir 95 400 om to år.
+
+565
+01:39:42,090 --> 01:39:47,490
+Det er verdt det er det samme som å få 50 null null for den. Hun trenger penger nå.
+
+566
+01:39:48,250 --> 01:39:51,530
+Hun er utålmodig. Hun trenger å få betalt regningene sine.
+
+567
+01:39:51,730 --> 01:40:00,720
+Vi trenger å få betalt for reparasjon av bilen og så videre. Så hun. Kan være at hun er villig til å avse til å ta imot et forlik på 50 null.
+
+568
+01:40:01,040 --> 01:40:05,160
+Selv om vi forventet verdi, så gir søksmålet de 504 hundre.
+
+569
+01:40:09,320 --> 01:40:16,600
+Hvis hun er tålmodig, så vet vi at Nash forhandlingsløsningen er 111 400 hvis hun er utålmodig.
+
+570
+01:40:17,480 --> 01:40:28,440
+Hvis Peder vet at hun er utålmodig, så kan han. Utnytte det og klare å presse forliket lavere fordi hennes trusselpunkt er nå lavere.
+
+571
+01:40:29,480 --> 01:40:35,360
+Hvis vi antar Nash forhandlinger, så vil de møtes på midten her, og midten her er nå mye lavere 88 700.
+
+572
+01:40:38,280 --> 01:40:46,640
+Hvis Peder vet at hun er utålmodig. Så vil det sannsynlige utfallet være lavere.
+
+573
+01:40:53,520 --> 01:40:58,390
+Og her ser vi at hvis smarte er tålmodig, så kan du få en bedre bil.
+
+574
+01:41:01,550 --> 01:41:07,430
+Så vi kan se for seg at hvis hun er tålmodig, så vil hun ha insentiver til å fortelle Peder dette.
+
+575
+01:41:09,390 --> 01:41:14,870
+Problemet er at Marthe er insentiver til å fortelle at hun er tålmodig, selv om hun er utålmodig.
+
+576
+01:41:16,510 --> 01:41:23,550
+Denne typen informasjon er veldig vanskelig å dele. Er man utålmodig eller ikke tålmodig?
+
+577
+01:41:28,430 --> 01:41:35,590
+Jeg ser ikke hvordan man skal kunne dele det, annet enn å kanskje prøve å bevise det via forhandlinger eller noe sånt.
+
+578
+01:41:39,270 --> 01:41:44,870
+Sånn at vi kan se. Se for oss forliksforhandlinger. På denne måten.
+
+579
+01:41:45,190 --> 01:41:52,550
+Marthe sier. Jeg er veldig utålmodig, så jeg er på en måte å vente to år på å få betalt via en rettssak.
+
+580
+01:41:52,910 --> 01:42:00,560
+Det koster meg ikke så mye, så jeg kommer til å avslå hvert tilbud under 95 400 fordi det er forventet verdi av rettssaken,
+
+581
+01:42:02,680 --> 01:42:12,040
+eller kanskje tror at hun bløffer. Jeg tror at du faktisk er utålmodig i dette tilfellet.
+
+582
+01:42:12,560 --> 01:42:19,040
+La oss anta at Marthe faktisk er utålmodig. Hun har fortsatt insentiver til å fortelle og prøve å overbevise Peder om at hun er utålmodig.
+
+583
+01:42:20,960 --> 01:42:24,440
+Men Peder vil ikke stole på det hun sier,
+
+584
+01:42:25,680 --> 01:42:31,640
+og hun kanskje tenker at hun er villig til å akseptere 50 null og sier at det er mitt siste tilbud er 50 null.
+
+585
+01:42:34,440 --> 01:42:42,120
+Side i dette tilfellet er Marthe er utålmodig, så kommer hun til å bare si okay, okay da, det er greit 50 null.
+
+586
+01:42:44,280 --> 01:42:47,920
+Så i dette tilfellet så er dette en god strategi for Peder.
+
+587
+01:42:49,280 --> 01:42:54,830
+I tilfelle hvor Marte faktisk er tålmodig, Så vil Marthe avslå tilbudet.
+
+588
+01:42:55,510 --> 01:43:08,310
+Og de møtes igjen. Sånn at problemet her er at Marthe klarer ikke å fortelle denne informasjonen til Peder på en måte som man kan stole på,
+
+589
+01:43:08,830 --> 01:43:14,990
+sånn at han kan tro at hun bløffer og. Og det kan føre til at forhandlingene går i stå,
+
+590
+01:43:15,190 --> 01:43:24,590
+fordi man kanskje må ta sjansen på at på at hun ikke ville være villig til å stå i retten fordi hun er utålmodig,
+
+591
+01:43:25,630 --> 01:43:35,270
+eller hun han tenker at hun kommer til å ikke være villig til å tåle det psykologiske stresset ved å stå i retten, eller at hun er risikoavers.
+
+592
+01:43:36,110 --> 01:43:45,750
+Eller man kan ha forskjellige tanker om hvordan Marthe er, som gjør at han tar en sjans og insisterer på et lavt forlik.
+
+593
+01:43:46,670 --> 01:43:53,220
+Og det kan lønne seg hvis det er ganske stor sannsynlighet for at Marthe faktisk er utålmodig.
+
+594
+01:43:54,580 --> 01:43:57,700
+Men i de tilfellene hvor Marthe faktisk er tålmodig, så får man en rettssak.
+
+595
+01:44:00,460 --> 01:44:06,900
+Så dette er den ledende teori økonomiske teorien på hvorfor man får.
+
+596
+01:44:09,940 --> 01:44:13,500
+Rettssaker og hvorfor også hvorfor man ser kriger og så videre.
+
+597
+01:44:14,940 --> 01:44:20,540
+Denne type asymmetrisk informasjon om den andre sidens preferanser. Vi skal snakke mer om det neste uke.
+

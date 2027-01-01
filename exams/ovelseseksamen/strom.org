@@ -1,0 +1,38 @@
+#+TITLE: Eksamenøving Rettsøkonomi1 - Rettsøkonomi
+#+DATE: 
+#+AUTHOR: Henrik Sigstad
+#+OPTIONS: num:nil
+
+* Retningslinjer for besvarelse av eksamen
+
+Det er din oppgave å vise at du har forstått kursmaterialet. Svar på
+spørsmålene på en måte som viser din forståelse:
+
+1. Bruk konkrete eksempler som er relevante for spørsmålet. (Hvis dine
+   eksempler er knyttet til den spesifikke saken som diskuteres i
+   spørsmålet, viser du at du ikke bare har memorert kursmaterialet,
+   men at du har forstått det).
+
+2. Det er en god idé å bruke konkrete numeriske eksempler for å
+   tydeliggjøre poengene dine.
+
+3. Bruk eksplisitt teorien som er diskutert i kurset i dine svar. For
+   eksempel, hvis svaret ditt baserer seg på nytte-kostnadsanalyse,
+   oppgi eksplisitt at du bruker nytte-kostnadsanalyse og forklar
+   hvorfor det er relevant.
+
+4. Oppgi eksplisitt forutsetningene bak analysen din. Hvis mulig,
+   oppgi også hvordan konklusjonene dine ville endres dersom
+   forutsetningene ikke holder.
+
+\clearpage
+
+
+* Strøm og regulering av kraftmarkedet
+
+NordEnergi AS er en mellomstor strømleverandør som selger kraft til både husholdninger og bedrifter. I 2024 opplevde selskapet store svingninger i strømprisene som følge av økt eksport, varierende tilsig til vannmagasinene og uforutsigbare værforhold. Flere kunder og industribedrifter mener prisene har vært urimelig høye, og det har oppstått en debatt om hvorvidt dagens markedsmodell for strøm fungerer etter hensikten.
+
+1. (25 poeng). Et stort industrikonsern, NordMetall, ønsker å forhandle en egen strømavtale med NordEnergi. Kunden krever forutsigbare priser, men ønsker samtidig å kunne dra nytte av lave spotpriser når markedet faller. Du representerer NordEnergi, og skal foreslå en prisstruktur for avtalen — for eksempel en fastprisavtale, en spotprisavtale eller en kombinasjon. Hvilken prisstruktur vil du foreslå, og hvorfor? Diskuter ved hjelp av økonomisk teori.
+2. (25 poeng). Etter at mange sliter med høye strømpriser vurderer staten å innføre prisstøtte til husholdninger (“strømstøtte”), der staten dekker en del av regningen når markedsprisen overstiger et visst nivå. Hvilke faktorer avgjør om strømstøtte er en god idé? Diskuter ved hjelp av økonomisk teori.
+3. (25 poeng). Videre vurderer regjeringen å stanse utbygging av flere utenlandskabler for strømeksport, etter press fra industri og husholdninger som mener kablene har bidratt til høye strømpriser i Norge. Er dette en god idé? Diskuter ved hjelp av økonomisk teori.
+4. (25 poeng). Forbrukerrådet vurderer å gå til søksmål mot NordEnergi for villedende markedsføring av strømavtaler. Diskuter ved hjelp av økonomisk teori hvorfor Forbrukerrådet burde kunne saksøke på vegne av forbrukerne, i stedet for at hver enkelt kunde må gå til sak selv.

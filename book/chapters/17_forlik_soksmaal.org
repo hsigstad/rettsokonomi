@@ -1,0 +1,541 @@
+** Forlik og søksmål
+:PROPERTIES:
+:CUSTOM_ID: forlik-soksmaal
+:END:
+
+# KILDER: lec10 (2025-10-21) ~[01:04–01:40]; slides 05-litigation/1process. Følger
+#   læreboka kap. 9. Alle tall fra transkriptet: hovedeksempel Marte/Peder bilkrasj
+#   (krav 150 000, P(Marte vinner)=70 %, saksomkostning 16 000 per part, taper betaler
+#   begge = 32 000): Martes forventede verdi 95 400, Peders forventede kostnad 127 400,
+#   forliksrom [95 400, 127 400], Nash-midtpunkt 111 400. Krigsanalogien ~[01:29].
+# SEKUNDÆREKSEMPEL — REDAKSJONELT VALG (bekreft): boka/forelesningen bruker en
+#   fler-utfalls optimisme-fordeling (Marte 20/50/30 på 150/130/tap → 85 400; Peder
+#   10/30/20/40 på 150/120/90/0 → 88 200) der forliket først forsvinner NÅR man teller
+#   med forhandlingskostnadene på 14 000. Siden vi (jf. Henriks innvending) IKKE teller
+#   disse med, ville de tallene gitt et lite forliksrom [85 400, 88 200] → forlik. Vi
+#   bruker derfor i stedet Henriks egen skarpere illustrasjon fra samme forelesning
+#   (~[01:33]: Marte tror 90 %, Peder tror 10 %) i en vinn/tap-forenkling, slik at
+#   forliksrommet lukkes på TROEN alene, uten å hvile på de omstridte 14 000.
+# FORHANDLINGSKOSTNADENE (14 000): Henrik var i forelesningen uenig med boka i at disse
+#   skal telle med i forliksvurderingen (de er allerede påløpt / sunk når et tilbud
+#   vurderes). Etter avtale (2026-08-16) følger boka HENRIKS justering (teller dem ikke),
+#   og forskjellen mot læreboka presenteres som en FORUTSETNING, ikke som en feil.
+#   NB: dette overstyrer docs/authoring_spec.md "Resolved decisions" for ch.17, som sier
+#   "følg boka" — avklart direkte med Henrik i denne sesjonen. Bør oppdateres i spec-en.
+
+#+begin_chapterorientationbox
+
+*Grunnlag som brukes:*
+- [[#nash-forhandlinger][Nash-forhandlinger]]
+- [[#asymmetrisk-info][Asymmetrisk informasjon]]
+- [[#nka][Velferd, effektivitet og nytte-kostnadsanalyse]]
+- [[#rettslige-insentiver][Rettslige insentiver]]
+
+*Læringsmål:*
+forstå hvilke faktorer som påvirker forliksforhandlinger og hva som kan forklare at ikke alle tvister ender i forlik.
+
+#+end_chapterorientationbox
+
+*Typer spørsmål du bør kunne svare på*
+
+#+begin_questionblock
+
+- Hvordan påvirker ulike faktorer det sannsynlige utfallet av forliksforhandlinger?
+- Hva gjør at partene likevel går til sak, selv når et forlik ville tjent dem begge?
+
+#+end_questionblock
+
+#+ATTR_HTML: :data-activation-id fs-1 :data-activation-type radio
+#+begin_activationquestion
+#+QUESTION: Hvorfor finnes det nesten alltid et forlik som begge parter foretrekker framfor rettssak?
+
+#+OPTION: a
+Fordi den ene parten alltid vet at den vil tape
+
+#+OPTION: b :correct t
+Fordi en rettssak brenner ressurser (saksomkostninger); et forlik sparer dem, og de sparte kostnadene er et overskudd partene kan dele
+
+#+OPTION: c
+Fordi domstolene pålegger partene å forlike
+
+#+OPTION: d
+Fordi partene alltid er enige om hvem som bør vinne
+
+#+CORRECT_EXPLANATION:
+Riktig. En rettssak er samfunnsøkonomisk kostbar: advokater og tid går med uansett
+hvem som vinner. Et forlik gjør de samme verdiene tilgjengelige uten å brenne dem, og
+den besparelsen er et overskudd i Kaldor-Hicks-forstand som partene kan dele. Derfor
+finnes det nesten alltid et forlik begge foretrekker framfor retten.
+
+#+INCORRECT_EXPLANATION:
+Ikke helt. Nøkkelen er at en rettssak koster reelle ressurser (saksomkostninger) som
+et forlik sparer. Den besparelsen er et overskudd partene kan dele – derfor finnes det
+nesten alltid et forlik begge foretrekker framfor retten.
+#+end_activationquestion
+
+De færreste tvister ender i retten. Å føre en sak er dyrt og usikkert, og som oftest
+blir partene enige om et forlik i stedet. Dette kapitlet bruker forventet verdi og
+[[#nash-forhandlinger][Nash-forhandlinger]] til å svare på to spørsmål: hvor stort et
+forlik blir, og hvorfor noen saker likevel havner for retten.
+
+*** Forliksrommet: forventet verdi av en sak
+
+En forliksforhandling er en forhandling som alle andre, og vi analyserer den med
+verktøyet fra [[#nash-forhandlinger][Nash-forhandlinger]]. Hver parts *trusselpunkt* –
+alternativet til å bli enige – er å la domstolen avgjøre saken. For å vite hva partene
+er villige til å godta, må vi derfor først regne ut hva en rettssak er verdt for hver av
+dem: den forventede verdien av å gå til sak.
+
+#+ATTR_HTML: :data-title Marte og Peder: lønner det seg å saksøke?
+#+begin_examplebox
+Peder har lånt Martes bil og påført den en skade verdt \(150\,000\), men nekter å
+betale. Marte vurderer å saksøke ham. Begge vet at sannsynligheten for at Marte vinner
+i retten er \(70\,\%\). Hver parts saksomkostninger er \(16\,000\), og etter norsk
+hovedregel betaler taperen begge parters omkostninger, altså \(32\,000\).
+
+#+begin_export html
+<svg viewBox="0 0 860 340" role="img" aria-label="Spilltre: Marte velger å saksøke eller ikke, deretter avgjør domstolen"
+     style="width:100%;height:auto;font-family:inherit;font-size:16px">
+  <!-- branches -->
+  <line x1="60" y1="175" x2="380" y2="75"  stroke="#555"    stroke-width="2.4"/>
+  <line x1="60" y1="175" x2="380" y2="255" stroke="#0f9d78" stroke-width="3.4"/>
+  <line x1="380" y1="255" x2="690" y2="195" stroke="#555" stroke-width="2.4"/>
+  <line x1="380" y1="255" x2="690" y2="305" stroke="#555" stroke-width="2.4"/>
+  <!-- branch labels (white background so they don't sit on the strokes) -->
+  <g text-anchor="middle" fill="#222">
+    <rect x="168" y="112" width="96"  height="24" fill="#fff"/>
+    <text x="216" y="129">Ikke søke</text>
+    <rect x="176" y="203" width="72"  height="24" fill="#fff"/>
+    <text x="212" y="220" fill="#0b7a5e">Søke</text>
+    <rect x="470" y="205" width="176" height="24" fill="#fff"/>
+    <text x="558" y="222">Marte vinner (70 %)</text>
+    <rect x="470" y="278" width="172" height="24" fill="#fff"/>
+    <text x="556" y="295">Marte taper (30 %)</text>
+  </g>
+  <!-- decision node (Marte), chance node (domstol), leaves -->
+  <circle cx="60"  cy="175" r="6" fill="#222"/>
+  <circle cx="380" cy="255" r="7" fill="#fff" stroke="#555" stroke-width="2.4"/>
+  <circle cx="380" cy="75"  r="4" fill="#555"/>
+  <circle cx="690" cy="195" r="4" fill="#555"/>
+  <circle cx="690" cy="305" r="4" fill="#555"/>
+  <!-- node labels -->
+  <text x="60"  y="157" text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Marte</text>
+  <text x="380" y="285" text-anchor="middle" fill="#12508f" font-weight="700" font-size="17">Domstol</text>
+  <!-- payoffs -->
+  <text x="398" y="69"  fill="#222">(0, 0)</text>
+  <text x="705" y="190" fill="#222">(150 000, −182 000)</text>
+  <text x="705" y="311" fill="#222">(−32 000, 0)</text>
+</svg>
+#+end_export
+
+#+ATTR_HTML: :class caption
+Utfall oppgis som (Marte, Peder), i kroner. Den grønne grenen er Martes beste valg
+(å saksøke); selve domsutfallet er tilfeldig, med \(70\,\%\) for at Marte vinner.
+
+*Martes forventede verdi av å saksøke.* Vinner hun (\(70\,\%\)), får hun \(150\,000\)
+i erstatning, og Peder dekker omkostningene. Taper hun (\(30\,\%\)), må hun betale
+begge parters omkostninger, \(32\,000\):
+\[ 0{,}70 \times 150\,000 - 0{,}30 \times 32\,000 = 105\,000 - 9\,600 = 95\,400. \]
+Forventet verdi er positiv, så Marte bør saksøke.
+
+*Peders forventede kostnad ved rettssak.* Med \(70\,\%\) sannsynlighet må han betale
+erstatningen på \(150\,000\), og med samme sannsynlighet taper han og dekker begge
+parters omkostninger:
+\[ 0{,}70 \times 150\,000 + 0{,}70 \times 32\,000 = 105\,000 + 22\,400 = 127\,400. \]
+Det er billigere enn å betale kravet på \(150\,000\) direkte, så Peder vil heller la
+saken gå til retten enn å innfri kravet fullt ut.
+
+Disse to tallene er partenes trusselpunkter, og de avgrenser forliksrommet:
+\([95\,400,\ 127\,400]\). Marte godtar ikke mindre enn \(95\,400\), og Peder gir ikke
+mer enn \(127\,400\). Bredden er \(127\,400 - 95\,400 = 32\,000\) – nøyaktig de samlede
+saksomkostningene. Nash-forhandlinger deler dette overskuddet likt, så forliket lander
+på midten: \((95\,400 + 127\,400)/2 = 111\,400\).
+#+end_examplebox
+
+De to forventede verdiene er partenes *trusselpunkter*, og de avgrenser *forliksrommet*.
+Saksøkeren godtar ikke et forlik som gir mindre enn hun forventer å få i retten; den
+saksøkte betaler ikke mer enn han forventer å tape. Ethvert beløp mellom de to
+trusselpunktene gjør begge minst like godt stilt som en rettssak. Hvor i rommet ender
+partene? Vi bruker Nash-antakelsen fra [[#nash-forhandlinger][Nash-forhandlinger]]: de
+møtes på midten.
+
+#+begin_export html
+<svg viewBox="0 0 760 210" role="img" aria-label="Forliksrommet mellom partenes trusselpunkter, med Nash-midtpunktet"
+     style="width:100%;height:auto;font-family:inherit;font-size:16px">
+  <!-- forliksrom (skravert bånd mellom trusselpunktene) -->
+  <rect x="150" y="105" width="460" height="20" fill="#e3f3ee"/>
+  <!-- akse -->
+  <line x1="150" y1="115" x2="610" y2="115" stroke="#555" stroke-width="2.4"/>
+  <!-- trusselpunkt-markører (endene) -->
+  <line x1="150" y1="100" x2="150" y2="130" stroke="#555" stroke-width="2.4"/>
+  <line x1="610" y1="100" x2="610" y2="130" stroke="#555" stroke-width="2.4"/>
+  <!-- midtpunkt (Nash) -->
+  <line x1="380" y1="95" x2="380" y2="135" stroke="#0f9d78" stroke-width="3.4"/>
+  <circle cx="380" cy="115" r="6" fill="#0f9d78"/>
+  <!-- topptekst -->
+  <text x="380" y="46" text-anchor="middle" fill="#222" font-size="15">Forliksrommet – overskuddet er de sparte saksomkostningene</text>
+  <text x="380" y="86" text-anchor="middle" fill="#0b7a5e" font-weight="700">Nash: møtes på midten</text>
+  <!-- beskrivende etiketter -->
+  <g text-anchor="middle" fill="#555" font-size="14">
+    <text x="150" y="152">Saksøkers trusselpunkt:</text>
+    <text x="150" y="168">forventet verdi av sak</text>
+    <text x="610" y="152">Saksøktes trusselpunkt:</text>
+    <text x="610" y="168">forventet kostnad ved sak</text>
+  </g>
+</svg>
+#+end_export
+
+#+ATTR_HTML: :class caption
+Forliksrommet ligger mellom saksøkerens forventede verdi av saken og den saksøktes
+forventede kostnad. Nash-forhandlinger antar at partene deler overskuddet – de sparte
+saksomkostningene – likt og lander på midten.
+
+Legg merke til at bredden på forliksrommet er nøyaktig de samlede saksomkostningene.
+Det er ingen tilfeldighet. En rettssak er samfunnsøkonomisk kostbar: uansett hvem som
+vinner, brukes ressurser på å føre saken. Et forlik gjør de samme verdiene
+tilgjengelige uten å brenne dem opp, og er dermed en Kaldor-Hicks-forbedring (se
+[[#nka][Velferd, effektivitet og nytte-kostnadsanalyse]]). Fordi domstolsbehandling er
+dyr, finnes det alltid et forlik som begge foretrekker framfor retten – uansett hvor høy
+sannsynligheten for å vinne er, hvor stor tvistesummen er, eller hvor store omkostningene
+er. De sparte kostnadene er overskuddet partene kan dele.
+
+*** Hva påvirker utfallet av forliksforhandlinger
+
+Utfallet av en forliksforhandling har to sider: hvor et eventuelt forlik lander, og om
+partene i det hele tatt blir enige. Begge avhenger av partenes trusselpunkter – verdien
+hver part legger på alternativet, en rettssak. Nedenfor samler vi faktorene du bør kunne
+drøfte: sannsynligheten for å vinne, tvistesummen og saksomkostningene bestemmer den
+forventede verdien av en rettssak og dermed forliksbeløpet; partenes preferanser
+forklarer hvorfor den *subjektive* verdien kan avvike fra den forventede.
+
+*Sannsynligheten for å vinne og tvistesummen.* En høyere vinnersannsynlighet eller en
+større tvistesum løfter begge trusselpunktene og skyver forliket i favør av saksøkeren.
+Det er den samme mekanikken som i [[#nash-forhandlinger][Nash-forhandlinger]]:
+trusselpunktene bestemmer delingen.
+
+*Saksomkostningene – og hvem som betaler dem.* Jo dyrere en rettssak er, desto mer er
+det å spare på å forlike. Både størrelsen og fordelingen virker. Hver parts egne
+kostnader teller hver sin vei: høyere kostnader for den *saksøkte* løfter hans forventede
+kostnad ved sak og trekker forliket opp, mens høyere kostnader for *saksøkeren* trekker
+det ned. Også regelen for hvem som betaler flytter forliket: under den norske hovedregelen
+– taper betaler begge parters omkostninger – blir en rettssak i forventning billig for
+den som tror den vil vinne, og dyr for den som tror den vil tape, og det styrker
+forhandlingsposisjonen til parten med den sterke saken. Under den amerikanske regelen,
+der hver part uansett bærer sine egne omkostninger, forsvinner denne effekten.
+Kostnadsreglene er dermed et av de viktigste håndtakene rettssystemet har – det utvikles
+videre i eksamensoppgaven nedenfor og i [[#sivilprosess-insentiver][Sivilprosess og
+insentiver]].
+
+*Partenes preferanser.* Så langt har vi sammenlignet forventede kroneverdier, som om
+begge var risikonøytrale. I praksis handler hver part ut fra sin egen *subjektive* verdi
+av en rettssak, og den kan avvike fra den forventede av flere grunner:
+- *Risikoaversjon.* En rettssak er usikker. En risikoavers part teller selve usikkerheten
+  som en kostnad og strekker seg lenger for å forlike – en saksøkt som i verste fall
+  risikerer et langt større tap enn den forventede kostnaden, godtar da et høyere forlik.
+- *Tidspreferanser.* En utålmodig part verdsetter et raskt oppgjør og godtar et dårligere
+  forlik for å slippe å vente på en dom som kan ligge år fram i tid.
+- *Omdømme.* Et rykte for å stå hardt på kravene sine kan være verdt mye i framtidige
+  forhandlinger, og kan få en part til å kreve mer – eller til å gå til sak framfor å gi
+  seg (se [[#omdomme][Omdømme og gjentatte spill]]).
+- *Psykologiske forhold.* Stress og belastning ved en rettssak trekker mot forlik, mens
+  et ønske om «oppreisning» kan trekke motsatt vei.
+Disse preferansene er ofte *private*: en part kjenner sin egen tålmodighet og risikovilje,
+men kan ikke lett overbevise motparten. Det er denne private informasjonen som kan få
+forhandlinger til å bryte sammen, slik neste seksjon viser.
+
+*** Hvorfor havner saker likevel i retten?
+
+Forliksrommet er i teorien aldri tomt: siden en rettssak brenner ressurser, finnes det
+alltid et forlik begge foretrekker. Likevel føres saker. Vi kan ramme inn spørsmålet med
+Coase-teoremet (se [[#hvorfor-kontrakter][Hvorfor kontrakter]]): tenk på retten til å
+saksøke som en rettighet saksøkeren kan «selge» til den saksøkte – et forlik er at den
+saksøkte betaler for at saksøkeren avstår fra søksmålet. Med lave transaksjonskostnader og
+en omsettelig rettighet ville partene alltid forhandle seg fram til forlik, det effektive
+utfallet, og ingen sak gikk til retten. At saker likevel føres, må derfor skyldes enten
+*høye transaksjonskostnader* – forhandlingen bryter sammen, ofte på grunn av asymmetrisk
+informasjon – eller at *rettigheten ikke kan omsettes*. Vi går gjennom de viktigste
+kandidatene.
+
+#+ATTR_HTML: :data-title Den samme gåten som krig
+#+begin_intuitionbox
+Om et forlik alltid finnes, hvorfor havner noen saker likevel i retten? Det er samme
+gåte som hvorfor kriger oppstår. Krig er enormt kostbart, og uansett hvordan styrke-
+forholdet er, finnes det i prinsippet alltid en fredsavtale som begge sider foretrekker
+framfor å slåss. Likevel utkjempes kriger. Både rettssaken og krigen er utfall der
+partene brenner ressurser de kunne ha delt – og forklaringen på at det skjer, ligger
+ikke i regnestykket over, men i det som får forhandlinger til å bryte sammen.
+#+end_intuitionbox
+
+*Ulik optimisme – og hvorfor det ikke er nok.* Den mest nærliggende forklaringen er at
+partene er ulikt optimistiske. Tror saksøkeren at hun vinner med stor sannsynlighet,
+mens den saksøkte tror det motsatte, krever saksøkeren mer enn den saksøkte er villig
+til å gi. Forliksrommet lukkes, og saken går til retten. Det gjennomgåtte eksemplet
+«[[#worked-examples-forlik-soksmaal][Når optimisme lukker forliksrommet]]» viser hvordan.
+Problemet er at forklaringen ikke er holdbar. Bygger saksøkerens optimisme på noe konkret
+– et bevis eller en presedens motparten ikke kjenner til – har hun et *insentiv til å
+dele* den informasjonen: deler hun den, blir den saksøkte også mer pessimistisk på egne
+vegne og villig til å betale mer i forlik. Å overbevise motparten om at man har en sterk
+sak er verdt penger ved forhandlingsbordet, slik det gjennomgåtte eksemplet
+«[[#worked-examples-forlik-soksmaal][Når informasjon deles, åpner rommet seg]]» viser. Poenget er generelt: dreier uenigheten seg om
+*fakta* som lar seg dokumentere, har begge parter insentiv til å legge fram det som taler
+i deres favør, helt til den gjenstående uenigheten er for liten til å begrunne en kostbar
+rettssak. Ulik optimisme om sakens objektive styrke er derfor ikke en overbevisende
+forklaring på at saker føres – i hvert fall ikke alene.
+
+*Når asymmetrisk informasjon likevel biter: preferanser.* Asymmetrisk informasjon kan
+likevel lukke forliksrommet, men da må det dreie seg om informasjon som er *vanskelig å
+dele troverdig*. Det klareste tilfellet er partenes egne *preferanser*. Hvor tålmodig en
+part er, hvor godt hun tåler risikoen ved en rettssak, hvor mye en dom er verdt for
+omdømmet hennes – dette kjenner hun selv, men kan ikke uten videre overbevise motparten
+om. Og i motsetning til et dokumenterbart bevis kan en preferanse ikke legges på bordet:
+enhver part har insentiv til å *bløffe* og hevde at hun er tålmodig og uredd, også når
+hun ikke er det. Når motparten vet dette, mister utsagnet sin verdi, og et forlik som
+begge egentlig ville foretrukket, kan gå tapt. Det gjennomgåtte eksemplet
+«[[#worked-examples-forlik-soksmaal][Når preferanser ikke kan deles troverdig]]» viser
+mekanismen. Dette er den samme friksjonen som i vanlige
+prisforhandlinger (se [[#asymmetrisk-info][Asymmetrisk informasjon]]): en kjøper som sier
+«jeg betaler ikke mer enn dette» og en selger som sier «jeg selger ikke for mindre enn
+dette» kan begge bløffe, og forhandlingen kan trekke ut eller bryte sammen selv når en
+avtale ville tjent dem begge. Noen andre former for privat informasjon virker på lignende
+vis. En saksøkt kan for eksempel vite at saksøkeren ikke vil klare å skaffe vitner for
+kravet sitt, men vanskelig bevise at vitnene *ikke* finnes.
+
+*Advokatenes insentiver.* Partene forhandler sjelden alene. Advokater tjener på at saker
+føres, og en advokat kan derfor – bevisst eller ubevisst – råde klienten til å gå til
+retten framfor å forlike, eller la være å formidle informasjon som ville gjort et forlik
+attraktivt. Dette agentproblemet behandles nærmere i [[#advokatmarkedet][Advokatmarkedet]].
+
+*Omdømme.* En part kan til slutt velge retten for å verne sitt *omdømme*. En saksøker som
+alltid forfølger krav, signaliserer at det ikke lønner seg å utnytte henne; en saksøkt som
+aldri gir seg uten kamp, signaliserer at nye krav ikke blir enkle å vinne fram med. Er de
+samlede omdømmegevinstene ved å stå på sitt større enn saksomkostningene, finnes det ikke
+noe forlik begge kan akseptere (se [[#omdomme][Omdømme og gjentatte spill]]).
+
+*Forlik er ikke tillatt.* Noen ganger kan partene ikke fritt bytte bort retten til å
+forfølge kravet. Er forlik forbudt, eller kan ikke rettigheten omsettes, faller
+forhandlingsløsningen bort, og tvisten må avgjøres i retten. Dette er Coase-poenget
+ovenfor sett fra den andre kanten: uten en omsettelig rettighet er det ikke sikkert at
+partene når det effektive utfallet.
+
+*Ønske om rettslig avklaring.* En part kan ha egeninteresse i å få domstolens ord for et
+uavklart juridisk spørsmål – en prinsipiell avgjørelse eller presedens som er verdt mer
+enn den enkelte saken. Da kan retten foretrekkes selv om et forlik ville vært billigere i
+saken isolert sett.
+
+*** Gjennomgåtte eksempler
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: worked-examples-forlik-soksmaal
+:HTML_CONTAINER_CLASS: structural-section worked-examples-section
+:END:
+
+#+ATTR_HTML: :data-title Når optimisme lukker forliksrommet
+#+begin_workedexample
+Vi bruker samme sak – Peder skylder Marte \(150\,000\), saksomkostningene er
+\(32\,000\) for taperen – men nå er partene uenige om hvem som vinner. Marte er
+optimistisk og tror hun vinner med \(90\,\%\) sannsynlighet. Peder er like optimistisk
+den andre veien og tror at Marte bare vinner med \(10\,\%\).
+
+*Martes trusselpunkt (det laveste hun godtar).*
+\[ 0{,}90 \times 150\,000 - 0{,}10 \times 32\,000 = 135\,000 - 3\,200 = 131\,800. \]
+
+*Peders trusselpunkt (det høyeste han betaler).* Med \(10\,\%\) for at han taper, må
+han da betale erstatningen og begge omkostninger, \(150\,000 + 32\,000 = 182\,000\):
+\[ 0{,}10 \times 182\,000 = 18\,200. \]
+
+Marte krever altså minst \(131\,800\), mens Peder maksimalt vil gi \(18\,200\). Det
+finnes ikke noe beløp begge godtar: forliksrommet er tomt. Hver part tror den vil
+vinne, så begge foretrekker retten – og saken må avgjøres der, selv om en rettssak
+brenner \(32\,000\) som et forlik kunne ha spart. Optimismen alene, uten noen annen
+friksjon, er nok til å sende saken for retten.
+
+*En avklaring om forhandlingskostnader.* Å forhandle koster også noe – tid og
+rådgivning. Vi teller ikke slike forhandlingskostnader med når vi vurderer om et
+tilbud skal godtas: når partene sitter med et tilbud på bordet, er de kostnadene
+allerede påløpt, og en rasjonell part ser bort fra kostnader som uansett er brukt.
+Forhandlingskostnader hører snarere hjemme i vurderingen av om
+det er verdt å gå inn i forhandlinger i det hele tatt.
+#+end_workedexample
+
+#+ATTR_HTML: :data-title Når informasjon deles, åpner rommet seg
+#+begin_workedexample
+Marte var optimistisk fordi hun kjente til et bevis Peder ikke var klar over. Anta at
+hun legger det fram, og at Peder blir overbevist: nå er også han enig i at Marte vinner
+med \(90\,\%\) sannsynlighet. Trusselpunktene blir da:
+
+*Marte (det laveste hun godtar).*
+\[ 0{,}90 \times 150\,000 - 0{,}10 \times 32\,000 = 131\,800. \]
+
+*Peder (det høyeste han betaler).* Taper han (sannsynlighet \(0{,}90\)), dekker han
+erstatning og begge omkostninger, \(150\,000 + 32\,000 = 182\,000\):
+\[ 0{,}90 \times 182\,000 = 163\,800. \]
+
+Nå er forliksrommet \([131\,800,\ 163\,800]\) langt fra tomt, og Nash-forliket lander på
+\((131\,800 + 163\,800)/2 = 147\,800\). Ved å dele informasjonen får Marte \(147\,800\),
+mot \(131\,800\) om hun går til retten. Hun er altså *bedre tjent med å dele* det som
+gjør henne optimistisk. Derfor er ulik optimisme om dokumenterbare fakta en skjør
+forklaring på søksmål: den informerte parten vil som regel avsløre informasjonen frivillig.
+#+end_workedexample
+
+#+ATTR_HTML: :data-title Når preferanser ikke kan deles troverdig
+#+begin_workedexample
+Nå er partene enige om fakta – begge tror Marte vinner med \(70\,\%\), så Peders
+forventede kostnad er \(127\,400\) som før. Det Peder ikke vet, er hvor *tålmodig* Marte
+er. En tålmodig Marte verdsetter søksmålet til \(95\,400\); en utålmodig Marte, som helst
+vil ha pengene raskt, verdsetter det bare til \(50\,000\). Nash-forliket avhenger av
+typen:
+\[ \text{tålmodig:}\ (95\,400 + 127\,400)/2 = 111\,400, \qquad
+   \text{utålmodig:}\ (50\,000 + 127\,400)/2 = 88\,700. \]
+
+En tålmodig Marte vil gjerne overbevise Peder om at hun er tålmodig, for da gir han seg
+nærmere \(111\,400\). Problemet er at hun ikke kan si det troverdig: en *utålmodig* Marte
+ville hevdet nøyaktig det samme for å presse prisen opp. Peder vet dette og tror på en
+bløff:
+
+- /Marte:/ «Jeg er svært tålmodig og avslår ethvert tilbud under \(95\,400\).»
+- /Peder:/ «Det tror jeg ikke på – mitt siste tilbud er \(50\,000\).»
+
+Er Marte faktisk utålmodig, godtar hun \(50\,000\). Men er hun faktisk tålmodig, avslår
+hun – og saken går til retten. Fordi preferanser ikke kan dokumenteres slik et bevis kan,
+bryter forhandlingen noen ganger sammen selv når et forlik ville tjent begge. Dette er
+den samme dynamikken som når en kjøper og en selger står for langt fra hverandre i en
+prisforhandling og handelen glipper.
+#+end_workedexample
+
+*** Hovedpoeng
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: takeaways-forlik-soksmaal
+:HTML_CONTAINER_CLASS: structural-section takeaways-section
+:END:
+- Hver parts alternativ til forlik er en rettssak. Regn derfor først ut forventet
+  verdi av saken for hver part – det er partenes trusselpunkter.
+- Forliksrommet ligger mellom saksøkerens forventede verdi og saksøktes forventede
+  kostnad. Nash-forhandlinger antar at partene møtes på midten.
+- Bredden på rommet er de sparte saksomkostningene. Fordi en rettssak er
+  Kaldor-Hicks-ineffektiv, finnes det nesten alltid et forlik begge foretrekker.
+- Utfallet avhenger av sannsynligheten for å vinne, tvistesummen og saksomkostningene
+  (inkludert hvem som betaler dem), og av partenes preferanser – risikoaversjon,
+  tidspreferanser og omdømme – som skiller den subjektive verdien av en sak fra den
+  forventede.
+- Ulik optimisme om sakens objektive styrke er likevel en skjør forklaring på søksmål:
+  har en part dokumenterbar informasjon, lønner det seg å dele den for å få et bedre
+  forlik.
+- At saker likevel føres, skyldes en friksjon som hindrer forlik: asymmetrisk informasjon
+  som ikke kan deles troverdig (særlig om partenes *preferanser*), advokaters insentiver,
+  omdømmehensyn, eller at forlik ikke er tillatt.
+
+*** Eksamensoppgaver
+:PROPERTIES:
+:UNNUMBERED: t
+:CUSTOM_ID: exam-questions-forlik-soksmaal
+:HTML_CONTAINER_CLASS: structural-section exam-questions-section
+:END:
+
+#+ATTR_HTML: :data-question-id forlik-soksmaal-eq1
+#+begin_examquestion
+#+EXAM_TITLE: Patenttroll (Eksamensøving 10)
+#+PROPERTY: chapter 17
+#+PROPERTY: source Eksamensøving 10
+#+PROPERTY: release 2026-12-01
+#+PROPERTY: oving patenttroll
+#+INCLUDE: "../../assignments/questions/.gen/patenttroll.question.org"
+#+begin_goodanswer
+#+INCLUDE: "../../assignments/questions/.gen/patenttroll.goodanswer.org"
+#+end_goodanswer
+#+begin_examplesolution
+#+INCLUDE: "../../assignments/questions/.gen/patenttroll.examplesolution.org"
+#+end_examplesolution
+#+end_examquestion
+
+#+ATTR_HTML: :data-question-id forlik-soksmaal-eq2
+#+begin_examquestion
+#+EXAM_TITLE: Husleietvistutvalget: en billigere tvisteløsning
+#+PROPERTY: chapter 17
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 25
+#+PROPERTY: release 2026-09-01
+
+Utleieren kan nekte å betale tilbake depositumet dersom han mener at leietakeren har påført skade
+på boligen. Leietakeren kan da klage saken inn for Husleietvistutvalget – en ordning som er
+rimelig, skriftlig og langt enklere og raskere enn en rettssak, og dermed billigere for partene.
+Forklar, ved hjelp av økonomisk teori, hvordan et slikt forenklet system kan påvirke utfallet av
+tvister mellom utleiere og leietakere, sammenlignet med om leietakeren måtte saksøke utleieren i
+domstolene.
+
+#+begin_goodanswer
+Et godt svar bruker teorien om sivilprosess: lavere saksomkostninger gjør en trussel om å
+forfølge kravet troverdig der den ellers ikke ville vært det, og forskyver forliksrommet. Med
+tall bør svaret vise at den forventede verdien av å gå til domstolen kan være negativ (så
+trusselen ikke biter), mens den er positiv i nemnda – og drøfte hvordan billigere prosess flytter
+Nash-forliket. Et sterkt svar trekker inn risikoaversjon, tålmodighet og en profesjonell utleiers
+omdømmeinsentiv, som gjør nettovirkningen tvetydig.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker den økonomiske teorien om søksmål og forlik. En trussel om å forfølge kravet biter bare
+hvis den er troverdig – det vil si hvis den forventede verdien av å gjøre det er positiv.
+
+*Troverdig trussel.* Leietakeren krever \(30\,000\) tilbake og vinner med sannsynlighet \(0{,}6\).
+Taperen dekker begge parters kostnader.
+- I domstolen (kostnad \(25\,000\) per part): \(30\,000\times 0{,}6 - 50\,000\times 0{,}4 =
+  -2\,000\). Negativt – trusselen er ikke troverdig, og utleieren kan ignorere den.
+- I nemnda (kostnad \(6\,000\) per part): \(30\,000\times 0{,}6 - 12\,000\times 0{,}4 =
+  13\,200\). Positivt – nå er trusselen troverdig, og utleieren har grunn til å søke forlik.
+
+Den billige ordningen gir altså flere leietakere en reell mulighet til å få prøvd saken, særlig når
+tvistesummen er lav og vinnersjansen moderat.
+
+*Forliksbeløpet.* Anta i stedet at leietakeren vinner med sannsynlighet \(0{,}8\), så trusselen biter
+i begge fora. Nash-forliket ligger midt i forliksrommet:
+- Domstol: leietakeren godtar minst \(30\,000\times 0{,}8 - 50\,000\times 0{,}2 = 14\,000\); utleieren
+  betaler høyst \(30\,000\times 0{,}8 + 50\,000\times 0{,}8 = 64\,000\); midtpunkt \(39\,000\).
+- Nemnd: leietakeren godtar minst \(21\,600\); utleieren betaler høyst \(33\,600\); midtpunkt \(27\,600\).
+
+Isolert gir altså den dyrere domstolen et høyere forlik for leietakeren: taperen betaler
+saksomkostningene, og siden leietakeren vinner mer enn halvparten av tiden, forskyver de høye
+kostnadene forhandlingen i leietakerens favør.
+
+*Nyanser.* Leietakeren er trolig mer risikoavers og mer utålmodig enn en profesjonell utleier, og en
+utleier med mange utleieforhold kan ha et omdømmeinsentiv til å stå hardt for å avskrekke andre
+leietakere. Tas dette med, kan den billige nemnda likevel gi leietakeren et bedre utfall enn
+domstolen, slik at nettovirkningen er teoretisk tvetydig.
+#+end_examplesolution
+#+end_examquestion
+
+
+#+ATTR_HTML: :data-question-id forlik-soksmaal-eq3
+#+begin_examquestion
+#+EXAM_TITLE: Bør konkurransetilsynet inngå forlik?
+#+PROPERTY: chapter 17
+#+PROPERTY: source Øvingsbank
+#+PROPERTY: points 25
+#+PROPERTY: release 2026-11-25
+
+Tre store sementprodusenter har i flere år drevet et ulovlig prissamarbeid, og
+Konkurransetilsynet har nå avdekket det. En ny ordning gir tilsynet adgang til å inngå
+forlik: selskapene innrømmer samarbeidet og betaler et redusert gebyr, mot at saken
+avsluttes raskt og uten en lang og usikker prosess i domstolene. Noen i tilsynet er
+likevel bekymret for at en slik ordning lar selskapene slippe for billig unna. Bør
+tilsynet ta i bruk denne formen for forlik? Diskuter ved hjelp av økonomisk teori.
+
+#+begin_goodanswer
+Et godt svar bruker [[#nash-forhandlinger][Nash-forhandlinger]] om forliket, supplert med [[#nka][nytte-kostnadsanalyse]] og [[#rettslige-insentiver][rettslige insentiver]]. Det ser at selskapene bare godtar et forlik som er billigere enn en rettssak, så det forlikte gebyret – og dermed avskrekkingen – blir lavere: bekymringen er reell. Men forlik sparer reelle samfunnskostnader, og frigjorte ressurser kan heve oppdagelsen i andre saker. Et sterkt svar ser at omdømmeeffekter gir tilsynet en sterk forhandlingsposisjon som kan begrense avskrekkingstapet.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi analyserer forliket med [[#nash-forhandlinger][Nash-forhandlinger]] og vurderer avskrekkingen med [[#nka][nytte-kostnadsanalyse]] og teorien om [[#rettslige-insentiver][rettslige insentiver]].
+
+La oss anta at saken går til domstolen: tilsynet vinner fram med 70 % sjanse, det fulle gebyret er da 120, og hver side har advokatkostnader på 15. I Norge bærer den tapende parten begge sidenes saksomkostninger. Taper selskapet (70 %), betaler det både gebyret 120 og begge advokatregningene 30; vinner det (30 %), betaler det ingenting. Selskapets forventede kostnad ved å prosedere er dermed \(0{,}7 \cdot (120 + 30) = 105\), mens tilsynets forventede netto er \(0{,}7 \cdot 120 - 0{,}3 \cdot 30 = 75\) (gebyret i 70 % av tilfellene, minus saksomkostninger i de 30 % tilsynet taper).[fn::Her antar vi at nytten av en rettssak for tilsynet er det forventede gebyret det krever inn, minus egne saksomkostninger. I virkeligheten beholder ikke tilsynet gebyret, og bør dessuten opptre på vegne av samfunnet og maksimere den samlede samfunnsnytten. Konklusjonene i analysen blir kvalitativt de samme under en slik forutsetning, men dette ventes ikke drøftet av studentene.] Et selskap betaler aldri mer enn 105 for et forlik, og tilsynet godtar aldri mindre enn 75. Under Nash-forhandlinger blir forliket \((75 + 105)/2 = 90\).
+
+*Bekymringen er reell.* Selskapet går fra en forventet byrde på 105 (rettssak) til 90 (forlik) – derfor godtar det forliket. Avskrekking av framtidige karteller hviler på kostnadene ved å bli tatt, så når forlik blir normen, faller avskrekkingen fra 105 til 90. Det finnes ingen vei utenom: at selskapet /velger/ forlik, betyr at forliket er mildere enn rettssaken. Bekymringen er altså korrekt.
+
+*Gevinsten ved forlik er sparte ressurser.* Forliket sparer de 30 i advokatkostnader på begge sider – reelle ressurser som ellers ville gått tapt for samfunnet. Betalingen av forliksbeløpet er bare en overføring fra selskapet til staten, som kan bruke pengene på noe produktivt.
+
+*Frigjorte ressurser hever oppdagelsen hos andre.* Ressursene tilsynet sparer ved å slippe en lang sak, kan brukes til å etterforske flere karteller. Det hever oppdagelsessannsynligheten for /resten/ av markedet, så samlet avskrekking kan stige selv om straffen i denne saken falt.
+
+*Omdømme.* Utfallet av forliksforhandlingene påvirkes av omdømmeinsentiver. Begge sider kan ønske et omdømme for å være tøffe: tilsynet for at framtidige karteller skal vente høye forlik og dermed avskrekkes mer, selskapet for ikke å framstå som et lett bytte tilsynet kan presse billig i senere saker. Omdømme er i spill her fordi forliksvedtakene er offentlige. Men omdømme teller bare for den som har mange framtidige saker, og der er tilsynet – som møter mange karteller – langt sterkere stilt enn det enkelte selskap, som gjerne møter tilsynet bare én gang. Tilsynet har derfor de sterkeste omdømmeinsentivene, og det styrker forhandlingsposisjonen: å føre saken for retten gir en tilleggsgevinst for tilsynet utover pengeverdien – avskrekking av framtidige karteller gjennom omdømmet. Verdsetter vi denne omdømmegevinsten til \(K\), blir tilsynets reservasjonsverdi \(75 + K\) og forliket \((105 + 75 + K)/2 = 90 + K/2\). Omdømmeinsentivene setter altså tilsynet i en sterk forhandlingsposisjon, så ulempen ved å bruke forlik blir mindre enn den først så ut til.
+
+*Konklusjon.* Ja, tilsynet bør ta i bruk forliksordningen: den sparer reelle prosesskostnader og frigjør ressurser som hever oppdagelsen i andre saker. Bekymringen stemmer likevel på ett punkt – forlik senker straffen på det forlikte selskapet – så ordningen bør pares med et omdømme for ikke å gå med på lave forlik og med at frigjorte ressurser faktisk brukes på oppdagelse.
+#+end_examplesolution
+#+end_examquestion

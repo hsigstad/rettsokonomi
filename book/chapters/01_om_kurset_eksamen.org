@@ -1,0 +1,119 @@
+** Om kurset og eksamen
+:PROPERTIES:
+:CUSTOM_ID: om-kurset
+:END:
+
+Denne boka er leseressursen i kurset. Den dekker alt som undervises og
+prøves til eksamen, og du kan forberede deg til eksamen ut fra den alene.
+
+Slides, bearbeidede forelesningstranskripsjoner og Gemini Notebook-kildefiler ligger på
+[[./][kursnettsiden]]. Videoopptak av forelesningene
+finner du på Forelesningsopptak-siden i Canvas;
+kunngjøringer legges også på Canvas.
+
+Kurset lærer deg å tenke om rettsregler ved hjelp av økonomisk resonnering. Målet er
+ikke å pugge juridisk doktrine eller gjengi lærebokargumenter, men å lære en
+overførbar ferdighet: å analysere juridiske og forretningsmessige problemer på en
+strukturert, gjennomsiktig og overbevisende måte.
+
+*** Hva rettsøkonomi er
+
+Samfunnsøkonomi studerer to ting: hvordan folk oppfører seg når de svarer på
+insentiver og markeder, og hva som gjør samfunnet /bedre/ stilt. Rettsøkonomi bruker
+denne verktøykassa på loven. Den stiller to slags spørsmål:
+
+- Et *positivt* spørsmål: hvordan påvirker en rettsregel atferd og markeder? Dette er
+  et spørsmål om årsak og virkning, uavhengig av hva vi måtte mene om regelen.
+- Et *normativt* spørsmål: hvilke rettsregler er /gode/? Her trenger vi et mål på hva
+  «god» betyr – det målet innføres i [[#nka][Velferd, effektivitet og
+  nytte-kostnadsanalyse]].
+
+Et enkelt eksempel viser skillet. En syklist vil krysse veien i et gangfelt. Etter
+dagens regler har ikke bilen vikeplikt for en syklist som blir sittende på sykkelen –
+bare for fotgjengere. Det /positive/ spørsmålet er hvordan regelen former atferd:
+uten vikeplikt får syklisten et insentiv til å gå av og trille sykkelen over, for da
+må bilen vike. Det /normative/ spørsmålet er om dette er en god regel. En regel med
+vikeplikt kunne spart begge for tid – syklisten slipper å gå av, og bilen venter
+kortere – altså en samlet gevinst. (Det finnes riktignok også gode argumenter /for/
+dagens regel, for eksempel hensynet til trafikksikkerhet; svaret er ikke opplagt, og
+det er selve poenget.) Kurset holder disse to spørsmålene fra hverandre og gir deg
+verktøy til å svare på begge.
+
+Kurset bruker enkle økonomiske modeller som forenklende verktøy, ikke som bokstavelige
+beskrivelser av virkeligheten. Du forventes ikke å bruke formell matematikk; poenget
+er alltid å tydeliggjøre insentiver, ikke å regne avansert.
+
+*** Veikart gjennom kurset
+
+Boka begynner med en liten, fast *verktøykasse* av økonomiske rammeverk under
+[[#grunnlag][Grunnlag]] – blant annet [[#nka][nytte-kostnadsanalyse]], [[#marked][markedsmodellen]],
+[[#rettslige-insentiver][rettslige insentiver]], [[#spillteori][spillteori]],
+[[#asymmetrisk-info][asymmetrisk informasjon]], [[#omdomme][omdømme]] og
+[[#nash-forhandlinger][Nash-forhandlinger]]. De samme få verktøyene brukes om igjen
+gjennom hele kurset.
+
+Resten av boka anvender verktøykassa på tre områder:
+
+- *Strafferett* – når bør noe være straffbart, og hvordan avskrekker man effektivt?
+  Eksempler: narkotikasalg, hvitvasking, korrupsjon.
+- *Kontraktsrett* – hvorfor finnes kontrakter, hvordan bør de utformes, og hvordan
+  driver man forretninger når rettslig håndheving er kostbar? Eksempler: shipping,
+  M&A, forretninger i India.
+- *Sivilprosess* – når er en trussel om søksmål troverdig, hva avgjør forlik, og
+  hvordan virker markedet for advokattjenester?
+
+Casene er /eksempler/ som viser verktøyene i bruk – ikke et pensum du skal pugge. Til
+eksamen møter du nye case, og oppgaven er å velge riktig verktøy og anvende det.
+
+*** Hva eksamen tester
+
+Til eksamen får du realistiske case om kontrakter, regulering, tvister eller
+etterlevelse. Det finnes sjelden ett riktig svar. Det som teller, er om resonnementet
+ditt er klart, godt strukturert og forankret i økonomisk teori.
+
+Du skal vise at du forstår stoffet ved å /anvende/ det. Gode svar:
+
+- bruker konkrete eksempler, helst knyttet direkte til casen;
+- bruker økonomisk teori eksplisitt (for eksempel nytte-kostnadsanalyse, optimal
+  avskrekking eller forhandlingsteori) og forklarer hvorfor den er relevant;
+- gjør forutsetninger tydelige, og forklarer hvordan konklusjonen endres hvis
+  forutsetningene ikke holder;
+- bruker dine egne ord framfor å sitere boka eller slidene;
+- bruker enkle talleksempler når det klargjør logikken.
+
+Å pugge definisjoner eller gjengi standardargumenter er ikke nok.
+
+*** De fem spørsmålstypene
+
+Eksamensoppgavene er case-baserte og ligner tett på eksamensøvingene du får gjennom
+semesteret. De fleste spørsmål faller i én av fem typer:
+
+1. *Hvorfor finnes regelen, og hvilken regel bør vi ha?*
+2. *Hvordan bør en kontrakt eller mekanisme utformes?*
+3. *Når kan du stole på en motpart?*
+4. *Hvordan påvirker en rettsregel et marked?*
+5. *Hva bør du gjøre?* – for eksempel: bør du saksøke, godta et forlik, avdekke
+   hvitvasking eller unngå korrupsjon?
+
+Hver type peker mot bestemte verktøy fra verktøykassa. [[#oppsummering][Oppsummering]]
+går grundigere gjennom hvordan hver spørsmålstype kobles til teorien.
+
+*** Eksamensform
+
+Eksamen er en tre timers individuell skriftlig skoleeksamen i WISEflow. Den er
+/lukket bok/. De eneste tillatte hjelpemidlene er en godkjent eksamenskalkulator,
+en enkel kalkulator og én A4-side med egne notater (håndskrevet eller maskinskrevet;
+begge sider kan brukes). Kurset har ingen innleveringer eller arbeidskrav – all
+øving skjer på eget initiativ gjennom semesteret.
+
+Svarene vurderes ut fra vist forståelse, ikke ut fra om du lander på en bestemt
+konklusjon. Klar struktur, eksplisitt resonnement og riktig bruk av økonomiske
+begreper belønnes. Ulike svar kan få full uttelling så lenge den underliggende
+logikken er god.
+
+*** Hvordan forberede deg
+
+Den beste forberedelsen er å arbeide aktivt med eksamensoppgaver og øve på å
+strukturere klare analyser under tidspress. Bruk eksamensøvingene, tidligere
+eksamener og [[#ki-eksamen][KI-genererte øvingsoppgaver]] som ditt viktigste
+øvingsmateriale.

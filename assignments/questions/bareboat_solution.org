@@ -1,0 +1,68 @@
+#+TITLE: Innleie av tankskip
+#+SUBTITLE: Eksempelsvar
+#+OPTIONS: toc:nil
+#+LATEX_HEADER: \setcounter{secnumdepth}{0}
+#+LATEX_HEADER: \hypersetup{colorlinks=True}
+
+# SINGLE SOURCE: the book (ch. 15) pulls the two blocks below via
+# build/inject_oving.py; the student site renders them as boxes. The question is
+# single-sourced from bareboat.org. Keep sub-points as *bold lead-ins*. Edit HERE.
+
+Bør rederiet ha vedlikeholdsansvaret, og hvem bør bære kostnadene ved ulykker? (Se
+oppgaveteksten.)
+
+#+begin_goodanswer
+Et godt svar bruker minstekostnadsprinsippet: ansvar (for vedlikehold eller for en ulykke)
+bør ligge hos den parten som kan avverge eller bære kostnaden billigst, fordi det gir størst
+samlet kake, og prisen kan så justeres slik at begge tjener på klausulen. Svaret bør forklare
+*hvorfor* – ikke bare navngi prinsippet – og gjerne bruke tall. For vedlikehold: å velte
+ansvaret over på rederen hever leieprisen, så det lønner seg bare om rederen faktisk er
+billigst; siden leietakeren har mannskap om bord, er han oftest billigst på løpende
+vedlikehold, mens strukturelle reparasjoner kan legges på rederen gjennom et tillegg. For
+ulykker: den som *styrer* risikoen bør bære den, slik at han får insentiv til å være
+forsiktig – kollisjoner skyldes gjerne uforsiktig seilas, som leietakeren kontrollerer, mens
+skader fra strukturelle feil ved skipet er rederens domene. Et sterkt svar viser med tall at
+riktig plassert ansvar reduserer de forventede totalkostnadene.
+#+end_goodanswer
+
+#+begin_examplesolution
+Vi bruker minstekostnadsprinsippet: legg ansvaret der det avverges eller bæres billigst, for
+det gjør kaka størst, og prisen kan justeres så begge kommer bedre ut.
+
+*(a) Vedlikehold.* Å gi rederen ansvaret er ikke gratis: rederen vil kreve en høyere leie for
+å ta det på seg. Klausulen lønner seg derfor bare om rederen faktisk er den billigste. Koster
+det løpende vedlikeholdet 100 om leietakeren gjør det, men 200 om rederen gjør det, blir de
+samlede kostnadene lavere om *leietakeren* har ansvaret – han har allerede mannskap om bord.
+I tillegg svekkes insentivene hvis den som bruker skipet slipper vedlikeholdsregningen: da
+brukes skipet mindre skånsomt. *Talleksempel.* Si at leien ville vært 1000 om leietakeren
+tar det løpende vedlikeholdet (kostnad 100 for ham). Flytter klausulen ansvaret til
+rederen, som har kostnad 200, må leien opp til minst 1200 for at rederen skal bære det – og
+leietakeren betaler da 1200, mot de 1000 + 100 = 1100 han ville brukt selv. Ingen
+prisjustering kan gjøre begge bedre stilt, for den samlede kaka er blitt 100 mindre. Ligger
+derimot en *strukturell* reparasjon billigere hos rederen, lønner det seg å legge den dit og
+justere leien tilsvarende. Konklusjonen er at leietakeren normalt bør ha det løpende
+vedlikeholdsansvaret, men at større, strukturelle reparasjoner over et visst nivå kan legges
+på rederen gjennom et tillegg – slik at hver kostnadstype havner hos den som håndterer den
+billigst.
+
+*(b) Ulykker.* En kollisjon skyldes gjerne at skipet føres uforsiktig, og det er leietakeren
+som driver skipet. La forsiktig seilas koste leietakeren om lag 10, men redusere
+sannsynligheten for kollisjon fra 1 % til 0,1 %, der en kollisjon koster 10 000.
+
+- *Leietakeren bærer ansvaret:* det lønner seg å seile forsiktig, for det kutter den
+  forventede kollisjonskostnaden fra 0,01 × 10 000 = 100 til 0,001 × 10 000 = 10. Samlet
+  kostnad blir da om lag 10 + 10 = *20*.
+- *Rederen bærer ansvaret:* rederen kan ikke styre hvordan leietakeren seiler, og leietakeren
+  bærer ikke kostnaden – så han seiler uforsiktig. Sannsynligheten forblir 1 %, og den
+  forventede kostnaden blir 0,01 × 10 000 = *100*.
+
+Kollisjonsansvaret bør altså ligge på *leietakeren*, som fører skipet: det reduserer den
+samlede kostnaden fra 100 til 20, og prisen kan justeres så begge tjener på klausulen.
+Skyldes en ulykke derimot en *strukturell feil* ved skipet, snus konklusjonen – da er det
+rederen som best kan forebygge, og ansvaret bør ligge hos ham. Det er minstekostnads­prinsippet:
+ansvaret til den som billigst kan avverge risikoen.
+# beyond source — bekreft: I den maskinoversatte lec07-transkripsjonen (~[01:05]) er
+# "reder"/"leietaker" enkelte steder byttet om. Fordelingen her (kollisjon → leietaker som
+# fører skipet; strukturell feil → reder) følger av minstekostnadsprinsippet og tallene, men
+# bør dobbeltsjekkes mot løsningsforslaget til Eksamensøving 4 (assignments/4shipping_solution).
+#+end_examplesolution

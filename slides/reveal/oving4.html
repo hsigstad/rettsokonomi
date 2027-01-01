@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksamensøving 4: AML · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css">
+</head>
+<body>
+<!-- Eksamensøving 4, Oppgave 1 (AML). Short in-class deck: question + progressive hints +
+     live polls only. HINTS ONLY: the deck sets up nytte-kostnadsanalyse og teorien om
+     rasjonelle kriminelle, poser det konkrete eksempelet, og stopper før det utregnede
+     svaret — ingen felles gjennomgang, intet eksempelsvar. Modern reveal port of the
+     legacy beamer assignments/2aml_slides.org (Menti-slots → live polls). -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Rettsøkonomi · Eksamensøving 4</div>
+      <h1>AML</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+    </section>
+
+    <section>
+      <h2>Oppgave: AML</h2>
+      <p>Ifølge en studie koster AML <strong>274,1 milliarder dollar</strong> årlig på verdensbasis. Til sammenligning er det anslått at mengden penger som hvitvaskes hvert år ligger mellom <strong>767 og 2 000 milliarder dollar</strong> (UNODC).</p>
+      <p>Ifølge UNODC blir bare <strong>0,2 %</strong> av kriminelle inntekter beslaglagt gjennom AML. Kostnadene til AML er dermed mer enn 100 ganger høyere enn beløpet som beslaglegges.</p>
+      <p>Er de store utgiftene til AML rettferdiggjort? Hvilke faktorer vil være viktige for ditt svar? Diskuter ved bruk av økonomisk teori og gi konkrete eksempler.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov4_teori"></div></section>
+
+    <section>
+      <h2>Hint: Nytte-kostnadsanalyse</h2>
+      <p>En god besvarelse baserer seg gjerne på en <strong>nytte-kostnadsanalyse</strong> og den økonomiske teorien om <strong>rasjonelle kriminelle</strong>.</p>
+      <p>Men alle de fire teoriene kan brukes — også <strong>markedsteori</strong> og <strong>spillteori</strong>.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="ov4_faktorer"></div></section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js"></script>
+<script src="polls.js"></script>
+<script src="poll.js"></script>
+<script src="transcript.js"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();   // adds the "Vis transkript" toggle when the deck has a transcript
+</script>
+</body>
+</html>
