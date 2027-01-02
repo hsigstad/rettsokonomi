@@ -1,0 +1,78 @@
+<svg viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-label="Slektstre for Tata-familien over fem generasjoner. Mange familiemedlemmer ledet virksomheter; fem var konsernsjef (Jamsetji, Dorabji, Saklatwala, J.R.D. og Ratan Tata). Andre roller: R.D. Tata partner i Tata Sons, Sir Ratan direktoer og filantrop, Naval nestleder i Tata Sons, Simone bygde Lakme og Trent, Noel leder Tata Trusts, og fjerde generasjon (Leah, Maya, Neville) leder Taj, Tata Digital og Star Bazaar i dag.">
+<path d="M 430 91 V 112 H 340 V 133" fill="none" stroke="#3a3f4a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 430 91 V 116 H 520 V 141" fill="none" stroke="#3a3f4a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 350 56 C 306 56 244 56 200 56" fill="none" stroke="#9aa0aa" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="275" y="50" text-anchor="middle" font-size="12" fill="#6b7178" font-style="italic">fettere</text>
+<path d="M 510 56 C 554 56 636 56 680 56" fill="none" stroke="#9aa0aa" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="595" y="50" text-anchor="middle" font-size="12" fill="#6b7178" font-style="italic">slektning</text>
+<path d="M 120 83 V 112 H 120 V 141" fill="none" stroke="#3a3f4a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 520 195 V 223 H 470 V 251" fill="none" stroke="#9aa0aa" stroke-width="2" stroke-linejoin="round"/>
+<text x="528" y="227" font-size="12" fill="#6b7178" font-style="italic">adoptert</text>
+<line x1="550" y1="278" x2="620" y2="278" stroke="#3a3f4a" stroke-width="2"/>
+<text x="585" y="272" text-anchor="middle" font-size="12" fill="#6b7178" font-style="italic">gift</text>
+<path d="M 470 305 V 333 H 400 V 361" fill="none" stroke="#3a3f4a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 585 278 V 320 H 640 V 361" fill="none" stroke="#3a3f4a" stroke-width="2" stroke-linejoin="round"/>
+<path d="M 640 415 V 434" fill="none" stroke="#3a3f4a" stroke-width="2"/>
+<path d="M 470 434 H 810" fill="none" stroke="#3a3f4a" stroke-width="2"/>
+<path d="M 470 434 V 453" fill="none" stroke="#3a3f4a" stroke-width="2"/>
+<path d="M 640 434 V 453" fill="none" stroke="#3a3f4a" stroke-width="2"/>
+<path d="M 810 434 V 453" fill="none" stroke="#3a3f4a" stroke-width="2"/>
+<rect x="40" y="29" width="160" height="54" rx="7" fill="#f4f4f2" stroke="#aeb4be" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="120" y="48" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2f36">R.D. Tata</text>
+<text x="120" y="64" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2b2f36">Partner, Tata Sons</text>
+<rect x="40" y="141" width="160" height="54" rx="7" fill="#f4f4f2" stroke="#bf9b30" stroke-width="2.4"/>
+<text x="120" y="160" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2f36">J.R.D. Tata</text>
+<text x="120" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#806613">Konsernsjef 1938–91</text>
+<circle cx="198" cy="143" r="11.5" fill="#bf9b30" stroke="#fff" stroke-width="1.5"/>
+<text x="198" y="147" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">4</text>
+<rect x="350" y="21" width="160" height="70" rx="7" fill="#e9ecf2" stroke="#bf9b30" stroke-width="2.4"/>
+<text x="430" y="40" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2f36">Jamsetji Tata</text>
+<text x="430" y="56" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2b2f36">Grunnlegger</text>
+<text x="430" y="71" text-anchor="middle" font-size="11" font-weight="700" fill="#806613">Konsernsjef 1868–1904</text>
+<circle cx="508" cy="23" r="11.5" fill="#bf9b30" stroke="#fff" stroke-width="1.5"/>
+<text x="508" y="27" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">1</text>
+<rect x="260" y="133" width="160" height="70" rx="7" fill="#e9ecf2" stroke="#bf9b30" stroke-width="2.4"/>
+<text x="340" y="152" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2f36">Dorabji Tata</text>
+<text x="340" y="168" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2b2f36">Bygde Tata Steel & Power</text>
+<text x="340" y="183" text-anchor="middle" font-size="11" font-weight="700" fill="#806613">Konsernsjef 1904–32</text>
+<circle cx="418" cy="135" r="11.5" fill="#bf9b30" stroke="#fff" stroke-width="1.5"/>
+<text x="418" y="139" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">2</text>
+<rect x="440" y="141" width="160" height="54" rx="7" fill="#e9ecf2" stroke="#2b2f36" stroke-width="1.8"/>
+<text x="520" y="160" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2f36">Sir Ratan Tata</text>
+<text x="520" y="176" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2b2f36">Direktør · filantrop</text>
+<rect x="680" y="29" width="160" height="54" rx="7" fill="#f4f4f2" stroke="#bf9b30" stroke-width="2.4"/>
+<text x="760" y="48" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2f36">N. Saklatwala</text>
+<text x="760" y="64" text-anchor="middle" font-size="11" font-weight="700" fill="#806613">Konsernsjef 1932–38</text>
+<circle cx="838" cy="31" r="11.5" fill="#bf9b30" stroke="#fff" stroke-width="1.5"/>
+<text x="838" y="35" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">3</text>
+<rect x="390" y="251" width="160" height="54" rx="7" fill="#e9ecf2" stroke="#2b2f36" stroke-width="1.8"/>
+<text x="470" y="270" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2f36">Naval Tata</text>
+<text x="470" y="286" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2b2f36">Nestleder, Tata Sons</text>
+<rect x="620" y="251" width="160" height="54" rx="7" fill="#f4f4f2" stroke="#aeb4be" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="700" y="270" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2f36">Simone Tata</text>
+<text x="700" y="286" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2b2f36">Bygde Lakmé & Trent</text>
+<rect x="320" y="361" width="160" height="54" rx="7" fill="#e9ecf2" stroke="#bf9b30" stroke-width="2.4"/>
+<text x="400" y="380" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2f36">Ratan Tata</text>
+<text x="400" y="396" text-anchor="middle" font-size="11" font-weight="700" fill="#806613">Konsernsjef 1991–2012</text>
+<circle cx="478" cy="363" r="11.5" fill="#bf9b30" stroke="#fff" stroke-width="1.5"/>
+<text x="478" y="367" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">5</text>
+<rect x="560" y="361" width="160" height="54" rx="7" fill="#e9ecf2" stroke="#2b2f36" stroke-width="1.8"/>
+<text x="640" y="380" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2f36">Noel Tata</text>
+<text x="640" y="396" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2b2f36">Leder, Tata Trusts</text>
+<rect x="390" y="453" width="160" height="54" rx="7" fill="#e9ecf2" stroke="#2b2f36" stroke-width="1.8"/>
+<text x="470" y="472" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2f36">Leah Tata</text>
+<text x="470" y="488" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2b2f36">Taj-hotellene</text>
+<rect x="560" y="453" width="160" height="54" rx="7" fill="#e9ecf2" stroke="#2b2f36" stroke-width="1.8"/>
+<text x="640" y="472" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2f36">Maya Tata</text>
+<text x="640" y="488" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2b2f36">Tata Digital</text>
+<rect x="730" y="453" width="160" height="54" rx="7" fill="#e9ecf2" stroke="#2b2f36" stroke-width="1.8"/>
+<text x="810" y="472" text-anchor="middle" font-size="15" font-weight="700" fill="#2b2f36">Neville Tata</text>
+<text x="810" y="488" text-anchor="middle" font-size="11.5" font-weight="600" fill="#2b2f36">Star Bazaar</text>
+<g font-size="12">
+<circle cx="300" cy="520" r="10.5" fill="#bf9b30" stroke="#fff" stroke-width="1.5"/>
+<text x="300" y="524" text-anchor="middle" font-size="11.5" font-weight="800" fill="#fff">n</text>
+<text x="318" y="524" fill="#2b2f36">= konsernsjef (rekkefølge)</text>
+<line x1="560" y1="520" x2="596" y2="520" stroke="#9aa0aa" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="604" y="524" fill="#6b7178">slektning / inngiftet / adoptert</text>
+</g>
+</svg>

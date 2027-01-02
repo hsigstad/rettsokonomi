@@ -1,0 +1,42 @@
+<svg viewBox="0 0 960 540" xmlns="http://www.w3.org/2000/svg" font-family="Inter, Helvetica, Arial, sans-serif" role="img" aria-label="Tata-konsernet spenner over mange bransjer: staal (Tata Steel), IT (TCS), biler (Tata Motors og Jaguar Land Rover), energi (Tata Power), kjemi (Tata Chemicals), finans (Tata Capital), hotell (Taj), flyselskap (Air India) og forbruksvarer (Tata Salt og Tetley). 26 boersnoterte selskaper.">
+<line x1="480" y1="204" x2="480" y2="86" stroke="#b9bfc9" stroke-width="2"/>
+<line x1="517" y1="218" x2="699" y2="127" stroke="#b9bfc9" stroke-width="2"/>
+<line x1="537" y1="252" x2="815" y2="231" stroke="#b9bfc9" stroke-width="2"/>
+<line x1="530" y1="291" x2="774" y2="350" stroke="#b9bfc9" stroke-width="2"/>
+<line x1="500" y1="317" x2="596" y2="427" stroke="#b9bfc9" stroke-width="2"/>
+<line x1="460" y1="317" x2="364" y2="427" stroke="#b9bfc9" stroke-width="2"/>
+<line x1="430" y1="291" x2="186" y2="350" stroke="#b9bfc9" stroke-width="2"/>
+<line x1="423" y1="252" x2="145" y2="231" stroke="#b9bfc9" stroke-width="2"/>
+<line x1="443" y1="218" x2="261" y2="127" stroke="#b9bfc9" stroke-width="2"/>
+<rect x="396" y="63" width="168" height="46" rx="8" fill="#e9ecf2" stroke="#3a3f4a" stroke-width="1.6"/>
+<text x="480" y="83" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2b2f36">Stål</text>
+<text x="480" y="100" text-anchor="middle" font-size="11.5" fill="#6b7178">Tata Steel</text>
+<rect x="615" y="104" width="168" height="46" rx="8" fill="#e9ecf2" stroke="#3a3f4a" stroke-width="1.6"/>
+<text x="699" y="124" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2b2f36">IT / programvare</text>
+<text x="699" y="141" text-anchor="middle" font-size="11.5" fill="#6b7178">TCS</text>
+<rect x="731" y="208" width="168" height="46" rx="8" fill="#e9ecf2" stroke="#3a3f4a" stroke-width="1.6"/>
+<text x="815" y="228" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2b2f36">Biler</text>
+<text x="815" y="245" text-anchor="middle" font-size="11.5" fill="#6b7178">Tata Motors · JLR</text>
+<rect x="690" y="327" width="168" height="46" rx="8" fill="#e9ecf2" stroke="#3a3f4a" stroke-width="1.6"/>
+<text x="774" y="347" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2b2f36">Energi</text>
+<text x="774" y="364" text-anchor="middle" font-size="11.5" fill="#6b7178">Tata Power</text>
+<rect x="512" y="404" width="168" height="46" rx="8" fill="#e9ecf2" stroke="#3a3f4a" stroke-width="1.6"/>
+<text x="596" y="424" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2b2f36">Kjemi</text>
+<text x="596" y="441" text-anchor="middle" font-size="11.5" fill="#6b7178">Tata Chemicals</text>
+<rect x="280" y="404" width="168" height="46" rx="8" fill="#e9ecf2" stroke="#3a3f4a" stroke-width="1.6"/>
+<text x="364" y="424" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2b2f36">Finans</text>
+<text x="364" y="441" text-anchor="middle" font-size="11.5" fill="#6b7178">Tata Capital</text>
+<rect x="102" y="327" width="168" height="46" rx="8" fill="#e9ecf2" stroke="#3a3f4a" stroke-width="1.6"/>
+<text x="186" y="347" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2b2f36">Hotell</text>
+<text x="186" y="364" text-anchor="middle" font-size="11.5" fill="#6b7178">Taj / Indian Hotels</text>
+<rect x="61" y="208" width="168" height="46" rx="8" fill="#e9ecf2" stroke="#3a3f4a" stroke-width="1.6"/>
+<text x="145" y="228" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2b2f36">Flyselskap</text>
+<text x="145" y="245" text-anchor="middle" font-size="11.5" fill="#6b7178">Air India</text>
+<rect x="177" y="104" width="168" height="46" rx="8" fill="#e9ecf2" stroke="#3a3f4a" stroke-width="1.6"/>
+<text x="261" y="124" text-anchor="middle" font-size="14.5" font-weight="700" fill="#2b2f36">Forbruksvarer</text>
+<text x="261" y="141" text-anchor="middle" font-size="11.5" fill="#6b7178">Tata Salt · Tetley</text>
+<circle cx="480" cy="262" r="58" fill="#2b2f36"/>
+<text x="480" y="258" text-anchor="middle" font-size="26" font-weight="800" fill="#fff">TATA</text>
+<text x="480" y="278" text-anchor="middle" font-size="11" fill="#c9cdd4">grunnlagt 1868</text>
+<text x="480" y="520" text-anchor="middle" font-size="14" fill="#6b7178">26 børsnoterte selskaper · 300+ datterselskaper · ett konsern</text>
+</svg>

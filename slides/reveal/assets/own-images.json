@@ -140,6 +140,14 @@
     "ov8_swiss_flag.svg": {
       "type": "own-figure",
       "note": "own authored vector figure (SVG): ov8 swiss flag."
+    },
+    "tata_industries.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): Tata-konsernets bransjer (nav-og-eiker), illustrerer horisontal bredde. Kun tekst, ingen logoer."
+    },
+    "tata_family_tree.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): Tata-familiens slektstre med roller i konsernet; fakta fra Wikipedia og Tata Central Archives."
     }
   }
 }
