@@ -1,0 +1,153 @@
+{
+  "_about": "Images listed here are the instructor's OWN authored graphics (hand-made plots, game trees, payoff matrices and diagrams, e.g. matplotlib figures in the course's own styling). They are neither third-party (third-party-images.json, stripped from the public repo) nor AI-generated (ai-images.json): they stay as real pixels in the public repo. This file is a provenance record so the image audit does not re-flag them; it is not consumed by the build.",
+  "images": {
+    "aml_ml_game.png": {
+      "type": "own-figure",
+      "note": "payoff matrix: bank (Banken) vs launderer (Hvitvasker) anti-money-laundering game."
+    },
+    "aml_ml_mixed.png": {
+      "type": "own-figure",
+      "note": "payoff matrix: AML game, mixed-strategy variant."
+    },
+    "aml_ml_mixed2.png": {
+      "type": "own-figure",
+      "note": "payoff matrix: AML game, mixed-strategy variant (2)."
+    },
+    "aml_ml_mixed3.png": {
+      "type": "own-figure",
+      "note": "payoff matrix: AML game, mixed-strategy variant (3)."
+    },
+    "aml_ml_mixed4.png": {
+      "type": "own-figure",
+      "note": "payoff matrix: AML game, mixed-strategy variant (4)."
+    },
+    "bedragerier.png": {
+      "type": "own-plot",
+      "note": "matplotlib: supply/demand for laundering/fraud volume (pris pa hvitvasking vs mengde bedragerier)."
+    },
+    "follow_the_money.png": {
+      "type": "own-figure",
+      "note": "diagram: legal/illegal funds flowing across accounts A/B/C (follow-the-money)."
+    },
+    "incidence-0.png": {
+      "type": "own-plot",
+      "note": "matplotlib: bank-services supply/demand with consumer/producer surplus (AML-cost incidence), build step 0."
+    },
+    "incidence-1.png": {
+      "type": "own-plot",
+      "note": "matplotlib: AML-cost incidence supply/demand, build step 1."
+    },
+    "incidence-2.png": {
+      "type": "own-plot",
+      "note": "matplotlib: AML-cost incidence supply/demand, build step 2."
+    },
+    "incidence-3.png": {
+      "type": "own-plot",
+      "note": "matplotlib: AML-cost incidence supply/demand, build step 3."
+    },
+    "incidence-4.png": {
+      "type": "own-plot",
+      "note": "matplotlib: AML-cost incidence supply/demand, build step 4."
+    },
+    "india_instantaneous.png": {
+      "type": "own-figure",
+      "note": "game tree: Unitech-Telenor one-shot licensing (India telecom case)."
+    },
+    "india_instantaneous1.png": {
+      "type": "own-figure",
+      "note": "game tree: Unitech-Telenor licensing, variant 1."
+    },
+    "india_instantaneous3.png": {
+      "type": "own-figure",
+      "note": "game tree: Unitech-Telenor licensing, variant 3."
+    },
+    "india_instantaneous4.png": {
+      "type": "own-figure",
+      "note": "game tree: Unitech-Telenor licensing, variant 4."
+    },
+    "india_instantaneous5.png": {
+      "type": "own-figure",
+      "note": "game tree: Unitech-Telenor licensing, variant 5."
+    },
+    "india_instantaneous6.png": {
+      "type": "own-figure",
+      "note": "game tree: Unitech-Telenor licensing, variant 6."
+    },
+    "india_reputation.png": {
+      "type": "own-figure",
+      "note": "game tree: Unitech-Telenor reputation/repeated-play variant (India case)."
+    },
+    "india_telenor_game.png": {
+      "type": "own-figure",
+      "note": "game tree: Telenor-Unitech licensing game (India case)."
+    },
+    "india_telenor_repeated.png": {
+      "type": "own-figure",
+      "note": "game tree: repeated Telenor-Unitech game (India case)."
+    },
+    "india_telenor_repeated_finite.png": {
+      "type": "own-figure",
+      "note": "game tree: finitely-repeated Telenor-Unitech game (India case)."
+    },
+    "oppsum_telenor_repeated.png": {
+      "type": "own-figure",
+      "note": "game tree: repeated Telenor game, summary slide."
+    },
+    "romania_issue3.png": {
+      "type": "own-figure",
+      "note": "game tree: Kongsberg-Forsvarsminister-underleverandor procurement (Romania case), issue 3."
+    },
+    "romania_repeated.png": {
+      "type": "own-figure",
+      "note": "game tree: repeated Kongsberg-Forsvarsminister procurement game (Romania case)."
+    },
+    "romania_subcontractor.png": {
+      "type": "own-figure",
+      "note": "game tree: Kongsberg-underleverandor subcontractor variant (Romania case)."
+    },
+    "app-icon.png": {
+      "type": "own-asset",
+      "note": "PWA app icon (ELE 3786 wordmark); course-generated site chrome, not a slide image."
+    },
+    "app-qr.png": {
+      "type": "own-asset",
+      "note": "QR code to the course site; course-generated site chrome, not a slide image."
+    },
+    "eval-qr.png": {
+      "type": "own-asset",
+      "note": "QR code to the course evaluation; course-generated site chrome, not a slide image."
+    },
+    "laks.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): laks."
+    },
+    "kontrakt_tre.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): kontrakt tre."
+    },
+    "kontrakt_tre_med.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): kontrakt tre med."
+    },
+    "oppsum_hvorfor_kontrakt_tre.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): oppsum hvorfor kontrakt tre."
+    },
+    "ov8_rotasjon_radgiver.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): ov8 rotasjon radgiver."
+    },
+    "ov8_swiss_flag.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): ov8 swiss flag."
+    },
+    "tata_industries.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): Tata-konsernets bransjer (nav-og-eiker), illustrerer horisontal bredde. Kun tekst, ingen logoer."
+    },
+    "tata_family_tree.svg": {
+      "type": "own-figure",
+      "note": "own authored vector figure (SVG): Tata-familiens slektstre med roller i konsernet; fakta fra Wikipedia og Tata Central Archives."
+    }
+  }
+}

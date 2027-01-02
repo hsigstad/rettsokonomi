@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="no"><head><meta charset="utf-8">
+<meta name="robots" content="index, follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontrakt — lysbilder og transkript</title>
+<style>
+:root{ --bg:#f4f4f2; --fg:#1a1a1a; --muted:#5c6070; --accent:#12508f; --line:#e3e5ea; --card:#fff; }
+@media (prefers-color-scheme:dark){ :root{ --bg:#15171c; --fg:#eef0f4; --muted:#9aa0b0; --accent:#5aa0e0; --line:#2a2e38; --card:#1c1f26; } }
+html{ scroll-behavior:smooth; }
+body{ margin:0; background:var(--bg); color:var(--fg);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.55; }
+.wrap{ max-width:900px; margin:0 auto; padding:30px 20px 90px; }
+a{ color:var(--accent); }
+.back{ font-size:.85rem; }
+h1{ font-size:1.6rem; margin:.3em 0 .1em; }
+.lead{ color:var(--muted); margin:.2em 0 1.6em; }
+.del-head{ font-size:1.15rem; margin:1.8em 0 .4em; padding-top:.6em;
+  border-top:2px solid var(--line); color:var(--accent); }
+.slide{ margin:0 0 2.2em; }
+.slide img{ width:100%; height:auto; display:block; border:1px solid var(--line);
+  border-radius:12px; background:var(--card); box-shadow:0 1px 6px rgba(0,0,0,.06); }
+.slide .tx{ margin:.8em 2px 0; }
+.slide .tx p{ margin:.55em 0; }
+.slide .tx h1,.slide .tx h2,.slide .tx h3,.slide .tx h4{ font-size:1rem; margin:.7em 0 .3em; }
+.slide .tx-title{ font-weight:700; color:var(--fg); margin:.2em 2px .1em; }
+.slide .tx-empty{ color:var(--muted); font-style:italic; }
+.slide .tx-note{ color:var(--muted); font-style:italic; font-size:.92rem; }
+.slide strong{ color:var(--accent); }
+.slide .snum{ font-size:.72rem; color:var(--muted); letter-spacing:.05em;
+  text-transform:uppercase; margin:0 2px .35em; font-weight:700; }
+ol,ul{ padding-left:1.3em; } li{ margin:.3em 0; }
+</style><!-- pwa-prototype:head -->
+<script>(function(){var demo=false;try{if(new URLSearchParams(location.search).has('app'))sessionStorage.setItem('pwa-demo','1');demo=sessionStorage.getItem('pwa-demo')==='1';}catch(e){}var s=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true||demo;if(s){document.documentElement.classList.add('pwa-app');if(demo)document.documentElement.classList.add('pwa-demo');}})();</script>
+<script>(function(){if(!document.documentElement.classList.contains('pwa-app'))return;function ext(){[].forEach.call(document.querySelectorAll('a[href*="notebooklm"]'),function(a){a.target='_blank';a.rel='noopener';});}if(document.readyState!=='loading')ext();else document.addEventListener('DOMContentLoaded',ext);})();</script>
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#12508f">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15171c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Rettsøkonomi">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-430x932@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-393x852@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-428x926@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-390x844@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-375x812@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-414x896@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="../splash/splash-414x896@2x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="../splash/splash-375x667@2x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 360px) and (device-height: 780px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-360x780@3x.png">
+<style>
+@view-transition { navigation: auto; }
+html.pwa-app { -webkit-tap-highlight-color: transparent; }
+html.pwa-app, html.pwa-app body { overscroll-behavior-y: none; -webkit-text-size-adjust: 100%; }
+html.pwa-app body {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: calc(60px + env(safe-area-inset-bottom));
+}
+.pwa-statusfill, .pwa-tabbar { display: none; }
+html.pwa-app .pwa-statusfill {
+  display: block; position: fixed; top: 0; left: 0; right: 0;
+  height: env(safe-area-inset-top); background: #12508f; z-index: 1000;
+}
+html.pwa-app .pwa-tabbar {
+  display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: color-mix(in srgb, var(--card, #fff) 88%, transparent);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-top: 1px solid var(--line, #e3e5ea);
+}
+html.pwa-app .pwa-tab {
+  flex: 1; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 3px; padding: 7px 4px 5px;
+  font-size: 11px; font-weight: 600; letter-spacing: .01em; text-decoration: none;
+  color: var(--muted, #5c6070); -webkit-touch-callout: none;
+  transition: transform .12s ease, opacity .12s ease, color .12s ease;
+}
+html.pwa-app .pwa-tab svg { width: 25px; height: 25px; fill: none;
+  stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+html.pwa-app .pwa-tab.active { color: var(--accent, #12508f); }
+html.pwa-app .pwa-tab:active { transform: scale(.88); opacity: .65; }
+html.pwa-app .ql:active, html.pwa-app .chip:active, html.pwa-app .session:active {
+  transform: scale(.985); opacity: .9;
+}
+/* Roadmap app view: drop the marketing header + quick links (redundant with the
+   tab bar) so it opens straight on the lectures, and land on the current week. */
+html.pwa-app .hero,
+html.pwa-app .quicklinks,
+html.pwa-app #roadmap,
+html.pwa-app .section-sub,
+html.pwa-app .accentbar { display: none; }
+html.pwa-app .session.pwa-current {
+  border-radius: 10px;
+  box-shadow: inset 3px 0 0 var(--accent2, #0f9d78);
+  background: color-mix(in srgb, var(--accent2, #0f9d78) 9%, transparent);
+}
+/* Book reading view: the tab bar carries Contents/Back, so hide the book's own
+   floating pills (which the bar would otherwise overlap) and let the tab bar's
+   buttons proxy to them. Pad the TOC drawer so its tail clears the bar. */
+html.pwa-app button.pwa-tab { background: none; border: 0; font: inherit; }
+html.pwa-app .pwa-tab.pwa-tab-off { opacity: .3; pointer-events: none; }
+html.pwa-app .mobile-toc-toggle,
+html.pwa-app .mobile-back-button { display: none !important; }
+html.pwa-app .book-nav { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+/* Demo mode (?app): frame the app as a centered phone on a desktop backdrop, so
+   it "looks like a phone" for lecturing without the browser's device toolbar.
+   Only applies to demo — a real installed app fills the actual phone screen. */
+html.pwa-demo { background: #b7bcc6; }
+html.pwa-demo body {
+  max-width: 430px; margin: 0 auto; min-height: 100vh;
+  box-shadow: 0 0 0 1px var(--line, #e3e5ea), 0 24px 70px rgba(0,0,0,.32);
+}
+html.pwa-demo .pwa-tabbar,
+html.pwa-demo .pwa-statusfill {
+  left: 50%; right: auto; transform: translateX(-50%); width: 430px; max-width: 100vw;
+}
+</style>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){});});}</script>
+<script>(function(){var ua=navigator.userAgent||'';var isIOS=/iphone|ipad|ipod/i.test(ua)&&!/crios|fxios|edgios/i.test(ua);var standalone=('standalone' in navigator&&navigator.standalone)||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);if(!isIOS||standalone)return;try{if(localStorage.getItem('rettsok-a2hs-dismissed'))return;}catch(e){}function build(){var b=document.createElement('div');b.id='pwa-a2hs';b.innerHTML='<span>Installer kurset: trykk Del-ikonet <b>\u2191\uFE0E</b> og velg <b>Legg til på Hjem-skjerm</b>.</span><button aria-label="Dismiss">&times;</button>';var s=b.style;s.position='fixed';s.left='12px';s.right='12px';s.bottom='calc(12px + env(safe-area-inset-bottom))';s.zIndex='2147483647';s.background='#12508f';s.color='#fff';s.font='14px/1.4 -apple-system,system-ui,sans-serif';s.padding='12px 14px';s.borderRadius='12px';s.boxShadow='0 6px 24px rgba(0,0,0,.28)';s.display='flex';s.gap='10px';s.alignItems='center';s.justifyContent='space-between';var btn=b.querySelector('button');var bs=btn.style;bs.background='transparent';bs.border='0';bs.color='#fff';bs.fontSize='22px';bs.lineHeight='1';bs.cursor='pointer';bs.padding='0 4px';btn.addEventListener('click',function(){try{localStorage.setItem('rettsok-a2hs-dismissed','1');}catch(e){}b.remove();});document.body.appendChild(b);}if(document.body){build();}else{document.addEventListener('DOMContentLoaded',build);}})();</script>
+<script data-goatcounter="https://rettsok.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- /pwa-prototype:head -->
+</head>
+<body><div class="wrap"><p class="back"><a href="../index.html">← Til kurssiden</a></p>
+<h1>Kontrakt — lysbilder og transkript</h1>
+<p class="lead">Hvert lysbilde med det som ble sagt i forelesningen under.</p>
+<div class="slide"><div class="snum">kontrakt · 1</div><img src="kontrakt/kontrakt_001.png" alt="Lysbilde 1" loading="lazy"><div class="tx"><div class="tx-title">Kontraktsrett</div><p>Så går vi over til kontraktsrett. På masternivå finnes det et eget kurs som går mye dypere inn i utforming av gode kontrakter; her går vi litt mindre dypt og legger vekt på <strong>håndheving</strong> av kontrakter. Det er tre kapitler om kontrakter, og vi tar de to første i dag.</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 2</div><img src="kontrakt/kontrakt_002.png" alt="Lysbilde 2" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 3</div><img src="kontrakt/kontrakt_003.png" alt="Lysbilde 3" loading="lazy"><div class="tx"><div class="tx-title">Case fra boka</div><p>Casen er hentet fra pensumboka (den ligger også i min bok). Marte vil kjøpe en ny seilbåt av produsenten Peder, og Peder krever at Marte betaler en del av beløpet før han bygger båten. I en slik situasjon er det vanlig å ha en kontrakt — spørsmålet til dere er hvorfor.</p>
+<p>Nøkkelen er tillit og forutsigbarhet: Marte betaler forskudd før båten er bygget, og må kunne stole på at Peder faktisk leverer. Kan hun ikke det, vil hun ikke betale forskuddet. Poenget med en kontrakt er at hvis den ene bryter avtalen, kan den andre gå til domstolen. (I Norge er for øvrig selv en muntlig avtale bindende, men det er greit å ha nedskrevet hva man er blitt enige om.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 4</div><img src="kontrakt/kontrakt_004.png" alt="Lysbilde 4" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 5</div><img src="kontrakt/kontrakt_005.png" alt="Lysbilde 5" loading="lazy"><div class="tx"><div class="tx-title">Spillet uten kontrakt</div><p>Vi bruker enkel spillteori. Marte kan velge å forskuttere eller ikke; Peder kan velge å bygge båten eller ikke. Anta at de er enige om en pris på 130, at det koster 100 å bygge båten, og at båten er verdt 150 for Marte. Siden båten er verdt mer for Marte enn den koster å bygge, finnes det en god handel: ved pris 130 tjener Marte 20 og Peder 30.</p>
+<p>Problemet er insentivene <em>uten</em> kontrakt. Hvis Marte forskutterer 100, kan Peder stikke pengene i lomma og la være å bygge — da tjener han 100 og Marte taper 100. Forstår Marte dette insentivet, forskutterer hun ikke, og vi ender med ingen handel: begge får null. Mangelen på tillit ødelegger altså en handel begge ville tjent på. (I boka settes dette opp som en tabell i normalform; jeg liker spilltreet — «utvidet form», <em>extensive form</em> — fordi man ser hvem som velger først. Dere trenger aldri å bruke spilltre på eksamen hvis dere synes det er forvirrende, men det gjør det lett for meg å se hvordan dere tenker.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 6</div><img src="kontrakt/kontrakt_006.png" alt="Lysbilde 6" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 7</div><img src="kontrakt/kontrakt_007.png" alt="Lysbilde 7" loading="lazy"><div class="tx"><div class="tx-title">Spillet med kontrakt</div><p>Hva gjør en kontrakt? Den beskriver hva Peder har lovet å levere, prisen osv. Bygger han ikke etter å ha signert, kan Marte saksøke og kreve erstatning — typisk etter den positive kontraktsinteressen, altså det hun forventet å tjene (verdien av båten hun skulle fått), ikke bare det hun har betalt. Marte har dermed insentiv til å saksøke uansett, og det forstår Peder: bryter han, blir han saksøkt og kommer dårligere ut, så han velger å bygge. Fordi Marte har kontrakten, kan hun stole på at Peder leverer, og tør derfor å forskuttere. Det er den økonomiske teorien bak hvorfor vi har kontrakter: typisk må én part investere først og den andre yte tilbake senere, og da må den første kunne stole på den andre. (Kjøper man noe i butikken, trenger man ingen eksplisitt kontrakt — man betaler og får varen med én gang — men man har fortsatt rettigheter hvis varen ikke var som forventet.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 8</div><img src="kontrakt/kontrakt_008.png" alt="Lysbilde 8" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 9</div><img src="kontrakt/kontrakt_009.png" alt="Lysbilde 9" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 10</div><img src="kontrakt/kontrakt_010.png" alt="Lysbilde 10" loading="lazy"><div class="tx"><div class="tx-title">Velferdsanalyse av en avtale</div><p>I dette tilfellet var det altså bra å inngå en kontrakt. Spørsmålet videre er om det <em>alltid</em> er bra at folk inngår avtaler. I Norge har vi kontraktsfrihet — man har lov til å inngå de avtalene man vil — men finnes det settinger der vi ikke ønsker at folk skal binde seg?</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 11</div><img src="kontrakt/kontrakt_011.png" alt="Lysbilde 11" loading="lazy"><div class="tx"><div class="tx-title">Når er det bra at folk inngår avtaler?</div><p>La meg samle trådene. Ett mulig svar er at avtaler alltid er bra. Men det finnes viktige unntak — settinger der vi kanskje ikke ønsker avtalen, eller i hvert fall ikke ønsker å håndheve den:</p>
+<ul><li><strong>Avtaler som rammer tredjepart.</strong> En avtale om import av narkotika, eller at Kiwi og Rema avtaler å holde melkeprisen høy, går ut over tredjeparter og bør ikke håndheves (eller bør være ulovlig). Man kan ikke uten videre saksøke for brudd på en «hasj-avtale».</li><li><strong>Manglende forståelse / villedning.</strong> Man kan inngå avtaler uten å forstå konsekvensene, eller bli lurt til å signere noe man ikke skjønner.</li><li><strong>Ærbarhet / tvang.</strong> Avtaler i strid med ærbarhet, eller inngått «med en pistol mot hodet», bør ikke være gyldige.</li><li><strong>Transaksjonskostnader ved unødvendige avtaler.</strong> Det å utforme en kontrakt har en kostnad i seg selv. Man ønsker ikke et samfunn der man oppfordres til å skrive kontrakt om alt (for eksempel med partneren om hvem som henter i barnehagen) når en god relasjon gjør det unødvendig. (Og etter norsk rett har man forresten fort en bindende avtale allerede — en tommel opp på Messenger kan være nok.)</li></ul>
+<p>Den enkle økonomiske analysen: avtaler er stort sett bra, fordi rasjonelle, opplyste parter bare signerer hvis de kommer bedre ut av det — og da bør vi tillate dem <strong>så lenge</strong> (i) de er inngått frivillig, (ii) partene er opplyste og rasjonelle, og (iii) ingen tredjepart lider. Dette kan dere bruke direkte på eksamen: skal en avtaletype være ulovlig, eller bør kontraktsfriheten begrenses? Sjekk vilkårene — er det grunn til å tro at partene ikke forstår hva de signerer, er de utsatt for tvang, eller finnes det skadelidende tredjeparter utenfor forhandlingen?</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 12</div><img src="kontrakt/kontrakt_012.png" alt="Lysbilde 12" loading="lazy"><div class="tx"><div class="tx-title">Coase-teoremet</div><p>I boka møter vi <strong>Coase-teoremet</strong>. Det er ikke en påstand om hvordan verden faktisk fungerer, men om hvordan den <em>ville</em> fungert hvis transaksjonskostnadene var null — altså hvis det var helt gratis og enkelt å inngå avtaler. Coase, en av grunnleggerne av rettsøkonomien, sier at hvis det var veldig enkelt å inngå avtaler <em>og</em> eiendomsrettighetene var veldefinerte, ville partene forhandlet seg fram til et effektivt utfall: alle gjensidig fordelaktige avtaler ville blitt inngått, og man ville ikke hatt problemet med skadelidende tredjeparter (siden alle rettigheter var definert og alle berørte kunne trekkes inn i avtalen). Dette er et av de mest kjente resultatene i faget — men det er et teoretisk resultat: i praksis er transaksjonskostnadene høye, så det effektive utfallet oppnås ikke av seg selv.</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 13</div><img src="kontrakt/kontrakt_013.png" alt="Lysbilde 13" loading="lazy"><div class="tx"><div class="tx-title">Det normative Coase-teoremet</div><p>Konsekvensen — det <strong>normative</strong> Coase-teoremet — er at loven bør senke hindringene for å inngå kontrakter, altså gjøre det så enkelt som mulig å avtale seg imellom (så lenge eiendomsrettighetene er veldefinerte). Mye av avtaleretten kan forklares slik: mye er <strong>deklaratorisk rett</strong> — regler som gjelder hvis du ikke har avtalt noe annet — som gjør det enklere å skrive og tolke kontrakter uten å frata partene muligheten til å avtale seg vekk fra dem.</p>
+<p>Neste uke ser vi på avtalevilkår: hvordan designer man gode kontrakter?</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 14</div><img src="kontrakt/kontrakt_014.png" alt="Lysbilde 14" loading="lazy"><div class="tx"><div class="tx-title">Avtalevilkår</div><p>Denne delen handler om hva som kjennetegner gode klausuler i en kontrakt. Husk casen med Marthe og Peder: Marthe kjøper en seilbåt som Peder har bygget i Kristiansand. Spørsmålet om kontraktsvilkår er enkelt: bør Marthe hente båten i Kristiansand, eller bør Peder frakte den til Oslo? Svaret kan avhenge av flere faktorer, så dere trenger ikke velge kategorisk — poenget er å begrunne økonomisk. Tenk gjerne at dere er Peder, som skriver førsteutkastet til kontrakten: hva ville dere lagt inn om levering?</p>
+<p>I diskusjonen kom flere gode poenger opp. Ett moment er risiko: den som frakter båten, bærer også risikoen hvis noe skjer på veien — hvem som skal bære slik ulykkesrisiko, kommer vi tilbake til senere i dag. Det sentrale poenget er likevel kostnadssammenligningen: anta at det koster Marthe 100 kr å hente båten, mens det koster Peder 200 kr å levere (Peder må kanskje ta fri fra arbeidet, mens Marthe kanskje uansett hadde tenkt seg en tur til Kristiansand). En innvending er at kostnaden for Marthe også bør inkludere tidsbruken hennes — henting er ikke gratis om hun verdsetter tiden sin.</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 15</div><img src="kontrakt/kontrakt_015.png" alt="Lysbilde 15" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 16</div><img src="kontrakt/kontrakt_016.png" alt="Lysbilde 16" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 17</div><img src="kontrakt/kontrakt_017.png" alt="Lysbilde 17" loading="lazy"><div class="tx"><div class="tx-title">Implikasjon for forhandlinger om kontrakter</div><p>Siden det er billigst at Marthe henter, bør <em>begge</em> parter ønske en klausul om at Marthe henter — fordi det gir størst total nytte, og så kan man justere prisen slik at begge kommer bedre ut. Med tall: hvis Peder leverer, betaler Marthe 1 000 kr, Peder har en leveringskostnad på 200 og sitter igjen med 800. Legger man i stedet inn en klausul om at Marthe henter (kostnad 100) og senker prisen til 850, får Peder 850 (mer enn 800), og Marthe betaler i praksis 950 (mindre enn 1 000). Begge foretrekker kontrakt to.</p>
+<p>Dette er et helt generelt prinsipp dere skal kunne anvende på eksamen: en klausul bør inkluderes hvis den skaper mer verdi enn den koster. Partene vil stort sett være enige om alle klausuler som øker den totale nytten (en Kaldor-Hicks-effektiv kontrakt), og bare være uenige om <em>prisen</em>. Man skal altså ikke tenke på kontraktsdesign som en kamp om hver klausul — partene kan samarbeide om å finne de klausulene som skaper mest verdi i forholdet, og så forhandle om prisen etterpå. (Legger man til informasjonsproblemer, kan bildet bli mer komplisert, men dette er et godt utgangspunkt.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 18</div><img src="kontrakt/kontrakt_018.png" alt="Lysbilde 18" loading="lazy"><div class="tx"><div class="tx-title">Transaksjonskostnader</div><p>Neste tema er transaksjonskostnader: kostnadene som må til for å få en transaksjon i stand. Transaksjonskostnader er alle slags kostnader knyttet til å få en handel gjennomført — sertifisering, forhandlingskostnader, tidsbruk — og de kan føre til at gode handler ikke finner sted.</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 19</div><img src="kontrakt/kontrakt_019.png" alt="Lysbilde 19" loading="lazy"><div class="tx"><div class="tx-title">Bruktbilselgeren</div><p>Et eksempel: en selger sier at bruktbilen er «så god som ny». Ville dere kjøpt den? Sannsynligvis ikke — dere stoler ikke nødvendigvis på at tilstanden er slik han sier. Dette er et klassisk problem med asymmetrisk informasjon: partene sitter på ulik informasjon, kjøperen frykter å bli lurt, og en handel som egentlig burde skjedd, uteblir — selv om bilen kanskje faktisk er god. Selgeren har altså et problem: hva kan han gjøre for å overbevise kjøperen og få handelen i stand likevel? To løsninger kom opp i diskusjonen.</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 20</div><img src="kontrakt/kontrakt_020.png" alt="Lysbilde 20" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 21</div><img src="kontrakt/kontrakt_021.png" alt="Lysbilde 21" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 22</div><img src="kontrakt/kontrakt_022.png" alt="Lysbilde 22" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 23</div><img src="kontrakt/kontrakt_023.png" alt="Lysbilde 23" loading="lazy"><div class="tx"><div class="tx-title">Opplysningsplikt</div><p>Den første løsningen er <strong>garanti</strong>: selgeren skriver inn i kontrakten at bilen er i en bestemt tilstand — «jeg garanterer at motoren fungerer» — med et krav som utløses hvis den ikke gjør det. I tillegg har man som forbruker et visst vern selv om det ikke står i kontrakten: kjøper man noe man med god grunn tror fungerer, og det ikke gjør det, har man en del rettigheter uansett.</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 24</div><img src="kontrakt/kontrakt_024.png" alt="Lysbilde 24" loading="lazy"><div class="tx"><div class="tx-title">Sertifisering</div><p>Den andre løsningen er <strong>sertifisering</strong>: en uavhengig tredjepart går god for tilstanden. Norske bruktbilselgere får typisk bilene sertifisert av en uavhengig aktør, for eksempel NAF. Dette virker fordi begge parter stoler på NAF, og fordi NAF har insentiver til å faktisk sjekke bilen ordentlig — hadde NAF ikke vært til å stole på, ville sertifiseringen vært verdiløs. Slik sertifisering koster imidlertid noe, og er nettopp en transaksjonskostnad.</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 25</div><img src="kontrakt/kontrakt_025.png" alt="Lysbilde 25" loading="lazy"><div class="tx"><div class="tx-title">Forhandlinger</div><p>Vi er nå framme ved at partene stort sett er enige om alt bortsett fra prisen. Hvordan kommer man fram til prisen gjennom forhandlinger? Anta at bilen er verdt 200 000 for selgeren og 250 000 for kjøperen. Da er det rom for en handel som gjør begge bedre stilt — enhver pris mellom 200 000 og 250 000 er en Pareto-forbedring. Men det er ikke åpenbart hvor man lander; de fleste tenker «et sted i midten», og det er nettopp det vi antar i dette kurset.</p>
+<p>Dette er John Nashs forhandlingsløsning: partene møtes i midten mellom sine <em>beste alternativer</em> (outside options). Selgerens beste alternativ er å beholde bilen (200 000); kjøperens er å ikke kjøpe noe. Antakelsen gir prediksjoner nettopp fordi disse punktene kan flytte seg: kan selgeren i stedet selge bilen til noen andre for 220 000, flytter forhandlingspunktet hans seg, og prisen forskyves. John Nash var en berømt matematiker som fikk Nobelprisen i økonomi, mest kjent for spillteori — forhandlingsløsningen er litt dypere enn bare «møtes på midten».</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 26</div><img src="kontrakt/kontrakt_026.png" alt="Lysbilde 26" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 27</div><img src="kontrakt/kontrakt_027.png" alt="Lysbilde 27" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 28</div><img src="kontrakt/kontrakt_028.png" alt="Lysbilde 28" loading="lazy"><div class="tx"><div class="tx-title">Forhandlinger og asymmetrisk informasjon</div><p>Til nå har vi antatt at begge kjenner motpartens forhandlingspunkt. I praksis kan partene bløffe — kjøperen sier at han ikke er villig til å betale mer enn 150 000, selgeren at han ikke selger for under 300 000. Resultatet kan bli at man bruker svært lang tid, eller at en avtale som egentlig var mulig, ikke blir inngått.</p>
+<p>I diskusjonen kom spørsmålet om det er irrasjonelt å ikke inngå avtale under symmetrisk informasjon. Det trenger det ikke være: den som «vinner» en forhandling, er ofte den som har mest tid — den som verdsetter tiden sin lavest, kan dra forhandlingen ut og presse fram en bedre pris. Kjente man hverandres tidskostnad fullt ut, ville man blitt enige med én gang. Det er altså asymmetrisk informasjon om <em>verdsettelsen av tid</em>, ikke om selve prispunktene, som her er transaksjonskostnaden.</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 29</div><img src="kontrakt/kontrakt_029.png" alt="Lysbilde 29" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 30</div><img src="kontrakt/kontrakt_030.png" alt="Lysbilde 30" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 31</div><img src="kontrakt/kontrakt_031.png" alt="Lysbilde 31" loading="lazy"><div class="tx"><div class="tx-title">Svar</div><p>Et litt tullete, men illustrerende eksempel: hvorfor kan man ikke prute på Rema 1000? Anta at en potetgullpose koster Rema 30 kr å kjøpe inn og selges for 40. En kunde som bare er villig til å betale 36, kunne fått den for 33 — og Rema ville fortsatt tjent 3 kr. Hvorfor skjer ikke dette?</p>
+<p>Svaret er at det ville vært svært ineffektivt. Det ville blitt enorme køer om alle kunder skulle stå og forhandle om hver eneste vare, og forhandlinger drar ut i tid (det handler om hvem som har best tid). Skulle man gitt alle en lavere pris bare fordi de <em>sier</em> de ikke vil betale mer, kunne man like gjerne satt ned prisen for alle. For å skille de kundene som faktisk bare er villige til å betale 36, måtte man latt dem stå og forhandle — og dermed skapt køer. Dette er en transaksjonskostnad: handler som burde ha funnet sted, gjør det ikke. Her er kostnaden liten, men prinsippet er viktig.</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 32</div><img src="kontrakt/kontrakt_032.png" alt="Lysbilde 32" loading="lazy"><div class="tx"><div class="tx-title">Coase-teoremet</div><p>Dette bringer oss til et av de mest kjente resultatene i rettsøkonomi: Coase-teoremet, etter Ronald Coase. Det sier at hvis alle rettigheter er veldefinerte og omsettelige, og transaksjonskostnadene er lik null, så vil partene kunne forhandle seg fram til et Pareto-effektivt resultat. Poenget Coase egentlig gjør, er at det er <em>transaksjonskostnadene</em> som er problemet: svært ofte er det de som hindrer gode handler. Vil man studere hvordan økonomien kan gjøres mer effektiv, må man derfor tenke på transaksjonskostnadene.</p>
+<p><em>(Pause i forelesningen.)</em> Etter pausen: en kort repetisjon av Coase-teoremet og dets to antakelser (veldefinerte, omsettelige rettigheter og null transaksjonskostnader). Implikasjonen er at loven bør gjøre det enkelt og billig å inngå og håndheve avtaler. Norsk avtalerett er utformet nettopp slik: ingen formkrav for hvordan avtaler inngås, lave kostnader ved å skrive en kontrakt, og mye deklaratorisk bakgrunnslovgivning som gjør kontrakter enkle å tolke og tilbyr gode standardklausuler der partene ikke har avtalt noe. Mye av avtaleretten er altså bygget for å redusere transaksjonskostnader — men de kan aldri fjernes helt.</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 33</div><img src="kontrakt/kontrakt_033.png" alt="Lysbilde 33" loading="lazy"><div class="tx"><div class="tx-title">Oppsummering: Kontraktsrett</div><p>Oppsummert har vi sett fire ting. (1) Håndhevelse av private avtaler kan føre til økonomisk effektivitet — kan man ikke stole på hverandre, uteblir en del handler (Peder og Marthe). (2) Om avtalevilkår vil partene være enige om hva en god kontrakt er (den som skaper mest verdi), og bare uenige om prisen. (3) Prisen bestemmes gjennom forhandlinger, og transaksjonskostnader — ofte på grunn av informasjonsproblemer — hindrer en del handler. (4) Kontraktsretten er utformet for å gjøre håndhevelse enkel og billig, nettopp for å redusere disse kostnadene. Neste tema blir hva man gjør når kontrakter <em>ikke</em> kan håndheves.</p></div></div>
+<div class="slide"><div class="snum">kontrakt · 34</div><img src="kontrakt/kontrakt_034.png" alt="Lysbilde 34" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+</div><!-- pwa-prototype:shell -->
+<div class="pwa-statusfill" aria-hidden="true"></div>
+<nav class="pwa-tabbar" aria-label="Kursseksjoner">
+<a class="pwa-tab" data-tab="book" href="../book.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h10a2 2 0 0 1 2 2V20H7a2 2 0 0 0-2 2z"/><path d="M17 6.5V20"/></svg><span>Kursbok</span></a>
+</nav>
+<script>(function(){var p=location.pathname,k='home';if(/book\.html$/.test(p))k='book';else if(/syllabus\.html$/.test(p))k='syllabus';else if(/exams\.html$/.test(p)||/\/exams\//.test(p))k='exam';var t=document.querySelector('.pwa-tab[data-tab="'+k+'"]');if(t)t.classList.add('active');})();</script>
+<script>(function(){if(!document.documentElement.classList.contains('pwa-app'))return;if(location.hash)return;var ss=[].slice.call(document.querySelectorAll('.session'));if(!ss.length)return;var cc=document.querySelector('.course-code');var ym=cc&&cc.textContent.match(/(20\d\d)/);var yr=ym?parseInt(ym[1],10):(new Date()).getFullYear();var M={Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11};var t=new Date();t.setHours(0,0,0,0);var tgt=null;ss.forEach(function(s){var d=s.querySelector('.s-date');if(!d)return;var m=d.textContent.trim().match(/([A-Za-z]{3})\s+(\d{1,2})/);if(!m||!(m[1] in M))return;var dt=new Date(yr,M[m[1]],parseInt(m[2],10));if(dt<=t)tgt=s;});if(!tgt)tgt=ss[0];tgt.classList.add('pwa-current');function go(){var y=tgt.getBoundingClientRect().top+window.pageYOffset-90;window.scrollTo(0,Math.max(0,y));}window.addEventListener('load',go);go();})();</script>
+<!-- /pwa-prototype:shell -->
+</body></html>

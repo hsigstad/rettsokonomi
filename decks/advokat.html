@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markedet for advokattjenester · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=316c9a7b">
+<style>
+  /* Deck-local: show the timer→vinnersjanse reference table beside the
+     "Hvor mange timer" numeric poll so the room can read it while voting.
+     poll.js replaces only .pollmount's innerHTML, so the sibling table
+     survives the mount; the kit files (poll.js, theme.css) stay untouched. */
+  .reveal .slides section.poll-with-ref .pollref-grid{
+    display:flex; gap:32px; align-items:center; width:100%; }
+  .poll-with-ref .pollref-grid > .pollmount{ flex:1 1 auto; min-width:0; }
+  .poll-with-ref .pollref-tab{ flex:0 0 300px; }
+  .poll-with-ref .pollref-tab table{ margin:0; width:100%; font-size:.6em; }
+  .poll-with-ref .pollref-tab th,
+  .poll-with-ref .pollref-tab td{ padding:.16em .5em; }
+  .poll-with-ref .pollref-cap{ font-size:.46em; color:var(--muted);
+    text-align:center; margin:.35em 0 0; }
+  /* The 13-row probability / marginal-benefit tables run a hair too tall for the
+     720px frame (the last row clipped) — trim cell padding deck-wide so every
+     row fits without overflow. theme.css (kit) is left untouched. */
+  .reveal .slides td, .reveal .slides th{ padding:.18em .7em; }
+  /* Slides that stack a heading + the full 13-row table + a footnote line are the
+     tightest — nudge the table's own vertical margin down so the footnote clears. */
+  .reveal .slides table{ margin-top:.1em; margin-bottom:.1em; }
+</style>
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- Ported 2026-08-23 from lectures/05-litigation/3lawyer.tex ("Markedet for
+     advokattjenester", Forelesning 11). Content
+     unchanged, Norwegian. Images vendored into assets/ with advokat_ prefix
+     (5største→5storste, schjødt_dn→schjodt_dn to avoid non-ascii filenames;
+     ../4contract/used_car_dealer og ../4contract/romania/retired_general resolved).
+     Every Diskusjon/Mentimeter ask-the-room is a live poll (ids prefixed advokat_);
+     each keeps its following Svar/answer slide as the flip. Prob-/kostnad-tabeller
+     hand-rendered as <table>; math as .eq; legal quotes as blockquote+.src.
+     See deck-authoring.md for flags. -->
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Cover: full-bleed hero image + overlaid title card -->
+    <section class="cover" data-background-image="assets/advokat-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard tc-tl">
+        <div class="course">Rettsøkonomi · Forelesning 11</div>
+        <h1>Markedet for advokattjenester</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+          <a class="pdf-download" href="advokat.pdf" download
+         style="display:inline-block;margin-top:1.2em;font-size:0.5em;opacity:0.8;
+                text-decoration:none;border:1px solid currentColor;border-radius:8px;
+                padding:0.35em 0.9em">⬇ Last ned slides (PDF)</a>
+</section>
+
+    <!-- ===== Lesing ===== -->
+    <section>
+      <h2>Lesing</h2>
+      <ul>
+        <li><a href="../book.html#advokatmarkedet">Kapittel 19: Advokatmarkedet</a></li>
+      </ul>
+    </section>
+
+    <!-- ============ Hyre en advokat ============ -->
+    <section class="center"><h2>Hyre en advokat</h2></section>
+
+    <section>
+      <h2>Case</h2>
+      <p>Du er ansatt i et selskap som nylig har hatt betydelige problemer med en av sine leverandører. Leverandøren har levert produkter av dårlig kvalitet, som har ført til tap av inntekter og skadet selskapets omdømme. På grunn av dette har selskapet besluttet å saksøke leverandøren for 5 millioner kroner i erstatning.</p>
+      <p>Selskapet har bedt deg om å lede prosessen med å finne en advokat som kan ta på seg saken. Du vil også være ansvarlig for å forhandle frem en kontrakt med advokaten som spesifiserer vilkår for oppdraget. Du må sørge for at selskapet får dekket sine behov, samtidig som kostnadene holdes under kontroll.</p>
+    </section>
+
+    <section>
+      <h2>Antall timer</h2>
+      <ul>
+        <li>Anta at du har funnet den rette advokaten for saken</li>
+        <li>Advokaten er villig til å jobbe for 5 000 NOK per time</li>
+      </ul>
+    </section>
+
+    <!-- Diskusjon → open brainstorm -->
+    <section><div class="pollmount" data-poll="advokat_faktorer_timer"></div></section>
+
+    <!-- Ask-the-room (implicit) → numeric, correct 100. Svar-slide er flip.
+         The timer→vinnersjanse table rides along as a sibling of .pollmount so
+         the room can read it while voting (see deck-local <style> in <head>). -->
+    <section class="poll-with-ref">
+      <div class="pollref-grid">
+        <div class="pollmount" data-poll="advokat_timer_klient"></div>
+        <div class="pollref-tab">
+          <table>
+            <thead><tr><th>Advokat&shy;timer</th><th>Sannsynlighet for å vinne</th></tr></thead>
+            <tbody>
+              <tr><td>0</td><td>0,0 %</td></tr>
+              <tr><td>10</td><td>23,3 %</td></tr>
+              <tr><td>20</td><td>35,0 %</td></tr>
+              <tr><td>30</td><td>42,0 %</td></tr>
+              <tr><td>40</td><td>46,7 %</td></tr>
+              <tr><td>50</td><td>50,0 %</td></tr>
+              <tr><td>60</td><td>52,5 %</td></tr>
+              <tr><td>70</td><td>54,4 %</td></tr>
+              <tr><td>80</td><td>56,0 %</td></tr>
+              <tr><td>90</td><td>57,3 %</td></tr>
+              <tr><td>100</td><td>58,3 %</td></tr>
+              <tr><td>110</td><td>59,2 %</td></tr>
+            </tbody>
+          </table>
+          <p class="pollref-cap">Kostnad 5 000/time · 5 mill. hvis du vinner</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <table>
+        <thead><tr><th>Advokat-<br>timer</th><th>Sannsynlighet<br>for å vinne</th><th>Økning i<br>sannsynlighet</th><th>Kostnad for<br>disse 10 timene</th><th>Fordel av<br>disse 10 timene</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>0,0 %</td><td></td><td></td><td></td></tr>
+          <tr><td>10</td><td>23,3 %</td><td>23,3 pp</td><td>50</td><td>1165</td></tr>
+          <tr><td>20</td><td>35,0 %</td><td>11,7 pp</td><td>50</td><td>583</td></tr>
+          <tr><td>30</td><td>42,0 %</td><td>7,0 pp</td><td>50</td><td>350</td></tr>
+          <tr><td>40</td><td>46,7 %</td><td>4,7 pp</td><td>50</td><td>233</td></tr>
+          <tr><td>50</td><td>50,0 %</td><td>3,3 pp</td><td>50</td><td>167</td></tr>
+          <tr><td>60</td><td>52,5 %</td><td>2,5 pp</td><td>50</td><td>125</td></tr>
+          <tr><td>70</td><td>54,4 %</td><td>1,9 pp</td><td>50</td><td>97</td></tr>
+          <tr><td>80</td><td>56,0 %</td><td>1,6 pp</td><td>50</td><td>78</td></tr>
+          <tr><td>90</td><td>57,3 %</td><td>1,3 pp</td><td>50</td><td>64</td></tr>
+          <tr><td>100</td><td>58,3 %</td><td>1,1 pp</td><td>50</td><td>53</td></tr>
+          <tr><td>110</td><td>59,2 %</td><td>0,9 pp</td><td>50</td><td>45</td></tr>
+        </tbody>
+      </table>
+      <p class="src">pp = prosentpoeng, kostnad/fordel i NOK 1 000.</p>
+    </section>
+
+    <section>
+      <table>
+        <thead><tr><th>Advokat-<br>timer</th><th>Sannsynlighet<br>for å vinne</th><th>Økning i<br>sannsynlighet</th><th>Kostnad for<br>disse 10 timene</th><th>Fordel av<br>disse 10 timene</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>0,0 %</td><td></td><td></td><td></td></tr>
+          <tr><td>10</td><td>23,3 %</td><td>23,3 pp</td><td>50</td><td>1165</td></tr>
+          <tr><td>20</td><td>35,0 %</td><td>11,7 pp</td><td>50</td><td>583</td></tr>
+          <tr><td>30</td><td>42,0 %</td><td>7,0 pp</td><td>50</td><td>350</td></tr>
+          <tr><td>40</td><td>46,7 %</td><td>4,7 pp</td><td>50</td><td>233</td></tr>
+          <tr><td>50</td><td>50,0 %</td><td>3,3 pp</td><td>50</td><td>167</td></tr>
+          <tr><td>60</td><td>52,5 %</td><td>2,5 pp</td><td>50</td><td>125</td></tr>
+          <tr><td>70</td><td>54,4 %</td><td>1,9 pp</td><td>50</td><td>97</td></tr>
+          <tr><td>80</td><td>56,0 %</td><td>1,6 pp</td><td>50</td><td>78</td></tr>
+          <tr><td>90</td><td>57,3 %</td><td>1,3 pp</td><td>50</td><td>64</td></tr>
+          <tr style="background:rgba(220,80,60,.18);font-weight:700"><td>100</td><td>58,3 %</td><td>1,1 pp</td><td>50</td><td>53</td></tr>
+          <tr><td>110</td><td>59,2 %</td><td>0,9 pp</td><td>50</td><td>45</td></tr>
+        </tbody>
+      </table>
+      <p class="src">pp = prosentpoeng, kostnad/fordel i NOK 1 000.</p>
+    </section>
+
+    <section class="center"><h2>Svar: 100 timer</h2></section>
+
+    <!-- Diskusjon → open brainstorm. Flip: "Ting som kan gå galt" -->
+    <section>
+      <h2>Diskusjon</h2>
+      <p>Anta at du skriver en kontrakt som sier at advokaten skal jobbe med saken i 100 timer til en pris på 5 000 NOK per time.</p>
+    </section>
+    <section><div class="pollmount" data-poll="advokat_hva_galt"></div></section>
+
+    <section>
+      <h2>Ting som kan gå galt</h2>
+      <ol>
+        <li>Advokaten jobber 50 timer men fører opp 100 timer</li>
+        <li>Advokaten jobber ineffektivt i 100 timer</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Dette vet du vanligvis ikke:</h2>
+      <table>
+        <thead><tr><th>Advokattimer</th><th>Sannsynlighet for å vinne saken</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>0,0 %</td></tr>
+          <tr><td>10</td><td>23,3 %</td></tr>
+          <tr><td>20</td><td>35,0 %</td></tr>
+          <tr><td>30</td><td>42,0 %</td></tr>
+          <tr><td>40</td><td>46,7 %</td></tr>
+          <tr><td>50</td><td>50,0 %</td></tr>
+          <tr><td>60</td><td>52,5 %</td></tr>
+          <tr><td>70</td><td>54,4 %</td></tr>
+          <tr><td>80</td><td>56,0 %</td></tr>
+          <tr><td>90</td><td>57,3 %</td></tr>
+          <tr><td>100</td><td>58,3 %</td></tr>
+          <tr><td>110</td><td>59,2 %</td></tr>
+        </tbody>
+      </table>
+      <p>(Men advokaten kan vite det.)</p>
+    </section>
+
+    <section>
+      <h2>Ting som kan gå galt</h2>
+      <ol>
+        <li>Advokaten jobber 50 timer men fører opp 100 timer</li>
+        <li>Advokaten jobber ineffektivt i 100 timer</li>
+        <li>Advokaten sier at hun trenger flere timer for å vinne saken</li>
+        <li>Advokaten gir råd om:
+          <ul>
+            <li>å ikke inngå forlik</li>
+            <li>anke</li>
+            <li>noe annet som øker antall timer hun kan føre</li>
+          </ul>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Eksperiment i arbeidsretten i Mexico</h2>
+      <img src="assets/advokat_mexico2.jpg" alt="Eksperiment i arbeidsretten i Mexico" style="max-height:330px;max-width:90%">
+      <p>Sadka et al (2024) fant at</p>
+      <ul>
+        <li>å informere arbeidere om sannsynligheten for å vinne rettssaken doblet andelen forlik</li>
+        <li>å informere deres advokater om dette hadde ingen effekt</li>
+      </ul>
+    </section>
+
+    <!-- Diskusjon → open brainstorm. Flip: "Måter å sikre …" -->
+    <section><div class="pollmount" data-poll="advokat_sikre_god_jobb"></div></section>
+
+    <section>
+      <h2>Måter å sikre at advokaten gjør en god jobb på</h2>
+      <ol>
+        <li>Velg advokater med godt omdømme</li>
+        <li>Bruk en internadvokat</li>
+        <li>Bygg en langsiktig relasjon til advokaten</li>
+        <li>Suksesshonorar</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Advokatomdømme</h2>
+      <figure class="img-omitted" data-file="advokat_legal500.png" aria-label="Legal 500-rangering"><figcaption>Bilde utelatt i åpen versjon · <a href="https://www.legal500.com/">Kilde: The Legal 500</a></figcaption><!--teach:img <img src="assets/advokat_legal500.png" alt="Legal 500-rangering" style="width:90%;max-width:1150px"> --></figure>
+      <p>Rangering basert på intervjuer med tidligere klienter.</p>
+    </section>
+
+    <section>
+      <h2>Advokatvurderinger</h2>
+      <figure class="img-omitted" data-file="advokat_advokatguiden.png" aria-label="Advokatguiden.no"><figcaption>Bilde utelatt i åpen versjon · <a href="https://advokatguiden.no/">Kilde: Advokatguiden.no</a></figcaption><!--teach:img <img src="assets/advokat_advokatguiden.png" alt="Advokatguiden.no" style="width:90%;max-width:1150px">
+      <p class="src">Advokatguiden.no</p> --></figure>
+    </section>
+
+    <section>
+      <h2>Internadvokater</h2>
+      <figure class="img-omitted" data-file="advokat_inhouse.png" aria-label="Internadvokater"><figcaption>Bilde utelatt i åpen versjon</figcaption><!--teach:img <img src="assets/advokat_inhouse.png" alt="Internadvokater" style="width:90%;max-width:1150px"> --></figure>
+    </section>
+
+    <section>
+      <h2>Relasjoner</h2>
+      <blockquote class="big">Når du skal selge dine tjenester er det stor forskjell på å ha en relasjon til «target» sammenlignet med å selge til noen du ikke kjenner.</blockquote>
+      <p class="src">Ståle L. Hagen, «Salg av advokattjenester» i boken «Å være advokat» 2015</p>
+    </section>
+
+    <section>
+      <h2>Relasjoner</h2>
+      <blockquote class="big">Idet utøvelse av virksomhet også er basert på tillit, vil gode relasjoner mellom advokat og klient spille en rolle.</blockquote>
+      <p class="src">Sigurd Kuntzon, «Verdidrivere i advokatfirmaer» i boken «Å være advokat» 2015</p>
+    </section>
+
+    <section>
+      <h2>Omdømme vs relasjoner</h2>
+      <blockquote class="big">Selv om et advokatfirma i en periode har et dårlig omdømme, behøver ikke dette nødvendigvis gå utover omsetningen dersom firmaet i en slik periode sørger for å bearbeide relasjonskapitalen.</blockquote>
+      <p class="src">Sigurd Kuntzon, «Verdidrivere i advokatfirmaer» i boken «Å være advokat» 2015</p>
+    </section>
+
+    <section>
+      <h2>Måter å sikre at advokaten gjør en god jobb på</h2>
+      <ol>
+        <li>Velg advokater med godt omdømme</li>
+        <li>Bruk en internadvokat</li>
+        <li>Bygg en langsiktig relasjon til advokaten</li>
+        <li><strong>Suksesshonorar</strong></li>
+      </ol>
+    </section>
+
+    <!-- ============ Suksesshonorar ============ -->
+    <section class="center"><h2>Suksesshonorar</h2></section>
+
+    <section>
+      <figure class="img-omitted" data-file="advokat_contingency.png" aria-label="Contingency fees"><figcaption>Bilde utelatt i åpen versjon</figcaption><!--teach:img <img src="assets/advokat_contingency.png" alt="Contingency fees" style="width:90%;max-width:1150px"> --></figure>
+    </section>
+
+    <section>
+      <h2>NB: «Contingency fees» er ikke tillatt i Norge</h2>
+      <blockquote>En advokat må ikke inngå avtale med klienter eller andre om at han skal motta et salær på prosent- eller andelsbasis i forhold til sakens resultat eller gjenstand enten dette gjelder et pengebeløp eller annen form for vederlag.</blockquote>
+      <p class="src">Regler for god advokatskikk, 3.3.2</p>
+    </section>
+
+    <section>
+      <h2>Men andre former for suksesshonorar er tillatt</h2>
+      <p><strong>Ok:</strong> Advokaten får kun betalt hvis du vinner saken</p>
+      <p><strong>Ikke ok:</strong> Denne betalingen er en andel av det du vant</p>
+      <p class="src">NB: <em>«Salæret skal stå i rimelig forhold til oppdraget og arbeidet som er utført av advokaten.»</em> — Regler for god advokatskikk, 3.3.1</p>
+    </section>
+
+    <section>
+      <h2>Suksesshonorar</h2>
+      <p>Anta at du signerer følgende kontrakt:</p>
+      <ul>
+        <li>Advokaten får 10 % av utfallet av saken</li>
+      </ul>
+      <p class="src">(Anta at dette er tillatt)</p>
+    </section>
+
+    <section>
+      <table>
+        <thead><tr><th>Advokattimer</th><th>Sannsynlighet for å vinne saken</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>0,0 %</td></tr>
+          <tr><td>10</td><td>23,3 %</td></tr>
+          <tr><td>20</td><td>35,0 %</td></tr>
+          <tr><td>30</td><td>42,0 %</td></tr>
+          <tr><td>40</td><td>46,7 %</td></tr>
+          <tr><td>50</td><td>50,0 %</td></tr>
+          <tr><td>60</td><td>52,5 %</td></tr>
+          <tr><td>70</td><td>54,4 %</td></tr>
+          <tr><td>80</td><td>56,0 %</td></tr>
+          <tr><td>90</td><td>57,3 %</td></tr>
+          <tr><td>100</td><td>58,3 %</td></tr>
+          <tr><td>110</td><td>59,2 %</td></tr>
+        </tbody>
+      </table>
+      <p>Anta at en time koster advokaten NOK 5 000</p>
+      <p class="src">(hun kan få 5 000/time hvis hun jobber med en annen sak i stedet)</p>
+    </section>
+
+    <!-- Mentimeter → quiz (Færre enn 100). Flip: alerted-20 table -->
+    <section><div class="pollmount" data-poll="advokat_timer_advokat"></div></section>
+
+    <section>
+      <table>
+        <thead><tr><th>Advokat-<br>timer</th><th>Sannsynlighet<br>for å vinne</th><th>Økning i<br>sannsynlighet</th><th>Kostnad for<br>disse 10 timene</th><th>Fordel av<br>disse 10 timene</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>0,0 %</td><td></td><td></td><td></td></tr>
+          <tr><td>10</td><td>23,3 %</td><td>23,3 pp</td><td>50</td><td>117</td></tr>
+          <tr><td>20</td><td>35,0 %</td><td>11,7 pp</td><td>50</td><td>58</td></tr>
+          <tr><td>30</td><td>42,0 %</td><td>7,0 pp</td><td>50</td><td>35</td></tr>
+          <tr><td>40</td><td>46,7 %</td><td>4,7 pp</td><td>50</td><td>23</td></tr>
+          <tr><td>50</td><td>50,0 %</td><td>3,3 pp</td><td>50</td><td>16</td></tr>
+          <tr><td>60</td><td>52,5 %</td><td>2,5 pp</td><td>50</td><td>12</td></tr>
+          <tr><td>70</td><td>54,4 %</td><td>1,9 pp</td><td>50</td><td>10</td></tr>
+          <tr><td>80</td><td>56,0 %</td><td>1,6 pp</td><td>50</td><td>8</td></tr>
+          <tr><td>90</td><td>57,3 %</td><td>1,3 pp</td><td>50</td><td>6</td></tr>
+          <tr><td>100</td><td>58,3 %</td><td>1,1 pp</td><td>50</td><td>5</td></tr>
+          <tr><td>110</td><td>59,2 %</td><td>0,9 pp</td><td>50</td><td>5</td></tr>
+        </tbody>
+      </table>
+      <p class="src">pp = prosentpoeng, kostnad/fordel i NOK 1 000.</p>
+    </section>
+
+    <section>
+      <table>
+        <thead><tr><th>Advokat-<br>timer</th><th>Sannsynlighet<br>for å vinne</th><th>Økning i<br>sannsynlighet</th><th>Kostnad for<br>disse 10 timene</th><th>Fordel av<br>disse 10 timene</th></tr></thead>
+        <tbody>
+          <tr><td>0</td><td>0,0 %</td><td></td><td></td><td></td></tr>
+          <tr><td>10</td><td>23,3 %</td><td>23,3 pp</td><td>50</td><td>117</td></tr>
+          <tr style="background:rgba(220,80,60,.18);font-weight:700"><td>20</td><td>35,0 %</td><td>11,7 pp</td><td>50</td><td>58</td></tr>
+          <tr><td>30</td><td>42,0 %</td><td>7,0 pp</td><td>50</td><td>35</td></tr>
+          <tr><td>40</td><td>46,7 %</td><td>4,7 pp</td><td>50</td><td>23</td></tr>
+          <tr><td>50</td><td>50,0 %</td><td>3,3 pp</td><td>50</td><td>16</td></tr>
+          <tr><td>60</td><td>52,5 %</td><td>2,5 pp</td><td>50</td><td>12</td></tr>
+          <tr><td>70</td><td>54,4 %</td><td>1,9 pp</td><td>50</td><td>10</td></tr>
+          <tr><td>80</td><td>56,0 %</td><td>1,6 pp</td><td>50</td><td>8</td></tr>
+          <tr><td>90</td><td>57,3 %</td><td>1,3 pp</td><td>50</td><td>6</td></tr>
+          <tr><td>100</td><td>58,3 %</td><td>1,1 pp</td><td>50</td><td>5</td></tr>
+          <tr><td>110</td><td>59,2 %</td><td>0,9 pp</td><td>50</td><td>5</td></tr>
+        </tbody>
+      </table>
+      <p><strong>Advokaten vil bare jobbe 20 timer!</strong></p>
+    </section>
+
+    <section>
+      <h2>Et forlikstilbud</h2>
+      <p class="big">Etter at advokaten har jobbet 10 timer med saken foreslår leverandøren å forlike for NOK 1,7 millioner.</p>
+    </section>
+
+    <!-- Mentimeter → quiz (Nei). Flip: Svar-slide -->
+    <section><div class="pollmount" data-poll="advokat_godta_forlik"></div></section>
+
+    <section>
+      <h2>Svar</h2>
+      <p><strong>Nei.</strong></p>
+      <p>Å forlike gir deg:</p>
+      <ul><li>NOK 1,7 millioner × 90 % = NOK 1,5 millioner</li></ul>
+      <p>Å ikke forlike gir deg:</p>
+      <ul><li>NOK 5 millioner × 35 % × 90 % = NOK 1,6 millioner</li></ul>
+    </section>
+
+    <!-- Mentimeter → quiz (Forlike). Flip: Svar-slide -->
+    <section><div class="pollmount" data-poll="advokat_advokat_rad"></div></section>
+
+    <section>
+      <h2>Svar</h2>
+      <p><strong>Forlike.</strong></p>
+      <p>Å forlike gir advokaten:</p>
+      <ul><li>NOK 1,7 millioner × 10 % = NOK 170 000</li></ul>
+      <p>Å ikke forlike gir advokaten:</p>
+      <ul><li>NOK 5 millioner × 35 % × 10 % − 10 timer × NOK 5 000 = NOK 125 000</li></ul>
+    </section>
+
+    <section>
+      <h2>Intuisjon</h2>
+      <ul>
+        <li>Advokaten vil forlike til en lav verdi for å unngå å måtte gjøre mer arbeid</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Suksesshonorar vs timepris</h2>
+      <table>
+        <thead><tr><th>Suksesshonorar</th><th>Timepris</th></tr></thead>
+        <tbody>
+          <tr><td>Advokat jobber for få timer</td><td>Advokat fakturerer for mange timer</td></tr>
+          <tr><td>Insentiver til å være effektiv</td><td>Ingen insentiver til å være effektiv</td></tr>
+          <tr><td>Advokat for ivrig etter å forlike</td><td>Advokat for tilbakeholden med å forlike</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Diskusjon → åpen fritekst. Flip: "Mulig løsning" -->
+    <section><div class="pollmount" data-poll="advokat_riktige_insentiver"></div></section>
+
+    <section>
+      <h2>Mulig løsning</h2>
+      <p>Selg hele søksmålet til advokaten!</p>
+      <p>Skriv følgende kontrakt:</p>
+      <ol>
+        <li>Advokaten får 100 % av utfallet av saken</li>
+        <li>I bytte betaler advokaten deg NOK 2,3 millioner</li>
+      </ol>
+      <p><strong>NB:</strong> Dette er ikke tillatt selv i USA</p>
+    </section>
+
+    <section>
+      <h2>Salg av søksmålet er bedre for begge parter</h2>
+      <p><strong>10 % suksesshonorar:</strong></p>
+      <ul>
+        <li><strong>Ditt selskap</strong>: 35 % × 5 mill × 90 % = 1,6 mill</li>
+        <li><strong>Advokaten</strong>: 35 % × 5 mill × 10 % − 20 × 5 000 = 75 000</li>
+      </ul>
+      <p><strong>Salg av søksmål:</strong></p>
+      <ul>
+        <li><strong>Ditt selskap</strong>: 2,3 mill</li>
+        <li><strong>Advokaten</strong>: 58 % × 5 mill − 100 × 5 000 − 2,3 mill = 100 000
+          <ul><li>advokaten ønsker å jobbe 100 timer siden dette maksimerer forventet inntekt</li></ul>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Intuisjon</h2>
+      <ol>
+        <li>Hvis advokaten får hele erstatningen har hen insentiver til å jobbe effektivt i 100 timer</li>
+        <li>Dette maksimerer total nytte for ditt selskap og advokaten</li>
+        <li>Man kan derfor finne en pris for søksmålet som gjør at både ditt selskap og advokaten kommer bedre ut enn ved en ineffektiv kontrakt</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Paralleller</h2>
+      <p>En optimal kontrakt maksimerer summen av begge parters nytte.</p>
+      <ul>
+        <li><strong>Fra eksamensøving</strong>: En optimal kontrakt maksimerer summen av leietakers og rederiets nytte
+          <ul>
+            <li>Minimere vedlikeholdskostnadene</li>
+            <li>Minimere kostnadene ved ulykker og forebygging av dem</li>
+          </ul>
+        </li>
+        <li><strong>Fra eksamensøving</strong>: En optimal M&amp;A-kontrakt maksimerer summen av kjøper og selgers nytte
+          <ul>
+            <li>Minimere kostnadene ved redusert etterspørsel og tilpasning av teknologi</li>
+            <li>Minimere kostnadene ved integrering av selskapene</li>
+          </ul>
+        </li>
+        <li><strong>Her</strong>: En optimal kontrakt maksimerer summen av selskapets og advokatens nytte
+          <ul>
+            <li>Maksimere forventet erstatningssum minus advokatens tidsbruk</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Diskusjon → open brainstorm. Flip: "Grunner til at salg kanskje ikke fungerer" -->
+    <section><div class="pollmount" data-poll="advokat_grunner_ikke_selge"></div></section>
+
+    <section>
+      <h2>Grunner til at «salg» av søksmål kanskje ikke fungerer</h2>
+      <ol>
+        <li>Dine insentiver til å bidra i saken</li>
+        <li>Informasjonsproblemer</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Dine insentiver til å samarbeide</h2>
+      <ul>
+        <li>Når du har solgt saken har du ingen insentiver til å hjelpe advokaten med å vinne saken for deg</li>
+        <li>Hvis det å vinne saken krever samarbeid mellom deg og advokaten, er det en dårlig idé å selge hele saken.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Informasjonsproblem 1</h2>
+      <ul>
+        <li>Du vet ikke hvor mye saken din er verdt</li>
+        <li>Advokaten kan prøve å lure deg til å selge saken billig</li>
+        <li class="fragment">Mulig løsning:
+          <ul>
+            <li>La flere advokater by på saken din</li>
+            <li>Advokaten med høyest bud får saken</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Informasjonsproblem 2</h2>
+      <img src="assets/advokat_used_car_dealer.jpg" alt="Bruktbilselger" style="width:90%;max-width:1150px">
+    </section>
+
+    <section>
+      <h2>Informasjonsproblem 2</h2>
+      <ul>
+        <li>Du har også privat informasjon om saken</li>
+        <li>Advokaten kan frykte at du prøver å selge henne en «dårlig» sak</li>
+        <li class="fragment">Mulig løsning:
+          <ul>
+            <li>Du kan prøve å signalisere at du har en god sak ved å være villig til ikke å selge hele saken</li>
+            <li>Se Rubinfeld og Scotchmer (1993) hvis du er nysgjerrig på dette argumentet (vil ikke bli dekket på eksamen)</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Fordeler med contingency fees / salg av søksmål</h2>
+      <p>Contingency fees / salg av søksmål</p>
+      <ul>
+        <li>gir advokaten insentiver til å vinne saken din</li>
+        <li>gir folk som ikke ellers ville hatt råd til advokat tilgang til domstolene</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Vi kan unngå situasjoner som dette</h2>
+      <img src="assets/advokat_vlantana.jpg" alt="Sliten lastebilsjåfør signerer et avkall på kravet mot kontanter" style="width:90%;max-width:1150px;max-height:380px">
+      <p><strong>Vlantana-saken:</strong> Litauiske sjåfører hos Vlantana Norge hadde ikke fått lønn på flere måneder. De fikk utbetalt oktoberlønna mot å signere en avtale om at de ikke skulle forfølge kravet i retten.</p>
+      <p class="fragment">I stedet for å akseptere dette dårlige forliket kunne sjåførene ha solgt sitt krav til en advokat.</p>
+      <p class="src">kilde: <a href="https://www.frifagbevegelse.no/nyheter/52-lastebilsjaforer-far-rekorderstatning-styreleder-holdes-personlig-ansvarlig/219704">FriFagbevegelse</a></p>
+    </section>
+
+    <!-- Mentimeter → open brainstorm. Flip: NOU-sitater, then the three-condition lens + "Mulige grunner" -->
+    <section><div class="pollmount" data-poll="advokat_hvorfor_forbud"></div></section>
+
+    <section>
+      <h2>Hvorfor ikke «contingency fees» i Norge?</h2>
+      <blockquote>«Systemet med betinget salær har sine klare prinsipielle betenkeligheter ved den egeninteressen advokaten får i utfallet.»</blockquote>
+      <p class="src">NOU 2001:32</p>
+      <blockquote>«At advokatene tar en prosentandel, gjerne 30 prosent, av et erstatningsbeløp som etter norske forhold er svært høyt, kan virke støtende på publikum.»</blockquote>
+      <p class="src">Ryssdal (1995) sitert i NOU 2002:18</p>
+      <blockquote>«En advokat bør heller ikke ha egeninteresse i utfallet av en sak. Dette kan lett føre til at advokatens uavhengighet blir svekket. Han får ikke den distanse til saken som er nødvendig for å gi klienten de objektivt sett beste råd. […] faren for at det ville bli ført prosesser som aldri burde vært trukket for domstolene, er til stede. Det er her nok å peke på hvilke tilstander man har fått i USA som følge av systemet.»</blockquote>
+      <p class="src">NOU 1992:24</p>
+    </section>
+
+    <!-- Organizing lens for the ban discussion: same three-condition template as the
+         kontrakt-lecture ("Når er det bra at folk inngår avtaler?") and the megler-honorar
+         øving (Oppgave b). Placed after the NOU-sitater (which are partly non-economic
+         arguments) so the economic criterion reframes them; the "Mulige grunner" som
+         følger henger på disse vilkårene. -->
+    <section>
+      <h2>Når er et forbud berettiget?</h2>
+      <p>En avtale er alltid bra så lenge</p>
+      <ol>
+        <li>avtalen er inngått frivillig</li>
+        <li>begge sider er rasjonelle og forstår hva avtalen innebærer</li>
+        <li>ingen tredjepart lider</li>
+      </ol>
+      <p>Et forbud må derfor begrunnes i at ett av disse vilkårene svikter.</p>
+    </section>
+
+    <!-- Drills into vilkår 3 (tredjepart). Spørsmålstegn på hvert punkt signaliserer
+         usikre, diskusjonsåpne kanaler, ikke etablerte konklusjoner. -->
+    <section>
+      <h2>Mulige tredjeparter som rammes</h2>
+      <ul>
+        <li><strong>Tilliten til rettssystemet?</strong> Advokater med sterke insentiver kan forfalske bevis eller bestikke dommere, og svekke tilliten for alle.</li>
+        <li><strong>Skattebetalerne?</strong> Økning i grunnløse søksmål som legger beslag på domstoler som fellesskapet betaler for?</li>
+        <li><strong>Motparten i saken?</strong> Sterke insentiver kan presse fram grunnløse søksmål som påfører motparten kostnader?</li>
+      </ul>
+    </section>
+
+    <section>
+      <figure class="img-omitted" data-file="advokat_eisen.png" aria-label="New York Times-oppslag"><figcaption>Bilde utelatt i åpen versjon · Faksimile: The New York Times</figcaption><!--teach:img <img src="assets/advokat_eisen.png" alt="New York Times-oppslag" style="width:90%;max-width:1150px"> --></figure>
+      <p class="big"><em>«En advokat i New York og seks medhjelpere bestakk vitner og forfalsket bevis for å vinne millioner i erstatningssaker»</em></p>
+    </section>
+
+    <section>
+      <h2>«No cure, no pay» og korrupsjon</h2>
+      <img src="assets/advokat_agentavtale.jpg" alt="Agentavtale basert på «no cure, no pay»" style="width:80%;max-width:900px">
+      <p class="big">«Alle agentavtalene til Kongsberg i Romania var basert på prinsippet om ‘no cure, no pay.’»</p>
+    </section>
+
+    <section>
+      <h2>Hvordan bestikke en dommer</h2>
+      <ol>
+        <li>Finn en advokat som har forbindelse til dommeren</li>
+        <li>Signer en «no cure, no pay»-kontrakt med advokaten</li>
+      </ol>
+      <p class="fragment">⇒ Å forby suksesshonorarer kan gjøre det vanskeligere å bestikke dommere</p>
+    </section>
+
+    <section>
+      <h2>Mulige grunner til forbud mot contingency fees</h2>
+      <ul>
+        <li>Contingency fees gir insentiver til uetisk oppførsel fra advokater</li>
+        <li>Advokater ønsker ikke contingency fees siden det vil redusere deres fortjeneste (Santore og Viard, 2001)</li>
+        <li class="fragment">Contingency fees øker antall søksmål?
+          <ul><li>saker «som aldri burde vært ført for retten»</li></ul>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Mentimeter → prediksjon Ja/Nei/Ikke sikker -->
+    <section><div class="pollmount" data-poll="advokat_flere_soksmal"></div></section>
+
+    <!-- Diskusjon → choicetext (økning vs reduksjon). Flip: "Mulig svar" -->
+    <section><div class="pollmount" data-poll="advokat_soksmal_hvorfor"></div></section>
+
+    <section>
+      <h2>Mulig svar</h2>
+      <p>Contingency fees kan føre til en <strong>økning</strong> i søksmål fordi:</p>
+      <ul>
+        <li>Flere saksøkere får råd til å bringe saken for retten</li>
+        <li>Saksøkere tar mindre risiko</li>
+      </ul>
+      <p>Contingency fees kan føre til en <strong>reduksjon</strong> i søksmål fordi:</p>
+      <ul>
+        <li>Advokater vil ikke lenger ta på seg grunnløse saker</li>
+        <li>Advokater råder deg til å forlike</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Kombinasjon av timepris og suksesshonorar</h2>
+      <p>For eksempel:</p>
+      <ul>
+        <li>Hvis du vinner saken, får advokaten NOK 10 000 per time</li>
+        <li>Hvis du taper saken, får advokaten NOK 2 000 per time</li>
+      </ul>
+      <p class="src">(Dette er vanlig i Norge)</p>
+    </section>
+
+    <!-- Diskusjon → prediksjon Ja/Nei. Flip: "Svar" -->
+    <section><div class="pollmount" data-poll="advokat_kombinasjon_fungere"></div></section>
+
+    <section>
+      <h2>Svar</h2>
+      <ul>
+        <li>Advokaten får insentiver til å vinne saken</li>
+        <li>Men sannsynligvis for svake insentiver</li>
+        <li>Og har fortsatt insentiver til å fakturere for mange timer</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>State of the Art — «Verdi-justert timehonorar»</h2>
+      <p>Spier &amp; Rosenberg (2024) <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5008392">«Benchmarking Against Settlement Offers»</a></p>
+      <ul>
+        <li>Advokaten betales per time</li>
+        <li>Men det totale honoraret er begrenset av:
+          <ul><li>Sluttresultatet i rettssaken – Siste avviste forlikstilbud</li></ul>
+        </li>
+      </ul>
+      <p><strong>Fordeler:</strong></p>
+      <ul>
+        <li>Motvirker overfakturering</li>
+        <li>Fremmer rimelige forlik</li>
+        <li>Reduserer behovet for domstolskontroll av advokatsalærer</li>
+        <li>Utnytter saksøktes private informasjon til å løse agentproblemer mellom klient og advokat</li>
+      </ul>
+      <p class="src">Se <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5008392">artikkelen</a> for detaljer. Merk: Denne artikkelen er ikke pensum til eksamen.</p>
+    </section>
+
+    <section>
+      <h2>Kathryn Spier mottok æresdoktorat ved BI (2023)</h2>
+      <figure class="img-omitted" data-file="advokat_spier_doctorate.png" aria-label="Kathryn Spier æresdoktorat ved BI"><figcaption>Bilde utelatt i åpen versjon · Foto: BI Norwegian Business School</figcaption><!--teach:img <img src="assets/advokat_spier_doctorate.png" alt="Kathryn Spier æresdoktorat ved BI" style="width:90%;max-width:1150px">
+      <p class="src">Foto: BI Norwegian Business School</p> --></figure>
+    </section>
+
+    <section>
+      <h2>Måter å sikre at advokaten gjør en god jobb</h2>
+      <ol>
+        <li>Stol på advokatens omdømme</li>
+        <li>Bruk en intern advokat</li>
+        <li>Ha et langsiktig forhold til advokaten din</li>
+        <li>Kontrakter basert på utfallet av tvisten</li>
+      </ol>
+      <p><strong>Punkt 4 løser ikke alle dine problemer</strong></p>
+      <p><strong>⇒ Punkt 1–3 er fortsatt viktige</strong></p>
+    </section>
+
+    <!-- ============ Advokatfirmaer ============ -->
+    <section class="center"><h2>Advokatfirmaer</h2></section>
+
+    <section>
+      <figure class="img-omitted" data-file="advokat_5storste.png" aria-label="De fem største advokatfirmaene"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Dagens Næringsliv</figcaption><!--teach:img <img src="assets/advokat_5storste.png" alt="De fem største advokatfirmaene" style="width:90%;max-width:1150px">
+      <p class="src">Faksimile: Dagens Næringsliv</p> --></figure>
+    </section>
+
+    <section>
+      <h2>Norges best betalte advokater</h2>
+      <figure class="img-omitted" data-file="advokat_top_incomes.png" aria-label="Norges best betalte advokater"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Dagens Næringsliv</figcaption><!--teach:img <img src="assets/advokat_top_incomes.png" alt="Norges best betalte advokater" style="max-height:480px;max-width:90%">
+      <p class="src">Faksimile: Dagens Næringsliv</p> --></figure>
+    </section>
+
+    <section>
+      <h2>Norges best betalte advokater</h2>
+      <figure class="img-omitted" data-file="advokat_top_incomes8.png" aria-label="Norges best betalte advokater"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Dagens Næringsliv</figcaption><!--teach:img <img src="assets/advokat_top_incomes8.png" alt="Norges best betalte advokater" style="max-height:480px;max-width:90%">
+      <p class="src">Faksimile: Dagens Næringsliv</p> --></figure>
+    </section>
+
+    <!-- Diskusjon → open brainstorm. Flip: "Mulige svar" -->
+    <section><div class="pollmount" data-poll="advokat_store_firmaer"></div></section>
+
+    <section>
+      <h2>Mulige svar</h2>
+      <ul>
+        <li>Stordriftsfordeler</li>
+        <li>Evne til å ta på seg komplekse oppgaver</li>
+        <li>Omdømme</li>
+        <li>Relasjoner</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Omdømme</h2>
+      <table>
+        <thead><tr><th>Advokatfirma</th><th>Grunnlagt år</th></tr></thead>
+        <tbody>
+          <tr><td>Thommessen</td><td>1856</td></tr>
+          <tr><td>Bahr</td><td>1966</td></tr>
+          <tr><td>Wiersholm</td><td>1875</td></tr>
+          <tr><td>Schjødt</td><td>1936</td></tr>
+          <tr><td>Wikborg Rein</td><td>1923</td></tr>
+        </tbody>
+      </table>
+      <p>Bare to av de fem største er under 100 år gamle!</p>
+    </section>
+
+    <section>
+      <h2>Omdømme</h2>
+      <figure class="img-omitted" data-file="advokat_legal500.png" aria-label="Legal 500-rangering"><figcaption>Bilde utelatt i åpen versjon · <a href="https://www.legal500.com/">Kilde: The Legal 500</a></figcaption><!--teach:img <img src="assets/advokat_legal500.png" alt="Legal 500-rangering" style="width:90%;max-width:1150px"> --></figure>
+      <p>Rangeringer basert på intervjuer med tidligere klienter</p>
+    </section>
+
+    <section>
+      <h2>Relasjonelle kontrakter</h2>
+      <p class="eq"><span style="color:#d1495b">50</span> &lt; <span style="color:#2a9d5c">0,9</span> × <span style="color:#3676c4">50</span> + <span style="color:#2a9d5c">0,9</span>² × <span style="color:#3676c4">50</span> + …</p>
+      <p>En relasjonell kontrakt er mer sannsynlig hvis:</p>
+      <ol>
+        <li>Den kortsiktige gevinsten ved å bryte avtalen (<span style="color:#d1495b">50</span>) er lav</li>
+        <li>Sannsynligheten for en ny samarbeidsmulighet (<span style="color:#2a9d5c">0,9</span>) er høy</li>
+        <li>Verdien av samarbeid (<span style="color:#3676c4">50</span>) er høy</li>
+      </ol>
+      <div class="fragment">
+        <p><strong>Fordeler med store advokatfirmaer:</strong></p>
+        <ul>
+          <li>Nye samarbeidsmuligheter er mer sannsynlige for firmaer som dekker mange rettsområder</li>
+          <li>Eldre firmaer har vanligvis flere relasjoner</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Insentiver for ansatte og partnere</h2>
+      <figure class="img-omitted" data-file="advokat_schjodt_dn.png" aria-label="Schjødt-oppslag i DN"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Dagens Næringsliv</figcaption><!--teach:img <img src="assets/advokat_schjodt_dn.png" alt="Schjødt-oppslag i DN" style="width:90%;max-width:1150px"> --></figure>
+      <blockquote>Kravene til antallet fakturerbare timer var ekstremt høye. Hver mandag måtte ansatte og partnere rapportere alle timer fra forrige uke. Ueland krevde at partnerne leverte 2 000 egne fakturerbare timer til klientene årlig.</blockquote>
+      <p class="src">DN, 9. februar 2024</p>
+    </section>
+
+    <!-- Diskusjon → open brainstorm. Flip: "Mulig problem" -->
+    <section><div class="pollmount" data-poll="advokat_insentiv_problemer"></div></section>
+
+    <section>
+      <h2>Mulig problem</h2>
+      <ul>
+        <li>Gir ansatte og partnere insentiver til å overfakturere klienter</li>
+        <li>Advokatfirmaet risikerer å miste sine relasjoner og sitt omdømme</li>
+        <li class="fragment">Firmaet må også motivere sine ansatte til å bygge firmaets relasjoner og omdømme</li>
+      </ul>
+    </section>
+
+    <!-- ============ Konklusjon ============ -->
+    <section class="center"><h2>Konklusjon</h2></section>
+
+    <section>
+      <h2>Konklusjon</h2>
+      <ul>
+        <li>Økonomisk analyse hjelper oss å forstå markedet for advokater</li>
+        <li>Suksesshonorarer løser ikke alle problemer</li>
+        <li>Omdømme og relasjoner er viktige</li>
+      </ul>
+      <p><strong>NB</strong>: Vi har fokusert på rettstvister. Markedet for andre juridiske tjenester kan være annerledes.</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js?v=316c9a7b"></script>
+<script src="polls.js?v=316c9a7b"></script>
+<script src="poll.js?v=316c9a7b"></script>
+<script src="transcript.js?v=316c9a7b"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none',
+    pdfSeparateFragments: false });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();   // adds the "Vis transkript" toggle when the deck has a transcript
+</script>
+</body>
+</html>

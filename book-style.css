@@ -1,0 +1,1639 @@
+:root {
+  --site-max: 1600px;
+  --page-pad: clamp(1rem, 2.5vw, 2rem);
+
+  --text: #1b1b1b;
+  --muted: rgba(0,0,0,0.62);
+  /* Reading surface: a soft, slightly warm off-white ("paper") rather than
+     pure #fff. Pure white at screen brightness glares and tires the eye on
+     long-form reading; a near-white around 97-98% luminance keeps the same
+     strong text contrast (≈15:1 against --text) while being gentler to read.
+     This is the common choice of reading-first tools (iA Writer, Instapaper,
+     e-reader "paper" themes). */
+  --bg: #faf9f5;
+  --nav-bg: #f1eee6;       /* warm panel tint for the desktop sidebar */
+  --soft: rgba(0,0,0,0.035);
+  --border: rgba(0,0,0,0.16);
+
+  --link: #0b57d0;
+  --link-visited: #5a2ea6;
+
+  /* Accent for structural labels (Part/Chapter/Section eyebrows & numbers).
+     A deep academic navy — matches the course PWA theme colour (#12508f). */
+  --accent: #12508f;
+
+  --code-bg: rgba(0,0,0,0.055);
+  --code-border: rgba(0,0,0,0.12);
+
+  --radius: 10px;
+  --shadow: 0 1px 2px rgba(0,0,0,0.06);
+
+  --serif: ui-serif, Georgia, "Times New Roman", Times, serif;
+  --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  --nav-w: 420px;
+  --content-measure: 80ch;
+}
+
+html {
+  scroll-behavior: smooth;
+  /* Fluid base size so the book + sidebar fill the screen at a comfortable
+     size WITHOUT the reader having to zoom. Calibrated so a ~1366px laptop
+     lands near a 110% zoom and a ~2560px wide screen near 150%, capped so it
+     never gets silly. The rem term keeps some response to the reader's own
+     browser font-size setting. */
+  font-size: clamp(16px, 0.67rem + 0.52vw, 24px);
+}
+
+/* Stray absolutely-positioned popovers (hidden term tooltips) must not widen
+   the page and spawn a horizontal scrollbar — that bar would eat the bottom of
+   the viewport and hide the sidebar's own scrollbar end. `clip` removes the
+   overflow without turning <body> into a scroll container (which would break
+   the sticky sidebar, unlike overflow-x:hidden). Wide code/tables scroll
+   inside their own boxes, so the page never needs to scroll sideways. */
+body { overflow-x: clip; }
+
+/* ============================================================
+   IMPORTANT: Org exporter wraps everything in #content (and sometimes
+   adds width constraints). Neutralize those so our layout applies
+   uniformly to the whole page.
+   ============================================================ */
+
+#content {
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+#content > #table-of-contents {
+  /* if Org ever emits an extra TOC outside your aside, hide it */
+  display: none;
+}
+
+/* ============================================================
+   Base typography
+   ============================================================ */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--serif);
+  font-size: 1.06rem;
+  line-height: 1.68;
+  color: var(--text);
+  background: var(--bg);
+  counter-reset: part chapter section;
+}
+
+p { margin: 0.7rem 0; }
+strong { font-weight: 650; }
+p, li { overflow-wrap: anywhere; }
+
+a {
+  color: var(--link);
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 0.08em;
+}
+a:visited { color: var(--link-visited); }
+a:hover { text-decoration-thickness: 0.12em; }
+
+/* In-text links read more calmly when discreet: a softer blue and no standing
+   underline (it reappears on hover for affordance). Scoped to the reading
+   column so UI chrome, the TOC and tooltip "read more" links keep their own
+   treatment. */
+.book-main a {
+  color: #345b8c;
+  text-decoration: none;
+}
+.book-main a:visited { color: #5a4e7a; }
+.book-main a:hover { text-decoration: underline; }
+
+hr {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 1.5rem 0;
+}
+
+/* Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--sans);
+  line-height: 1.25;
+  margin: 1.6rem 0 0.6rem;
+}
+h1 { font-size: 1.9rem; margin-top: 0.6rem; }
+h2 { font-size: 1.55rem; margin-top: 2.0rem; }
+h3 { font-size: 1.28rem; margin-top: 1.8rem; }
+h4 { font-size: 1.10rem; margin-top: 1.3rem; }
+h5 { font-size: 1.0rem; margin-top: 1.1rem; }
+h6 { font-size: 0.95rem; margin-top: 1.0rem; color: var(--muted); }
+
+h2, h3, h4 { scroll-margin-top: 1.2rem; }
+
+/* Lists, tables, code */
+ul, ol { padding-left: 1.35rem; margin: 0.7rem 0; }
+li { margin: 0.25rem 0; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-family: var(--sans);
+  font-size: 0.98rem;
+}
+th, td {
+  border: 1px solid var(--border);
+  padding: 0.5rem 0.6rem;
+  vertical-align: top;
+}
+th { background: var(--soft); font-weight: 650; }
+
+code, pre { font-family: var(--mono); font-size: 0.95em; }
+code {
+  background: var(--code-bg);
+  border: 1px solid var(--code-border);
+  padding: 0.10em 0.32em;
+  border-radius: 7px;
+}
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--code-border);
+  border-radius: var(--radius);
+  padding: 0.85rem 1rem;
+  overflow: auto;
+  box-shadow: var(--shadow);
+  margin: 1rem 0;
+}
+pre code { background: transparent; border: none; padding: 0; }
+
+/* ============================================================
+   Two-column layout (desktop): TOC left, EVERYTHING else right
+   ============================================================ */
+
+.book-layout {
+  max-width: var(--site-max);
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
+}
+
+/* Right column: make sure it wraps ALL Org content */
+.book-main {
+  max-width: var(--content-measure);
+}
+
+/* ------------------------------------------------------------------
+   TOC drawer — an overlay at ALL widths (desktop and mobile alike).
+   There is no permanent desktop sidebar: the body is a single centered
+   column and the nav slides in from the left over it, toggled on/off by
+   the floating "Contents" button, with a dimming backdrop behind it.
+   ------------------------------------------------------------------ */
+.book-nav {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 85%;
+  max-width: 380px;
+  height: 100vh;
+  overflow-y: auto;
+  z-index: 1000;
+  padding: var(--page-pad);
+  padding-top: 1.5rem;
+  background: var(--bg);
+  border-right: 1px solid var(--border);
+  box-shadow: 2px 0 12px rgba(0,0,0,0.15);
+  transition: left 0.3s ease-out;
+}
+
+.book-nav.mobile-open {
+  left: 0;
+}
+
+.book-main {
+  padding: 0 var(--page-pad) var(--page-pad) var(--page-pad);
+  margin: 0 auto;
+}
+
+/* Floating TOC toggle button */
+.mobile-toc-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 999;
+  padding: 0.75rem 1rem;
+  background: var(--link);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.mobile-toc-toggle:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+}
+
+.mobile-toc-toggle:active {
+  transform: translateY(0);
+}
+
+.mobile-toc-toggle svg {
+  flex-shrink: 0;
+}
+
+/* Backdrop behind the open drawer */
+.mobile-toc-backdrop {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background: rgba(0,0,0,0.5);
+  z-index: 999;
+  opacity: 0;
+  transition: opacity 0.3s ease-out;
+}
+
+.mobile-toc-backdrop.active {
+  display: block;
+  opacity: 1;
+}
+
+/* The floating back button stays mobile-only — on desktop the browser's
+   own back button serves, so a floating one would just be clutter. */
+@media (max-width: 999px) {
+  .mobile-back-button {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    position: fixed;
+    bottom: 1.5rem;
+    left: 1.5rem;
+    z-index: 998;
+    padding: 0.65rem 0.9rem;
+    background: var(--text);
+    color: white;
+    border: none;
+    border-radius: 50px;
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
+  }
+
+  .mobile-back-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0,0,0,0.25);
+  }
+
+  .mobile-back-button:active {
+    transform: translateY(0);
+  }
+
+  .mobile-back-button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
+
+/* Back button is created by add_back_button.py for every page; keep it
+   hidden on desktop (it has no fixed positioning there). */
+@media (min-width: 1000px) {
+  .mobile-back-button {
+    display: none !important;
+  }
+}
+
+/* ------------------------------------------------------------------
+   Desktop (wide screens): a PERMANENT left sidebar instead of the drawer.
+   The viewport is wide enough to show the table of contents alongside the
+   text, so we lay .book-layout out as a two-column flex row: a sticky nav
+   column on the left and the centered reading column on the right. The
+   floating "Contents" button, its backdrop, and the slide-in drawer all
+   become unnecessary and are hidden/neutralised here. Narrower screens keep
+   the drawer behaviour defined above unchanged.
+   ------------------------------------------------------------------ */
+@media (min-width: 1200px) {
+  .book-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: clamp(1.5rem, 3.5vw, 3.5rem);
+    /* The sidebar panel runs flush to the layout's left edge, so move the
+       left gutter off .book-layout and into the nav's own padding. */
+    padding-left: 0;
+    /* ...and flush to the TOP, so the sticky 100vh nav box isn't pushed below
+       the fold — otherwise the bottom of a long TOC becomes unreachable. The
+       reading column reinstates its own top padding below. */
+    padding-top: 0;
+  }
+
+  .book-nav {
+    /* override the fixed off-screen drawer: become an in-flow sticky column */
+    position: sticky;
+    top: 0;
+    left: auto;
+    /* rem-based so the sidebar grows with the fluid base font (keeps the TOC
+       text comfortable in the column instead of cramping it as type scales). */
+    flex: 0 0 19rem;
+    width: 19rem;
+    max-width: none;
+    /* 100dvh (dynamic viewport height) matches the *visible* viewport; plain
+       100vh can resolve taller than what's on screen, which would push the
+       sidebar's bottom (and its scrollbar end) below the fold. Fallback to vh
+       for the rare engine without dvh. */
+    /* Height is set precisely by book-scripts.org (clientHeight − a small gap)
+       so the sidebar sits just inside the visible viewport and its scrollbar —
+       including the bottom arrow — is always fully on screen. These viewport
+       units are only the pre-JS fallback. box-sizing:border-box is essential:
+       with the default content-box, the vertical padding is ADDED to the set
+       height, pushing the sidebar's bottom (and its scrollbar end) off screen. */
+    box-sizing: border-box;
+    height: 100vh;
+    height: 100dvh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 0.45rem 1.5rem 1.25rem clamp(1.1rem, 2vw, 2rem);
+    background: var(--nav-bg);
+    border-right: 1px solid var(--border);
+    box-shadow: none;
+    transition: none;
+  }
+
+  /* The drawer "open" state and backdrop are meaningless with a permanent
+     sidebar; make sure a stale .mobile-open class can't shove the column. */
+  .book-nav.mobile-open { left: auto; }
+
+  .book-main {
+    flex: 1 1 auto;
+    min-width: 0;                 /* allow the flex child to actually shrink */
+    max-width: var(--content-measure);
+    margin: 0 auto;               /* centre the measure within the text column */
+    padding: 1.5rem 0 0 0;        /* reinstate top breathing room for the text */
+  }
+
+  /* Permanent sidebar replaces the floating drawer chrome. */
+  .mobile-toc-toggle,
+  .mobile-toc-backdrop { display: none !important; }
+
+  /* Give the contents list a little top breathing room (the "Settings"
+     block that used to sit here has been removed). */
+  .book-nav #table-of-contents { padding-top: 0.25rem; }
+}
+
+/* ============================================================
+   Front matter
+   ============================================================ */
+
+.book-frontmatter {
+  text-align: center;
+  margin: 3rem 0 2.5rem 0;
+}
+.book-title { font-size: 2.1rem; font-weight: 700; margin: 0 0 0.6rem 0; }
+.book-subtitle { font-size: 1.2rem; font-weight: 400; color: rgba(0,0,0,0.7); margin: 0 0 1.2rem 0; }
+.book-author { font-size: 1rem; font-weight: 400; color: rgba(0,0,0,0.6); margin: 0; }
+
+/* ============================================================
+   TOC: sidebar-optimized (no centered box)
+   ============================================================ */
+
+#table-of-contents {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
+/* Never apply BODY heading labels inside TOC */
+#table-of-contents h1::before,
+#table-of-contents h2::before,
+#table-of-contents h3::before,
+#table-of-contents h4::before,
+#table-of-contents h5::before,
+#table-of-contents h6::before { content: none !important; }
+
+#table-of-contents h1,
+#table-of-contents h2,
+#table-of-contents h3,
+#table-of-contents h4,
+#table-of-contents h5,
+#table-of-contents h6 {
+  counter-increment: none !important;
+  counter-reset: none !important;
+}
+
+/* Independent TOC counters */
+#table-of-contents { counter-reset: tocpart tocchapter; }
+
+/* Compact TOC: small type + tight spacing so the whole contents list fits
+   the sidebar height without an inner scrollbar (sections stay collapsed
+   until you open a chapter). */
+#text-table-of-contents {
+  /* Comfortable fixed size with minimal leading — the whole contents list
+     should fit a normal window; the sidebar scrolls independently otherwise.
+     Sans-serif so the contents read as navigation UI, distinct from the serif
+     reading text (the standard docs-sidebar convention). */
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  line-height: 1.0;
+}
+
+#text-table-of-contents > ul { margin: 0; padding-left: 0; list-style: none; }
+
+/* ------------------------------------------------------------------
+   Part-grouped TOC. Each top-level <li> is a PART, rendered as a muted
+   colour-coded block: a thin coloured spine on the left carrying a vertical
+   part label, with that part's chapters listed to its right. Chapter numbers
+   and the "Part N:" prefix are dropped. The label text is chosen at runtime
+   by book-scripts.org — the full part name where it fits the block height, a
+   short override from window.bookPartLabels (e.g. "INTRO"), or blank. The
+   palette is deliberately low-chroma and near-equal-lightness so colour reads
+   as quiet wayfinding rather than decoration.
+   ------------------------------------------------------------------ */
+#text-table-of-contents > ul > li {
+  position: relative; display: block; margin: 0 0 2px 0;
+  padding: 1px 0 1px 23px; counter-increment: tocpart;
+  border-left: 3px solid var(--pc, #647079);
+  border-radius: 0 5px 5px 0; background: var(--pt, #f1f3f4);
+}
+
+/* The part link becomes the vertical label sitting on the coloured spine. */
+#text-table-of-contents > ul > li > a {
+  position: absolute; left: 3px; top: 0; bottom: 0; width: 20px;
+  writing-mode: vertical-rl; transform: rotate(180deg);
+  color: var(--pc, #647079); text-decoration: none;
+  font-size: 0.55rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase;
+  display: flex; align-items: center; justify-content: center;
+  white-space: nowrap; overflow: hidden;
+}
+#text-table-of-contents > ul > li > a::before { content: none; }
+
+#text-table-of-contents > ul > li > ul {
+  margin: 0; padding: 2px 8px 2px 7px; list-style: none;
+}
+
+#text-table-of-contents > ul > li > ul > li {
+  margin: 0; counter-increment: tocchapter;
+  border-radius: 6px; padding: 1px 6px 1px 2px;
+  transition: background 0.12s ease;
+}
+#text-table-of-contents > ul > li > ul > li > a::before { content: none; }
+
+/* Subtle hover pill on each chapter row (affordance without heavy buttons). */
+#text-table-of-contents > ul > li > ul > li:hover { background: rgba(0,0,0,0.05); }
+#text-table-of-contents > ul > li > ul > li > a:hover { text-decoration: none; color: var(--text); }
+
+/* Current chapter ("you are here") — set by the scroll-spy in book-scripts.org.
+   A quiet accent-tinted pill, not a shout. */
+#text-table-of-contents > ul > li > ul > li.toc-current {
+  background: rgba(18, 80, 143, 0.12);   /* --accent #12508f at 12% */
+}
+#text-table-of-contents > ul > li > ul > li.toc-current > a {
+  color: var(--accent); font-weight: 600;
+}
+#text-table-of-contents > ul > li > ul > li > a { color: #2b2b2b; }
+
+/* Low-chroma, near-equal-lightness part palette (cycles every 6). */
+#text-table-of-contents > ul > li:nth-child(6n+1){ --pc:#5b7089; --pt:#f1f3f6; }
+#text-table-of-contents > ul > li:nth-child(6n+2){ --pc:#6a8370; --pt:#f0f4f0; }
+#text-table-of-contents > ul > li:nth-child(6n+3){ --pc:#9a6a5c; --pt:#f6f1ef; }
+#text-table-of-contents > ul > li:nth-child(6n+4){ --pc:#8f7a44; --pt:#f4f1e9; }
+#text-table-of-contents > ul > li:nth-child(6n+5){ --pc:#76657f; --pt:#f3f0f5; }
+#text-table-of-contents > ul > li:nth-child(6n+6){ --pc:#647079; --pt:#f1f3f4; }
+
+/* The "Table of Contents" / "Innhold" heading is redundant in the sidebar
+   and just costs vertical space — hide it. */
+#table-of-contents h2 {
+  display: none;
+}
+
+#table-of-contents a { text-decoration: none; color: inherit; }
+#table-of-contents a:hover { text-decoration: underline; }
+
+/* Collapsible TOC sections */
+#text-table-of-contents > ul > li > ul > li > ul {
+  margin-top: 0.25rem;
+  padding-left: 1.2rem;
+  list-style: none;
+  overflow: hidden;
+  transition: max-height 0.25s ease-out, opacity 0.2s ease-out;
+}
+
+#text-table-of-contents > ul > li > ul > li > ul.collapsed {
+  max-height: 0;
+  opacity: 0;
+  margin-top: 0;
+}
+
+#text-table-of-contents > ul > li > ul > li > ul:not(.collapsed) {
+  max-height: 500px;
+}
+
+/* Section links styling */
+#text-table-of-contents > ul > li > ul > li > ul > li {
+  margin: 0.02em 0;
+  font-size: 0.9em;
+}
+
+#text-table-of-contents > ul > li > ul > li > ul > li > a {
+  color: var(--muted);
+  padding-left: 0.3rem;
+}
+
+#text-table-of-contents > ul > li > ul > li > ul > li > a:hover {
+  color: var(--text);
+}
+
+/* Arrow indicator */
+.toc-arrow {
+  display: inline-block;
+  width: 1.1em;
+  text-align: center;
+  margin-right: 0.15em;
+  font-size: 0.8em;
+  user-select: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  vertical-align: baseline;
+}
+
+/* ============================================================
+   Org HTML counters in BODY (Parts/Chapters/Sections)
+   ============================================================ */
+
+body { counter-reset: part chapter section; }
+
+/* ------------------------------------------------------------------
+   Heading hierarchy — a clean, typographic treatment.
+
+   The older design wrapped Parts and Chapters in grey gradient "bands"
+   with heavy rules. This replaces those with a flatter, more book-like
+   look: a coloured, letter-spaced eyebrow label (PART II / CHAPTER 4)
+   sitting on its own line above the title, generous whitespace, and a
+   single hairline rule to mark the break. No filled backgrounds.
+   ------------------------------------------------------------------ */
+
+/* Part headings — major book divisions */
+.outline-2 > h2 {
+  counter-increment: part;
+  font-size: 2.3rem;
+  letter-spacing: -0.01em;
+  text-align: center;
+  margin-top: 6rem;
+  margin-bottom: 3.25rem;
+  padding: 2.5rem 0 2.25rem;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.outline-2 > h2::before {
+  content: "Part " counter(part, upper-roman);
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.8rem;
+}
+
+/* A whole-part fold toggle is rarely wanted and the arrow floats orphaned
+   above the eyebrow; hide it. (Chapters/sections keep theirs.) The part
+   title still folds on click if the JS wires the heading itself.) */
+.outline-2 > h2 > .heading-fold-arrow { display: none; }
+
+/* Chapter headings — the eyebrow ("CHAPTER 4") sits on its own full-width
+   line above the title. The heading is a flex row (for click-to-fold), so
+   the ::before label is given flex-basis:100% to force the title onto the
+   next line; the fold arrow then sits just left of the title. */
+.outline-3 { counter-reset: section; }
+.outline-3 > h3 {
+  counter-increment: chapter;
+  font-size: 1.75rem;
+  letter-spacing: -0.01em;
+  margin-top: 5rem;
+  margin-bottom: 1.9rem;
+  padding-top: 2.25rem;
+  border-top: 1px solid var(--border);
+  background: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  width: 100%;
+}
+
+/* Both selectors so this wins over the generic
+   `h3.foldable-heading::before { flex:0 0 auto; white-space:nowrap }` rule
+   defined later (equal specificity ⇒ source order would otherwise win), and
+   still applies before the fold JS adds the .foldable-heading class. */
+.outline-3 > h3::before,
+.outline-3 > h3.foldable-heading::before {
+  content: "Chapter " counter(chapter);
+  order: -1;
+  flex: 0 0 100%;
+  white-space: normal;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.45rem;
+}
+
+/* Put the fold arrow after the eyebrow, beside the title (its default
+   order is -1, which would otherwise pull it above the eyebrow). */
+.outline-3 > h3 > .heading-fold-arrow { order: 0; }
+
+/* Section headings — a coloured run-in number, then the title. */
+.outline-4 > h4 { counter-increment: section; }
+.outline-4 > h4::before {
+  content: counter(chapter) "." counter(section);
+  font-weight: 700;
+  color: var(--accent);
+}
+
+/* Wide screens: slightly larger type */
+@media (min-width: 900px) {
+  body { font-size: 1.10rem; }
+}
+
+
+/* ----------------------------
+   5) Your pedagogical boxes — upgraded
+   - More “booky”: left accent + small header label
+   ---------------------------- */
+
+/* Generic box styling */
+.intuitionbox, .examplebox, .takeawaybox, .robustnessbox,
+.assumptionbox, .awarenessbox, .workedexample,
+.chapterorientationbox, .foundationorientationbox,
+.questionblock {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.95rem 1.05rem;
+  margin: 1.1rem 0;
+  background: var(--soft);
+  box-shadow: var(--shadow);
+}
+
+/* Left accent to help scanning */
+.intuitionbox, .examplebox, .takeawaybox, .robustnessbox,
+.assumptionbox, .awarenessbox, .workedexample,
+.chapterorientationbox, .foundationorientationbox,
+.questionblock {
+  border-left-width: 5px;
+}
+
+/* Slight differentiation by type (subtle) */
+.intuitionbox { background: rgba(0,0,0,0.03); border-left-color: rgba(0,0,0,0.35); }
+.examplebox { background: rgba(0,80,160,0.06); border-left-color: rgba(0,80,160,0.45); }
+.takeawaybox { background: rgba(0,120,60,0.06); border-left-color: rgba(0,120,60,0.45); }
+.robustnessbox { background: rgba(184,134,11,0.08); border-left-color: rgba(184,134,11,0.55); }
+.assumptionbox { background: rgba(120,0,120,0.06); border-left-color: rgba(120,0,120,0.45); }
+.awarenessbox { background: rgba(184,134,11,0.05); border-left-color: rgba(184,134,11,0.50); }
+
+.chapterorientationbox { background: rgba(0,0,0,0.025); border-left-color: rgba(0,0,0,0.25); }
+.foundationorientationbox { background: rgba(0,0,0,0.035); border-left-color: rgba(0,0,0,0.30); }
+
+.workedexample {
+  background: rgba(0,80,160,0.06);
+  border-left-color: rgba(0,80,160,0.60);
+  border-width: 1px;
+}
+
+/* Box “titles” via CSS only (more subtle + consistent) */
+.intuitionbox::before,
+.examplebox::before,
+.takeawaybox::before,
+.robustnessbox::before,
+.assumptionbox::before,
+.workedexample::before,
+.chapterorientationbox::before,
+.foundationorientationbox::before {
+  display: block;
+  font-family: var(--sans);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  font-size: 0.92rem;
+  margin-bottom: 0.45rem;
+  color: rgba(0,0,0,0.78);
+}
+
+.intuitionbox::before { content: "Intuition"; }
+.examplebox::before { content: "Example"; }
+.takeawaybox::before { content: "Takeaway"; }
+.robustnessbox::before { content: "Robustness"; }
+.assumptionbox::before { content: "Assumptions in Focus"; }
+.workedexample::before { content: "Worked Example (exam-style reasoning)"; }
+.chapterorientationbox::before { content: "Chapter Orientation"; }
+.foundationorientationbox::before { content: "Foundations Orientation"; }
+
+/* Make the first paragraph inside boxes slightly tighter */
+.intuitionbox > p:first-child,
+.examplebox > p:first-child,
+.takeawaybox > p:first-child,
+.robustnessbox > p:first-child,
+.assumptionbox > p:first-child,
+.workedexample > p:first-child,
+.chapterorientationbox > p:first-child,
+.foundationorientationbox > p:first-child,
+.questionblock > p:first-child {
+  margin-top: 0.35rem;
+}
+
+/* Question block: make it look "exam prompt"-like */
+.questionblock {
+  background: rgba(0,0,0,0.02);
+  border-left-color: rgba(0,0,0,0.28);
+}
+
+/* ============================================================
+   Collapsible Box Functionality (HTML-only)
+   ============================================================ */
+
+/* Title bar becomes clickable */
+.box-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  padding: 0.5rem 0;
+  margin: 0 0 0.75rem 0;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 0.92rem;
+  letter-spacing: 0.02em;
+  color: rgba(0,0,0,0.78);
+}
+
+/* Box type label - less emphasized */
+.box-type-label {
+  font-weight: 600;
+  font-size: 0.85rem;
+  opacity: 0.7;
+  color: rgba(0,0,0,0.65);
+}
+
+/* Separator between type and topic */
+.box-title-separator {
+  opacity: 0.5;
+  font-weight: 400;
+}
+
+/* Box topic label - more emphasized */
+.box-topic-label {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: rgba(0,0,0,0.85);
+}
+
+/* Chevron icon */
+.box-chevron {
+  font-size: 0.75rem;
+  transition: transform 0.2s ease;
+  color: rgba(0,0,0,0.5);
+  margin-left: 0.5rem;
+}
+
+/* Rotate chevron when expanded */
+.box-expanded .box-chevron {
+  transform: rotate(90deg);
+}
+
+/* Collapsible content container */
+.box-content {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.3s ease, opacity 0.2s ease, overflow 0s 0.3s;
+}
+
+/* Expanded state */
+.box-expanded .box-content {
+  max-height: 5000px; /* Large enough for any box content */
+  opacity: 1;
+  overflow: visible; /* Allow tooltips to overflow */
+  transition: max-height 0.3s ease, opacity 0.2s ease, overflow 0s 0s;
+}
+
+/* Remove old ::before labels (replaced by .box-title) */
+.intuitionbox::before,
+.examplebox::before,
+.takeawaybox::before,
+.robustnessbox::before,
+.assumptionbox::before,
+.awarenessbox::before,
+.workedexample::before,
+.chapterorientationbox::before,
+.foundationorientationbox::before {
+  content: none;
+}
+
+/* Adjust padding for collapsed boxes */
+.intuitionbox:not(.box-expanded),
+.examplebox:not(.box-expanded),
+.takeawaybox:not(.box-expanded),
+.robustnessbox:not(.box-expanded),
+.assumptionbox:not(.box-expanded),
+.awarenessbox:not(.box-expanded),
+.workedexample:not(.box-expanded),
+.chapterorientationbox:not(.box-expanded),
+.foundationorientationbox:not(.box-expanded) {
+  padding: 0.75rem 1.2rem;
+}
+
+/* Hover effect on title bar */
+.box-title:hover {
+  opacity: 0.8;
+}
+
+/* Mobile: Larger tap target */
+@media (max-width: 600px) {
+  .box-title {
+    padding: 0.75rem 0;
+    font-size: 0.95rem;
+  }
+
+  .box-chevron {
+    font-size: 0.85rem;
+  }
+}
+
+/* ============================================================
+   Foldable Headings (Chapters, Sections, Subsections)
+   ============================================================ */
+
+/* Fold arrow indicator */
+.heading-fold-arrow {
+  display: inline-block;
+  font-size: 0.7em;
+  margin-left: 0.4em;
+  margin-right: 0.3em;
+  color: rgba(0,0,0,0.4);
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Hover effect */
+.heading-fold-arrow:hover {
+  color: rgba(0,0,0,0.7);
+}
+
+/* Rotated state when folded */
+.heading-folded .heading-fold-arrow {
+  transform: rotate(-90deg);
+}
+
+/* Make entire heading clickable and use flexbox for ordering.
+   display:flex (block-level, not inline-flex) + flex-wrap so that on a narrow
+   phone the title drops to its own full-width line instead of every piece
+   (arrow, "Chapter N:" counter, each title word) shrinking into its own column
+   and wrapping independently. The arrow and counter are pinned non-shrinking
+   (see below), so only the title wraps, and it wraps as one normal run. */
+h2.foldable-heading,
+h3.foldable-heading,
+h4.foldable-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Hover effect on foldable headings */
+h2.foldable-heading:hover,
+h3.foldable-heading:hover,
+h4.foldable-heading:hover {
+  opacity: 0.85;
+}
+
+/* Order elements: arrow first, then counter, then text.
+   Arrow and counter never shrink or wrap, so they stay intact on one line
+   ("▾ Chapter 8:"); only .heading-text flexes and, when it can't fit, wraps
+   to the next full-width flex line. */
+.heading-fold-arrow {
+  order: -1;
+  flex: 0 0 auto;
+}
+
+h2.foldable-heading::before,
+h3.foldable-heading::before,
+h4.foldable-heading::before {
+  order: 0;
+  flex: 0 0 auto;
+  white-space: nowrap;
+}
+
+.heading-text {
+  order: 1;
+  margin-left: 0.35em;
+  flex: 1 1 auto;
+}
+
+/* Content that can be folded */
+.foldable-content {
+  overflow: hidden;
+  max-height: 0;
+  opacity: 0;
+  transition: max-height 0.4s ease, opacity 0.3s ease;
+}
+
+/* Folded state - hide content */
+.heading-folded ~ .foldable-content,
+.heading-folded .foldable-content {
+  max-height: 0 !important;
+  opacity: 0;
+  margin: 0;
+  padding: 0;
+}
+
+/* Expanded state - show content (only when NOT inside a folded heading) */
+div:not(.heading-folded) > .foldable-content,
+div:not(.heading-folded) ~ div > .foldable-content {
+  max-height: none;
+  opacity: 1;
+}
+
+/* Mobile: Larger tap target for fold arrow */
+@media (max-width: 600px) {
+  .heading-fold-arrow {
+    font-size: 0.8em;
+    margin-left: 0.5em;
+    margin-right: 0.4em;
+  }
+}
+
+/* ============================================================
+   Foundation Concept Tooltips
+   ============================================================ */
+
+/* Tooltip term styling */
+.term-with-tooltip {
+  color: #3d4a5c !important;
+  text-decoration: none !important;
+  border-bottom: none !important;
+}
+
+/* ============================================================
+   Activation Mode Toggle
+   ============================================================ */
+
+/* TOC Settings Section */
+.toc-settings {
+  padding: 1rem 1.5rem 0.75rem;
+  background: rgba(0,0,0,0.02);
+}
+
+.toc-settings-header {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.toc-setting-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  cursor: pointer;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  padding: 0.5rem 0;
+  color: var(--text);
+}
+
+.toc-setting-item input[type="checkbox"] {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+.toc-setting-item .setting-label {
+  user-select: none;
+}
+
+.toc-divider {
+  height: 1px;
+  background: var(--border);
+  margin: 0.75rem 0 1rem;
+}
+
+.reset-questions-btn {
+  width: 100%;
+  margin-top: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  color: var(--muted);
+  background: transparent;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) - 4px);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.reset-questions-btn:hover {
+  background: rgba(0,0,0,0.03);
+  color: var(--text);
+  border-color: var(--muted);
+}
+
+/* ============================================================
+   Structural Sections (Non-analytical, Mandatory)
+   ============================================================ */
+
+/* Structural sections are unnumbered, visually distinct landmarks
+   that mark mandatory pedagogical interfaces (not analytical content) */
+
+/* Structural section headings (exported as h4 in HTML) */
+.structural-section h4,
+.structural-section h3 {
+  display: flex;
+  justify-content: center;
+  position: relative;
+  font-family: var(--sans);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text);
+  width: 100%;
+  margin-top: 3.5rem;
+  margin-bottom: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  border-bottom: none;
+  border-left: none;
+  border-right: none;
+  background: none;
+}
+
+/* Position fold arrow on left for structural sections */
+.structural-section h4 .heading-fold-arrow,
+.structural-section h3 .heading-fold-arrow {
+  position: absolute;
+  left: 0;
+  order: unset;
+}
+
+/* Keep the structural-section title content-sized so justify-content:center
+   actually centres it. The shared foldable-heading rule gives .heading-text
+   flex:1 1 auto (so chapter titles can grow/wrap); here that would stretch the
+   title to full width and left-align it right under the absolutely-positioned
+   fold arrow — which is what put the arrow on top of "Hovedpoeng" /
+   "Eksamensoppgaver" / "Worked Examples". */
+.structural-section h4 .heading-text,
+.structural-section h3 .heading-text {
+  flex: 0 1 auto;
+}
+
+/* Remove section numbering for structural sections */
+.structural-section h4 .section-number-4,
+.structural-section h3 .section-number-3 {
+  display: none;
+}
+
+/* Override CSS counter numbering for structural sections */
+.structural-section.outline-4 > h4 { counter-increment: none; }
+.structural-section > h4::before,
+.structural-section > h3::before {
+  content: "" !important;
+}
+
+
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .structural-section h4,
+  .structural-section h3 {
+    font-size: 1.1rem;
+    padding-top: 1rem;
+    margin: 2.5rem 0 1.25rem 0;
+  }
+}
+
+/* ============================================================
+   Activation Questions
+   ============================================================ */
+
+.activation-question {
+  margin: 3rem 0;
+  padding: 2rem;
+  background: rgba(11, 87, 208, 0.03);
+  border: 2px solid var(--link);
+  border-radius: var(--radius);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.question-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.question-header h4 {
+  margin: 0 0 0.5rem 0;
+  font-family: var(--sans);
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--link);
+}
+
+.question-subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+  font-style: italic;
+}
+
+.question-content {
+  margin-top: 1.5rem;
+}
+
+.question-text {
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.answer-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.option-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: white;
+  border: 2px solid var(--border);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.option-label:hover {
+  background: rgba(11, 87, 208, 0.05);
+  border-color: var(--link);
+}
+
+.option-label input[type="radio"] {
+  margin-top: 0.25rem;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.option-label input[type="radio"]:disabled {
+  cursor: not-allowed;
+}
+
+.option-text {
+  flex: 1;
+}
+
+.check-answer-btn {
+  width: 100%;
+  padding: 0.875rem 1.5rem;
+  background: var(--link);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 1rem;
+}
+
+.check-answer-btn:hover {
+  background: #0a4ab8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(11, 87, 208, 0.3);
+}
+
+.check-answer-btn:disabled {
+  background: rgba(0,0,0,0.2);
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Question Feedback */
+.question-feedback {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 8px;
+  background: rgba(0,120,60,0.1);
+  border: 2px solid rgba(0,120,60,0.4);
+}
+
+.question-feedback.incorrect {
+  background: rgba(180,0,0,0.08);
+  border: 2px solid rgba(180,0,0,0.3);
+}
+
+.feedback-icon-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.feedback-icon {
+  font-size: 1.5rem;
+}
+
+.feedback-title {
+  font-family: var(--sans);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.feedback-explanation {
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  color: var(--text);
+}
+
+.feedback-buttons {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.retry-btn,
+.continue-btn {
+  padding: 0.625rem 1.25rem;
+  border-radius: 6px;
+  font-family: var(--sans);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.retry-btn {
+  background: white;
+  color: var(--text);
+  border: 2px solid var(--border);
+}
+
+.retry-btn:hover {
+  background: var(--soft);
+  border-color: var(--link);
+}
+
+.continue-btn {
+  background: rgba(0,120,60,0.15);
+  color: rgba(0,120,60,0.9);
+  border: 2px solid rgba(0,120,60,0.3);
+}
+
+.continue-btn:hover {
+  background: rgba(0,120,60,0.25);
+  border-color: rgba(0,120,60,0.5);
+}
+
+/* ============================================================
+   Locked Content
+   ============================================================ */
+
+.locked-content {
+  transition: filter 0.3s ease;
+}
+
+.locked-content.locked {
+  position: relative;
+  filter: blur(4px);
+  pointer-events: none;
+  user-select: none;
+  min-height: 200px;
+}
+
+.locked-content.locked::before {
+  content: '🔒 Complete the activation question above to unlock this content';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255,255,255,0.98);
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  border: 3px solid var(--link);
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: var(--text);
+  filter: none;
+  z-index: 10;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  max-width: 400px;
+  line-height: 1.5;
+}
+
+/* Hide locked content overlay when not in activation mode */
+body:not(.activation-mode) .locked-content.locked::before {
+  display: none;
+}
+
+body:not(.activation-mode) .locked-content.locked {
+  filter: none;
+  pointer-events: auto;
+  user-select: auto;
+}
+
+/* ============================================================
+   Exam Questions
+   Collapsible exam questions with nested subboxes
+   ============================================================ */
+
+.exam-question {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  margin: 1.5rem 0;
+  background: rgba(0,120,60,0.04);
+  border-left: 5px solid rgba(0,120,60,0.50);
+  box-shadow: var(--shadow);
+}
+
+.exam-question-header {
+  padding: 1rem 1.25rem;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition: background 0.2s;
+}
+
+.exam-question-header:hover {
+  background: rgba(0,0,0,0.03);
+}
+
+.exam-question-arrow {
+  font-size: 0.85rem;
+  color: var(--muted);
+  transition: transform 0.2s;
+  flex-shrink: 0;
+}
+
+.exam-question-title {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--text);
+}
+
+/* Source label (e.g. "Eksamensøving 2", "Eksamen 2024") — split off the title's
+   trailing parenthetical by the exam filter and shown as a small, muted,
+   right-aligned tag. */
+.exam-question-source {
+  margin-left: auto;
+  flex-shrink: 0;
+  align-self: center;
+  font-family: var(--sans);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.exam-question-content {
+  padding: 0 1.25rem 1.25rem;
+}
+
+.exam-question-text {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Placeholder shown when a solution is date-gated (not yet released) */
+.exam-solution-pending {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--muted, #6b6b6b);
+  padding: 0.6rem 0.9rem;
+  background: rgba(0,0,0,0.03);
+  border: 1px dashed var(--border);
+  border-radius: 6px;
+}
+
+/* Exam subboxes (How to answer, Example solution) */
+.exam-subbox {
+  margin: 1rem 0;
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) - 2px);
+  background: var(--bg);
+}
+
+.exam-subbox-header {
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  transition: background 0.2s;
+  border-bottom: 1px solid transparent;
+}
+
+.exam-subbox-header:hover {
+  background: rgba(0,0,0,0.025);
+}
+
+.exam-subbox-arrow {
+  font-size: 0.75rem;
+  color: var(--muted);
+  transition: transform 0.2s;
+  flex-shrink: 0;
+}
+
+.exam-subbox-title {
+  font-family: var(--sans);
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.exam-subbox-content {
+  padding: 1rem;
+}
+
+/* Differentiate subbox types */
+.exam-subbox.good-answer {
+  border-left: 3px solid rgba(0,80,160,0.45);
+}
+
+.exam-subbox.example-solution {
+  border-left: 3px solid rgba(184,134,11,0.55);
+}
+
+.exam-subbox.good-answer .exam-subbox-header {
+  background: rgba(0,80,160,0.03);
+}
+
+.exam-subbox.example-solution .exam-subbox-header {
+  background: rgba(184,134,11,0.05);
+}
+
+/* Custom confirmation dialog for exam questions */
+.exam-confirm-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.exam-confirm-overlay.active {
+  opacity: 1;
+}
+
+.exam-confirm-dialog {
+  background: var(--bg);
+  border-radius: var(--radius);
+  padding: 2rem;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  transform: scale(0.95);
+  transition: transform 0.2s;
+}
+
+.exam-confirm-overlay.active .exam-confirm-dialog {
+  transform: scale(1);
+}
+
+.exam-confirm-message {
+  font-family: var(--sans);
+  font-size: 1.1rem;
+  color: var(--text);
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.exam-confirm-buttons {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+.exam-confirm-btn {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: calc(var(--radius) - 2px);
+  font-family: var(--sans);
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.exam-confirm-yes {
+  background: #0b57d0;
+  color: white;
+}
+
+.exam-confirm-yes:hover {
+  background: #0842a0;
+}
+
+.exam-confirm-no {
+  background: var(--soft);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+.exam-confirm-no:hover {
+  background: rgba(0,0,0,0.08);
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .activation-question {
+    padding: 1.5rem;
+  }
+
+  .question-text {
+    font-size: 1rem;
+  }
+
+  .option-label {
+    font-size: 0.9rem;
+  }
+}
+/* Rettsøkonomi course-local CSS overrides.
+   Appended after the shared lib/style.css by build/export_to_html.sh, so these
+   rules win over the toolkit defaults. Keep it to Norwegian localization of the
+   English UI strings baked into the shared stylesheet (the shared file must stay
+   English for the English course). Box labels are localized separately via
+   window.bookBoxLabels in book-html.org. */
+
+/* Heading numbering localized to Norwegian: "Chapter N" -> "Kapittel N",
+   "Part I" -> "Del I". These override ONLY the ::before text content; the
+   layout (the chapter "KAPITTEL N" eyebrow sitting full-width above the
+   title, colours, spacing) is owned by the shared base stylesheet. The
+   selectors therefore mirror the base's — including the .foldable-heading
+   variant at matching specificity — so that, being appended after the base,
+   they win on content while inheriting the base layout. (The old two-column
+   phone-wrap fix that used to live here is now handled by the base; the
+   chapter eyebrow design supersedes it.) */
+.outline-3 > h3::before,
+.outline-3 > h3.foldable-heading::before {
+  content: "Kapittel " counter(chapter);
+}
+
+.outline-2 > h2::before {
+  content: "Del " counter(part, upper-roman);
+}
+
+/* (The TOC no longer shows a "Del I:" text prefix — the shared part-grouped
+   TOC identifies each part by a coloured spine + vertical label instead, so
+   the old #text-table-of-contents part-prefix override has been removed.) */

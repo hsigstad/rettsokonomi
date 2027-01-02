@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oppsummering · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=316c9a7b">
+<style>
+/* Payoff-matrix extensions (base .matrix is in the vendored theme.css) */
+.reveal table.matrix td.corner{ border:none; background:transparent; }
+.reveal table.matrix td.eq{ box-shadow:inset 0 0 0 3px var(--good); }
+.reveal table.matrix .a{ color:#d1495b; }
+</style>
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- Ported 2026-08-23 from lectures/06-review/1review.tex (org COMMENT frames excluded). Content unchanged, Norwegian.
+     Stale ../<topic>/ image paths fixed mechanically; images vendored into
+     assets/ with oppsum_ prefix; .pdf figures (hvorfor_kontrakt_tre,
+     telenor_repeated) converted via pdftoppm -r 200. Pure recap deck: no
+     Menti/Oppgave/Diskusjon/Svar frames, so no live polls (the
+     "Spørsmålstyper" slides list exam-question archetypes = framing, not
+     ask-the-room). See deck-authoring.md for flags. -->
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Cover: full-bleed hero image + overlaid title card -->
+    <section class="cover" data-background-image="assets/oppsummering-opener.png" data-background-size="cover" data-background-position="center">
+      <div class="titlecard">
+        <div class="course">Rettsøkonomi</div>
+        <h1>Oppsummering</h1>
+        <div class="accentbar"></div>
+        <div class="sub">Henrik Sigstad</div>
+      </div>
+          <a class="pdf-download" href="oppsummering.pdf" download
+         style="display:inline-block;margin-top:1.2em;font-size:0.5em;opacity:0.8;
+                text-decoration:none;border:1px solid currentColor;border-radius:8px;
+                padding:0.35em 0.9em">⬇ Last ned slides (PDF)</a>
+</section>
+
+    <!-- ============ Oppsummering ============ -->
+    <section class="center"><h2>Oppsummering</h2></section>
+
+    <section>
+      <h2>Rettsøkonomi</h2>
+      <img src="assets/lawandecon.jpg" alt="Law and economics" style="width:58%;max-width:720px">
+      <p>Bruk av økonomisk teori for å forstå</p>
+      <ul>
+        <li>Hvordan rettsregler påvirker adferd og markeder</li>
+        <li>Hvilke rettsregler som er «gode»</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>En ny måte å tenke på</h2>
+      <img src="assets/lyspaere.png" alt="Lyspære" style="max-height:300px;max-width:70%">
+      <p>Rettsøkonomi gir deg et rammeverk for å <strong>forstå</strong> og <strong>tolke</strong> loven</p>
+    </section>
+
+    <section>
+      <h2>Hva du skal ha lært</h2>
+      <p style="margin-bottom:1.1em">Målet med kurset er at du skal ha opparbeidet en evne til å gjøre en rettsøkonomisk analyse av et (nesten) hvilket som helst juridisk spørsmål!</p>
+      <p style="margin-bottom:1.1em">Eksamen vil teste om du har tilegnet deg denne evnen.</p>
+      <p style="margin-bottom:1.1em">Dette er <strong>vanskelig</strong>. Jeg forventer derfor ikke at du gjør en perfekt analyse på eksamen. Men for å få en god karakter må du vise at du har forstått teorien vi har diskutert i kurset og klarer å anvende den i en ny setting du ikke har sett før.</p>
+      <p>Øvelseseksamenen og de tidligere eksamenene (på Canvas) gir dere en god indikasjon på hva jeg mener med «en ny setting».</p>
+    </section>
+
+    <!-- ============ Teori dere skal kunne bruke ============ -->
+    <section class="center"><h2>Teori dere skal kunne bruke</h2></section>
+
+    <section>
+      <h2>Velferdsteori</h2>
+      <ul>
+        <li>Pareto-forbedring</li>
+        <li>Pareto-effektivitet</li>
+        <li>Kaldor-Hicks-forbedring / Kaldor-Hicks-kriteriet
+          <ul>
+            <li>NKA</li>
+          </ul>
+        </li>
+      </ul>
+    </section>
+
+    <section class="dense">
+      <h2>Nytte-kostnadsanalyse (NKA)</h2>
+      <ol>
+        <li>Bruk kun konkrete kostnader og nytter
+          <ul>
+            <li>Ikke skriv «svekket tillit til kapitalmarkedet» som kostnad, men «mindre kapital til bedrifter» (som følge av svekket tillit)</li>
+          </ul>
+        </li>
+        <li>Noen nytter og kostnader vil være vanskelig å anslå størrelsen av. Men forsøk da å bruke økonomisk teori for å si så mye som mulig om hvilke faktorer som avgjør størrelsen på hver nytte og kostnad (og hva som avgjør hvorvidt total nytte vil være større enn total kostnad)
+          <ul>
+            <li>Eksempel: I NKA av legalisering av narkotikasalg brukte vi markedsteori for å diskutere hvilke faktorer som avgjør hvor mye narkotikakonsum vil øke som følge av legalisering</li>
+          </ul>
+        </li>
+        <li>Husk at NKA ikke tar innover seg ulikhet
+          <ul>
+            <li>⇒ Diskuter ulikhet som et separat punkt</li>
+          </ul>
+        </li>
+        <li>Husk at i NKA regnes alle sine nytter og kostnader, ikke bare dine!</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Teori om rasjonelle kriminelle</h2>
+      <img src="assets/steal_laptop.jpg" alt="Rasjonell kriminell" style="max-height:400px;max-width:80%">
+      <p>En rasjonell (og risikonøytral) person begår et lovbrudd hvis</p>
+      <p class="big">Forventet gevinst &gt; Forventet straff</p>
+      <p class="eq">G(1 − P) &gt; TP</p>
+    </section>
+
+    <section>
+      <h2>Markedsteori</h2>
+      <svg viewBox="0 0 720 400" role="img" aria-label="Tilbud og etterspørsel i narkotikamarkedet: tilbudet skifter fra T1 (salg legalisert) til T2 (salg straffbart); prisen stiger og mengden faller"
+           style="width:64%;max-width:760px;height:auto;font-family:inherit;font-size:18px">
+        <defs>
+          <marker id="t12ax" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+          <marker id="t12sh" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#777"/></marker>
+        </defs>
+        <line x1="90" y1="350" x2="90" y2="48" stroke="#555" stroke-width="2.4" marker-end="url(#t12ax)"/>
+        <line x1="90" y1="350" x2="672" y2="350" stroke="#555" stroke-width="2.4" marker-end="url(#t12ax)"/>
+        <text x="84" y="42" text-anchor="end" fill="#555">Pris</text>
+        <text x="668" y="376" text-anchor="end" fill="#555">Mengde</text>
+        <g stroke="#9a9a9a" stroke-width="1.4" stroke-dasharray="4 4">
+          <line x1="90" y1="211" x2="353" y2="211"/>
+          <line x1="353" y1="211" x2="353" y2="350"/>
+          <line x1="90" y1="189" x2="316" y2="189"/>
+          <line x1="316" y1="189" x2="316" y2="350"/>
+        </g>
+        <line x1="130" y1="320" x2="600" y2="90" stroke="#3676c4" stroke-width="3"/>
+        <line x1="130" y1="280" x2="600" y2="50" stroke="#3676c4" stroke-width="3" stroke-dasharray="7 5"/>
+        <line x1="180" y1="110" x2="540" y2="320" stroke="#d1495b" stroke-width="3"/>
+        <line x1="210" y1="278" x2="210" y2="244" stroke="#777" stroke-width="2.2" marker-end="url(#t12sh)"/>
+        <circle cx="353" cy="211" r="5.5" fill="#222"/>
+        <circle cx="316" cy="189" r="5.5" fill="#222"/>
+        <text x="606" y="92" fill="#3676c4" font-weight="700">T&#8321;</text>
+        <text x="606" y="52" fill="#3676c4" font-weight="700">T&#8322;</text>
+        <text x="548" y="322" fill="#d1495b" font-weight="700">E</text>
+        <text x="80" y="193" text-anchor="end" fill="#333" font-size="16">P&#8322;</text>
+        <text x="80" y="216" text-anchor="end" fill="#333" font-size="16">P&#8321;</text>
+        <text x="316" y="372" text-anchor="middle" fill="#333" font-size="16">Q&#8322;</text>
+        <text x="353" y="372" text-anchor="middle" fill="#333" font-size="16">Q&#8321;</text>
+      </svg>
+    </section>
+
+    <section>
+      <h2>Spillteori</h2>
+      <table class="matrix">
+        <tr><td class="corner" colspan="2" rowspan="2"></td><th colspan="2">Selger</th></tr>
+        <tr><th>Anskaffer</th><th>Anskaffer ikke</th></tr>
+        <tr><th class="a" rowspan="2">Kjøper</th><th>Forskutterer</th><td><span class="a">20</span>,&nbsp;30</td><td><span class="a">−100</span>,&nbsp;100</td></tr>
+        <tr><th>Forskutterer ikke</th><td><span class="a">0</span>,&nbsp;0</td><td class="eq"><span class="a">0</span>,&nbsp;0</td></tr>
+      </table>
+    </section>
+
+    <section>
+      <h2>Spillteori</h2>
+      <img src="assets/oppsum_hvorfor_kontrakt_tre.svg" alt="Spilltre — hvorfor kontrakt" style="width:90%;max-width:1150px;max-height:540px">
+    </section>
+
+    <section>
+      <h2>Spillteori: strategisk håndheving</h2>
+      <img src="assets/aml_ml_game.png" alt="Spillmatrise — overvåking vs. hvitvasking" style="width:90%;max-width:1100px;max-height:430px">
+      <p>Banken mot hvitvaskeren — som stein–saks–papir: løses med blandet strategi.</p>
+    </section>
+
+    <section>
+      <h2>Relasjonelle kontrakter</h2>
+      <img src="assets/oppsum_telenor_repeated.png" alt="Gjentatt spill — Telenor" style="width:90%;max-width:1150px">
+      <p class="eq">50 &lt; 0,9 × 50 + 0,9<sup>2</sup> × 50 + …</p>
+      <p>Relasjoner gir insentiver til å holde avtaler hvis:</p>
+      <ol>
+        <li>Den kortsiktige gevinsten ved å bryte avtalen (50) er lav</li>
+        <li>Sannsynligheten for en ny samarbeidsmulighet (0,9) er høy</li>
+        <li>Verdien av samarbeid (50) er høy</li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Effektive kontrakter</h2>
+      <img src="assets/seilbat.jpg" alt="Seilbåt" style="max-height:400px;max-width:80%">
+      <p>Begge parter ønsker en Kaldor-Hicks-effektiv kontrakt!</p>
+      <p>En klausul burde inkluderes i kontrakten om den gir mer nytte enn kostnad</p>
+      <p>⇒ Partene kan <strong>samarbeide</strong> om å skrive en effektiv kontrakt. De vil kun være uenige om prisen</p>
+    </section>
+
+    <section>
+      <h2>Asymmetrisk informasjon</h2>
+      <img src="assets/oppsum_used_car_dealer.jpg" alt="Bruktbilselger" style="max-height:520px;max-width:90%">
+    </section>
+
+    <section>
+      <h2>Nash-forhandlinger</h2>
+      <img src="assets/oppsum_used_car_dealer.jpg" alt="Bruktbilselger" style="max-height:360px;max-width:80%">
+      <ul>
+        <li>Du verdsetter bilen til 250 000</li>
+        <li>For selgeren er den verdt 200 000</li>
+      </ul>
+      <p>Nash-forhandlinger: <strong>225 000</strong> = «møtes på midten»</p>
+    </section>
+
+    <section>
+      <h2>Forhandlinger og asymmetrisk informasjon</h2>
+      <img src="assets/oppsum_used_car_dealer.jpg" alt="Bruktbilselger" style="max-height:340px;max-width:80%">
+      <ul>
+        <li><strong>Du:</strong> «Jeg er ikke villig til å gi mer enn 150 000 for den»</li>
+        <li><strong>Bilselger:</strong> «Jeg selger den ikke for under 300 000»</li>
+      </ul>
+      <p>Forhandlinger om pris kan trekke ut og i verste fall føre til at effektive avtaler ikke blir inngått.</p>
+    </section>
+
+    <section>
+      <h2>Forhandlinger og asymmetrisk informasjon</h2>
+      <img src="assets/oppsum_crash.jpg" alt="Kollisjon" style="max-height:340px;max-width:80%">
+      <ul>
+        <li><strong>Peder:</strong> «Jeg er ikke villig til å betale mer enn 80 000 i et forlik»</li>
+        <li><strong>Marte:</strong> «Jeg aksepterer ikke et forlik under 120 000»</li>
+      </ul>
+      <p>Forliksforhandlinger kan trekke ut og i verste fall føre til at et forlik ikke blir inngått.</p>
+    </section>
+
+    <section>
+      <h2>Avtaler og effektivitet — Coase-teoremet</h2>
+      <p>En avtale fører til en Pareto-forbedring så lenge:</p>
+      <ol>
+        <li>avtalen er inngått frivillig</li>
+        <li>begge sider er rasjonelle og forstår hva avtalen innebærer</li>
+        <li>ingen tredjepart lider</li>
+      </ol>
+      <p class="big"><strong>Coase-teoremet:</strong></p>
+      <blockquote>«Hvis rettigheter er veldefinerte og <strong>transaksjonskostnader</strong> lik null, vil partene gjennom avtaler [...] frembringe et Pareto-effektivt resultat.»</blockquote>
+    </section>
+
+    <section>
+      <h2>Omdømme</h2>
+      <figure class="img-omitted" data-file="oppsum_kredittsjekk.png" aria-label="Kredittsjekk"><figcaption>Bilde utelatt i åpen versjon</figcaption><!--teach:img <img src="assets/oppsum_kredittsjekk.png" alt="Kredittsjekk" style="max-height:300px;max-width:70%"> --></figure>
+      <p>Omdømme gir deg insentiver til å holde en avtale hvis</p>
+      <ol>
+        <li>Et avtalebrudd blir offentlig kjent</li>
+        <li>Fristelsen ved å bryte avtalen er lav</li>
+        <li>Et avtalebrudd fører til et stort tap av omdømme</li>
+        <li>Ditt omdømme er viktig for deg</li>
+      </ol>
+    </section>
+
+    <!-- ============ Spørsmålstyper dere skal kunne svare på ============ -->
+    <section class="center"><h2>Spørsmålstyper dere skal kunne svare på</h2></section>
+
+    <section>
+      <h2>Hvorfor finnes regelen? / Hvilken regel burde vi ha?</h2>
+      <p><strong>Eksempler:</strong></p>
+      <ul>
+        <li>Hvorfor er hvitvasking straffbart?</li>
+        <li>Hvorfor forbyr aksjeloven forskjellsbehandling av aksjonærer?</li>
+        <li>Burde narkotikasalg avkriminaliseres?</li>
+        <li>Hvorfor er tyveri straffbart?</li>
+        <li>Burde hvitvasking straffes med bot eller fengsel?</li>
+        <li>Hvem burde ha ansvaret for AML?</li>
+      </ul>
+      <p><strong>Teori:</strong></p>
+      <ul>
+        <li>NKA</li>
+        <li>Diskuter også ulikhet (om dette er relevant)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Hvordan utforme gode kontrakter?</h2>
+      <p><strong>Eksempler:</strong></p>
+      <ul>
+        <li>Burde utleier bære vedlikeholdskostnadene?</li>
+        <li>Hvilke ulykker burde leietager bære kostnadene av?</li>
+        <li>Hvilke risikofaktorer burde selger ta på seg ansvaret for?</li>
+        <li>Hvordan burde advokater betales?</li>
+        <li>Hvordan burde en kjøpskontrakt av en bruktbil utformes?</li>
+        <li>Hvem burde frakte seilbåten?</li>
+      </ul>
+      <p><strong>Teori:</strong></p>
+      <ul>
+        <li>NKA
+          <ul>
+            <li>Husk å ta med nytte og kostnader til begge parter!</li>
+          </ul>
+        </li>
+        <li>Asymmetrisk informasjon</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Når kan du stole på X?</h2>
+      <div class="cols">
+        <div class="col-wide">
+          <p><strong>Eksempler:</strong></p>
+          <ul>
+            <li>Advokaten din</li>
+            <li>Forretningspartner i India</li>
+            <li>Forsvarsminister</li>
+            <li>Diamanthandler</li>
+            <li>Bruktbilselger</li>
+            <li>Selger i M&amp;A-transaksjon</li>
+            <li>Majoritetsaksjonær</li>
+          </ul>
+        </div>
+        <div class="col-wide">
+          <p><strong>Teori:</strong></p>
+          <ul>
+            <li>Sivilprosess</li>
+            <li>Omdømme</li>
+            <li>Relasjoner</li>
+            <li>Kontrakter</li>
+            <li>Asymmetrisk informasjon</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Hvordan påvirker rettsregler markeder?</h2>
+      <p><strong>Eksempler:</strong></p>
+      <ul>
+        <li>Hvordan påvirker AML
+          <ul>
+            <li>markedet for banktjenester?</li>
+            <li>markedet for hvitvasking?</li>
+          </ul>
+        </li>
+        <li>Hvordan påvirker narkotikapolitikk markedet for narkotika?</li>
+      </ul>
+      <p><strong>Teori:</strong></p>
+      <ul>
+        <li>Markedsteori</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>«Hva bør du gjøre?»</h2>
+      <p><strong>Eksempler:</strong></p>
+      <ul>
+        <li>Burde du saksøke?</li>
+        <li>Burde du godta forlikstilbudet?</li>
+        <li>Hvordan kan du oppdage hvitvasking?</li>
+        <li>Hvordan kan du unngå korrupsjon?</li>
+        <li>Hvordan gjøre forretninger uten kontrakter?</li>
+      </ul>
+      <p><strong>Teori:</strong></p>
+      <ul>
+        <li>I denne typen spørsmål gjelder det å forsøke å analysere hvordan andre aktører vil oppføre seg (anta de er rasjonelle) og på bakgrunn av dette finne ut hva som er ditt optimale valg for å nå målet ditt</li>
+        <li>Hvilken teori du burde bruke vil avhenge av spørsmålet</li>
+      </ul>
+    </section>
+
+    <!-- ============ Eksamen ============ -->
+    <section class="center"><h2>Eksamen</h2></section>
+
+    <section>
+      <h2>Eksamen</h2>
+      <ul>
+        <li>Tre timer i Wiseflow</li>
+        <li>Tillatte hjelpemidler:
+          <ul>
+            <li>Godkjent eksamenskalkulator</li>
+            <li>Enkel kalkulator</li>
+            <li>Én A4-side med egne notater (håndskrevet eller maskinskrevet, begge sider kan brukes)</li>
+          </ul>
+        </li>
+        <li>Dere kan ta bilde av tegninger (f.eks. grafer eller spilltre) med webcam og laste opp i Wiseflow. Se skolens eksamensveiledning for hvordan.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Eksamenstips</h2>
+      <p>Det er din oppgave å vise at du har forstått kursmaterialet. Svar på spørsmålene på en måte som viser din forståelse:</p>
+      <ol>
+        <li>Bruk konkrete eksempler som er relevante for spørsmålet
+          <ul>
+            <li>Dette viser at du ikke bare kopierer fra notatene</li>
+          </ul>
+        </li>
+        <li>Det er en god idé å bruke talleksempler</li>
+        <li>Bruk eksplisitt teorien som er diskutert i kurset
+          <ul>
+            <li>F.eks., hvis svaret ditt baserer seg på NKA — si dette!</li>
+          </ul>
+        </li>
+        <li>Oppgi eksplisitt forutsetningene bak analysen din. Hvis mulig, oppgi også hvordan konklusjonene dine ville endres dersom forutsetningene ikke holder.</li>
+      </ol>
+    </section>
+
+    <!-- ============ Avslutning ============ -->
+    <section class="center"><h2>Husk kursevaluering!</h2></section>
+
+    <section class="center"><h2>Spørsmål?</h2></section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js?v=316c9a7b"></script>
+<script src="polls.js?v=316c9a7b"></script>
+<script src="poll.js?v=316c9a7b"></script>
+<script src="transcript.js?v=316c9a7b"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();   // adds the "Vis transkript" toggle when the deck has a transcript
+</script>
+</body>
+</html>

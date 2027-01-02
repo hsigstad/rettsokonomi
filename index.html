@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="index, follow">
+<meta http-equiv="refresh" content="0; url=book.html">
+<link rel="canonical" href="book.html">
+<title>Rettsøkonomi</title>
+<!-- pwa-prototype:head -->
+<script>(function(){var demo=false;try{if(new URLSearchParams(location.search).has('app'))sessionStorage.setItem('pwa-demo','1');demo=sessionStorage.getItem('pwa-demo')==='1';}catch(e){}var s=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true||demo;if(s){document.documentElement.classList.add('pwa-app');if(demo)document.documentElement.classList.add('pwa-demo');}})();</script>
+<script>(function(){if(!document.documentElement.classList.contains('pwa-app'))return;function ext(){[].forEach.call(document.querySelectorAll('a[href*="notebooklm"]'),function(a){a.target='_blank';a.rel='noopener';});}if(document.readyState!=='loading')ext();else document.addEventListener('DOMContentLoaded',ext);})();</script>
+<link rel="manifest" href="./manifest.json">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#12508f">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15171c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Rettsøkonomi">
+<link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="./favicon-32.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/splash-430x932@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/splash-393x852@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/splash-428x926@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/splash-390x844@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/splash-375x812@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/splash-414x896@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="./splash/splash-414x896@2x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="./splash/splash-375x667@2x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 360px) and (device-height: 780px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="./splash/splash-360x780@3x.png">
+<style>
+@view-transition { navigation: auto; }
+html.pwa-app { -webkit-tap-highlight-color: transparent; }
+html.pwa-app, html.pwa-app body { overscroll-behavior-y: none; -webkit-text-size-adjust: 100%; }
+html.pwa-app body {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: calc(60px + env(safe-area-inset-bottom));
+}
+.pwa-statusfill, .pwa-tabbar { display: none; }
+html.pwa-app .pwa-statusfill {
+  display: block; position: fixed; top: 0; left: 0; right: 0;
+  height: env(safe-area-inset-top); background: #12508f; z-index: 1000;
+}
+html.pwa-app .pwa-tabbar {
+  display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: color-mix(in srgb, var(--card, #fff) 88%, transparent);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-top: 1px solid var(--line, #e3e5ea);
+}
+html.pwa-app .pwa-tab {
+  flex: 1; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 3px; padding: 7px 4px 5px;
+  font-size: 11px; font-weight: 600; letter-spacing: .01em; text-decoration: none;
+  color: var(--muted, #5c6070); -webkit-touch-callout: none;
+  transition: transform .12s ease, opacity .12s ease, color .12s ease;
+}
+html.pwa-app .pwa-tab svg { width: 25px; height: 25px; fill: none;
+  stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+html.pwa-app .pwa-tab.active { color: var(--accent, #12508f); }
+html.pwa-app .pwa-tab:active { transform: scale(.88); opacity: .65; }
+html.pwa-app .ql:active, html.pwa-app .chip:active, html.pwa-app .session:active {
+  transform: scale(.985); opacity: .9;
+}
+/* Roadmap app view: drop the marketing header + quick links (redundant with the
+   tab bar) so it opens straight on the lectures, and land on the current week. */
+html.pwa-app .hero,
+html.pwa-app .quicklinks,
+html.pwa-app #roadmap,
+html.pwa-app .section-sub,
+html.pwa-app .accentbar { display: none; }
+html.pwa-app .session.pwa-current {
+  border-radius: 10px;
+  box-shadow: inset 3px 0 0 var(--accent2, #0f9d78);
+  background: color-mix(in srgb, var(--accent2, #0f9d78) 9%, transparent);
+}
+/* Book reading view: the tab bar carries Contents/Back, so hide the book's own
+   floating pills (which the bar would otherwise overlap) and let the tab bar's
+   buttons proxy to them. Pad the TOC drawer so its tail clears the bar. */
+html.pwa-app button.pwa-tab { background: none; border: 0; font: inherit; }
+html.pwa-app .pwa-tab.pwa-tab-off { opacity: .3; pointer-events: none; }
+html.pwa-app .mobile-toc-toggle,
+html.pwa-app .mobile-back-button { display: none !important; }
+html.pwa-app .book-nav { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+/* Demo mode (?app): frame the app as a centered phone on a desktop backdrop, so
+   it "looks like a phone" for lecturing without the browser's device toolbar.
+   Only applies to demo — a real installed app fills the actual phone screen. */
+html.pwa-demo { background: #b7bcc6; }
+html.pwa-demo body {
+  max-width: 430px; margin: 0 auto; min-height: 100vh;
+  box-shadow: 0 0 0 1px var(--line, #e3e5ea), 0 24px 70px rgba(0,0,0,.32);
+}
+html.pwa-demo .pwa-tabbar,
+html.pwa-demo .pwa-statusfill {
+  left: 50%; right: auto; transform: translateX(-50%); width: 430px; max-width: 100vw;
+}
+</style>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('./sw.js').catch(function(){});});}</script>
+<script>(function(){var ua=navigator.userAgent||'';var isIOS=/iphone|ipad|ipod/i.test(ua)&&!/crios|fxios|edgios/i.test(ua);var standalone=('standalone' in navigator&&navigator.standalone)||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);if(!isIOS||standalone)return;try{if(localStorage.getItem('rettsok-a2hs-dismissed'))return;}catch(e){}function build(){var b=document.createElement('div');b.id='pwa-a2hs';b.innerHTML='<span>Installer kurset: trykk Del-ikonet <b>\u2191\uFE0E</b> og velg <b>Legg til på Hjem-skjerm</b>.</span><button aria-label="Dismiss">&times;</button>';var s=b.style;s.position='fixed';s.left='12px';s.right='12px';s.bottom='calc(12px + env(safe-area-inset-bottom))';s.zIndex='2147483647';s.background='#12508f';s.color='#fff';s.font='14px/1.4 -apple-system,system-ui,sans-serif';s.padding='12px 14px';s.borderRadius='12px';s.boxShadow='0 6px 24px rgba(0,0,0,.28)';s.display='flex';s.gap='10px';s.alignItems='center';s.justifyContent='space-between';var btn=b.querySelector('button');var bs=btn.style;bs.background='transparent';bs.border='0';bs.color='#fff';bs.fontSize='22px';bs.lineHeight='1';bs.cursor='pointer';bs.padding='0 4px';btn.addEventListener('click',function(){try{localStorage.setItem('rettsok-a2hs-dismissed','1');}catch(e){}b.remove();});document.body.appendChild(b);}if(document.body){build();}else{document.addEventListener('DOMContentLoaded',build);}})();</script>
+<script data-goatcounter="https://rettsok.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- /pwa-prototype:head -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Rettsøkonomi",
+  "url": "https://hsigstad.github.io/rettsokonomi/",
+  "inLanguage": "no",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "author": {
+    "@type": "Person",
+    "name": "Henrik Sigstad"
+  }
+}
+</script>
+</head>
+<body style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;padding:2rem">
+<p>Redirecting to the <a href="book.html">textbook</a>…</p>
+<!-- pwa-prototype:shell -->
+<div class="pwa-statusfill" aria-hidden="true"></div>
+<nav class="pwa-tabbar" aria-label="Kursseksjoner">
+<a class="pwa-tab" data-tab="book" href="./book.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h10a2 2 0 0 1 2 2V20H7a2 2 0 0 0-2 2z"/><path d="M17 6.5V20"/></svg><span>Kursbok</span></a>
+</nav>
+<script>(function(){var p=location.pathname,k='home';if(/book\.html$/.test(p))k='book';else if(/syllabus\.html$/.test(p))k='syllabus';else if(/exams\.html$/.test(p)||/\/exams\//.test(p))k='exam';var t=document.querySelector('.pwa-tab[data-tab="'+k+'"]');if(t)t.classList.add('active');})();</script>
+<script>(function(){if(!document.documentElement.classList.contains('pwa-app'))return;if(location.hash)return;var ss=[].slice.call(document.querySelectorAll('.session'));if(!ss.length)return;var cc=document.querySelector('.course-code');var ym=cc&&cc.textContent.match(/(20\d\d)/);var yr=ym?parseInt(ym[1],10):(new Date()).getFullYear();var M={Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11};var t=new Date();t.setHours(0,0,0,0);var tgt=null;ss.forEach(function(s){var d=s.querySelector('.s-date');if(!d)return;var m=d.textContent.trim().match(/([A-Za-z]{3})\s+(\d{1,2})/);if(!m||!(m[1] in M))return;var dt=new Date(yr,M[m[1]],parseInt(m[2],10));if(dt<=t)tgt=s;});if(!tgt)tgt=ss[0];tgt.classList.add('pwa-current');function go(){var y=tgt.getBoundingClientRect().top+window.pageYOffset-90;window.scrollTo(0,Math.max(0,y));}window.addEventListener('load',go);go();})();</script>
+<!-- /pwa-prototype:shell -->
+</body>
+</html>

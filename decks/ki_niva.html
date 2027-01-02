@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eksempler på ulike nivåer av svar · Rettsøkonomi</title>
+<!-- Student-facing: same question answered at levels A–D, karakter satt av Henrik.
+     The D answers double as the weak-answer source for the Gemini Notebook feedback demo.
+     Reachable only via the ki_eksamen deck (copytree'd to decks/, not in nav).
+     Source + calibration notes: grading calibration notes (private repo) -->
+<style>
+  body{font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+       max-width:780px;margin:0 auto;padding:2.5rem 1.25rem;color:#1a1a1a}
+  h1{font-size:1.5rem;margin:0 0 .4rem}
+  h2{font-size:1.2rem;margin:2.6rem 0 .3rem;border-bottom:2px solid #e3b23c;padding-bottom:.25rem}
+  .q{color:#666;font-size:.92rem;margin:.2rem 0 .6rem;font-style:italic}
+  .lead{color:#555;margin:0 0 1rem}
+  .lvl{margin:1.4rem 0;padding-top:.9rem;border-top:1px solid #e5e5e0}
+  .hd{margin:0 0 .3rem}
+  .badge{display:inline-block;width:1.55rem;height:1.55rem;line-height:1.55rem;text-align:center;
+         border-radius:50%;font-weight:700;color:#fff;margin-right:.55rem;font-size:.9rem}
+  .badge-a{background:#2e7d32}.badge-b{background:#1565c0}.badge-c{background:#e3a008}.badge-d{background:#9aa0a6}
+  .desc{color:#444;font-size:.95rem}
+  .svar{background:#f6f6f4;border-radius:8px;padding:.9rem 1.2rem;margin:.6rem 0 0}
+  .svar p{margin:.6rem 0}
+  .fb{margin:.55rem 0 0;font-size:.9rem}
+  ol{margin:.6rem 0;padding-left:1.3rem}
+  .svar ul{margin:.6rem 0;padding-left:1.3rem}
+  .svar li ul{margin:.35rem 0 .2rem;padding-left:1.1rem}
+  .svar li ul li{margin:.15rem 0}
+  .svar table{border-collapse:collapse;width:100%;margin:.7rem 0;font-size:.95rem}
+  .svar th,.svar td{border:1px solid #ddd;padding:.35rem .65rem;text-align:left}
+  .svar td.num{text-align:right;white-space:nowrap}
+  .svar thead th{background:#efe7cf}
+  .svar tr.sect td{font-weight:700;background:#f2f0ea}
+  .svar tr.net td{font-weight:700;border-top:2px solid #e3b23c}
+  @media (prefers-color-scheme:dark){
+    body{background:#15150f;color:#e8e8e3}.svar{background:#23231c}
+    .q,.lead,.desc{color:#b4b4ac}.lvl,h2{border-color:#333}
+    .svar th,.svar td{border-color:#3a3a32}.svar thead th{background:#2d2a20}.svar tr.sect td{background:#262219}}
+</style>
+</head>
+<body>
+  <h1>Eksempler på ulike nivåer av svar</h1>
+  <p class="lead">Samme oppgave besvart på fire nivåer, fra sterkt (A) til svakt (D).
+  Karakterene er foreløpige og illustrerer nivåene. Et svakt svar egner seg godt som
+  test i Gemini Notebook-tilbakemeldingen — fanger den opp svakhetene?</p>
+
+  <h2 id="innbo">Innbo · Oppgave 3 (FG-lås klausul)</h2>
+  <p class="q">TryggBolig vurderer en klausul som krever FG-godkjent sikkerhetslås (minst
+  7 000 kr, ofte dørbytte). Hvilke faktorer avgjør om klausulen bør inkluderes?</p>
+
+  <div class="lvl">
+    <p class="hd"><span class="badge badge-a">A</span><span class="desc">Riktig teori navngitt,
+    NKA for begge parter, faktorene med retning, talleksempel, insentivpoenget, beste klausul,
+    forutsetninger.</span></p>
+    <div class="svar">
+      <p>Jeg bruker nytte-kostnadsanalyse (NKA) av klausulen, der jeg veier nytte mot kostnad
+      for <em>begge</em> parter — kunde og selskap. Klausulen bør inkluderes dersom den øker
+      samlet nytte; da kan premien justeres slik at begge kommer bedre ut (effektiv kontrakt).</p>
+      <p>Den samlede nytten av låsen er redusert forventet tyveritap. Anta at låsen reduserer
+      den årlige tyverisannsynligheten fra 0,4 % til 0,2 %, og at innboet er verdt 500 000 kr —
+      det selskapet ellers må erstatte. Da er den årlige nytten 0,2 % × 500 000 = 1 000 kr.
+      Kostnaden er installasjonen, minst 7 000 kr (mer ved dørbytte). Klausulen lønner seg når
+      den årlige nytten, summert over årene låsen varer, overstiger engangskostnaden — her etter
+      rundt sju år, og enda tidligere om låsen varer lenge. Men de 1 000 kronene fanger bare det
+      forsikringen dekker. Låsen har også en verdi kunden selv ikke får erstattet — økt trygghet,
+      mindre frykt, og at man slipper bryet og tapet av uerstattelige ting ved et innbrudd. Samlet
+      nytte er derfor høyere, så klausulen kan lønne seg også i tilfeller der forsikringsgevinsten
+      alene ikke ville forsvart låsen.</p>
+      <p>Fem faktorer avgjør lønnsomheten, med retning:</p>
+      <ol>
+        <li>Hvor mye låsen reduserer tyverisannsynligheten — større reduksjon gjør klausulen mer
+        lønnsom. Dette avhenger av tre ting:
+          <ul>
+            <li>hvor utsatt kunden er for tyveri — jo høyere risiko, desto mer er det å hente på å
+            redusere den;</li>
+            <li>hvor effektiv selve låsen er mot innbrudd;</li>
+            <li>hvor god lås kunden ellers ville valgt uten klausulen. Siden forsikringen dekker
+            tyveritapet, har kunden svakt insentiv til å sikre boligen selv og ville gjerne nøyd seg
+            med en billig, svak lås — og da blir den ekstra reduksjonen klausulen gir, stor. Det er
+            her klausulen har sin viktigste begrunnelse: den henter fram en forholdsregel kunden
+            ellers ikke ville tatt.</li>
+          </ul>
+        </li>
+        <li>Verdien av innboet — høyere verdi gir større tap å unngå, mer lønnsom.</li>
+        <li>Kundens egen trygghetsverdi som forsikringen ikke dekker — mindre frykt, mindre bry,
+        og å unngå tap av uerstattelige ting; jo mer dette betyr for kunden, desto mer lønnsom.</li>
+        <li>Hvor lenge låsen varer — nytten løper over flere år mot én engangskostnad, så lengre
+        levetid gjør klausulen mer lønnsom.</li>
+        <li>Kostnaden for lås og eventuelt dørbytte — høyere kostnad gjør klausulen mindre lønnsom.</li>
+      </ol>
+      <p>Hvilken klausul bør det da være? Prinsippet er å få kunden til å ta den forholdsregelen
+      en uforsikret eier ville tatt — den låsen der den ekstra tryggheten akkurat er verdt den
+      ekstra kostnaden. Flere alternativer kan oppnå det, og hvilket som passer avhenger av kunden:</p>
+      <ul>
+        <li><strong>FG-lås (minst 7 000 kr) for alle.</strong> Riktig når den ekstra tryggheten er
+        mye verdt — for kunder med høyt verdsatt eller svært utsatt innbo. For en kunde med innbo
+        verdt bare 100 000 kr er den årlige nytten rundt 0,2 % × 100 000 = 200 kr, som knapt dekker
+        7 000 kr selv over mange år; for disse er kravet neppe lønnsomt.</li>
+        <li><strong>En rimeligere lås.</strong> Fanger en billigere lås opp mesteparten av
+        reduksjonen i tyveri, gir de siste kronene opp til FG-standard lite ekstra trygghet. Da bør
+        klausulen heller kreve den billigste låsen som gir den ønskede reduksjonen.</li>
+        <li><strong>Frivillig: lavere premie mot lås.</strong> Framfor å kreve lås av alle kan
+        selskapet tilby lavere premie til dem som installerer den. Det lar kunden velge, og passer
+        når nytten varierer sterkt mellom kunder — én felles klausul er ikke nødvendigvis effektiv.</li>
+      </ul>
+      <p>Forutsetninger: jeg antar at låsen faktisk gir den angitte reduksjonen, og at
+      selskapet ikke lett kan prise risiko individuelt. Kan selskapet sette premien etter
+      faktisk risiko, svekkes behovet for en felles klausul.</p>
+    </div>
+    <p class="fb"><a href="ki_niva_innbo_a_feedback.html">→ Se Gemini Notebook-tilbakemeldingen på dette svaret</a></p>
+  </div>
+
+  <div class="lvl">
+    <p class="hd"><span class="badge badge-b">B</span><span class="desc">Solid NKA, riktige
+    faktorer og insentivpoenget. Men nytten holdes vag — ingen tall, besparelsen ikke veid mot
+    verdi og sannsynlighet, og engangskostnaden ikke satt mot nytten over flere år; beste klausul
+    og forutsetninger mangler.</span></p>
+    <div class="svar">
+      <p>Jeg bruker nytte-kostnadsanalyse og ser på begge parter. Nytten av klausulen er at
+      færre tyverier gir lavere forventede erstatningsutbetalinger for selskapet, mens kostnaden
+      er låsen på minst 7 000 kr. Er den samlede nytten større enn kostnaden, bør klausulen
+      inkluderes, og premien kan settes slik at både kunde og selskap tjener på det.</p>
+      <p>Hvor lønnsom den er, avhenger av hvor mye låsen reduserer tyverisannsynligheten, hvor
+      verdifullt innboet er, og hvor dyr låsen er. Reduserer låsen tyveri merkbart, sparer
+      selskapet mye på erstatning, og overstiger denne besparelsen de 7 000 kronene, er klausulen
+      lønnsom. Jo større reduksjon og jo høyere verdi, desto mer lønnsom; jo dyrere lås, desto
+      mindre.</p>
+      <p>Et viktig poeng er at en kunde med forsikring har lite insentiv til å kjøpe låsen selv,
+      siden selskapet dekker tapet; da kan en klausul sikre at den faktisk installeres. For kunder
+      med lite verdifullt innbo er klausulen derimot neppe verdt det.</p>
+    </div>
+    <p class="fb"><a href="ki_niva_innbo_b_feedback.html">→ Se Gemini Notebook-tilbakemeldingen på dette svaret</a></p>
+  </div>
+
+  <div class="lvl">
+    <p class="hd"><span class="badge badge-c">C</span><span class="desc">Riktig rammeverk (NKA),
+    riktige faktorer og en oppstilt nytte-kostnad-tabell — men to alvorlige feil: nytten settes lik hele
+    innboverdien (ikke veid med tyverisannsynlighet), og lavere premie telles som en egen gevinst
+    selv om det bare er en overføring. Ensidig, uten insentivpoenget, og for skråsikker.</span></p>
+    <div class="svar">
+      <p>Jeg bruker nytte-kostnadsanalyse og ser på både kunden og selskapet. Nytten av klausulen
+      er at en bedre lås gir færre innbrudd, slik at selskapet slipper å betale erstatning;
+      kostnaden er låsen på minst 7 000 kr. Overstiger nytten kostnaden, bør klausulen innføres.</p>
+      <p>Hvor lønnsom den er, avhenger av hvor godt låsen hindrer tyveri, hvor verdifullt innboet
+      er, og hvor dyr låsen er. Jo mer effektiv låsen og jo mer verdifullt innboet, desto mer taler
+      for klausulen; jo dyrere låsen, desto mer imot.</p>
+      <p>Jeg setter det opp som en nytte-kostnad-tabell for en kunde med innbo verdt 500 000 kr:</p>
+      <table>
+        <thead><tr><th>Post</th><th class="num">Beløp</th></tr></thead>
+        <tbody>
+          <tr class="sect"><td>Nytte</td><td class="num"></td></tr>
+          <tr><td>Spart erstatning ved unngått innbrudd</td><td class="num">500 000 kr</td></tr>
+          <tr><td>Lavere forsikringspremie for kunden</td><td class="num">~300 kr/år</td></tr>
+          <tr class="sect"><td>Kostnad</td><td class="num"></td></tr>
+          <tr><td>FG-lås (installasjon)</td><td class="num">7 000 kr</td></tr>
+          <tr class="net"><td>Nytte − kostnad</td><td class="num">klart positiv</td></tr>
+        </tbody>
+      </table>
+      <p>Nytten er altså langt større enn kostnaden, så klausulen bør inkluderes.</p>
+    </div>
+    <p class="fb"><a href="ki_niva_innbo_c_feedback.html">→ Se Gemini Notebook-tilbakemeldingen på dette svaret</a></p>
+  </div>
+
+  <div class="lvl">
+    <p class="hd"><span class="badge badge-d">D</span><span class="desc">Kjenner temaet og ser en
+    grov avveining, men ensidig; en overføring (lavere premie) regnes som hovedgevinst; ingen bruk
+    av teorien, og svarer ikke på «hvilke faktorer».</span></p>
+    <div class="svar">
+      <p>TryggBolig bør inkludere klausulen om FG-godkjent lås. En bedre lås gjør at det blir færre
+      innbrudd, slik at forsikringsselskapet slipper å betale ut like mye i erstatning. Det merker
+      kunden ved at forsikringspremien går ned, og lavere premie er den viktigste fordelen for
+      kunden. Låsen koster riktignok 7 000 kroner, men siden den hindrer tyveri, er fordelen helt
+      klart større enn kostnaden. Alt i alt mener jeg klausulen er en god idé fordi den reduserer
+      tyveri og gir kunden lavere premie.</p>
+    </div>
+  </div>
+
+  <h2 id="strom">Strøm · Oppgave 3 (stanse utenlandskabler)</h2>
+  <p class="q">Regjeringen vurderer å stanse utbygging av flere utenlandskabler for
+  strømeksport, etter press mot høye priser. Er dette en god idé?</p>
+
+  <div class="lvl">
+    <p class="hd"><span class="badge badge-a">A</span><span class="desc">Markedsteori + NKA,
+    nasjonalt perspektiv (eksportinntekt = gevinst), skiller omfordeling innenlands fra effektivitet,
+    konkret talleksempel, faktorene som avgjør, alternative tiltak.</span></p>
+    <div class="svar">
+      <p>Jeg bruker markedsteori og nytte-kostnadsanalyse, og ser på saken fra Norges side — en
+      nasjonal analyse der eksportinntekter teller som en gevinst for Norge. Jeg skiller mellom
+      effektivitet (Norges samlede verdiskaping) og fordeling (hvem i Norge som får hva). (I et
+      globalt regnskap ville betalingen fra utlandet vært en ren overføring, men for en norsk
+      beslutning er den en inntekt til Norge.)</p>
+      <p>Kabler lar Norge selge kraft ut. Si at en kWh er verdt 0,40 kr brukt i Norge, men kan selges
+      for 0,80 kr ute. Den norske prisen stiger da også til 0,80. På det vi selger ut, er de ekstra
+      0,40 kronene per kWh en reell inntekt for Norge — vi får mer for kraften enn den er verdt
+      hjemme. Å stanse kablene fjerner denne inntekten.</p>
+      <p>På det vi selv bruker, er den samme prisøkningen derimot bare en overføring: norske
+      forbrukere betaler 0,40 kr mer per kWh, men pengene går til norske produsenter og staten, som
+      eier mye av kraften. Det er en omfordeling mellom nordmenn, ikke et tap for Norge. Å stanse
+      kablene senker prisen igjen og flytter penger tilbake til forbrukerne — men det er fortsatt
+      bare omfordeling, og på toppen mister Norge eksportinntekten.</p>
+      <p>Om det er en god idé å stanse kablene, avhenger av flere forhold:</p>
+      <ul>
+        <li>Hvor mye Norge tjener på eksport — høyere pris ute enn hjemme og mer eksport gir større
+        gevinst, og større tap ved å stanse.</li>
+        <li>Hvor mye den norske prisen stiger — det avgjør hvor stor omfordelingen fra forbrukere til
+        produsenter og stat er.</li>
+        <li>Om fordelingsproblemet kan løses billigere på andre måter (se under).</li>
+        <li>Om markedet ellers fungerer godt — vesentlig markedsmakt hos eksportører eller hensyn til
+        forsyningssikkerhet kan endre bildet; da står mer enn fordeling på spill.</li>
+      </ul>
+      <p>Hvilke tiltak er da best? Er bekymringen høye priser for husholdninger og industri, er det
+      billigere å håndtere fordelingen direkte enn å gi avkall på gevinsten ved handel:</p>
+      <ul>
+        <li><strong>Strømstøtte finansiert av eksportinntektene.</strong> Demper prisen for
+        forbrukere og beholder samtidig handelen.</li>
+        <li><strong>Målrettet støtte</strong> til utsatte husholdninger eller kraftkrevende
+        industri.</li>
+        <li><strong>Å stanse eller begrense kablene.</strong> Henter prisen ned, men ofrer gevinsten
+        ved handel — det dyreste alternativet.</li>
+      </ul>
+      <p>Konklusjon: ut fra effektivitet er det ikke en god idé å stanse kablene — eksportinntekten
+      er en reell gevinst for Norge, og de høye prisene er i stor grad en omfordeling innenlands,
+      ikke et tap. Bekymringen for forbrukere er reell, men den gjelder fordeling og løses billigere
+      direkte.</p>
+    </div>
+  </div>
+
+  <div class="lvl">
+    <p class="hd"><span class="badge badge-b">B</span><span class="desc">Markedsteori, eksport er en
+    gevinst for Norge, forbrukere vs. produsenter, riktig konklusjon + alternativ — men uten det
+    skarpe skillet mellom omfordeling innenlands og effektivitet, og uten tall.</span></p>
+    <div class="svar">
+      <p>Jeg bruker markedsteori og nytte-kostnadsanalyse. Kabler lar Norge selge strøm til utlandet
+      når prisen er høy der, så ressursene utnyttes bedre og Norge får eksportinntekter. Å stanse
+      kablene gir derfor et tap i samlet velferd.</p>
+      <p>Samtidig trekker eksport de norske prisene opp, slik at forbrukerne betaler mer, mens
+      produsentene og staten tjener. Å stanse kablene ville hjulpet forbrukerne, men skadet
+      produsentene og redusert eksportinntektene, så samlet kommer Norge dårligere ut.</p>
+      <p>Samlet sett mener jeg det ikke er en god idé å stanse kablene, fordi det reduserer
+      gevinsten fra handel. Problemet med høye priser for husholdninger kan heller løses med
+      støtteordninger.</p>
+    </div>
+  </div>
+
+  <div class="lvl">
+    <p class="hd"><span class="badge badge-c">C</span><span class="desc">Noe tilbud/etterspørsel
+    og en oppstilt fordeler/ulemper-liste, men ingen velferdsramme: lavere forbrukerpriser telles
+    som netto gevinst (det er en omfordeling fra produsenter), «beholde strømmen i Norge» som
+    gevinst, og eksportgevinsten undervurderes. Lener seg på fordeling.</span></p>
+    <div class="svar">
+      <p>Kabler for strømeksport påvirker strømmarkedet. Når vi eksporterer mye strøm, blir det
+      mindre igjen i Norge, og da går prisen opp. Det er grunnen til at mange mener kablene gir
+      høye priser.</p>
+      <p>Jeg setter opp fordeler og ulemper ved å stanse kablene:</p>
+      <table>
+        <thead><tr><th>Fordeler ved å stanse</th><th>Ulemper ved å stanse</th></tr></thead>
+        <tbody>
+          <tr><td>Lavere strømpriser for forbrukere</td><td>Lavere eksportinntekter</td></tr>
+          <tr><td>Mer strøm blir igjen i Norge</td><td>Mindre handel med nabolandene</td></tr>
+        </tbody>
+      </table>
+      <p>På den ene siden tjener Norge på eksport, på den andre må folk i Norge betale mer. Det
+      kommer an på hva man vektlegger. Siden høye priser rammer vanlige folk hardt, mener jeg det
+      kan være lurt å ikke bygge ut flere kabler.</p>
+    </div>
+  </div>
+
+  <div class="lvl">
+    <p class="hd"><span class="badge badge-d">D</span><span class="desc">Ingen teori; forveksler
+    høye priser (omfordeling innenlands) med tap for økonomien; avfeier eksportgevinsten; ren
+    intuisjon.</span></p>
+    <div class="svar">
+      <p>Kablene har ført til høye strømpriser i Norge fordi vi sender strømmen vår ut av
+      landet. Når strømmen blir dyr, rammer det både husholdninger og industri, og det er
+      dårlig for norsk økonomi. Riktignok tjener vi noen eksportkroner på å selge ut, men det
+      hjelper lite når folk ikke har råd til strøm. Derfor er det en god idé å stanse utbyggingen
+      av flere kabler, slik at vi beholder strømmen i Norge og prisene går ned.</p>
+    </div>
+  </div>
+<script>(function(w){try{var narrow=w.matchMedia&&w.matchMedia('(max-width: 820px), (pointer: coarse)').matches;if(!narrow)return;if(new URLSearchParams(w.location.search).has('room'))return;if(w.document.querySelector('.deck-home'))return;var b=w.document.createElement('button');b.className='deck-home';b.type='button';b.setAttribute('aria-label',w.DECK_HOME_LABEL||'Tilbake til oversikt');b.innerHTML='\u2190';b.addEventListener('click',function(){var r=w.document.referrer;if(r&&r.indexOf(w.location.origin)===0)w.history.back();else w.location.href='../index.html';});w.document.body.appendChild(b);}catch(e){}})(window);</script>
+</body>
+</html>

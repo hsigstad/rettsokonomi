@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="no"><head><meta charset="utf-8">
+<meta name="robots" content="index, follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intro — lysbilder og transkript</title>
+<style>
+:root{ --bg:#f4f4f2; --fg:#1a1a1a; --muted:#5c6070; --accent:#12508f; --line:#e3e5ea; --card:#fff; }
+@media (prefers-color-scheme:dark){ :root{ --bg:#15171c; --fg:#eef0f4; --muted:#9aa0b0; --accent:#5aa0e0; --line:#2a2e38; --card:#1c1f26; } }
+html{ scroll-behavior:smooth; }
+body{ margin:0; background:var(--bg); color:var(--fg);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.55; }
+.wrap{ max-width:900px; margin:0 auto; padding:30px 20px 90px; }
+a{ color:var(--accent); }
+.back{ font-size:.85rem; }
+h1{ font-size:1.6rem; margin:.3em 0 .1em; }
+.lead{ color:var(--muted); margin:.2em 0 1.6em; }
+.del-head{ font-size:1.15rem; margin:1.8em 0 .4em; padding-top:.6em;
+  border-top:2px solid var(--line); color:var(--accent); }
+.slide{ margin:0 0 2.2em; }
+.slide img{ width:100%; height:auto; display:block; border:1px solid var(--line);
+  border-radius:12px; background:var(--card); box-shadow:0 1px 6px rgba(0,0,0,.06); }
+.slide .tx{ margin:.8em 2px 0; }
+.slide .tx p{ margin:.55em 0; }
+.slide .tx h1,.slide .tx h2,.slide .tx h3,.slide .tx h4{ font-size:1rem; margin:.7em 0 .3em; }
+.slide .tx-title{ font-weight:700; color:var(--fg); margin:.2em 2px .1em; }
+.slide .tx-empty{ color:var(--muted); font-style:italic; }
+.slide .tx-note{ color:var(--muted); font-style:italic; font-size:.92rem; }
+.slide strong{ color:var(--accent); }
+.slide .snum{ font-size:.72rem; color:var(--muted); letter-spacing:.05em;
+  text-transform:uppercase; margin:0 2px .35em; font-weight:700; }
+ol,ul{ padding-left:1.3em; } li{ margin:.3em 0; }
+</style><!-- pwa-prototype:head -->
+<script>(function(){var demo=false;try{if(new URLSearchParams(location.search).has('app'))sessionStorage.setItem('pwa-demo','1');demo=sessionStorage.getItem('pwa-demo')==='1';}catch(e){}var s=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone===true||demo;if(s){document.documentElement.classList.add('pwa-app');if(demo)document.documentElement.classList.add('pwa-demo');}})();</script>
+<script>(function(){if(!document.documentElement.classList.contains('pwa-app'))return;function ext(){[].forEach.call(document.querySelectorAll('a[href*="notebooklm"]'),function(a){a.target='_blank';a.rel='noopener';});}if(document.readyState!=='loading')ext();else document.addEventListener('DOMContentLoaded',ext);})();</script>
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#12508f">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15171c">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Rettsøkonomi">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-startup-image" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-430x932@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-393x852@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-428x926@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-390x844@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-375x812@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-414x896@3x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="../splash/splash-414x896@2x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" href="../splash/splash-375x667@2x.png">
+<link rel="apple-touch-startup-image" media="(device-width: 360px) and (device-height: 780px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" href="../splash/splash-360x780@3x.png">
+<style>
+@view-transition { navigation: auto; }
+html.pwa-app { -webkit-tap-highlight-color: transparent; }
+html.pwa-app, html.pwa-app body { overscroll-behavior-y: none; -webkit-text-size-adjust: 100%; }
+html.pwa-app body {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: calc(60px + env(safe-area-inset-bottom));
+}
+.pwa-statusfill, .pwa-tabbar { display: none; }
+html.pwa-app .pwa-statusfill {
+  display: block; position: fixed; top: 0; left: 0; right: 0;
+  height: env(safe-area-inset-top); background: #12508f; z-index: 1000;
+}
+html.pwa-app .pwa-tabbar {
+  display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: color-mix(in srgb, var(--card, #fff) 88%, transparent);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  border-top: 1px solid var(--line, #e3e5ea);
+}
+html.pwa-app .pwa-tab {
+  flex: 1; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; gap: 3px; padding: 7px 4px 5px;
+  font-size: 11px; font-weight: 600; letter-spacing: .01em; text-decoration: none;
+  color: var(--muted, #5c6070); -webkit-touch-callout: none;
+  transition: transform .12s ease, opacity .12s ease, color .12s ease;
+}
+html.pwa-app .pwa-tab svg { width: 25px; height: 25px; fill: none;
+  stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+html.pwa-app .pwa-tab.active { color: var(--accent, #12508f); }
+html.pwa-app .pwa-tab:active { transform: scale(.88); opacity: .65; }
+html.pwa-app .ql:active, html.pwa-app .chip:active, html.pwa-app .session:active {
+  transform: scale(.985); opacity: .9;
+}
+/* Roadmap app view: drop the marketing header + quick links (redundant with the
+   tab bar) so it opens straight on the lectures, and land on the current week. */
+html.pwa-app .hero,
+html.pwa-app .quicklinks,
+html.pwa-app #roadmap,
+html.pwa-app .section-sub,
+html.pwa-app .accentbar { display: none; }
+html.pwa-app .session.pwa-current {
+  border-radius: 10px;
+  box-shadow: inset 3px 0 0 var(--accent2, #0f9d78);
+  background: color-mix(in srgb, var(--accent2, #0f9d78) 9%, transparent);
+}
+/* Book reading view: the tab bar carries Contents/Back, so hide the book's own
+   floating pills (which the bar would otherwise overlap) and let the tab bar's
+   buttons proxy to them. Pad the TOC drawer so its tail clears the bar. */
+html.pwa-app button.pwa-tab { background: none; border: 0; font: inherit; }
+html.pwa-app .pwa-tab.pwa-tab-off { opacity: .3; pointer-events: none; }
+html.pwa-app .mobile-toc-toggle,
+html.pwa-app .mobile-back-button { display: none !important; }
+html.pwa-app .book-nav { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+/* Demo mode (?app): frame the app as a centered phone on a desktop backdrop, so
+   it "looks like a phone" for lecturing without the browser's device toolbar.
+   Only applies to demo — a real installed app fills the actual phone screen. */
+html.pwa-demo { background: #b7bcc6; }
+html.pwa-demo body {
+  max-width: 430px; margin: 0 auto; min-height: 100vh;
+  box-shadow: 0 0 0 1px var(--line, #e3e5ea), 0 24px 70px rgba(0,0,0,.32);
+}
+html.pwa-demo .pwa-tabbar,
+html.pwa-demo .pwa-statusfill {
+  left: 50%; right: auto; transform: translateX(-50%); width: 430px; max-width: 100vw;
+}
+</style>
+<script>if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){});});}</script>
+<script>(function(){var ua=navigator.userAgent||'';var isIOS=/iphone|ipad|ipod/i.test(ua)&&!/crios|fxios|edgios/i.test(ua);var standalone=('standalone' in navigator&&navigator.standalone)||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches);if(!isIOS||standalone)return;try{if(localStorage.getItem('rettsok-a2hs-dismissed'))return;}catch(e){}function build(){var b=document.createElement('div');b.id='pwa-a2hs';b.innerHTML='<span>Installer kurset: trykk Del-ikonet <b>\u2191\uFE0E</b> og velg <b>Legg til på Hjem-skjerm</b>.</span><button aria-label="Dismiss">&times;</button>';var s=b.style;s.position='fixed';s.left='12px';s.right='12px';s.bottom='calc(12px + env(safe-area-inset-bottom))';s.zIndex='2147483647';s.background='#12508f';s.color='#fff';s.font='14px/1.4 -apple-system,system-ui,sans-serif';s.padding='12px 14px';s.borderRadius='12px';s.boxShadow='0 6px 24px rgba(0,0,0,.28)';s.display='flex';s.gap='10px';s.alignItems='center';s.justifyContent='space-between';var btn=b.querySelector('button');var bs=btn.style;bs.background='transparent';bs.border='0';bs.color='#fff';bs.fontSize='22px';bs.lineHeight='1';bs.cursor='pointer';bs.padding='0 4px';btn.addEventListener('click',function(){try{localStorage.setItem('rettsok-a2hs-dismissed','1');}catch(e){}b.remove();});document.body.appendChild(b);}if(document.body){build();}else{document.addEventListener('DOMContentLoaded',build);}})();</script>
+<script data-goatcounter="https://rettsok.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<!-- /pwa-prototype:head -->
+</head>
+<body><div class="wrap"><p class="back"><a href="../index.html">← Til kurssiden</a></p>
+<h1>Intro — lysbilder og transkript</h1>
+<p class="lead">Hvert lysbilde med det som ble sagt i forelesningen under.</p>
+<div class="slide"><div class="snum">intro · 1</div><img src="intro/intro_001.png" alt="Lysbilde 1" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">intro · 2</div><img src="intro/intro_002.png" alt="Lysbilde 2" loading="lazy"><div class="tx"><div class="tx-title">Introduksjon til rettsøkonomi</div><p>Velkommen til rettsøkonomi. Det er veldig hyggelig at så mange har valgt dette kurset. La meg begynne med å fortelle litt om meg selv, og deretter om kurset, før vi går i gang med undervisningen.</p>
+<p>Jeg heter Henrik og er ansatt ved Institutt for samfunnsøkonomi — jeg er samfunnsøkonom. Det betyr at jeg kan mest om økonomidelen av rettsøkonomien. Jeg har ingen juridisk utdanning, men jeg er svært interessert i jus og studerer det fra siden, fra et økonomisk ståsted. Forskningen min handler om å forstå hvordan rettssystemet fungerer, sett fra et økonomisk perspektiv. Får dere veldig spesifikke spørsmål om norsk jus, er det ikke sikkert jeg kan alle detaljene — men da finner vi det ut sammen. Innen samfunnsøkonomi kan dere derimot regne med meg som ekspert.</p></div></div>
+<div class="slide"><div class="snum">intro · 3</div><img src="intro/intro_003.png" alt="Lysbilde 3" loading="lazy"><div class="tx"><div class="tx-title">Samfunnsøkonomi</div><p>Først, hva er samfunnsøkonomi? Det er studiet av insentiver og markeder — hvordan folk oppfører seg — og av det normative spørsmålet: Hva er et godt utfall, og hvordan måler vi om folk har det bedre eller ikke? Det er de to delene av samfunnsøkonomien.</p>
+<p>Merk at dette ikke nødvendigvis har noe med penger å gjøre. Samfunnsøkonomi handler om insentiver, og insentiver kan være penger, men også alle andre typer insentiver — inkludert insentivene rettssystemet skaper.</p></div></div>
+<div class="slide"><div class="snum">intro · 4</div><img src="intro/intro_004.png" alt="Lysbilde 4" loading="lazy"><div class="tx"><div class="tx-title">Rettsøkonomi</div><p>Rettsøkonomi er samfunnsøkonomi anvendt på jus. Vi bruker økonomisk teori til å forstå hvordan rettsregler påvirker menneskers atferd og markeder, og til å tenke systematisk om hvilke regler som er gode eller dårlige. Hva er en god regel? Og hvordan bør en regel tolkes? Slike spørsmål kan vi bruke samfunnsøkonomiske metoder til å belyse.</p></div></div>
+<div class="slide"><div class="snum">intro · 5</div><img src="intro/intro_005.png" alt="Lysbilde 5" loading="lazy"><div class="tx"><div class="tx-title">En ny måte å tenke på</div><p>Sammenlignet med de tradisjonelle jussfagene vil rettsøkonomien forhåpentligvis gi dere en ny måte å forstå og tolke loven på — en måte dere ikke får i de mer tradisjonelle fagene. Jeg tenker på rettsøkonomi som et komplement til de tradisjonelle jussfagene.</p></div></div>
+<div class="slide"><div class="snum">intro · 6</div><img src="intro/intro_006.png" alt="Lysbilde 6" loading="lazy"><div class="tx"><div class="tx-title">Case vi vil dekke</div><p>Kurset er casebasert. Vi starter alltid med en case, og casen motiverer hvilken økonomisk teori vi trenger; underveis trekker jeg inn pensum og viser hvordan det anvendes på casen.</p>
+<p>Eksempler på case vi skal dekke:</p>
+<ul><li>hvordan bekjempe hvitvasking</li><li>hvordan designe effektive kontrakter, blant annet shipping-kontrakter og M&amp;A-kontrakter</li><li>hvordan drive forretninger når kontrakter er vanskelige å håndheve, som i India</li><li>en stor del om sivilprosess: hvorfor rettssaker skjer, hvordan de kan unngås, hva som er sannsynlige utfall av forliksforhandlinger, og hvordan sivilprosessen påvirker insentivene til å følge loven</li><li>patenttroll</li><li>markedet for advokattjenester</li></ul>
+<p>Og flere case i tillegg — dette er bare en liten smakebit.</p></div></div>
+<div class="slide"><div class="snum">intro · 7</div><img src="intro/intro_007.png" alt="Lysbilde 7" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">intro · 8</div><img src="intro/intro_008.png" alt="Lysbilde 8" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">intro · 9</div><img src="intro/intro_009.png" alt="Lysbilde 9" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">intro · 10</div><img src="intro/intro_010.png" alt="Lysbilde 10" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">intro · 11</div><img src="intro/intro_011.png" alt="Lysbilde 11" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">intro · 12</div><img src="intro/intro_012.png" alt="Lysbilde 12" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">intro · 13</div><img src="intro/intro_013.png" alt="Lysbilde 13" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">intro · 14</div><img src="intro/intro_014.png" alt="Lysbilde 14" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">intro · 15</div><img src="intro/intro_015.png" alt="Lysbilde 15" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">intro · 16</div><img src="intro/intro_016.png" alt="Lysbilde 16" loading="lazy"><div class="tx"><div class="tx-title">Organisering av kurset</div><p>La meg si litt om hvordan kurset er organisert, med utgangspunkt i pensumlista.</p></div></div>
+<div class="slide"><div class="snum">intro · 17</div><img src="intro/intro_017.png" alt="Lysbilde 17" loading="lazy"><div class="tx"><div class="tx-title">Kursbok</div><p>På pensum står boka <em>Rettsøkonomi. En eksamensrettet innføring</em>. Den er fortsatt pensum, og for dere som har kjøpt den, er den ikke et dårlig kjøp.</p>
+<p>I tillegg har jeg gjennom sommeren utviklet en egen bok for kurset. Planen er at denne boka neste år skal erstatte den offisielle pensumboka. Jeg anbefaler dere å lese den — den er fortsatt under utvikling, så jeg kommer til å oppdatere den underveis. Fordelen med denne kursboka er at den følger forelesningene tett; den dekker akkurat det samme som vi diskuterer i forelesning. Noen ting dekkes riktignok i forelesning og ikke i boka, for eksempel enkelte spesifikke case og anvendelser. Vil dere, kan dere egentlig droppe den gamle boka og bare lese kursboka — det er et trygt valg for eksamen — men det skader ikke å lese begge.</p>
+<p>Boka er skrevet i HTML og ligger som en nettside. Dere kan skrive den ut om dere vil, men jeg anbefaler å bruke den via nettbrett, nettleser eller mobil, for da er det lettere å søke i den og klikke på lenker. Liker dere en fysisk bok, kan dere selvsagt skrive den ut og lese den slik.</p></div></div>
+<div class="slide"><div class="snum">intro · 18</div><img src="intro/intro_018.png" alt="Lysbilde 18" loading="lazy"><div class="tx"><div class="tx-title">Kursnettside</div><p>Vi bruker naturligvis Canvas til kunngjøringer og lignende, og alt jeg må ha på Canvas — forelesningsplaner og så videre — ligger der. Men jeg synes det er mye enklere å oppdatere kursets hjemmeside, blant annet med slides. Slidene vil kun ligge på hjemmesiden, ikke på Canvas, og de åpnes som HTML.</p>
+<p>På nettsiden finner dere også leselista, med tilsvarende kapitler i den fysiske pensumboka, og forelesningsplanen. Planen kommer til å justere seg litt underveis og blir oppdatert. Her finner dere også tidligere eksamener og eksamensøvinger.</p></div></div>
+<div class="slide"><div class="snum">intro · 19</div><img src="intro/intro_019.png" alt="Lysbilde 19" loading="lazy"><div class="tx"><div class="tx-title">Gemini Notebook – din KI-studieassistent</div><p>I kurset anbefaler vi å bruke NotebookLM, som BI betaler for, og som alle har tilgang til. Jeg har lagt ut alle filene dere kan laste opp i NotebookLM — for eksempel hele boka. En fordel med å skrive boka selv er at dere da kan laste opp hele boka i NotebookLM og bruke den til å utforske stoffet, se sammenhenger mellom ulike deler, eller få mer forklaring på det dere lurer på. NotebookLM svarer basert på kildene dere laster opp og forteller dere hvor svaret kommer fra i boka, så det er mindre sannsynlig at den hallusinerer enn om dere bare spør ChatGPT — som vil svare generelt om rettsøkonomi, ikke nødvendigvis basert på mitt kurs.</p>
+<p>Blant filene ligger også tidligere eksamener og materiale om hva som forventes på eksamen, så NotebookLM vet hva slags svar som kreves. Dere kan for eksempel be den lage øvingsspørsmål om et tema, eller be den kommentere svarene deres på en eksamensrelevant måte.</p>
+<p>Én advarsel: på eksamen får dere ikke bruke KI. Fall derfor ikke i den fella at dere lar KI svare for dere når dere jobber med stoffet — da får dere problemer på eksamen. Bruk KI som en læringsstøtte som hjelper dere å få ting inn i hodet, ikke som en erstatning for læring.</p></div></div>
+<div class="slide"><div class="snum">intro · 20</div><img src="intro/intro_020.png" alt="Lysbilde 20" loading="lazy"><div class="tx"><div class="tx-title">Foreløpig forelesningsplan</div><p>Vi begynner med strafferett — ikke bare økonomisk kriminalitet; i dag skal vi blant annet snakke om salg av narkotika, og videre om antihvitvasking. Deretter går vi over på kontrakter og håndhevelse av kontrakter, og så tvisteløsning, før vi oppsummerer.</p>
+<p>Vi dekker ikke alle rettsområder. For det første ville det ikke vært mulig å dekke alt på ett semester. For det andre finnes det et masterkurs i rettsøkonomi som dekker andre temaer — det skal være under 30 % overlapp mellom dette kurset og masterkurset. Masterkurset dekker for eksempel erstatningsrett, selskapsrett og konkurranserett, som vi ikke tar her. Liker dere dette kurset og skal ta master på BI, kan dere velge masterkurset og få dekket andre områder av loven.</p></div></div>
+<div class="slide"><div class="snum">intro · 21</div><img src="intro/intro_021.png" alt="Lysbilde 21" loading="lazy"><div class="tx"><div class="tx-title">Økonomisk teori vi vil bruke</div><p>Vi bruker økonomisk teori, men bare det vi trenger — et relativt begrenset antall teorier. Velferdsteori, altså hvordan nytte-kostnadsanalyse gjøres, er det vi kommer til å bruke aller mest. I tillegg bruker vi markedsteori. Vi kommer ikke til å ha veldig komplisert spillteori; vi holder det så enkelt som mulig, men enkelt nok til å dekke temaene våre. Bare si ifra underveis hvis dere har spørsmål.</p></div></div>
+<div class="slide"><div class="snum">intro · 22</div><img src="intro/intro_022.png" alt="Lysbilde 22" loading="lazy"><div class="tx"><div class="tx-title">Eksamensøvinger</div><p>Det blir eksamensøvinger. De er ikke obligatoriske, og dere skal ikke levere dem inn, men jeg anbefaler sterkt å jobbe med dem — uten å se på løsningen først — og så diskuterer vi dem i forelesning. Pass på at dere faktisk prøver dere på oppgavene før vi går gjennom løsningen; det er lett å svare når du allerede har sett svaret, men da bruker du opp muligheten til å øve. Dere kan gjerne jobbe i grupper hvis dere vil, men det organiserer dere selv.</p>
+<p>Den første eksamensøvingen er ikke ute ennå, men jeg legger den ut snart. Det finnes ikke så mange tidligere eksamener å øve på, så bruk disse øvingene godt — og ikke be om hjelp altfor raskt; jobb litt med oppgavene selv først.</p></div></div>
+<div class="slide"><div class="snum">intro · 23</div><img src="intro/intro_023.png" alt="Lysbilde 23" loading="lazy"><div class="tx"><div class="tx-title">Eksamen</div><p>Eksamen er en tre timers skriftlig eksamen. Den vil være en case dere ikke har sett i forelesning — en helt ny case, men fra ett av områdene vi dekker: strafferett, kontraktsrett eller sivilprosess. Det kan være om noe helt annet enn i forelesningene: snakker vi for eksempel om hvitvasking i forelesning, kan eksamen handle om innsidehandel, et tema vi kanskje ikke har vært innom i det hele tatt.</p>
+<p>Poenget er at jeg prøver å lære dere en overførbar, generell ferdighet: å analysere helt nye case med økonomisk teori. Det hjelper ikke å pugge casene fra forelesningene, for dem får dere ikke på eksamen. Dere må forstå casene vi går gjennom, og klare å bruke de samme teknikkene, innsiktene og teoriene på en ny case. Forelesningene er nettopp muligheten til å tilegne dere denne ferdigheten. Dette er altså ikke et puggefag, men et fag der dere trener opp en ferdighet — og da må dere øve på eksamensrelevante oppgaver gjennom hele semesteret.</p></div></div>
+<div class="slide"><div class="snum">intro · 24</div><img src="intro/intro_024.png" alt="Lysbilde 24" loading="lazy"><div class="tx"><div class="tx-title">Videoopptak av forelesninger</div><p>Som dere ser, tar jeg videoopptak. Det fortsetter jeg med så lenge folk møter opp i forelesning. Merker jeg at folk ikke møter fordi de heller ser på video, slutter jeg kanskje å ta opptak — for jeg mener det er viktig, for deres egen del, at dere møter. En nytte med opptakene er at vi kan hente ut teksten fra det jeg sier og sende den til NotebookLM, slik at dere kan gå tilbake og se hva som faktisk ble sagt i forelesningen, i tillegg til slidene og boka.</p></div></div>
+<div class="slide"><div class="snum">intro · 25</div><img src="intro/intro_025.png" alt="Lysbilde 25" loading="lazy"><div class="tx"><div class="tx-title">Kontortid</div><p>Vil dere møte meg, er det bare å sende en e-post eller en melding på Canvas.</p>
+<p>En liten praktisk merknad om hvor dere finner boka: på kurssiden på Canvas ligger det en lenke både til hjemmesiden og til boka. Jeg legger gjerne til en enda tydeligere lenke til boka der.</p></div></div>
+<div class="slide"><div class="snum">intro · 26</div><img src="intro/intro_026.png" alt="Lysbilde 26" loading="lazy"><div class="tx"><div class="tx-title">Eksempel: Sykkel og gangfelt</div><p>La oss ta et veldig enkelt eksempel. Det har lite med forretninger eller BI å gjøre, men det viser hva rettsøkonomi handler om, og at det kan anvendes på nesten hva som helst — også på syklister.</p></div></div>
+<div class="slide"><div class="snum">intro · 27</div><img src="intro/intro_027.png" alt="Lysbilde 27" loading="lazy"><div class="tx"><p>Se for dere situasjonen: det kommer en bil, og en syklist kommer mot et gangfelt. Er det noen som vet reglene her? Har bilen vikeplikt for syklisten, på samme måte som for fotgjengere, eller ikke?</p>
+<p>Svaret er nei. Bilen har ikke vikeplikt i denne situasjonen; i prinsippet kan bilen bare kjøre videre. (Kjørte syklisten ut og ble påkjørt, ville nok bilisten likevel som regel bli holdt ansvarlig.)</p></div></div>
+<div class="slide"><div class="snum">intro · 28</div><img src="intro/intro_028.png" alt="Lysbilde 28" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">intro · 29</div><img src="intro/intro_029.png" alt="Lysbilde 29" loading="lazy"><div class="tx"><div class="tx-title">Diskusjon</div><p>Det mer interessante spørsmålet er: Er dette en god regel — at bilen ikke har vikeplikt for syklist? Snakk sammen med dem dere sitter ved siden av, og finn gode argumenter for eller mot. Legg gjerne inn så mange argumenter dere vil, på begge sider.</p>
+<p class="tx-note">Gruppearbeid</p></div></div>
+<div class="slide"><div class="snum">intro · 30</div><img src="intro/intro_030.png" alt="Lysbilde 30" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+<div class="slide"><div class="snum">intro · 31</div><img src="intro/intro_031.png" alt="Lysbilde 31" loading="lazy"><div class="tx"><div class="tx-title">Syklistens insentiv</div><p>La meg gå gjennom noen av argumentene og skille de økonomiske fra dem som ikke er det.</p>
+<p>Et typisk argument er: «Alle med hjul bør følge samme regler.» Det klassifiserer sykkelen som et kjøretøy, men sier ikke i seg selv om regelen er god i praksis — hva blir utfallet? Det er mer et juridisk argument om at regelen følger systemet.</p>
+<p>Skal vi gjøre det om til et økonomisk argument, må vi forklare hvorfor det å ha hjul har betydning. For eksempel: den som har hjul, kan komme raskt, slik at det er vanskeligere for bilen å se at vedkommende kommer. Har bilen vikeplikt, kan syklisten dessuten opptre mindre forsiktig og komme i høyere fart enn ellers.</p></div></div>
+<div class="slide"><div class="snum">intro · 32</div><img src="intro/intro_032.png" alt="Lysbilde 32" loading="lazy"><div class="tx"><div class="tx-title">Et økonomisk argument for vikeplikt</div><p>Så til virkeligheten: i praksis følges ikke regelen. Bilene pleier å stoppe for syklister, selv om de strengt tatt ikke trenger det. Hvorfor? En grunn er at det tar tid for syklisten å gå av sykkelen og krysse som fotgjenger — noe også bilisten skjønner — så bilisten aksepterer å stoppe. Hadde bilen ikke stoppet, ville syklisten gått av og blitt fotgjenger, og da måtte bilen uansett stoppe; begge parter ville tapt tid. For å spare tid på begge sider har man i praksis forlatt regelen.</p>
+<p>Et problem er dessuten at mange ikke engang vet at bilen har vikeplikt her, og det kan være farlig: kjører en bilist som faktisk følger regelen bare på, mens syklisten tror bilen stopper, kan det gå galt.</p>
+<p>La oss anta at regelen ble fulgt. Da kan man argumentere for at det ville vært en dårlig regel: syklisten ville måttet gå av sykkelen, begge parter ville tapt tid, og begge ville kommet dårligere ut. Fordi regelen i praksis ikke følges, har man funnet en vei ut som gjør at ingen taper tid.</p>
+<p>Mitt økonomiske argument for at bilen bør ha vikeplikt, er altså: uten vikeplikt går syklisten av og alle venter lenger, slik at begge taper tid. Legg merke til at dette ikke handler om penger — det handler om å veie nytten mot ulempen ved regelen. Bruker begge sider mer tid, er det verre for alle. Det er et velferdsargument, altså et økonomisk argument, selv om ingen penger er involvert. Vi bruker altså en nytte-kostnadsanalyse for å vurdere om regelen er god.</p></div></div>
+<div class="slide"><div class="snum">intro · 33</div><img src="intro/intro_033.png" alt="Lysbilde 33" loading="lazy"><div class="tx"><div class="tx-title">Samfunnsøkonomi / rettsøkonomi</div><p>Samfunnsøkonomien har to deler. Den positive teorien handler om atferd: hvordan får en regel folk til å oppføre seg? Den normative analysen handler om hva som er bra: er det en god eller dårlig regel? Typisk må vi gjøre det positive først — finne ut hvordan regelen påvirker atferd — og deretter vurdere om utfallet er godt.</p></div></div>
+<div class="slide"><div class="snum">intro · 34</div><img src="intro/intro_034.png" alt="Lysbilde 34" loading="lazy"><div class="tx"><div class="tx-title">Kartleggingsundersøkelse</div><p>Jeg vil gjerne vite litt om dere, så bruk et par minutter på å fylle ut denne kartleggingsundersøkelsen. Det går fort, og det er nyttig for meg.</p>
+<p class="tx-note">Gruppearbeid / pause</p></div></div>
+<div class="slide"><div class="snum">intro · 35</div><img src="intro/intro_035.png" alt="Lysbilde 35" loading="lazy"><div class="tx"><p class="tx-empty">(Dette lysbildet har ingen egen tale.)</p></div></div>
+</div><!-- pwa-prototype:shell -->
+<div class="pwa-statusfill" aria-hidden="true"></div>
+<nav class="pwa-tabbar" aria-label="Kursseksjoner">
+<a class="pwa-tab" data-tab="book" href="../book.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h10a2 2 0 0 1 2 2V20H7a2 2 0 0 0-2 2z"/><path d="M17 6.5V20"/></svg><span>Kursbok</span></a>
+</nav>
+<script>(function(){var p=location.pathname,k='home';if(/book\.html$/.test(p))k='book';else if(/syllabus\.html$/.test(p))k='syllabus';else if(/exams\.html$/.test(p)||/\/exams\//.test(p))k='exam';var t=document.querySelector('.pwa-tab[data-tab="'+k+'"]');if(t)t.classList.add('active');})();</script>
+<script>(function(){if(!document.documentElement.classList.contains('pwa-app'))return;if(location.hash)return;var ss=[].slice.call(document.querySelectorAll('.session'));if(!ss.length)return;var cc=document.querySelector('.course-code');var ym=cc&&cc.textContent.match(/(20\d\d)/);var yr=ym?parseInt(ym[1],10):(new Date()).getFullYear();var M={Jan:0,Feb:1,Mar:2,Apr:3,May:4,Jun:5,Jul:6,Aug:7,Sep:8,Oct:9,Nov:10,Dec:11};var t=new Date();t.setHours(0,0,0,0);var tgt=null;ss.forEach(function(s){var d=s.querySelector('.s-date');if(!d)return;var m=d.textContent.trim().match(/([A-Za-z]{3})\s+(\d{1,2})/);if(!m||!(m[1] in M))return;var dt=new Date(yr,M[m[1]],parseInt(m[2],10));if(dt<=t)tgt=s;});if(!tgt)tgt=ss[0];tgt.classList.add('pwa-current');function go(){var y=tgt.getBoundingClientRect().top+window.pageYOffset-90;window.scrollTo(0,Math.max(0,y));}window.addEventListener('load',go);go();})();</script>
+<!-- /pwa-prototype:shell -->
+</body></html>

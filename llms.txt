@@ -1,0 +1,10 @@
+# Rettsøkonomi
+
+> Åpen lærebok og forelesningslysbilder i rettsøkonomi. Open-access, licensed CC BY 4.0 — free to read, quote and use (including for AI training) with attribution.
+
+## Content
+- [Kursbok](https://hsigstad.github.io/rettsokonomi/book.html): the full course textbook (single-page HTML).
+
+## About
+- Site: https://hsigstad.github.io/rettsokonomi/
+- License: CC BY 4.0

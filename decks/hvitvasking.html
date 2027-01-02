@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hvitvasking · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=316c9a7b">
+<style>
+/* Payoff-matrix extensions (base .matrix is in the vendored theme.css) */
+.reveal table.matrix td.corner{ border:none; background:transparent; }
+.reveal table.matrix td.eq{ box-shadow:inset 0 0 0 3px var(--good); }
+.reveal table.matrix .a{ color:#d1495b; }
+</style>
+<style id="img-omitted-style">
+.reveal .img-omitted{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:300px;width:620px;max-width:90%;margin:0 auto;border:2px dashed var(--line,#e3e5ea);border-radius:16px;background:var(--card,#f6f7f9);}
+.reveal .img-omitted::before{content:"";width:48px;height:48px;margin-bottom:14px;opacity:.5;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235c6070' stroke-width='1.5'%3E%3Crect x='3' y='4' width='18' height='16' rx='2'/%3E%3Ccircle cx='8.5' cy='9.5' r='1.7'/%3E%3Cpath d='M21 15l-5-5L5 20'/%3E%3C/svg%3E");}
+.reveal .img-omitted figcaption{color:var(--muted,#5c6070);font-size:.58em;padding:0 1.4em;text-align:center;line-height:1.5;}
+.reveal .img-omitted a{color:var(--accent,#12508f);}
+</style>
+</head>
+<body>
+<!-- Ported 2026-08-11 from lectures/03-aml/1ml.tex ("Hvitvasking"). Content
+     unchanged (org COMMENT frames excluded). Two Mentimeter slots with explicit
+     options → live polls (hv_strafferamme, hv_handlinger); open-ended Menti slots
+     → question slides (house convention). Later (2026-08-23) three of those question
+     slides were promoted to live polls: hv_betaling + hv_gratis (numeric, the David
+     price pair) and hv_profitt (quiz); each keeps its following "Svar" slide as the
+     flip. The bot-vs-fengsel discussion (two redundant slides) was collapsed into one
+     choicetext poll (hv_bot_fengsel, arguments per side); likewise the A/B higher-vs-
+     equal-punishment discussion → hv_straff_ab; and the "straffes selv uten kunnskap?"
+     question → hv_uvitende (quiz, Ja, keeps its Svar/Kravet slides). Math hand-rendered
+     as .eq; legal quotes
+     as blockquotes; .pdf figures converted to PNG in assets/; ../2straff/ images
+     resolved from 02-criminal. See deck-authoring.md. -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Rettsøkonomi · Hvitvasking</div>
+      <h1>Hvitvasking</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+          <a class="pdf-download" href="hvitvasking.pdf" download
+         style="display:inline-block;margin-top:1.2em;font-size:0.5em;opacity:0.8;
+                text-decoration:none;border:1px solid currentColor;border-radius:8px;
+                padding:0.35em 0.9em">⬇ Last ned slides (PDF)</a>
+</section>
+
+    <!-- ===== Spm 1: Hvorfor er hvitvasking straffbart? ===== -->
+    <section class="center"><h2>Spm 1: Hvorfor er hvitvasking straffbart?</h2></section>
+
+    <section>
+      <h2>Hvitvasking</h2>
+      <img src="assets/lastebil.jpg" alt="Lastebilsjåfør" style="max-height:280px">
+      <ul>
+        <li>Lastbilsjåfør David blir spurt om å motta et beløp på sitt enkeltmannsforetaks konto og sende det videre til en annen konto</li>
+        <li>Pengene viser seg i etterkant å komme fra et bedrageri</li>
+        <li>Hvorfor er dette straffbart?</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Bedrageriet: Direktørsvindel</h2>
+      <img src="assets/direktorsvindel.png" alt="Direktørsvindel: falsk betalingsinstruks fra «daglig leder»" style="max-height:300px">
+      <p>En velstående belgisk forretningsmann ble lurt av svindlere til å overføre 17,1 millioner kroner til David's konto i Danske Bank</p>
+    </section>
+
+    <section>
+      <h2>Hvitvaskingen</h2>
+      <img src="assets/lastebil.jpg" alt="Lastebilsjåfør" style="max-height:280px">
+      <ul><li>David sendte det videre til Hong Kong mot 5% betaling</li></ul>
+    </section>
+
+    <section>
+      <h2>Hvitvaskingens tre faser</h2>
+      <ol>
+        <li>Plassering
+          <ul><li>utbyttet blir plassert på David's konto</li></ul>
+        </li>
+        <li>Tilsløring
+          <ul><li>utbyttet sendes videre i et kompleks nettverk av transaksjoner</li></ul>
+        </li>
+        <li>Integrering
+          <ul><li>utbyttet føres tilbake til svindlerne i form at tilsynelatende legitim inntekt</li></ul>
+        </li>
+      </ol>
+    </section>
+
+    <section><h2>Tilsløring</h2><img src="assets/follow_the_money.png" alt="Follow the money"></section>
+    <section><h2>Tilsløring</h2><img src="assets/mixer.png" alt="Mixer"></section>
+    <section>
+      <h2>Tilsløring</h2>
+      <ul>
+        <li>Kontanter</li>
+        <li>Land med bankhemmelighold</li>
+        <li>Kunst, diamanter, …</li>
+        <li>…</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Hvorfor hvitvasking er nødvendig</h2>
+      <p>Bedrageren kan ikke overføre pengene fra bedrageriet til sin konto</p>
+      <ul><li>Da vil han bli avslørt</li></ul>
+      <p>For at han skal kunne bruke pengene må de <strong>hvitvaskes</strong></p>
+      <ul><li>Fremstå som en legitim inntekt</li></ul>
+    </section>
+
+    <section>
+      <h2>Hvitvasking i norsk lov</h2>
+      <blockquote>For hvitvasking straffes den som<br><br>
+        a. <strong>yter bistand til å sikre utbyttet av en straffbar handling</strong> for en annen ved for eksempel å innkreve, oppbevare, skjule, transportere, sende, overføre, konvertere, avhende, pantsette eller investere det<br><br>…</blockquote>
+      <p class="src">Straffeloven § 337</p>
+    </section>
+
+    <section>
+      <h2>En rasjonell hvitvasker</h2>
+      <p>Forventet gevinst = betaling · sannsynlighet for gevinst</p>
+      <p class="eq">G (1 − P)</p>
+      <p>Forventet straff = straffens strenghet · sannsynlighet for straff</p>
+      <p class="eq">T P</p>
+      <p>Forventet verdi av hvitvasking = forventet gevinst − forventet straff:</p>
+      <p class="eq">V = (1 − P) G − P T</p>
+      <p>En rasjonell hvitvasker begår hvitvaskingen hvis <span class="eq" style="display:inline">V &gt; 0</span></p>
+    </section>
+
+    <section><div class="pollmount" data-poll="hv_betaling"></div></section>
+
+    <section>
+      <h2>Svar</h2>
+      <ul>
+        <li>La <em>G</em> være David's betaling</li>
+        <li>For at han skal være villig til å begå hvitvaskingen må:</li>
+      </ul>
+      <p class="eq">V = (1 − P) G − P T &gt; 0</p>
+      <p class="eq">0.8 G − 0.2 × 1,000,000 &gt; 0</p>
+      <p class="eq">⇒ 0.8 G &gt; 0.2 × 1,000,000 = 200,000</p>
+      <p class="eq">⇒ G &gt; 200,000 / 0.8 = 250,000</p>
+      <p>Han må ha minst 250,000 i betaling.</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="hv_gratis"></div></section>
+
+    <section class="center">
+      <h2>Svar</h2>
+      <p>Siden det ikke er noen risiko for å bli straffet er han villig til å gjøre det gratis!</p>
+    </section>
+
+    <!-- ===== ⇒ Straff øker prisen på hvitvasking ===== -->
+    <section class="center"><h2>⇒ Straff øker prisen på hvitvasking</h2></section>
+
+    <section><div class="pollmount" data-poll="hv_strafferamme"></div></section>
+
+    <!-- ===== Svar: Færre ===== -->
+    <section class="center"><h2>Svar: Færre</h2></section>
+
+    <section>
+      <h2>En rasjonell bedrager</h2>
+      <p>Forventet gevinst = verdi · sannsynlighet for gevinst</p>
+      <p class="eq">G (1 − P)</p>
+      <p>Forventet straff = straffens strenghet · sannsynlighet for straff</p>
+      <p class="eq">T P</p>
+      <p>Forventet verdi av bedrageri = forventet gevinst − forventet straff:</p>
+      <p class="eq">V = (1 − P) G − P T</p>
+      <p>En rasjonell bedrager begår bedrageriet hvis <span class="eq" style="display:inline">V &gt; 0</span></p>
+    </section>
+
+    <section>
+      <h2>Gevinsten etter hvitvasking</h2>
+      <p>Forventet verdi av bedrageri = forventet gevinst − forventet straff:</p>
+      <p class="eq">V = (1 − P) G − P T</p>
+      <p>G = 17,1 millioner − hvitvaskingskostnader</p>
+    </section>
+
+    <section>
+      <h2>Gevinsten etter hvitvasking</h2>
+      <p>Forventet verdi av bedrageri = forventet gevinst − forventet straff:</p>
+      <p class="eq">V = (1 − P) G − P T</p>
+      <p>G = 17,1 millioner − 855,000</p>
+    </section>
+
+    <section>
+      <h2>Effekten av straff for hvitvasking</h2>
+      <p>Straff for hvitvasking fører til:</p>
+      <ol>
+        <li>Muldyr og andre som tar del i hvitvasking tar høyere risiko</li>
+        <li>De må derfor betales mer</li>
+        <li>Bedragerne får mindre igjen av utbyttet selv</li>
+        <li>Bedragerne vil kanskje konkludere med at bedrageriet ikke lenger er lønnsomt</li>
+        <li>Færre bedragerier!</li>
+      </ol>
+    </section>
+
+    <section class="center">
+      <h2>Hvorfor er hvitvasking straffbart?</h2>
+      <p>Svar: For å redusere antall andre lovbrudd</p>
+    </section>
+
+    <section>
+      <h2>Tips til Eksamen</h2>
+      <p>Hadde dette vært en eksamensoppgave ville jeg spurt:</p>
+      <p><em>«Hvilke faktorer avgjør om hvitvasking burde være straffbart? Diskuter ved hjelp av økonomisk teori.»</em></p>
+      <p>For å svare på dette burde du:</p>
+      <ol>
+        <li>Bruke teorien om rasjonell kriminalitet</li>
+        <li>Bruke NKA
+          <ul><li>Så mye som mulig si noe hva som avgjør størrelsen på de forskjellige kostnadene</li></ul>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Effekten av straff på markedet for hvitvasking</h2>
+      <img src="assets/bedragerier.png" alt="Marked for hvitvasking" style="max-height:340px">
+      <p class="src">(Mengde bedragerier ≈ mengde hvitvasking, siden alle bedragerier må hvitvaskes)</p>
+    </section>
+
+    <section>
+      <h2>Effekten av straff på markedet for hvitvasking</h2>
+      <p>Straff for hvitvasking reduserer bedragerier mye hvis:</p>
+      <ul>
+        <li>Sannsynligheten for å bli oppdaget for hvitvasking er stor</li>
+        <li>Etterspørselseselastisiteten for hvitvasking er stor
+          <ul><li>Dvs, hvis en liten økning i kostnaden for hvitvasking fører til en stor reduksjon i etterspørselen (fordi mange bedragerier ikke blir lønnsomme lenger)</li></ul>
+        </li>
+        <li>Tilbudselastisiteten for hvitvasking er stor
+          <ul><li>Dvs, en liten reduksjon i prisen for hvitvasking fører til at mange hvitvaskere ikke lenger ønsker å tilby sine tjenester</li></ul>
+        </li>
+      </ul>
+    </section>
+
+    <section class="center">
+      <p class="big">En annen mulig effekt av straff for hvitvasking:</p>
+      <p>Økt sannsynlighet for at bedrageren blir oppdaget</p>
+    </section>
+
+    <section>
+      <h2>Sannsynligheten for å bli oppdaget</h2>
+      <img src="assets/politi.jpg" alt="Politi" style="max-height:300px">
+      <ul>
+        <li>David ble arrestert men ville ikke snakke</li>
+        <li>Sannsynligvis visste han ikke hvem som stod bak</li>
+        <li>Politimann gikk inn i rollen som David og fortsatte kommunikasjon med bakmannen</li>
+        <li>Bakmenn i hvitvaskingsnettverket ble tatt</li>
+      </ul>
+    </section>
+
+    <section>
+      <figure class="img-omitted" data-file="hansen_kapital.png" aria-label="Kapital-oppslag"><figcaption>Bilde utelatt i åpen versjon · Faksimile: Kapital</figcaption><!--teach:img <img src="assets/hansen_kapital.png" alt="Kapital-oppslag">
+      <p class="src">Kapital</p> --></figure>
+    </section>
+
+    <section>
+      <h2>Den profesjonelle hvitvaskeren</h2>
+      <figure class="img-omitted" data-file="murati.png" aria-label="Luka"><figcaption>Bilde utelatt i åpen versjon · <a href="https://borsen.dagbladet.no/nyheter/nye-spor-leder-til-norge/80441097">Faksimile: Dagbladet</a></figcaption><!--teach:img <img src="assets/murati.png" alt="Luka" style="max-height:300px">
+      <p class="src">Faksimile: Dagbladet</p> --></figure>
+      <p>Luka utgir seg for å være eiendomsinvestor. Han er svært velstående, «well-connected» og medlem av «alle de riktige klubbene i London».</p>
+    </section>
+
+    <section>
+      <h2>Gi hvitvaskere insentiv til å snakke</h2>
+      <img src="assets/yousseff.jpeg" alt="Alberto Youssef" style="max-height:300px">
+      <p class="src">Foto: <a href="https://commons.wikimedia.org/wiki/File:Alberto_Youssef.jpg" style="color:inherit;text-decoration:none">Geraldo Magela/Agência Senado</a></p>
+      <p>Tilståelsesavtalen til hvitvaskeren Alberto Youssef ga bevis som impliserte et stort antall brasilianske politikere i det som ble verdens hittil største korrupsjonsskandale.</p>
+    </section>
+
+    <section><h2>Fangens dilemma</h2><table class="matrix">
+        <tr><td class="corner" colspan="2" rowspan="2"></td><th colspan="2">Peder Ås</th></tr>
+        <tr><th>Tier</th><th>Angir</th></tr>
+        <tr><th rowspan="2">Marte<br>Kirkerud</th><th>Tier</th><td>−1,&nbsp;−1</td><td>−6,&nbsp;0</td></tr>
+        <tr><th>Angir</th><td>0,&nbsp;−6</td><td class="eq">−5,&nbsp;−5</td></tr>
+      </table><p class="caption muted">Kursboka: <a href="../book.html#spillteori"><em>Kapittel 7: Spillteori</em></a></p></section>
+
+    <section><div class="pollmount" data-poll="hv_profitt"></div></section>
+
+    <section>
+      <h2>Svar: Mer</h2>
+      <img src="assets/bedragerier.png" alt="Marked for hvitvasking">
+    </section>
+
+    <section>
+      <h2>Den profesjonelle hvitvaskeren</h2>
+      <figure class="img-omitted" data-file="murati.png" aria-label="Luka"><figcaption>Bilde utelatt i åpen versjon · <a href="https://borsen.dagbladet.no/nyheter/nye-spor-leder-til-norge/80441097">Faksimile: Dagbladet</a></figcaption><!--teach:img <img src="assets/murati.png" alt="Luka" style="max-height:280px">
+      <p class="src">Faksimile: Dagbladet</p> --></figure>
+      <p>Velstående hvitvaskere som Luka er et tegn på at straff for hvitvasking funker!</p>
+      <p style="font-size:.8em">(I hvert fall at det fører til at hvitvasking blir dyrt)</p>
+    </section>
+
+    <!-- ===== Spm 2: Hvordan burde hvitvasking straffes? ===== -->
+    <section class="center"><h2>Spm 2: Hvordan burde hvitvasking straffes?</h2></section>
+
+    <section><div class="pollmount" data-poll="hv_bot_fengsel"></div></section>
+
+    <section>
+      <h2>En bot har i hovedsak ingen sosiale kostnader</h2>
+      <figure class="img-omitted" data-file="fine.png" aria-label="Bot"><figcaption>Bilde utelatt i åpen versjon</figcaption><!--teach:img <img src="assets/fine.png" alt="Bot" style="max-height:260px"> --></figure>
+      <p>En bot på 1,000:</p>
+      <table>
+        <thead><tr><th>Kostnad</th><th>Nytte</th></tr></thead>
+        <tbody><tr><td>Kriminelle taper 1,000</td><td>Staten tjener 1,000</td></tr></tbody>
+      </table>
+      <p>Netto sosial kostnad: 0</p>
+    </section>
+
+    <section>
+      <h2>Fengsling har sosiale kostnader</h2>
+      <img src="assets/prison.jpg" alt="Fengsel" style="max-height:240px">
+      <table>
+        <thead><tr><th>Kostnad</th><th>Nytte</th></tr></thead>
+        <tbody>
+          <tr><td>Drift av fengsel</td><td>?</td></tr>
+          <tr><td>Tap av arbeidsinntekt</td><td></td></tr>
+          <tr><td>Tap av frihet</td><td></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>Et problem</h2>
+      <img src="assets/prison.jpg" alt="Fengsel" style="max-height:300px">
+      <p>De fleste kriminelle ville ikke kunne betale en veldig høy bot.</p>
+    </section>
+
+    <section>
+      <h2>Straff for hvitvasking i Norge</h2>
+      <ul>
+        <li>Hvitvasking: bot eller fengsel inntil 2 år</li>
+        <li>Grov hvitvasking: fengsel inntil 6 år</li>
+      </ul>
+    </section>
+
+    <section><div class="pollmount" data-poll="hv_straff_ab"></div></section>
+
+    <section>
+      <h2>Argument for at B burde få høyere straff</h2>
+      <p>Anta sannsynligheten for at hvitvasker blir tatt er 10% og</p>
+      <table>
+        <thead><tr><th>Hvitvaskers betaling</th><th>Straff</th></tr></thead>
+        <tbody>
+          <tr><td>10,000</td><td>100,000</td></tr>
+          <tr><td>100,000</td><td>1,000,000</td></tr>
+        </tbody>
+      </table>
+      <p>Her vil det ikke lønne seg å ta på seg hvitvaskingen uansett pris:</p>
+      <p class="eq">10,000 × 0.9 &lt; 100,000 × 0.1</p>
+      <p class="eq">100,000 × 0.9 &lt; 1,000,000 × 0.1</p>
+      <p>De kriminelle kan ikke overtale noen til å hvitvaske ved å tilby høyere betaling. ⇒ Vi får ingen hvitvasking.</p>
+    </section>
+
+    <section>
+      <h2>Argument for lik straff</h2>
+      <p>Her er et eksempel hvor høyere straff for B er uheldig. Anta sannsynligheten for at hvitvasker blir tatt er 5% og:</p>
+      <table>
+        <thead><tr><th>Hvitvaskers betaling</th><th>Straff</th></tr></thead>
+        <tbody>
+          <tr><td>10,000</td><td>20,000</td></tr>
+          <tr><td>100,000</td><td>1,800,000</td></tr>
+        </tbody>
+      </table>
+      <p>Forventet verdi for hvitvasker er da:</p>
+      <p class="eq">10,000 × 0.95 − 20,000 × 0.5 = 8,500</p>
+      <p class="eq">100,000 × 0.95 − 1,800,000 × 0.5 = 5,000</p>
+      <p>⇒ Det vil lønne seg for hvitvasker å ta 10,000 i betaling (for å risikere lavere straff). Det blir billigere å hvitvaske!</p>
+    </section>
+
+    <section>
+      <h2>Hvitvaskers fortjeneste ikke nevnt som relevant:</h2>
+      <blockquote>Ved avgjørelsen av om hvitvaskingen er grov skal det særlig legges vekt på hva slags handling utbyttet stammer fra, <strong>om utbyttet hvitvaskeren har hatt befatning med er av betydelig verdi</strong>, og om lovbryteren har drevet hvitvasking regelmessig.</blockquote>
+      <p class="src">Straffeloven § 338</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="hv_uvitende"></div></section>
+
+    <section>
+      <h2>Svar</h2>
+      <ul>
+        <li>Ja</li>
+        <li>Hvitvasker trenger ikke å vite hvor pengene kommer fra</li>
+        <li>Straff for hvitvasking ville ikke hatt noen effekt om kravet hadde vært at hvitvasker kjente til den straffbare handlingen</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Kravet i norsk rett</h2>
+      <blockquote>Flertallet finner det etter dette bevist utover enhver rimelig og fornuftig tvil at A <strong>holdt det for mest sannsynlig at midlene</strong> som skulle sikres fra D <strong>var utbytte av en straffbar handling</strong></blockquote>
+      <p class="src">Lagmannsretten</p>
+    </section>
+
+    <section>
+      <h2>Uaktsom hvitvasking</h2>
+      <p><strong>Straffeloven § 340.</strong> Uaktsom hvitvasking som nevnt i §§ 337 og 338 straffes med bot eller fengsel inntil 2 år.</p>
+      <p><strong>Eksempel:</strong></p>
+      <blockquote>Lagmannsretten har etter dette kommet til at B […] kan bebreides for at han ikke forstod at det var tale om ulovlige midler.</blockquote>
+    </section>
+
+    <section>
+      <h2>Grov hvitvasking</h2>
+      <blockquote>Ved avgjørelsen av om hvitvaskingen er grov skal det særlig legges vekt på <strong>hva slags handling utbyttet stammer fra</strong>, om utbyttet hvitvaskeren har hatt befatning med er av betydelig verdi, og om lovbryteren har drevet hvitvasking regelmessig.</blockquote>
+      <p class="src">Straffeloven § 338</p>
+    </section>
+
+    <section>
+      <h2>Hvitvasker trenger ikke vite hvor utbyttet kommer fra</h2>
+      <blockquote>[David] hadde fått opplyst at det gjaldt overføring av et uspesifisert beløp som stammet fra lotterimidler i England, og som skulle videresendes til Finland for å spare skatt. […] det må legges til grunn at hans forsett innledningsvis kun omfattet bistand til å sikre et utbytte fra skatteunndragelse.</blockquote>
+      <p class="src">Lagmannsrettens dom</p>
+    </section>
+
+    <section><div class="pollmount" data-poll="hv_handlinger"></div></section>
+
+    <section>
+      <h2>Svar</h2>
+      <p>Økonomisk teori tilsier at hvitvasking er straffbart fordi det gjør det mulig å nyte utbytte av kriminalitet</p>
+      <p>⇒ hvitvasking <strong>bør</strong> defineres som alle handlinger som hjelper kriminelle å bruke sitt utbytte.</p>
+      <ol>
+        <li>Få en pose kontanter, men brenne dem i peisen.
+          <ul><li>Reduserer gevinsten ved kriminalitet ⇒ <strong>ikke hvitvasking</strong></li></ul>
+        </li>
+        <li>Oppsøke David med instrukser om å overføre pengene videre.
+          <ul><li>Øker gevinsten ved kriminalitet ⇒ <strong>hvitvasking</strong></li></ul>
+        </li>
+        <li>Få en venn til å bistå en kamerat i hvitvasking.
+          <ul><li>Øker gevinsten ved kriminalitet ⇒ <strong>hvitvasking</strong></li></ul>
+        </li>
+        <li>La konto brukes til hvitvasking, men varsle politiet.
+          <ul><li>Reduserer gevinsten ved kriminalitet ⇒ <strong>ikke hvitvasking</strong></li></ul>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Hvitvasking i norsk lov</h2>
+      <blockquote>For hvitvasking straffes den som<br><br>
+        a. <strong>yter bistand til å sikre utbyttet av en straffbar handling</strong> for en annen ved for eksempel å innkreve, oppbevare, skjule, transportere, sende, overføre, konvertere, avhende, pantsette eller investere det<br><br>…</blockquote>
+      <p class="src">Straffeloven § 337</p>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js?v=316c9a7b"></script>
+<script src="polls.js?v=316c9a7b"></script>
+<script src="poll.js?v=316c9a7b"></script>
+<script src="transcript.js?v=316c9a7b"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  // Polls self-wire via poll.js (detects .pollmount → mounts + binds the R-key reveal).
+  Transcript.deck();   // adds the "Vis transkript" toggle when the deck has a transcript
+</script>
+</body>
+</html>

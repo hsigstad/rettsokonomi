@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nytte-kostnadsanalyse · Rettsøkonomi</title>
+<link rel="stylesheet" href="lib/reveal/reset.css">
+<link rel="stylesheet" href="lib/reveal/reveal.css">
+<link rel="stylesheet" href="theme.css?v=316c9a7b">
+</head>
+<body>
+<!-- Ported 2026-08-11 from lectures/02-criminal/2nka.tex ("Nytte-kostnadsanalyse"
+     — a CBA discussion deck: Kaldor-Hicks + the kidney-transplant (Tea/Jon)
+     example). Content unchanged. The source has a real Mentimeter slot →
+     implemented as a live poll (data-poll="nka_nyre" in polls.js), Predict→Reveal.
+     No images in the source. Retrofit 2026-08-23: added nka_fordeling poll on the
+     debatable Kaldor-Hicks distribution claim (poll-every-question policy). See
+     deck-authoring.md. -->
+<div class="reveal">
+  <div class="slides">
+
+    <section class="title center">
+      <div class="course">Rettsøkonomi · Velferdsteori</div>
+      <h1>Nytte-kostnadsanalyse</h1>
+      <div class="accentbar" style="margin-left:auto;margin-right:auto"></div>
+      <div class="sub">Henrik Sigstad</div>
+          <a class="pdf-download" href="nka.pdf" download
+         style="display:inline-block;margin-top:1.2em;font-size:0.5em;opacity:0.8;
+                text-decoration:none;border:1px solid currentColor;border-radius:8px;
+                padding:0.35em 0.9em">⬇ Last ned slides (PDF)</a>
+</section>
+
+    <!-- ===== Diskusjon av NKA ===== -->
+    <section class="center"><h2>Diskusjon av NKA</h2></section>
+
+    <section>
+      <h2>Kaldor-Hicks-kriteriet</h2>
+      <p class="big">«Et forslag skal gjennomføres hvis og bare hvis vinnerne vinner mer enn det taperne taper»</p>
+      <ul>
+        <li>Ofte det mest aktuelle kriteriet for å vurdere godheten av et forslag
+          <ul><li>sjeldent det ikke er tapere</li></ul>
+        </li>
+        <li>Hvis vinnerne kompenserer taperne får vi en Pareto-forbedring
+          <ul><li><strong>men Kaldor-Hicks-kriteriet krever ikke at denne kompenseringen skjer</strong></li></ul>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Nytte-kostnadsanalyse (NKA)</h2>
+      <ul>
+        <li>Fordelene veies opp mot ulempene for å finne ut om forslaget oppfyller Kaldor-Hicks-kriteriet.</li>
+        <li>Den aktuelle rettsregelen evalueres på grunnlag av konsekvensene for samfunnets medlemmer slik de selv vurderer dem.</li>
+        <li>Analysen omfatter altså ikke bare rent økonomiske forhold, men alt folk mener har betydning for deres velferd i vid forstand.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Oppgave</h2>
+      <p>Tea og Jon står i kø for å motta en nyretransplantasjon. Tea er foran Jon i køen. En lege foreslår at Jon likevel burde få ny nyre først siden han er rikere (han har nettopp arvet familieformuen). Foreta en nytte-kostnadsanalyse av forslaget.</p>
+    </section>
+
+    <!-- Mentimeter (source) → live poll: predict before the reveal -->
+    <section><div class="pollmount" data-poll="nka_nyre"></div></section>
+
+    <section>
+      <h2>Svar: Nytten er høyere enn kostnaden</h2>
+      <ul>
+        <li>Siden Jon er rikere verdsetter han penger mindre</li>
+        <li>Målt i penger verdsetter han derfor nyren høyere</li>
+        <li>Anta at betalingsvilligheten for å få nyre først er
+          <ul>
+            <li>200 000 for Jon</li>
+            <li>100 000 for Tea</li>
+          </ul>
+        </li>
+      </ul>
+      <p>Vi får da følgende nytte-kostnadsanalyse av forslaget:</p>
+      <table>
+        <thead><tr><th>Nytte</th><th>Kostnad</th></tr></thead>
+        <tbody>
+          <tr><td>200 000</td><td>100 000</td></tr>
+          <tr><td>(Jon får først)</td><td>(Tea må vente)</td></tr>
+        </tbody>
+      </table>
+      <p>Hadde Jon kompensert Tea med 150 000 ville det vært en Pareto-forbedring</p>
+      <ul><li>men Kaldor-Hicks-kriteriet krever ikke at kompenseringen skjer</li></ul>
+    </section>
+
+    <section>
+      <div class="pollmount" data-poll="cba_verktoy"></div>
+    </section>
+
+    <section><div class="pollmount" data-poll="nka_fordeling"></div></section>
+
+    <section>
+      <h2>Kaldor-Hicks-kriteriet</h2>
+      <p>Selv om noen vil tape på utfallet av en rettsregel som bare oppfyller Kaldor-Hicks-kriteriet, finnes det gode argumenter for å benytte kriteriet:</p>
+      <ol>
+        <li>Over tid ser vi en tendens til at prosjekter som oppfyller kriteriet, også innebærer en likere fordeling av ressursene og godene <strong style="font-size:1.3em">?</strong></li>
+        <li>Generelle utjevningstiltak, for eksempel skatte- og trygdesystemene, kan brukes for å hindre skjev fordeling</li>
+        <li>Det er ressurskrevende å avklare fordelingsspørsmål og lage kompensasjonsordninger for hver ny rettsregel.</li>
+      </ol>
+    </section>
+
+    <section class="center">
+      <h2>Oppsummering</h2>
+      <p class="big">NKA er nyttig, men må brukes med varsomhet.</p>
+      <p>Særlig i sektorer som fungerer som samfunnets utjevningsmekanismer:</p>
+      <ul><li>helse, skole, skatt, trygd, …</li></ul>
+    </section>
+
+  </div>
+</div>
+
+<script src="lib/supabase.js"></script>
+<script src="lib/qrcode.js"></script>
+<script src="lib/reveal/reveal.js"></script>
+<script src="config.js?v=316c9a7b"></script>
+<script src="polls.js?v=316c9a7b"></script>
+<script src="poll.js?v=316c9a7b"></script>
+<script src="transcript.js?v=316c9a7b"></script>
+<script>
+  Reveal.initialize({ hash: true, center: true, controls: false, progress: true,
+    slideNumber: false, width: 1280, height: 720, margin: 0.07,
+    transition: 'none', backgroundTransition: 'none' });
+  var room = (new URLSearchParams(location.search).get('room') ||
+    Array.from({length:4}, function(){ return 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'[Math.floor(Math.random()*32)] }).join('')
+  ).toUpperCase();
+  Poll.deck(room);   // mounts .pollmount (scan-once follow QR + R-key reveal) + syncs phones to the live slide
+  Transcript.deck();   // adds the "Vis transkript" toggle when the deck has a transcript
+</script>
+</body>
+</html>
